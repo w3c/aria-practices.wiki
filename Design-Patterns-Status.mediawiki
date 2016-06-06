@@ -10,7 +10,7 @@ The following table shows the status of work on each APG design pattern section.
 !Accordion  
 |   
 |   
-| IP  
+| Ian Pouncey  
 |-
 !Alert   
 | Y  
