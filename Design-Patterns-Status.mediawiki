@@ -10,7 +10,7 @@ The following table shows the status of work on each APG design pattern section.
 !Accordion  
 |   
 |   
-| Ian Pouncey  
+| Bryan (Assigned 6/27/2016) 
 |-
 !Alert   
 | Y  
