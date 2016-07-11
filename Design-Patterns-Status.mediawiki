@@ -66,12 +66,7 @@ The following table shows the status of work on each APG design pattern section.
 !Grid (Simple Data Tables)   
 |   
 |   
-|   
-|-
-!Actionable, Sortable Column Headers in Grid  
-|   
-|   
-|   
+| MK (assigned 7/11)  
 |-
 !Landmarks   
 | Y  
