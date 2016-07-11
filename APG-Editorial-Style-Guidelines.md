@@ -13,24 +13,12 @@ Examples:
 
 ## Using the KBD tag
 
-Include modifier and key name in a single tag.
-example: <kbd>Control + Left Arrow</kbd>
-
-Each ke should have its own tag.
-Example: <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd>
-Not: <kbd>Up and Down Arrow</kbd>
+* Include modifier and key name in a single tag. example: <kbd>Control + Left Arrow</kbd>
+* Capitalize each word of the name.
+* Include spaces between words of the name rather than writing a single camel case word. Example: <kbd>Control + Shift + Up Arrow</kbd> not <kbd>Control + Shift + UpArrow</kbd>
+* Each ke should have its own tag. Example: <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> not <kbd>Up and Down Arrow</kbd>
 
 ## Describing keyboard behaviors
-
-When naming the keys:
-* Put the complete name, including modifiers, in a KBD tag.
-* Capitalize each word of the name.
-* Include spaces between words of the name rather than writing a single camel case word.
-
-Examples:
-* <kbd>Tab</kbd>
-* <kbd>Shift + Tab</kbd>
-* <kbd>Control + Shift + Up Arrow</kbd>
 
 When expressing the behavior of a key:
 * Use present tense.
