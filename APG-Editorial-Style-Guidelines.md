@@ -16,7 +16,7 @@ Examples:
 * Include modifier and key name in a single tag. example: <kbd>Control + Left Arrow</kbd>
 * Capitalize each word of the name.
 * Include spaces between words of the name rather than writing a single camel case word. Example: <kbd>Control + Shift + Up Arrow</kbd> not <kbd>Control + Shift + UpArrow</kbd>
-* Each ke should have its own tag. Example: <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> not <kbd>Up and Down Arrow</kbd>
+* Each key should have its own tag. Example: <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> not <kbd>Up and Down Arrow</kbd>
 
 ## Describing keyboard behaviors
 
