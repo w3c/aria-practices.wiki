@@ -6,6 +6,12 @@ When writing content for the APG, please use the following conventions.
 
 * Use a prepositional phrase and code tags.
 * Do not quote the value.
+* Link to the role definition in the ARIA spec the first time the role is used within the section
+  * set <code>class</code> to <code>role-reference</code>
+  * set <code>href</code> to <code>#<role name></code> eg. <code>href="#note"</code>
+* Link to state and property definitions the first time they are used in a section
+  * set <code>class</code> to <code>property-reference</code>
+  * set <code>href</code> to <code>#<property name></code> eg. <code>href="#aria-owns"</code>
 
 Examples:
 * set <code>role</code> to <code>listbox</code>
