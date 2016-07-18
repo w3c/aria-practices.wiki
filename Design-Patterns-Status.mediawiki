@@ -10,7 +10,7 @@ The following table shows the status of work on each APG design pattern section.
 !Accordion  
 |   
 |   
-| Bryan (Assigned 6/27/2016) 
+| Bryan (Assigned 2016-06-27) 
 |-
 !Alert   
 | Y  
@@ -26,6 +26,11 @@ The following table shows the status of work on each APG design pattern section.
 |   
 |   
 |   
+|-
+!Breadcrumbs (new)
+| Michiel
+|
+| Michiel (2016-07-18)
 |-
 !Button   
 | Y  
@@ -66,7 +71,7 @@ The following table shows the status of work on each APG design pattern section.
 !Grid (Simple Data Tables)   
 |   
 |   
-| MK (assigned 7/11)  
+| MK (assigned 2016-07-11)  
 |-
 !Landmarks   
 | Y  
