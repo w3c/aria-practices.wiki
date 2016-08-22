@@ -94,26 +94,7 @@ The following table shows the status of work on design patterns and reference im
 | Y  
 | Y  
 |-
-!Rich Text Editor   
-|   
-|   
-|   
-|-
-!Site Navigator - general   
-|   
-|   
-|   
-|-
-!Site Navigator - tree   
-|   
-|   
-|   
-|-
-!Site Navigator - Tabbed Style   
-|   
-|   
-|   
-|-
+
 !Slider   
 | Y  
 | Y  
@@ -225,6 +206,26 @@ The task force is reviewing the design pattern sections of the APG  in the follo
 |   
 |-
 !Mentions(auto Complete nested in text) 
+|   
+|   
+|   
+|-
+!Rich Text Editor   
+|   
+|   
+|   
+|-
+!Site Navigator - general   
+|   
+|   
+|   
+|-
+!Site Navigator - tree   
+|   
+|   
+|   
+|-
+!Site Navigator - Tabbed Style   
 |   
 |   
 |   
