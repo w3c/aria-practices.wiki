@@ -233,4 +233,4 @@ The task force is reviewing the design pattern sections of the APG  in the follo
 |   
 |   
 |   
-|-}
+|}
