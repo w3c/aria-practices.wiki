@@ -79,11 +79,6 @@ The following table shows the status of work on design patterns and reference im
 |   
 |   
 |-
-!Media Player   
-|   
-|   
-|   
-|-
 !Menu or Menu bar   
 | Y 
 | Y 
@@ -224,8 +219,12 @@ The task force is reviewing the design pattern sections of the APG  in the follo
 !Edits Done 
 !Example Coded
 |-
-|-
 !Date Picker   
+|   
+|   
+|   
+|-
+!Media Player   
 |   
 |   
 |   
@@ -234,4 +233,4 @@ The task force is reviewing the design pattern sections of the APG  in the follo
 |   
 |   
 |   
-|}
+|-}
