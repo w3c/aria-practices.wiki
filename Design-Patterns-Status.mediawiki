@@ -2,6 +2,7 @@
 
 The following table shows the status of work on design patterns and reference implementations of those patterns for the first release of the ARIA 1.1 Authoring Practices Guide (APG).
 
+=== Work in Progress ===
 {|
 !Pattern 
 !Reviewed 
@@ -13,30 +14,10 @@ The following table shows the status of work on design patterns and reference im
 |   
 | Bryan (Assigned 2016-06-27) 
 |-
-!Alert   
-| Y  
-| Y  
-| Y  
-|-
 !Alert Dialog or Message Dialog   
 |   
 |   
 |   
-|-
-!Breadcrumbs (new)
-| Y
-| Y
-| Y
-|-
-!Button   
-| Y  
-| Y  
-| Y 
-|-
-!Checkbox   
-| Y  
-|  Y 
-| Y  
 |-
 !Combo Box   
 |   
@@ -69,11 +50,6 @@ The following table shows the status of work on design patterns and reference im
 | Y 
 |   
 |-
-!Links   
-| Y  
-|Y   
-|  Y  
-|-
 !Listbox   
 | Y 
 |   
@@ -83,22 +59,6 @@ The following table shows the status of work on design patterns and reference im
 | Y 
 | Y 
 | (Jemma/Jon) 
-|-
-!Menu Button   
-| Y 
-| Y 
-| Y  
-|-
-!Radio Group   
-| Y  
-| Y  
-| Y  
-|-
-
-!Slider   
-| Y  
-| Y  
-| Y  
 |-
 !Slider (Multi-Thumb)   
 | Y  
@@ -139,6 +99,53 @@ The following table shows the status of work on design patterns and reference im
 | Y  
 | Y  
 | JN   
+|}
+=== Completed Work ===
+{|
+!Pattern 
+!Reviewed 
+!Edits Done 
+!Example Coded
+|-
+!Alert   
+| Y  
+| Y  
+| Y  
+|-
+!Breadcrumbs (new)
+| Y
+| Y
+| Y
+|-
+!Button   
+| Y  
+| Y  
+| Y 
+|-
+!Checkbox   
+| Y  
+|  Y 
+| Y  
+|-
+!Links   
+| Y  
+|Y   
+|  Y  
+|-
+!Menu Button   
+| Y 
+| Y 
+| Y  
+|-
+!Radio Group   
+| Y  
+| Y  
+| Y  
+|-
+!Slider   
+| Y  
+| Y  
+| Y  
 |}
 
 === Review plan ===
