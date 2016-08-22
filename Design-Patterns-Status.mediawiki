@@ -24,9 +24,9 @@ The following table shows the status of work on design patterns and reference im
 |   
 |-
 !Breadcrumbs (new)
-| Michiel
-|
-| Michiel (2016-07-18)
+| Y
+| Y
+| Y
 |-
 !Button   
 | Y  
@@ -88,11 +88,6 @@ The following table shows the status of work on design patterns and reference im
 | Y 
 | Y 
 | Y  
-|-
-!popup Help   
-|   
-|   
-|   
 |-
 !Radio Group   
 | Y  
