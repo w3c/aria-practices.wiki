@@ -139,11 +139,6 @@ The following table shows the status of work on design patterns and reference im
 | Y  
 | Y  
 | JN   
-|-
-!Wizard   
-|  
-|  
-|   
 |}
 
 === Review plan ===
@@ -228,5 +223,10 @@ The task force is reviewing the design pattern sections of the APG  in the follo
 !Site Navigator - Tabbed Style   
 |   
 |   
+|   
+|-
+!Wizard   
+|  
+|  
 |   
 |}
