@@ -78,7 +78,7 @@ The following table shows the status of work on design patterns and reference im
 !Tool Bar   
 | Y  
 | Y  
-| JG  
+| MB  
 |-
 !Tooltip Widget   
 | Y  
