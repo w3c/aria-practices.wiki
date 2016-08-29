@@ -15,9 +15,9 @@ The following table shows the status of work on design patterns and reference im
 | Bryan (Assigned 2016-06-27) 
 |-
 !Alert Dialog or Message Dialog   
-|   
-|   
-|   
+| Y 
+| [[https://github.com/w3c/aria-practices/issues/54|Issue 54]] 
+| [[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
 |-
 !Combo Box   
 |   
