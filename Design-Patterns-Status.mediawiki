@@ -10,8 +10,8 @@ The following table shows the status of work on design patterns and reference im
 !Example Coded
 |-
 !Accordion  
-|   
-|   
+| Y #53 (8/29/16) 
+| Y (8/29/16) 
 | Bryan (Assigned 2016-06-27) 
 |-
 !Alert Dialog or Message Dialog   
