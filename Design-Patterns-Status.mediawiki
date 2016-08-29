@@ -34,18 +34,19 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Dialog (non-Modal)   
 | Y 
-|   
-|   
+| [[https://github.com/w3c/aria-practices/issues/59|Issue 59]] 
+| [[https://github.com/w3c/aria-practices/issues/102|Issue 102]]
 |-
 !Dialog (tooltip)   
 | Y 
-|   
+| [[https://github.com/w3c/aria-practices/issues/85|Issue 85]]
 |   
 |-
 !Grid 
 | Y 
-| Y  
-| MK (assigned 2016-07-11)  
+| 8/8/2016 [[https://github.com/w3c/aria-practices/issues/29|#29]] 
+| MK (assigned 2016-07-11) 
+<br>[[https://github.com/w3c/aria-practices/issues/104|Issue 104]]
 |-
 !Landmarks   
 | Y  
