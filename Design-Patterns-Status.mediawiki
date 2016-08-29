@@ -46,7 +46,8 @@ The following table shows the status of work on design patterns and reference im
 | Y 
 | 8/8/2016 [[https://github.com/w3c/aria-practices/issues/29|#29]] 
 | MK (assigned 2016-07-11) 
-<br>[[https://github.com/w3c/aria-practices/issues/104|Issue 104]]
+<br>Data: [[https://github.com/w3c/aria-practices/issues/104|#104]] 
+<br>Layout: [[https://github.com/w3c/aria-practices/issues/105|#105]] 
 |-
 !Landmarks   
 | Y  
