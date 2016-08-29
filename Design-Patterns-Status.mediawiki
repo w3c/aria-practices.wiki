@@ -21,9 +21,9 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Combo Box   
 |   
-|   
-| JG (1.0)  
-<br>?? (1.1) 
+| [[https://github.com/w3c/aria-practices/issues/31|Issue 31]]  
+| JG (1.0 style) [[https://github.com/w3c/aria-practices/issues/99|#99]]
+<br>?? (1.1 style) [[https://github.com/w3c/aria-practices/issues/100|#100]]
 |-
 !Dialog (modal)   
 | Y 
