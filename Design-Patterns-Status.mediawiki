@@ -10,9 +10,11 @@ The following table shows the status of work on design patterns and reference im
 !Example Coded
 |-
 !Accordion  
-| Y [[https://github.com/w3c/aria-practices/issues/53|#53]] (8/29/16) 
-| Y (8/29/16) 
+| Y 
+| 8/29/16 
+<br>[[[[https://github.com/w3c/aria-practices/issues/53|#53]] 
 | Bryan (Assigned 2016-06-27) 
+<br>[[https://github.com/w3c/aria-practices/issues/67|#67]] 
 |-
 !Alert Dialog or Message Dialog   
 | Y 
@@ -20,15 +22,15 @@ The following table shows the status of work on design patterns and reference im
 | [[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
 |-
 !Combo Box   
-|   
+| Y 
 | [[https://github.com/w3c/aria-practices/issues/31|Issue 31]]  
 | JG (1.0 style) [[https://github.com/w3c/aria-practices/issues/99|#99]]
 <br>?? (1.1 style) [[https://github.com/w3c/aria-practices/issues/100|#100]]
 |-
 !Dialog (modal)   
 | Y 
-|   
-| MK  
+| [[https://github.com/w3c/aria-practices/issues/42|Issue 42]]
+| MK [[https://github.com/w3c/aria-practices/issues/103|#103]] 
 |-
 !Dialog (non-Modal)   
 | Y 
