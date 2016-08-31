@@ -62,7 +62,7 @@ The following table shows the status of work on design patterns and reference im
 !Menu or Menu bar   
 | Y 
 | Y 
-| (Jemma/Jon) 
+| Jemma/Jon [[https://github.com/w3c/aria-practices/issues/110|#110]] 
 |-
 !Slider (Multi-Thumb)   
 | Y  
