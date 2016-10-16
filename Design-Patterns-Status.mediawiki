@@ -1,13 +1,13 @@
-== APG 1.1 Design Pattern Development Status ==
+== APG 1.1 Design Pattern Status ==
 
 The following table shows the status of work on design patterns and reference implementations of those patterns for the first release of the ARIA 1.1 Authoring Practices Guide (APG).
 
 === Work in Progress ===
 {|
 !Pattern 
-!Reviewed 
-!Edits Done 
-!Example Coded
+!Description Reviewed 
+!Description Edited
+!Example Implementation
 |-
 !Accordion  
 | Y 
@@ -56,42 +56,49 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Listbox   
 | Y 
-|   
-|   
+|WIP
+<br>[[https://github.com/w3c/aria-practices/issues/122|Issue 122]]   
+|[[https://github.com/w3c/aria-practices/issues/123|Issue #123]]   
 |-
 !Menu or Menu bar   
 | Y 
 | Y 
-| Jemma/Jon [[https://github.com/w3c/aria-practices/issues/110|#110]] 
+| Jemma/Jon 
+<br>[[https://github.com/w3c/aria-practices/issues/110|#110]] 
 |-
 !Slider (Multi-Thumb)   
 | Y  
 |  Y 
-|   
+|[[https://github.com/w3c/aria-practices/issues/124|Issue #124]]
 |-
 !Spinbutton   
 | Y  
 | Y  
-|(Michiel)  
+|Michiel
+<br>[[https://github.com/w3c/aria-practices/issues/125|Issue #125]]
 |-
 !Tabs  
 | Y  
 | Y 
-| MB 
+| Michiel
+<br>[[https://github.com/w3c/aria-practices/issues/20|Issue #20]] 
 |-
 !Tool Bar   
 | Y  
 | Y  
-| MB  
+| Michiel 
+<br>[[https://github.com/w3c/aria-practices/issues/126|Issue #126]]
 |-
 !Tooltip Widget   
 | Y  
-| Y  
-| (Michiel)  
+| WIP
+<br>[[https://github.com/w3c/aria-practices/issues/128|Issue #128]]
+| Michiel
+<br>[[https://github.com/w3c/aria-practices/issues/127|Issue #127]]
 |-
 !tree grid   
-|   
-|   
+| N
+| 
 |   
 |-
 !Tree view   
