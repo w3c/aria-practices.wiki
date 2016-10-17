@@ -98,18 +98,23 @@ The following table shows the status of work on design patterns and reference im
 |-
 !tree grid   
 | N
-| 
-|   
+| Not started
+<br>[[https://github.com/w3c/aria-practices/issues/91|Issue #91]]
+| [[https://github.com/w3c/aria-practices/issues/132|Issue #132]]
 |-
 !Tree view   
 | Y 
-| Y 
-| Jemma [[https://github.com/w3c/aria-practices/issues/109|#109]] 
+| WIP 
+<br>[[https://github.com/w3c/aria-practices/issues/131|Issue #131]]
+| Jemma 
+<br>[[https://github.com/w3c/aria-practices/issues/109|Issue #109]] 
 |-
 !Window Splitter   
 | Y  
-| Y  
-| JN   
+| WIP
+<br>[[https://github.com/w3c/aria-practices/issues/129|Issue #129]]
+| James N
+<br>[[https://github.com/w3c/aria-practices/issues/130|Issue #130]]
 |}
 === Completed Work ===
 {|
