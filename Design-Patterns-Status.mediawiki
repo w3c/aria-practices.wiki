@@ -5,105 +5,80 @@ The following table shows the status of work on design patterns and reference im
 === Work in Progress ===
 {|
 !Pattern Name
-!Pattern Definition
+!Pattern Description
 !Example Implementation
 |-
 !Alert Dialog or Message Dialog   
-|Complete<br>
-[[https://github.com/w3c/aria-practices/issues/54|Issue 54]] 
-| Not started<br>
-[[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
+|Complete
+<br>[[https://github.com/w3c/aria-practices/issues/54|Issue 54]] 
+|[[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
 |-
 !Combo Box   
-| Y 
-| [[https://github.com/w3c/aria-practices/issues/31|Issue 31]]  
-| JG (1.0 style) [[https://github.com/w3c/aria-practices/issues/99|#99]]
-<br>?? (1.1 style) [[https://github.com/w3c/aria-practices/issues/100|#100]]
+|[[https://github.com/w3c/aria-practices/issues/31|Issue 31]]  
+|ARIA 1.0 style: JG
+<br>[[https://github.com/w3c/aria-practices/issues/99|#99]]
+<br>ARIA 1.1 style: MK
+<br>[[https://github.com/w3c/aria-practices/issues/100|#100]]
 |-
 !Dialog (modal)   
-| Y 
-| [[https://github.com/w3c/aria-practices/issues/42|Issue 42]]
-| MK [[https://github.com/w3c/aria-practices/issues/103|#103]] 
+|Complete
+<br>[[https://github.com/w3c/aria-practices/issues/42|Issue 42]]
+| MK 
+<br>[[https://github.com/w3c/aria-practices/issues/103|Issue 103]] 
 |-
 !Dialog (non-Modal)   
-| Y 
-| [[https://github.com/w3c/aria-practices/issues/59|Issue 59]] 
+|[[https://github.com/w3c/aria-practices/issues/59|Issue 59]] 
 | [[https://github.com/w3c/aria-practices/issues/102|Issue 102]]
 |-
 !Dialog (tooltip)   
-| Y 
-| [[https://github.com/w3c/aria-practices/issues/85|Issue 85]]
-|   
-|-
-!Grid 
-| Y 
-| 8/8/2016 [[https://github.com/w3c/aria-practices/issues/29|#29]] 
-| MK (assigned 2016-07-11) 
-<br>Data: [[https://github.com/w3c/aria-practices/issues/104|#104]] 
-<br>Layout: [[https://github.com/w3c/aria-practices/issues/105|#105]] 
-|-
-!Landmarks   
-| Y  
-| Y 
-|   
+|[[https://github.com/w3c/aria-practices/issues/85|Issue 85]]
+| 
 |-
 !Listbox   
-| Y 
-|WIP
-<br>[[https://github.com/w3c/aria-practices/issues/122|Issue 122]]   
+|[[https://github.com/w3c/aria-practices/issues/122|Issue 122]]   
 |[[https://github.com/w3c/aria-practices/issues/123|Issue #123]]   
 |-
 !Menu or Menu bar   
-| Y 
-| Y 
+|Complete
 | Jemma/Jon 
 <br>[[https://github.com/w3c/aria-practices/issues/110|#110]] 
 |-
 !Slider (Multi-Thumb)   
-| Y  
-|  Y 
+|Complete
 |[[https://github.com/w3c/aria-practices/issues/124|Issue #124]]
 |-
 !Spinbutton   
-| Y  
-| Y  
+|Complete
 |Michiel
-<br>[[https://github.com/w3c/aria-practices/issues/125|Issue #125]]
+<br>[[https://github.com/w3c/aria-practices/issues/125|Issue 125]]
 |-
 !Tabs  
-| Y  
 | Y 
 | Michiel
 <br>[[https://github.com/w3c/aria-practices/issues/20|Issue #20]] 
 |-
 !Tool Bar   
 | Y  
-| Y  
-| Michiel 
+|MK
 <br>[[https://github.com/w3c/aria-practices/issues/126|Issue #126]]
 |-
 !Tooltip Widget   
-| Y  
 | WIP
 <br>[[https://github.com/w3c/aria-practices/issues/128|Issue #128]]
 | Michiel
 <br>[[https://github.com/w3c/aria-practices/issues/127|Issue #127]]
 |-
 !tree grid   
-| N
-| Not started
-<br>[[https://github.com/w3c/aria-practices/issues/91|Issue #91]]
-| [[https://github.com/w3c/aria-practices/issues/132|Issue #132]]
+|[[https://github.com/w3c/aria-practices/issues/91|Issue 91]]
+| [[https://github.com/w3c/aria-practices/issues/132|Issue 132]]
 |-
 !Tree view   
-| Y 
 | WIP 
 <br>[[https://github.com/w3c/aria-practices/issues/131|Issue #131]]
 | Jemma 
 <br>[[https://github.com/w3c/aria-practices/issues/109|Issue #109]] 
 |-
 !Window Splitter   
-| Y  
 | WIP
 <br>[[https://github.com/w3c/aria-practices/issues/129|Issue #129]]
 | James N
@@ -111,7 +86,7 @@ The following table shows the status of work on design patterns and reference im
 |}
 === Completed Work ===
 {|
-!Pattern 
+!Pattern Name
 !Pattern Description
 !Example Implementation
 |-
@@ -122,86 +97,48 @@ The following table shows the status of work on design patterns and reference im
 [[https://github.com/w3c/aria-practices/issues/67|Issue 67]] 
 |-
 !Alert   
-| Y  
-| Y  
-| Y  
+|Complete  
+|Complete
 |-
-!Breadcrumbs (new)
-| Y
-| Y
-| Y
+!Breadcrumbs
+|Complete
+|Complete
 |-
 !Button   
-| Y  
-| Y  
-| Y 
+|Complete
+|Complete
 |-
 !Checkbox   
-| Y  
-|  Y 
-| Y  
+|Complete
+|Complete
 |-
-!Links   
-| Y  
-|Y   
-|  Y  
+!Grid 
+| Complete
+<br>[[https://github.com/w3c/aria-practices/issues/29|Issue 29]] 
+|Complete
+<br>Data: [[https://github.com/w3c/aria-practices/issues/104|Issue 104]] 
+<br>Layout: [[https://github.com/w3c/aria-practices/issues/105|Issue #105]] 
+|-
+!Landmarks   
+|Complete
+|Complete
+|-
+!Link
+|Complete
+|Complete
 |-
 !Menu Button   
-| Y 
-| Y 
-| Y  
+|Complete
+|Complete
 |-
 !Radio Group   
-| Y  
-| Y  
-| Y  
+|Complete
+|Complete
 |-
 !Slider   
-| Y  
-| Y  
-| Y  
+|Complete
+|Complete
 |}
-
-=== Review plan ===
-
-The task force is reviewing the design pattern sections of the APG  in the following sequence. Patterns marked with an asterisk have been reviewed.
-
-# link (*)
-# button (*)
-# checkbox (*) 
-# radiobutton/Radio group (*) 
-# spinbutton (*)
-# slider (*)
-# slider two thumb (*)
-# alert (*)
-# tooltip (*)
-# windowsplitter (*)
-# Menu or Menu bar (*)
-# menubutton (*)
-# Listbox (*)
-# TreeView (*)
-# toolbar (*)
-# tabpanel (*)
-# accordion (*)
-# Hide/Show or disclosure pattern (new) (*)
-# dialog_modal (*)
-# dialog_nonmodal (*)
-# alertdialog
-# dialog_tooltip
-# popup help
-# landmarks
-# grid
-# sortable grid
-# treegridd
-# combobox
-# autocomplete
-# datepicker
-# Site_Navigator_General
-# Site_Navigator_Tabbed_Style
-# Site_Navigator_Tree
-# wizard
-# richtext
-# mediaplayer
 
 == APG 1.1 Release 2 Design Pattern Development Status ==
 
