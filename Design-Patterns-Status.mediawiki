@@ -4,22 +4,15 @@ The following table shows the status of work on design patterns and reference im
 
 === Work in Progress ===
 {|
-!Pattern 
-!Description Reviewed 
-!Description Edited
+!Pattern Name
+!Pattern Definition
 !Example Implementation
 |-
-!Accordion  
-| Y 
-| 8/29/16 
-<br>[[[[https://github.com/w3c/aria-practices/issues/53|#53]] 
-| Bryan (Assigned 2016-06-27) 
-<br>[[https://github.com/w3c/aria-practices/issues/67|#67]] 
-|-
 !Alert Dialog or Message Dialog   
-| Y 
-| [[https://github.com/w3c/aria-practices/issues/54|Issue 54]] 
-| [[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
+|Complete<br>
+[[https://github.com/w3c/aria-practices/issues/54|Issue 54]] 
+| Not started<br>
+[[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
 |-
 !Combo Box   
 | Y 
@@ -119,9 +112,14 @@ The following table shows the status of work on design patterns and reference im
 === Completed Work ===
 {|
 !Pattern 
-!Reviewed 
-!Edits Done 
-!Example Coded
+!Pattern Description
+!Example Implementation
+|-
+!Accordion  
+|Complete  8/29/16 
+<br>[[[[https://github.com/w3c/aria-practices/issues/53|Issue 53]] 
+|Complete<br>
+[[https://github.com/w3c/aria-practices/issues/67|Issue 67]] 
 |-
 !Alert   
 | Y  
