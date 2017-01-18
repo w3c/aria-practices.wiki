@@ -11,8 +11,8 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Alert Dialog or Message Dialog   
 |Complete
-<br>[https://github.com/w3c/aria-practices/issues/54|Issue 54] 
-|[https://github.com/w3c/aria-practices/issues/101|Issue 101] 
+<br>[https://github.com/w3c/aria-practices/issues/54 | Issue 54] 
+|[https://github.com/w3c/aria-practices/issues/101 | Issue 101] 
 |-
 !Combo Box   
 |[https://github.com/w3c/aria-practices/issues/31|Issue 31]  
