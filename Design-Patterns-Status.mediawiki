@@ -76,8 +76,8 @@ The following table shows the status of work on design patterns and reference im
 |WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/126 Issue 126]
 |-
-!Tooltip Widget   
-| WIP
+![http://w3c.github.io/aria-practices/#tooltip Tooltip]
+| WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/128 Issue 128]
 |WIP by Michiel
 <br>[https://github.com/w3c/aria-practices/issues/127 Issue 127]
@@ -88,7 +88,7 @@ The following table shows the status of work on design patterns and reference im
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/132 Issue 132]
 |-
-!Tree view   
+![http://w3c.github.io/aria-practices/#TreeView Tree View]
 |Completed Dec 7, 2016
 <br>[https://github.com/w3c/aria-practices/issues/131 Issue 131]
 |In Review
