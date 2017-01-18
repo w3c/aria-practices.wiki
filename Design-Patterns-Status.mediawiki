@@ -11,79 +11,79 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Alert Dialog or Message Dialog   
 |Complete
-<br>[[https://github.com/w3c/aria-practices/issues/54|Issue 54]] 
-|[[https://github.com/w3c/aria-practices/issues/101|Issue 101]] 
+<br>"Issue 54":https://github.com/w3c/aria-practices/issues/54 
+|"Issue 101":https://github.com/w3c/aria-practices/issues/101 
 |-
 !Combo Box   
-|[[https://github.com/w3c/aria-practices/issues/31|Issue 31]]  
+|"Issue 31":https://github.com/w3c/aria-practices/issues/31  
 |ARIA 1.0 style: JG
-<br>[[https://github.com/w3c/aria-practices/issues/99|#99]]
+<br>"#99":https://github.com/w3c/aria-practices/issues/99
 <br>ARIA 1.1 style: MK
-<br>[[https://github.com/w3c/aria-practices/issues/100|#100]]
+<br>"#100":https://github.com/w3c/aria-practices/issues/100
 |-
 !Dialog (modal)   
 |Complete
-<br>[[https://github.com/w3c/aria-practices/issues/42|Issue 42]]
+<br>"Issue 42":https://github.com/w3c/aria-practices/issues/42
 | MK 
-<br>[[https://github.com/w3c/aria-practices/issues/103|Issue 103]] 
+<br>"Issue 103":https://github.com/w3c/aria-practices/issues/103 
 |-
 !Dialog (non-Modal)   
-|[[https://github.com/w3c/aria-practices/issues/59|Issue 59]] 
-| [[https://github.com/w3c/aria-practices/issues/102|Issue 102]]
+|"Issue 59":https://github.com/w3c/aria-practices/issues/59 
+| "Issue 102":https://github.com/w3c/aria-practices/issues/102
 |-
 !Dialog (tooltip)   
-|[[https://github.com/w3c/aria-practices/issues/85|Issue 85]]
+|"Issue 85":https://github.com/w3c/aria-practices/issues/85
 | 
 |-
 !Listbox   
-|[[https://github.com/w3c/aria-practices/issues/122|Issue 122]]   
-|[[https://github.com/w3c/aria-practices/issues/123|Issue #123]]   
+|"Issue 122":https://github.com/w3c/aria-practices/issues/122   
+|"Issue #123":https://github.com/w3c/aria-practices/issues/123   
 |-
 !Menu or Menu bar   
 |Complete
 | Jemma/Jon 
-<br>[[https://github.com/w3c/aria-practices/issues/110|#110]] 
+<br>"#110":https://github.com/w3c/aria-practices/issues/110 
 |-
 !Slider (Multi-Thumb)   
 |Complete
-|[[https://github.com/w3c/aria-practices/issues/124|Issue #124]]
+|"Issue #124":https://github.com/w3c/aria-practices/issues/124
 |-
 !Spinbutton   
 |Complete
 |Michiel
-<br>[[https://github.com/w3c/aria-practices/issues/125|Issue 125]]
+<br>"Issue 125":https://github.com/w3c/aria-practices/issues/125
 |-
 !Tabs  
 | Y 
 | Michiel
-<br>[[https://github.com/w3c/aria-practices/issues/20|Issue #20]] 
+<br>"Issue #20":https://github.com/w3c/aria-practices/issues/20 
 |-
 !Tool Bar   
 | Y  
 |MK
-<br>[[https://github.com/w3c/aria-practices/issues/126|Issue #126]]
+<br>"Issue #126":https://github.com/w3c/aria-practices/issues/126
 |-
 !Tooltip Widget   
 | WIP
-<br>[[https://github.com/w3c/aria-practices/issues/128|Issue #128]]
+<br>"Issue #128":https://github.com/w3c/aria-practices/issues/128
 | Michiel
-<br>[[https://github.com/w3c/aria-practices/issues/127|Issue #127]]
+<br>"Issue #127":https://github.com/w3c/aria-practices/issues/127
 |-
 !tree grid   
-|[[https://github.com/w3c/aria-practices/issues/91|Issue 91]]
-| [[https://github.com/w3c/aria-practices/issues/132|Issue 132]]
+|"Issue 91":https://github.com/w3c/aria-practices/issues/91
+| "Issue 132":https://github.com/w3c/aria-practices/issues/132
 |-
 !Tree view   
 | WIP 
-<br>[[https://github.com/w3c/aria-practices/issues/131|Issue #131]]
+<br>"Issue #131":https://github.com/w3c/aria-practices/issues/131
 | Jemma 
-<br>[[https://github.com/w3c/aria-practices/issues/109|Issue #109]] 
+<br>"Issue #109":https://github.com/w3c/aria-practices/issues/109 
 |-
 !Window Splitter   
 | WIP
-<br>[[https://github.com/w3c/aria-practices/issues/129|Issue #129]]
+<br>"Issue #129":https://github.com/w3c/aria-practices/issues/129
 | James N
-<br>[[https://github.com/w3c/aria-practices/issues/130|Issue #130]]
+<br>"Issue #130":https://github.com/w3c/aria-practices/issues/130
 |}
 === Completed Work ===
 {|
@@ -93,9 +93,9 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Accordion  
 |Complete  8/29/16 
-<br>[[[[https://github.com/w3c/aria-practices/issues/53|Issue 53]] 
+<br>[["Issue 53":https://github.com/w3c/aria-practices/issues/53 
 |Complete<br>
-[[https://github.com/w3c/aria-practices/issues/67|Issue 67]] 
+"Issue 67":https://github.com/w3c/aria-practices/issues/67 
 |-
 !Alert   
 |Complete  
@@ -115,10 +115,10 @@ The following table shows the status of work on design patterns and reference im
 |-
 !Grid 
 | Complete
-<br>[[https://github.com/w3c/aria-practices/issues/29|Issue 29]] 
+<br>"Issue 29":https://github.com/w3c/aria-practices/issues/29 
 |Complete
-<br>Data: [[https://github.com/w3c/aria-practices/issues/104|Issue 104]] 
-<br>Layout: [[https://github.com/w3c/aria-practices/issues/105|Issue #105]] 
+<br>Data: "Issue 104":https://github.com/w3c/aria-practices/issues/104 
+<br>Layout: "Issue #105":https://github.com/w3c/aria-practices/issues/105 
 |-
 !Landmarks   
 |Complete
