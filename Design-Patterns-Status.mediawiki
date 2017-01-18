@@ -71,12 +71,6 @@ The following table shows the status of work on design patterns and reference im
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/242 Issue 242]
 |-
-![http://w3c.github.io/aria-practices/#tabpanel Tabs]
-|Completed Aug 25, 2016
-<br>[https://github.com/w3c/aria-practices/issues/40 Issue 40]
-|Completed Nov 11, 2016
-<br>[https://github.com/w3c/aria-practices/issues/20 Issue 20] 
-|-
 ![http://w3c.github.io/aria-practices/#toolbar Tool Bar]
 |Completed in 2016
 |WIP by MK
@@ -165,6 +159,12 @@ The following table shows the status of work on design patterns and reference im
 !Slider   
 |Complete
 |Complete
+|-
+![http://w3c.github.io/aria-practices/#tabpanel Tabs]
+|Completed Aug 25, 2016
+<br>[https://github.com/w3c/aria-practices/issues/40 Issue 40]
+|Completed Nov 11, 2016
+<br>[https://github.com/w3c/aria-practices/issues/20 Issue 20] 
 |}
 
 == Authoring Practices 1.1 Release 2 Design Patterns ==
