@@ -9,83 +9,109 @@ The following table shows the status of work on design patterns and reference im
 !Pattern Description
 !Example Implementation
 |-
-!Alert Dialog or Message Dialog   
-|Complete
+![http://w3c.github.io/aria-practices/#alertdialog Alert Dialog or Message Dialog]
+|Completed Sep 12, 2016
 <br>[https://github.com/w3c/aria-practices/issues/54 Issue 54] 
-|[https://github.com/w3c/aria-practices/issues/101 Issue 101] 
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/101 Issue 101] 
 |-
-!Combo Box   
-|[https://github.com/w3c/aria-practices/issues/31 Issue 31]  
-|ARIA 1.0 style: JG
+![http://w3c.github.io/aria-practices/#combobox Combo Box]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/31 Issue 31]  
+|WIP on ARIA 1.0 style by JG
 <br>[https://github.com/w3c/aria-practices/issues/99 Issue 99]
-<br>ARIA 1.1 style: MK
+<br>ARIA 1.1 style assigned to MK
 <br>[https://github.com/w3c/aria-practices/issues/100 Issue 100]
 |-
-!Dialog (modal)   
-|Complete
+![http://w3c.github.io/aria-practices/#dialog_modal Dialog (modal)]
+|In Review
 <br>[https://github.com/w3c/aria-practices/issues/42 Issue 42]
-| MK 
+|WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/103 Issue 103] 
 |-
-!Dialog (non-Modal)   
-|[https://github.com/w3c/aria-practices/issues/59 Issue 59] 
-| [https://github.com/w3c/aria-practices/issues/102 Issue 102]
+![http://w3c.github.io/aria-practices/#dialog_nonmodal Dialog (non-Modal)]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/59 Issue 59] 
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/102 Issue 102]
 |-
 !Dialog (tooltip)   
-|[https://github.com/w3c/aria-practices/issues/85 Issue 85]
-| 
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/85 Issue 85]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/241 Issue 241]
 |-
-!Listbox   
-|[https://github.com/w3c/aria-practices/issues/122 Issue 122]   
-|[https://github.com/w3c/aria-practices/issues/123 Issue 123]   
+![http://w3c.github.io/aria-practices/#Listbox Listbox]
+|Completed Nov 30, 2016
+<br>[https://github.com/w3c/aria-practices/issues/122 Issue 122]   
+|WIP by MK
+<br>[https://github.com/w3c/aria-practices/issues/123 Issue 123]   
 |-
-!Menu or Menu bar   
-|Complete
-| Jemma/Jon 
-<br>[https://github.com/w3c/aria-practices/issues/110 Issue 110] 
+![http://w3c.github.io/aria-practices/#menu Menu or Menu bar]
+|Completed in 2016
+|In Review
+<br>Nav menubar: [https://github.com/w3c/aria-practices/issues/145 Issue 145]
+<br>Editor Menubar: [https://github.com/w3c/aria-practices/issues/144 Issue 144]
 |-
-!Slider (Multi-Thumb)   
-|Complete
-|[https://github.com/w3c/aria-practices/issues/124 Issue 124]
+![http://w3c.github.io/aria-practices/#slidertwothumb Slider (Multi-Thumb)]
+|In Review
+<br>[https://github.com/w3c/aria-practices/issues/221 Issue 221]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/124 Issue 124]
 |-
-!Spinbutton   
-|Complete
-|Michiel
+![http://w3c.github.io/aria-practices/#spinbutton Spinbutton]
+|Completed Dec 13, 2016
+<br>[https://github.com/w3c/aria-practices/issues/222 Issue 222]
+|Not Started
 <br>[https://github.com/w3c/aria-practices/issues/125 Issue 125]
 |-
-!Tabs  
-| Y 
-| Michiel
+![http://w3c.github.io/aria-practices/#table Table]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/90 Issue 90]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/242 Issue 242]
+|-
+![http://w3c.github.io/aria-practices/#tabpanel Tabs]
+|Completed Aug 25, 2016
+<br>[https://github.com/w3c/aria-practices/issues/40 Issue 40]
+|Completed Nov 11, 2016
 <br>[https://github.com/w3c/aria-practices/issues/20 Issue 20] 
 |-
-!Tool Bar   
-| Y  
-|MK
+![http://w3c.github.io/aria-practices/#toolbar Tool Bar]
+|Completed in 2016
+|WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/126 Issue 126]
 |-
 !Tooltip Widget   
 | WIP
 <br>[https://github.com/w3c/aria-practices/issues/128 Issue 128]
-| Michiel
+|WIP by Michiel
 <br>[https://github.com/w3c/aria-practices/issues/127 Issue 127]
 |-
 !tree grid   
-|[https://github.com/w3c/aria-practices/issues/91 Issue 91]
-| [https://github.com/w3c/aria-practices/issues/132 Issue 132]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/91 Issue 91]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/132 Issue 132]
 |-
 !Tree view   
-| WIP 
+|Completed Dec 7, 2016
 <br>[https://github.com/w3c/aria-practices/issues/131 Issue 131]
-| Jemma 
-<br>[https://github.com/w3c/aria-practices/issues/109 Issue 109] 
+|In Review
+<br>File Directory (computed): [https://github.com/w3c/aria-practices/issues/223 Issue 223]
+<br>File Directory (declared) [https://github.com/w3c/aria-practices/issues/224 Issue 224]
+<br>Nav Tree (computed): [https://github.com/w3c/aria-practices/issues/225 Issue 225]
+<br>Nav Tree (declared): [https://github.com/w3c/aria-practices/issues/226 Issue 226]
 |-
-!Window Splitter   
-| WIP
+![http://w3c.github.io/aria-practices/#windowsplitter Window Splitter]
+|WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/129 Issue 129]
-| James N
+|Assigned to  James N
 <br>[https://github.com/w3c/aria-practices/issues/130 Issue 130]
 |}
+
 === Completed Work ===
+
 {|
 !Pattern Name
 !Pattern Description
