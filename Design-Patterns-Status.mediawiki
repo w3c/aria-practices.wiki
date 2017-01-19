@@ -41,6 +41,12 @@ The following table shows the status of work on design patterns and reference im
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/241 Issue 241]
 |-
+!Disclosure (Show/Hide)
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/9 Issue 9]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/244 Issue 244]
+|-
 ![http://w3c.github.io/aria-practices/#Listbox Listbox]
 |Completed Nov 30, 2016
 <br>[https://github.com/w3c/aria-practices/issues/122 Issue 122]   
