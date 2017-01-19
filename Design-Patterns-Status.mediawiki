@@ -65,6 +65,12 @@ The following table shows the status of work on design patterns and reference im
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/125 Issue 125]
 |-
+!Switch
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/162 Issue 162]
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/243 Issue 243]
+|-
 ![http://w3c.github.io/aria-practices/#table Table]
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/90 Issue 90]
