@@ -53,12 +53,12 @@ Two excluded attributes:
 
 The following topics and sections are also planned for the initial release.
 
-1. ARIA basics: quick start section covering must-know basics.
-2. Accessible name calculation in the labeling and describing guidance section.
-3. How-to Section: Developing Keyboard Interfaces.
-4. How-to Section: Developing Custom Widgets.
-5. Appendix explaining screen reader modes.
-6. Appendix describing background topics.
+#. ARIA basics: quick start section covering must-know basics.
+#. Accessible name calculation in the labeling and describing guidance section.
+#. How-to Section: Developing Keyboard Interfaces.
+#. How-to Section: Developing Custom Widgets.
+#. Appendix explaining screen reader modes.
+#. Appendix describing background topics.
 
 == Authoring Practices 1.1 Release 2 ==
 
