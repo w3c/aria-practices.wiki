@@ -5,6 +5,8 @@
 |-
 !Labeling and describing
 |
+* [https://github.com/w3c/aria-practices/issues/74 Issue 74]
+* [https://github.com/w3c/aria-practices/issues/70 Issue 70]
 |
 * aria-label
 * aria-labelledby
@@ -12,3 +14,84 @@
 * aria-details
 * aria-roledescription
 |}
+# User Input assistance and Validation
+
+Relevant attributes:
+aria-placeholder
+aria-required
+aria-invalid
+aria-errormessage
+
+# Describing features of a widget
+
+aria-autocomplete
+aria-controls
+aria-haspopup
+aria-keyshortcuts
+aria-multiline
+aria-multiselectable
+aria-orientation
+
+# Communicating the state of a Widget
+
+aria-selected
+aria-checked
+aria-pressed
+aria-expanded
+aria-disabled
+
+# Exposing Read-only Widgets
+
+aria-readonly
+
+# Describing Range Widgets, e.g., Sliders
+
+aria-valuemax
+aria-valuemin
+aria-valuenow
+aria-valuetext
+
+# Indicating Position in a Set
+
+aria-current
+aria-posinset
+aria-setsize
+
+# Indicating Level in A Hierarchy
+
+aria-level
+
+# Telling Assistive Technologies Where to Focus Inside a Composite Widget
+
+aria-activedescendant
+
+# Table and grid Attributes
+
+aria-sort
+aria-colcount
+aria-colindex
+aria-colspan
+aria-rowcount
+aria-rowindex
+aria-rowspan
+
+# Communicating Dynamic Content Changes, e.g., Alerts, Chat Messages
+
+aria-atomic
+aria-busy
+aria-live
+aria-relevant
+
+# Communicating modality of a window
+
+aria-modal
+
+# Hiding Content from Assistive Technologies
+
+aria-hidden
+
+# Manipulating Assistive Technology Reading Order
+
+aria-owns
+aria-flowto
+
