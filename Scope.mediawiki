@@ -1,0 +1,69 @@
+== Authoring Practices 1.1 Initial Release ==
+
+The objective of the initial release is to provide authoring guidance for the most useful ARIA features at the time ARIA 1.1 becomes a recommendation. Given the time frame, the size of the ARIA specification, and the number of people participating in the authoring practices task force, some prioritization is essential. 
+
+The scope of a minimally viable product is currently defined as follows.
+
+=== Role Coverage ===
+
+{|
+!Role Category
+!Count
+!Coverage
+|-
+!Widget
+|20
+|20: Explained in design patterns and demonstrated in examples. See [https://github.com/w3c/aria-practices/wiki/Design-Patterns-Development-Status Design Patterns Development Status]
+|-
+!Document Structure
+|26
+|TBD
+|-
+!Landmark
+|8
+|8: Explained and demonstrated in [http://w3c.github.io/aria-practices/#aria_landmark Landmark Regions section].
+|-
+!Live Region
+|5
+|5: Explained in guidance section on live region attributes. See [https://github.com/w3c/aria-practices/issues/78 issue 78].
+|-
+!Window
+|2
+|2: Explained and demonstrated in design patterns. See [https://github.com/w3c/aria-practices/wiki/Design-Patterns-Development-Status Design Patterns Development Status]
+|-
+!Abstract
+|12
+|0: Abstract roles MUST not be used by authors.
+|-
+!Total Less Abstract
+|69
+|35 + TBD in Structure
+|}
+
+=== State and Property Coverage ===
+
+ARIA 1.1 includes 48 states and properties, 46 of which are included in the initial release scope. See the [https://github.com/w3c/aria-practices/wiki/Guidance-Sections-Development-Status development status of guidance sections].
+
+Two excluded attributes:
+
+1. aria-dropeffect property (deprecated)
+2. aria-grabbed state (deprecated)
+
+=== Other Topics ===
+
+The following topics and sections are also planned for the initial release.
+
+1. ARIA basics: quick start section covering must-know basics.
+2. Accessible name calculation in the labeling and describing guidance section.
+3. How-to Section: Developing Keyboard Interfaces
+4. How-to Section: Developing Custom Widgets.
+5. Appendix explaining screen reader modes.
+6. Appendix describing background topics.
+
+== Authoring Practices 1.1 Release 2 ==
+
+Topics and design patterns planned for the second release of Authoring Practices 1.1 are tracked by the [https://github.com/w3c/aria-practices/milestone/3 1.1 release 2 milestone].
+
+== Versions After 1.1 ==
+
+Work planned for versions of the Authoring Practices beyond version 1.1 is captured in the [https://github.com/w3c/aria-practices/milestone/2 2.0 CR milestone].
