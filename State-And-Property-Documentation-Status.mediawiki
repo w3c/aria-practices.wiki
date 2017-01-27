@@ -1,9 +1,11 @@
+== State and Property Documentation Planned for First Release
+
 {|
 !Topic
 !Status/Issues
 !Covers Attributes
 |-
-!Labeling and describing
+!Labeling and Describing
 |Not Started
 * [https://github.com/w3c/aria-practices/issues/74 Issue 74]
 * [https://github.com/w3c/aria-practices/issues/70 Issue 70]
@@ -14,7 +16,7 @@
 * aria-details
 * aria-roledescription
 |-
-!User Input assistance and Validation
+!User Input Assistance and Validation
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/252 Issue 252]
 |
@@ -23,7 +25,7 @@
 * aria-invalid
 * aria-errormessage
 |-
-!Describing features of a widget
+!Describing Widget Features
 |Not Started
 * [https://github.com/w3c/aria-practices/issues/77 Issue 77]
 * [https://github.com/w3c/aria-practices/issues/167 Issue 167]
@@ -37,7 +39,16 @@
 * aria-multiselectable
 * aria-orientation
 |-
-!Communicating the state of a Widget
+!Describing Range Widgets, e.g., Sliders
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/255 Issue 255]
+|
+* aria-valuemax
+* aria-valuemin
+* aria-valuenow
+* aria-valuetext
+|-
+!Communicating Widget States
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/254 Issue 254]
 |
@@ -48,16 +59,11 @@
 * aria-disabled
 * aria-readonly
 |-
-!Describing Range Widgets, e.g., Sliders
-|Not Started
-<br>[https://github.com/w3c/aria-practices/issues/255 Issue 255]
-|
-* aria-valuemax
-* aria-valuemin
-* aria-valuenow
-* aria-valuetext
+!Telling Assistive Technologies Where to Focus In Composite Widgets
+|Complete
+|aria-activedescendant
 |-
-!Indicating Position in a Set
+!Indicating Position in Sets
 |Not Started
 * [https://github.com/w3c/aria-practices/issues/256 Issue 256]
 * [https://github.com/w3c/aria-practices/issues/257 Issue 257]
@@ -66,15 +72,14 @@
 * aria-posinset
 * aria-setsize
 |-
-!Indicating Level in A Hierarchy
+!Indicating Level in Hierarchies
 |Not Started
+<br>[https://github.com/w3c/aria-practices/issues/259 Issue 259]
 |aria-level
-!Telling Assistive Technologies Where to Focus In Composite Widgets
-|Complete
-|aria-activedescendant
 |-
 !Describing Tables and grids
 |Not Started
+<br>[https://github.com/w3c/aria-practices/issues/65 Issue 65]
 |
 * aria-sort
 * aria-colcount
@@ -86,6 +91,7 @@
 |-
 !Communicating Dynamic Content Changes, e.g., Alerts, Chat Messages
 |Not Started
+<br>[https://github.com/w3c/aria-practices/issues/78 Issue 78]
 |
 * aria-atomic
 * aria-busy
@@ -94,14 +100,18 @@
 |-
 !Communicating modality of windows
 |Not Started
+<br>[https://github.com/w3c/aria-practices/issues/260 Issue 260]
 |aria-modal
 |-
 !Hiding Content from Assistive Technologies
 |Not Started
+<br>[https://github.com/w3c/aria-practices/issues/258 Issue 258]
 |aria-hidden
 |-
 !Manipulating Assistive Technology Reading Order
 |Not Started
+* [https://github.com/w3c/aria-practices/issues/75 Issue 75]
+* [https://github.com/w3c/aria-practices/issues/76 Issue 76]
 |
 * aria-owns
 * aria-flowto
