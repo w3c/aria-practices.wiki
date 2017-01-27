@@ -1,4 +1,4 @@
-== State and Property Documentation Planned for First Release ==
+== Guidance Sections Planned for Authoring Practices Initial Release ==
 
 {|
 !Topic
@@ -15,6 +15,7 @@
 * aria-describedby
 * aria-details
 * aria-roledescription
+* Name calculation
 |-
 !User Input Assistance and Validation
 |Not Started
@@ -61,6 +62,7 @@
 |-
 !Telling Assistive Technologies Where to Focus In Composite Widgets
 |Complete
+<br>[http://w3c.github.io/aria-practices/#kbd_general_within Keyboard Section]
 |aria-activedescendant
 |-
 !Indicating Position in Sets
@@ -93,6 +95,11 @@
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/78 Issue 78]
 |
+* alert role
+* log role
+* marquee role
+* status role
+* timer role
 * aria-atomic
 * aria-busy
 * aria-live
