@@ -1,0 +1,14 @@
+{|
+!Topic
+!Status/Issues
+!Covers Attributes
+|-
+!Labeling and describing
+|
+|
+* aria-label
+* aria-labelledby
+* aria-describedby
+* aria-details
+* aria-roledescription
+|}
