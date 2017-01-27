@@ -4,7 +4,7 @@
 !Covers Attributes
 |-
 !Labeling and describing
-|
+|Not Started
 * [https://github.com/w3c/aria-practices/issues/74 Issue 74]
 * [https://github.com/w3c/aria-practices/issues/70 Issue 70]
 |
@@ -13,85 +13,96 @@
 * aria-describedby
 * aria-details
 * aria-roledescription
+|-
+!User Input assistance and Validation
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/252 Issue 252]
+|
+* aria-placeholder
+* aria-required
+* aria-invalid
+* aria-errormessage
+|-
+!Describing features of a widget
+|Not Started
+* [https://github.com/w3c/aria-practices/issues/77 Issue 77]
+* [https://github.com/w3c/aria-practices/issues/167 Issue 167]
+* [https://github.com/w3c/aria-practices/issues/253 Issue 253]
+|
+* aria-autocomplete
+* aria-controls
+* aria-haspopup
+* aria-keyshortcuts
+* aria-multiline
+* aria-multiselectable
+* aria-orientation
+|-
+!Communicating the state of a Widget
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/254 Issue 254]
+|
+* aria-selected
+* aria-checked
+* aria-pressed
+* aria-expanded
+* aria-disabled
+* aria-readonly
+|-
+!Describing Range Widgets, e.g., Sliders
+|Not Started
+<br>[https://github.com/w3c/aria-practices/issues/255 Issue 255]
+|
+* aria-valuemax
+* aria-valuemin
+* aria-valuenow
+* aria-valuetext
+|-
+!Indicating Position in a Set
+|Not Started
+* [https://github.com/w3c/aria-practices/issues/256 Issue 256]
+* [https://github.com/w3c/aria-practices/issues/257 Issue 257]
+|
+* aria-current
+* aria-posinset
+* aria-setsize
+|-
+!Indicating Level in A Hierarchy
+|Not Started
+|aria-level
+!Telling Assistive Technologies Where to Focus In Composite Widgets
+|Complete
+|aria-activedescendant
+|-
+!Describing Tables and grids
+|Not Started
+|
+* aria-sort
+* aria-colcount
+* aria-colindex
+* aria-colspan
+* aria-rowcount
+* aria-rowindex
+* aria-rowspan
+|-
+!Communicating Dynamic Content Changes, e.g., Alerts, Chat Messages
+|Not Started
+|
+* aria-atomic
+* aria-busy
+* aria-live
+* aria-relevant
+|-
+!Communicating modality of windows
+|Not Started
+|aria-modal
+|-
+!Hiding Content from Assistive Technologies
+|Not Started
+|aria-hidden
+|-
+!Manipulating Assistive Technology Reading Order
+|Not Started
+|
+* aria-owns
+* aria-flowto
 |}
-# User Input assistance and Validation
-
-Relevant attributes:
-aria-placeholder
-aria-required
-aria-invalid
-aria-errormessage
-
-# Describing features of a widget
-
-aria-autocomplete
-aria-controls
-aria-haspopup
-aria-keyshortcuts
-aria-multiline
-aria-multiselectable
-aria-orientation
-
-# Communicating the state of a Widget
-
-aria-selected
-aria-checked
-aria-pressed
-aria-expanded
-aria-disabled
-
-# Exposing Read-only Widgets
-
-aria-readonly
-
-# Describing Range Widgets, e.g., Sliders
-
-aria-valuemax
-aria-valuemin
-aria-valuenow
-aria-valuetext
-
-# Indicating Position in a Set
-
-aria-current
-aria-posinset
-aria-setsize
-
-# Indicating Level in A Hierarchy
-
-aria-level
-
-# Telling Assistive Technologies Where to Focus Inside a Composite Widget
-
-aria-activedescendant
-
-# Table and grid Attributes
-
-aria-sort
-aria-colcount
-aria-colindex
-aria-colspan
-aria-rowcount
-aria-rowindex
-aria-rowspan
-
-# Communicating Dynamic Content Changes, e.g., Alerts, Chat Messages
-
-aria-atomic
-aria-busy
-aria-live
-aria-relevant
-
-# Communicating modality of a window
-
-aria-modal
-
-# Hiding Content from Assistive Technologies
-
-aria-hidden
-
-# Manipulating Assistive Technology Reading Order
-
-aria-owns
-aria-flowto
-
