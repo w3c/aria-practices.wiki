@@ -31,14 +31,12 @@ The scope of a minimally viable product is currently defined as follows.
 |2
 |2: Explained and demonstrated in design patterns. See [https://github.com/w3c/aria-practices/wiki/Design-Patterns-Development-Status Design Patterns Development Status]
 |-
-!Abstract
-|12
-|0: Abstract roles MUST not be used by authors.
-|-
-!Total Less Abstract
+!Total
 |69
 |35 + TBD in Structure
 |}
+
+Note: The 12 ARIA 1.1 abstract roles are omitted because they MUST not be used by authors.
 
 === State and Property Coverage ===
 
