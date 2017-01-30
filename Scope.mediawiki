@@ -1,6 +1,6 @@
 == Authoring Practices 1.1 Initial Release ==
 
-The objective of the initial release is to provide authoring guidance for the most useful ARIA features at the time ARIA 1.1 becomes a recommendation. Given the time frame, the size of the ARIA specification, and the number of people participating in the authoring practices task force, some prioritization is essential. 
+The objective of the initial release is to provide authoring guidance for most ARIA features at the time ARIA 1.1 becomes a recommendation. Given the time frame, the size of the ARIA specification, and the number of people participating in the authoring practices task force, some prioritization is essential. 
 
 The scope of a minimally viable product is currently defined as follows.
 
