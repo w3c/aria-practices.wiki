@@ -42,15 +42,15 @@ The following table shows the status of work on design patterns and reference im
 <br>[https://github.com/w3c/aria-practices/issues/241 Issue 241]
 |-
 !Disclosure (Show/Hide)
-|Not Started
+|WIP 
 <br>[https://github.com/w3c/aria-practices/issues/9 Issue 9]
-|Not Started
+|In Review
 <br>[https://github.com/w3c/aria-practices/issues/244 Issue 244]
 |-
 !Feed
-|Not Started
+|WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/245 Issue 245]
-|Not Started
+|WIP by MK
 <br>[https://github.com/w3c/aria-practices/issues/246 Issue 246]
 |-
 ![http://w3c.github.io/aria-practices/#Listbox Listbox]
