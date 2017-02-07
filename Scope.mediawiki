@@ -51,12 +51,13 @@ Two excluded attributes:
 
 The following topics and sections are also planned for the initial release.
 
-#. ARIA basics: quick start section covering must-know basics.
-#. Accessible name calculation in the labeling and describing guidance section.
-#. How-to Section: Developing Keyboard Interfaces.
-#. How-to Section: Developing Custom Widgets.
-#. Appendix explaining screen reader modes.
-#. Appendix describing background topics.
+# ARIA basics: quick start section covering must-know basics.
+# Accessible name calculation in the labeling and describing guidance section.
+# How-to Section: Developing Keyboard Interfaces ([https://github.com/w3c/aria-practices/issues/220 Issue 220])
+# How-to Section: Developing Custom Widgets ([https://github.com/w3c/aria-practices/issues/73 Issue 73])
+# How-to section: Displaying Images and Symbols That Represent Widget States and Properties ([https://github.com/w3c/aria-practices/issues/274 Issue 274])
+# Appendix explaining screen reader modes ([https://github.com/w3c/aria-practices/issues/193 Issue 193])
+# Appendix describing ARIA background topics, e.g., why ARIA is necessary. ([https://github.com/w3c/aria-practices/issues/84 Issue 84])
 
 == Authoring Practices 1.1 Release 2 ==
 
