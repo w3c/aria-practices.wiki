@@ -1,4 +1,14 @@
---- layout: default ---
+<header class="masthead">
+
+<div class="container"><span class="icon">✍</span>
+
+# APG Coding standards
+
+Standards for developing contributiong HTML, CSS, and JavaScript to W3 WAI-ARIA APG.
+
+</div>
+
+</header>
 
 <div class="heading" id="toc">
 
@@ -109,7 +119,24 @@ The following priorities have been used to determine these standards:
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/syntax.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>Page title</title>
+        </head>
+        <body>
+            <img src="images/company-logo.png" alt="Company">
+            <h1 class="hello-world">Hello, world!</h1>
+        </body>
+    </html>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -123,7 +150,19 @@ Enforce standards mode and more consistent rendering in every browser possible w
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/doctype.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+        </head>
+    </html>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -143,7 +182,17 @@ Head to Sitepoint for a [list of language codes](http://reference.sitepoint.com/
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/lang.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <html lang="en-us">
+        <!-- ... -->
+    </html>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -157,7 +206,17 @@ Quickly and easily ensure proper rendering of your content by declaring an expli
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/encoding.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <head>
+        <meta charset="UTF-8">
+    </head>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -177,7 +236,24 @@ Per HTML5 spec, typically there is no need to specify a `type` when including CS
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/style-script.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="code-guide.css">
+
+    <!-- In-document CSS -->
+    <style>
+        /* ... */
+    </style>
+
+    <!-- JavaScript -->
+    <script src="code-guide.js"></script>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -213,7 +289,21 @@ If you _must_ include the attribute's value, and **you don't need to**, follow t
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/boolean-attributes.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <input type="text" disabled>
+
+    <input type="checkbox" value="1" checked>
+
+    <select>
+        <option value="1" selected>1</option>
+    </select>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -227,7 +317,21 @@ Whenever possible, avoid superfluous parent elements when writing HTML. Many tim
 
 </div>
 
-<div class="col">{% highlight html %}{% include html/reducing-markup.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <!-- Not so great -->
+    <span class="avatar">
+        <img src="...">
+    </span>
+
+    <!-- Better -->
+    <img class="avatar" src="...">
+
+</figure>
+
+</div>
 
 </div>
 
@@ -274,7 +378,31 @@ Questions on the terms used here? See the [syntax section of the Cascading Style
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/syntax.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Bad CSS */
+    .selector, .selector-secondary, .selector[type=text] {
+        padding:15px;
+        margin:0px 0px 15px;
+        background-color:rgba(0, 0, 0, .5);
+        box-shadow:0px 1px 2px #CCC,inset 0 1px 0 #FFFFFF
+    }
+
+    /* Good CSS */
+    .selector,
+    .selector-secondary,
+    .selector[type="text"] {
+        padding: 15px;
+        margin-bottom: 15px;
+        background-color: rgba(0,0,0,0.5);
+        box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -299,7 +427,43 @@ For a complete list of properties and their order, please see [Recess](http://tw
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/declaration-order.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    .declaration-order {
+        /* Positioning */
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 100;
+
+        /* Box-model */
+        display: block;
+        float: right;
+        width: 100px;
+        height: 100px;
+
+        /* Typography */
+        font: normal 13px "Helvetica Neue", sans-serif;
+        line-height: 1.5;
+        color: #333;
+        text-align: center;
+
+        /* Visual */
+        background-color: #f5f5f5;
+        border: 1px solid #e5e5e5;
+        border-radius: 3px;
+
+        /* Misc */
+        opacity: 1;
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -319,7 +483,21 @@ For more information, [read this article by Steve Souders](http://www.stevesoude
 
 </div>
 
-<div class="col">{% highlight html %}{% include css/import.html %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    <!-- Use link elements -->
+    <link rel="stylesheet" href="core.css">
+
+    <!-- Avoid @imports -->
+    <style>
+        @import url("more.css");
+    </style>
+
+</figure>
+
+</div>
 
 </div>
 
@@ -333,7 +511,23 @@ Place media queries as close to their relevant rule sets whenever possible. Don'
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/media-queries.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    .element { ... }
+    .element-avatar { ... }
+    .element-selected { ... }
+
+    @media (min-width: 480px) {
+        .element { ...}
+        .element-avatar { ... }
+        .element-selected { ... }
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -349,7 +543,19 @@ In Textmate, use **Text → Edit Each Line in Selection** (⌃⌘A). In Sublime 
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/prefixed-properties.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Prefixed properties */
+    .selector {
+      -webkit-box-shadow: 0 1px 2px rgba(0,0,0,.15);
+              box-shadow: 0 1px 2px rgba(0,0,0,.15);
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -374,7 +580,30 @@ The Mozilla Developer Network has a great article on [shorthand properties](http
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/shorthand.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Bad example */
+    .element {
+        margin: 0 0 10px;
+        background: red;
+        background: url("image.jpg");
+        border-radius: 3px 3px 0 0;
+    }
+
+    /* Good example */
+    .element {
+        margin-bottom: 10px;
+        background-color: red;
+        background-image: url("image.jpg");
+        border-top-left-radius: 3px;
+        border-top-right-radius: 3px;
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -390,7 +619,25 @@ Be sure to write in complete sentences for larger comments and succinct phrases 
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/comments.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Bad example */
+    /* Modal header */
+    .modal-header {
+        ...
+    }
+
+    /* Good example */
+    /* Wrapping element for .modal-title and .modal-close */
+    .modal-header {
+        ...
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -411,7 +658,23 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 </div>
 
-<div class="col">{% highlight css %}{% include css/class-names.css %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Bad example */
+    .t { ... }
+    .red { ... }
+    .header { ... }
+
+    /* Good example */
+    .tweet { ... }
+    .important { ... }
+    .tweet-header { ... }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -434,7 +697,33 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 </div>
 
-<div class="col">{% highlight javascript %}{% include javascript/syntax.js %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Good example */
+    function (){
+        var foo,
+            bar,
+            baz = {
+                one: 1,
+                two: 2
+            };
+    }
+
+    /* Bad example */
+    function (){
+      var foo
+        , bar
+        , baz =
+          { one: 1
+          , two: 2
+        }
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -452,7 +741,47 @@ Use K&R 1TBS variant positioning of braces, except for not using a cuddled else 
 
 </div>
 
-<div class="col">{% highlight javascript %}{% include javascript/braces.js %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Good example */
+    function () {
+    }
+
+    if (foo) {
+        bar();
+    }
+    else {
+        baz();
+    }
+
+    while (foo) {
+      bar()
+    }
+
+    /* Bad example */
+    function ()
+    {
+    }
+
+    function (){
+    }
+
+    if (foo) bar();
+
+    if (foo) {
+        bar();
+    } else {
+        baz();
+    }
+
+    while (foo)
+      bar();
+
+</figure>
+
+</div>
 
 </div>
 
@@ -467,7 +796,33 @@ Use K&R 1TBS variant positioning of braces, except for not using a cuddled else 
 
 </div>
 
-<div class="col">{% highlight javascript %}{% include javascript/variables.js %}{% endhighlight %}</div>
+<div class="col">
+
+<figure class="highlight">
+
+    /* Good example */
+    function () {
+        var foo = 'foo',
+            bar 'bar',
+            baz;
+        var quz;
+    }
+
+    /* Bad example */
+    function () {
+        var foo = 'foo';
+
+        if (foo === 'foo') {
+            var bar = 'bar';
+        }
+        else {
+            var bar = 'baz';
+        }
+    }
+
+</figure>
+
+</div>
 
 </div>
 
@@ -489,3 +844,15 @@ Consider documenting and applying these preferences to your project's `.editorco
 </div>
 
 </div>
+
+<footer class="footer">
+
+<3
+
+Heavily inspired by [Idiomatic CSS](https://github.com/necolas/idiomatic-css) and the [GitHub Styleguide](http://github.com/styleguide). Made with all the love in the world by [@mdo](https://twitter.com/mdo).
+
+Open sourced under MIT. Copyright 2016 [@mdo](https://twitter.com/mdo).
+
+</footer>
+
+<script type="text/javascript">var _gauges = _gauges || []; (function() { var t = document.createElement('script'); t.type = 'text/javascript'; t.async = true; t.id = 'gauges-tracker'; t.setAttribute('data-site-id', '4f6ac530613f5d32c2000037'); t.src = '//secure.gaug.es/track.js'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(t, s); })();</script>
