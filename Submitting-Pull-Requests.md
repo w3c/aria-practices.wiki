@@ -23,7 +23,7 @@ Instructions below assume that:
 3. Your local clone of aria-practices has necessary remotes configured:
     * A remote for your fork that is on GitHub. Instructions below assume it is named "origin".
     * A remote for the upstream w3c/aria-practices repository on GitHub. Instructions below assume it is named "w3c".
-    * To make sure you have necessary remotes configured, see [Git-Remote-Configuration].
+    * To make sure you have necessary remotes configured, see [[Git-Remote-Configuration]].
 4. You have installed JSCS.
 5. To execute any git commands shown below, you have a Git Bash prompt opened in your local clone of aria-practices.
 
