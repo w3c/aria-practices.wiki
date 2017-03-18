@@ -1,10 +1,10 @@
-<nav>
-[[APG Editorial Style Guidelines|APG-Editorial-Style-Guidelines]]
-[[Code Guide|Code-Guide]]
-[[Design Patterns Development Status|Design-Patterns-Development-Status]]
-[[Git Remote Configuration|Git-Remote-Configuration]]
-[[Guidance Sections Development-Status|Guidance-Sections-Development-Status]]
+<nav aria-label="Practices Wiki">
 [[Home|Home]]
 [[Scope|Scope]]
-[[Submitting-Pull-Requests|Submitting-Pull-Requests]]
+[[Design Patterns Development Status|Design-Patterns-Development-Status]]
+[[Guidance Sections Development-Status|Guidance-Sections-Development-Status]]
+[[APG Editorial Style Guidelines|APG-Editorial-Style-Guidelines]]
+[[Code Guide|Code-Guide]]
+[[Submitting Pull Requests|Submitting-Pull-Requests]]
+[[Git Remote Configuration|Git-Remote-Configuration]]
 </nav>
