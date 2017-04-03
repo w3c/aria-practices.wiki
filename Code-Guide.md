@@ -854,5 +854,3 @@ Heavily inspired by [Idiomatic CSS](https://github.com/necolas/idiomatic-css) an
 Open sourced under MIT. Copyright 2016 [@mdo](https://twitter.com/mdo).
 
 </footer>
-
-<script type="text/javascript">var _gauges = _gauges || []; (function() { var t = document.createElement('script'); t.type = 'text/javascript'; t.async = true; t.id = 'gauges-tracker'; t.setAttribute('data-site-id', '4f6ac530613f5d32c2000037'); t.src = '//secure.gaug.es/track.js'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(t, s); })();</script>
