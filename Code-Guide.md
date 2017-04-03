@@ -1,6 +1,6 @@
 <header class="masthead">
 
-<div class="container"><span class="icon">✍</span>
+<div class="container">
 
 # APG Coding standards
 
