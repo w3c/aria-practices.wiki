@@ -27,27 +27,31 @@ Instructions below assume that:
 4. You have installed JSCS.
 5. To execute any git commands shown below, you have a Git Bash prompt opened in your local clone of aria-practices.
 
-## Base Your Work on Current Code
+## Workflow to Ensure Your Pull Request is Current
 
 If you submit a pull request with a proposed change that is based on out-of-date content or code, the editors might have to reject it and ask you to start over. You can easily avoid this with the following work flow:
+
 1. Sync your fork with the master branch in w3c/aria-practices.
 2. Create a feature branch for your changes based on the latest revision in master.
 3. Make your changes in the feature branch.
 4. Sync with the master branch of w3c/aria-practices to pick up any revisions made while you were working.
 5. Incorporate the latest revisions from master into your work by "rebasing" your revisions onto it.
-6. Push your feature branch to your fork on GitHub and create a pull request.
+6. Push your feature branch to your fork on GitHub.
+7. Create a pull request.
 
 Git makes this all easy. Here is how to do it.
 
 ### Sync Your Fork
 
-To build your proposals on the latest revisions in the upstream w3c/aria-practices repository, the first step is to be sure your fork is in sync with the upstream repository.
+To build your proposals on the latest revisions in the upstream w3c/aria-practices repository, the first step is to be sure your fork is in sync with the upstream base repository.
 
 Note: As described in the prerequisites section above, these steps assume the name of the remote configured for w3c/aria-practices is "w3c".
 
 Fetch the latest revisions from w3c/aria-practices: 
 
-`git fetch w3c`
+`git fetch -p w3c`
+
+The `-p` option on the `fetch` command prunes branches that are in your local copy of the w3c remote that have been deleted from the copy on github.com.
 
 Make the master branch in your clone active:
 
