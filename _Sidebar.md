@@ -10,5 +10,6 @@
     * [[Code Guide|Code-Guide]]  
     * [[Submitting Pull Requests|Submitting-Pull-Requests]]  
     * [[Git Remote Configuration|Git-Remote-Configuration]]  
+* [[Meetings|Meetings]]
 
 </nav>
