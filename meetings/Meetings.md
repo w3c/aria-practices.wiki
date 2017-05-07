@@ -1,8 +1,12 @@
 ## Agendas and Minutes
 
-All agendas and minutes are posted on the 
+For meetings held after May 1, 2017, links to detailed agendas and minutes are listed below.
+
+In addition, all agendas and minutes, dating back to October 17, 2014,  are posted on the 
 [public ARIA mailing list](https://lists.w3.org/Archives/Public/public-aria/) with a subject that includes "ARIA Authoring Practices".
 
-Starting May 8, 2017, a list of agenda topics is posted to the ARIA mailing list and a version with more detail and any last minute changes is posted here on this wiki.
-
 ## 2017 Meetings
+
+### May 2017
+
+* [[May 8, 2017 Agenda|May-8,-2017-Meeting]]
