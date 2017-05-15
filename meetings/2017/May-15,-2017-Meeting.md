@@ -18,7 +18,7 @@ Around the table regarding any other blockers in
 
 ## Meeting Resources
 
-* [Previous meeting minutes](https://www.w3.org/2017/05/01-aria-apg-minutes.html)
+* [May 8 meeting minutes](https://www.w3.org/2017/05/08-aria-apg-minutes.html)
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
 * [RawGit of master branch](https://rawgit.com/w3c/aria-practices/master/aria-practices.html)
