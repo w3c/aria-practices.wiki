@@ -7,6 +7,10 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 
 ## 2017 Meetings
 
+### June 2017
+
+* [[June 12, 2017 Agenda|June-12,-2017-Meeting]]
+
 ### May 2017
 
 **NOTE: No meeting May 29 due to US Memorial Day holiday**
