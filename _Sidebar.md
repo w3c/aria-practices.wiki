@@ -11,5 +11,6 @@
     * [[Submitting Pull Requests|Submitting-Pull-Requests]]  
     * [[Git Remote Configuration|Git-Remote-Configuration]]  
 * [[Meetings|Meetings]]
+* [[Publication Change Logs|Authoring-Practices-Change-Logs]]
 
 </nav>
