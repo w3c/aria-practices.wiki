@@ -2237,3 +2237,93 @@ Adds link to issue 405in file examples/treeview/treeview-2/treeview-2b.html.
 
 
 [View commit 6d0b561](http://github.com/w3c/aria-practices/commit/6d0b561cb637aa8508e943b8c9d7c6a0f25161d8)
+
+## Appendix: Add Change Log Section
+
+By Matt King on Tue Jun 20 16:32:04 2017 -0700
+
+In preparation for June 2017 publication of a working draft, modified aria-practices.html
+to add a section to the appendix for change logs and added a section listing changes for the June 2017 working draft.
+
+
+[View commit 2446dfc](http://github.com/w3c/aria-practices/commit/2446dfc1bc0e533a1cd54c2e3cb1d21a0a69b376)
+
+## Modal Dialog Example: Document Small Screen Sizing and Escape Key Behavior
+
+By Matt King on Tue Jun 20 17:40:39 2017 -0700
+
+For issue #321, made the following changes to examples/dialog-modal/dialog.html.
+
+Added the following item to the list of accessibility features:
+
+> To make the content easier to read when displayed on small screens, the dialog fills 100% of the screen.
+> Completely covering the background window also hides background movement that occurs on some mobile devices when scrolling content inside the dialog.
+
+Added a row to the keyboard table to document Escape key behavior.
+
+
+[View commit b7c349f](http://github.com/w3c/aria-practices/commit/b7c349f9a3a535d51e7cd24361257db5621a3e2f)
+
+## Modal Dialog Example: Remove link to review issue to complete review process.
+
+By Matt King on Tue Jun 20 17:46:03 2017 -0700
+
+Removed link to issue #321 from examples/dialog-modal/dialog.html.
+The internal task force review process is complete.
+
+
+[View commit 0c8582a](http://github.com/w3c/aria-practices/commit/0c8582a3d8b25313484fc0a2c972f47094e3fd4c)
+
+## Editor Menubar Example: Improve Editorial Consistency and Fix Broken Links
+
+By Matt King on Tue Jun 20 21:37:42 2017 -0700
+
+For issue #144, made the following changes to the editor menubar example in examples/menubar/menubar-2/menubar-2.html.
+
+1. Clarified and simplified introduction.
+2. Moved Notes from example section in to a separate accessibility features section to be consistent with the example template.
+3. Removed use of term "popup" and used "submenu" as agreed in issue #268.
+4. Editorial revisions to keyboard tables.
+5. Editorial revisions to role, state, and property tables.
+6. Fix broken links to source files.
+
+
+[View commit ff0b869](http://github.com/w3c/aria-practices/commit/ff0b86990531e7a0dbfd9f150e3a0d51e9e1ac10)
+
+## Editor Menubar example: Link to new review issue 409
+
+By Matt King on Tue Jun 20 21:59:36 2017 -0700
+
+Issue #144 had a lot of feedback that is all resolved; it is now closed.
+So, changed the link to issue #144 to a new review issue 409 in examples/menubar/menubar-2/menubar-2.html.
+
+
+[View commit bab62cf](http://github.com/w3c/aria-practices/commit/bab62cff654429eadd742d5b36daeae6cc2a53d6)
+
+## Navigation Menubar Example: Corrections and editorial revisions
+
+By Matt King on Wed Jun 21 01:33:18 2017 -0700
+
+For issue #267, made the following changes to examples/menubar/menubar-1/menubar-1.html.
+
+1. Simplified and clarified introduction.
+2. Revised notes for each example; removed incorrect information about use of named entities for icons.
+3. Moved information about using CSS content property to accessibility features section.
+4. Removed all uses of the term "popup" as agreed in issue #268 and revised to use the term "submenu" as appropriate.
+5. Revised keyboard tables for consistency with editorial guidelines.
+6. Add information about behavior of left and right arrrows when in sub submenus.
+7. Revised role, state, and property tables for consistency with editorial guidelines.
+8. Replaced link to closed review issue 145 with link to new review issue 410.
+
+
+[View commit 8b40802](http://github.com/w3c/aria-practices/commit/8b40802674b05c646b20c511563135da1176c65e)
+
+## Data Grid Examples: Remove review issue link to complete task force review
+
+By Matt King on Wed Jun 21 01:56:31 2017 -0700
+
+Removed link to review issue #160 from examples/grid/dataGrids.html.
+The internal task force review process is complete for this example.
+
+
+[View commit ec8181d](http://github.com/w3c/aria-practices/commit/ec8181dcb2e73fdb0fe23f2e44c22749e013e8f7)
