@@ -14,12 +14,12 @@ Note:
 * Which columns we need and how we want them named is open to discussion.
 * Currently, drag/drop is required to move issue cards, so Matt will rely on others for that. Matt has provided feedback to GitHub.
 
-### Multi-thumb slider
+### Multi-thumb slider pattern and example
 
 * Triage 2 issues in the [multi-thumb slider project](https://github.com/w3c/aria-practices/projects/3)
 * Provide feedback to Jon on first cut of [example implementation](https://rawgit.com/jongund/aria-practices/slider/examples/slider/multithumb-slider.html).
 
-### Window Splitter
+### Window Splitter pattern and example
 
 Triage 2 issues in the [window splitter project](https://github.com/w3c/aria-practices/projects/4).
 
