@@ -1,4 +1,4 @@
-## Agenda for July 17, 2017
+## Agenda for July 31, 2017
 
 ### Menu and Menubar Project
 
