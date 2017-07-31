@@ -31,7 +31,8 @@ Triage 2 issues in
 
 ## Meeting Resources
 
-* [July 17, 2017 Minutes](https://www.w3.org/2017/07/17-aria-apg-minutes.html)
+* [This meeting's minutes: July 31, 2017](https://www.w3.org/2017/07/31-aria-apg-minutes.html)
+* [Prior meeting minutes: July 17, 2017](https://www.w3.org/2017/07/17-aria-apg-minutes.html)
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
 * [RawGit of master branch](https://rawgit.com/w3c/aria-practices/master/aria-practices.html)
