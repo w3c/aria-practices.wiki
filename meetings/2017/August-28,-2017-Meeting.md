@@ -1,6 +1,6 @@
 ## Agenda for August 28, 2017
 
-## Next meeting date
+### Next meeting date
 
 No meeting on September 4 due to US Labor Day holiday. Propose next meeting is September 11.
 
@@ -24,7 +24,9 @@ No meeting on September 4 due to US Labor Day holiday. Propose next meeting is S
 
 ## Meeting Resources
 
+* [This meeting's Minutes](https://www.w3.org/2017/08/28-aria-apg-minutes.html)
 * [Prior meeting minutes: July 31, 2017](https://www.w3.org/2017/07/31-aria-apg-minutes.html)
+* [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
 * [RawGit of master branch](https://rawgit.com/w3c/aria-practices/master/aria-practices.html)
