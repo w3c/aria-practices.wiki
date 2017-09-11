@@ -7,6 +7,10 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 
 ## 2017 Meetings
 
+### September 2017 Meetings
+
+* [[September 11, 2017 Agenda|September-11,-2017-Meeting]]
+
 ### August 2017
 
 * [[August 28, 2017 Agenda|August-28,-2017-Meeting]]
@@ -27,8 +31,6 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 * [June 12, 2017 Minutes](https://www.w3.org/2017/06/12-aria-apg-minutes.html)
 
 ### May 2017
-
-**NOTE: No meeting May 29 due to US Memorial Day holiday**
 
 * [[May 22, 2017 Agenda|May-22,-2017-Meeting]]
 * [[May 22 Minutes|https://www.w3.org/2017/05/22-aria-apg-minutes.html]]
