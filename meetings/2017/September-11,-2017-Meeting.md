@@ -42,6 +42,7 @@ Please test interaction and presentation.
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2017/09/11-aria-apg-minutes.html)
 * [Prior Meeting (August 28) Minutes](https://www.w3.org/2017/08/28-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
