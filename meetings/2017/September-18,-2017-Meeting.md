@@ -7,11 +7,13 @@ Let's discuss if we want to make any operational changes.
 
 ### 3Q17 Milestone Health Check
 
-Goals:
+[Milestone Goals](https://github.com/w3c/aria-practices/milestone/6):
 1. Combobox: Write pattern and implement both a 1.0 and 1.1 style example with a listbox popup.
 2. Multithumb slider: Update pattern and implement an example.
 3. Window splitter: Update pattern and implement an example.
 4. June 28 publication feedback: Triage issues; resolve any targeted for this milestone based on urgency. 
+
+Do we need to remove or add anything?
 
 ### VNU Checking During CI Build
 
