@@ -45,6 +45,7 @@ Notes and questions:
 
 ## Meeting Resources
 
+* [This  Meeting's Minutes](https://www.w3.org/2017/09/18-aria-apg-minutes.html)
 * [Prior Meeting (September 11) Minutes](https://www.w3.org/2017/09/11-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
