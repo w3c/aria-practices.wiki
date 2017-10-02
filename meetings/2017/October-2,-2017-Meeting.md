@@ -15,6 +15,27 @@
     * Switch?
     * Should we pull window splitter to focus on other things, or try to finish it?
     * Should we pull incomplete parts of keyboard section 4?
+        - [4.2 Discernible and Predictable Keyboard Focus](http://w3c.github.io/aria-practices/#kbd_focus_discernable_predictable)
+        - [4.8.1.3 Choose Where to Add Shortcuts](http://w3c.github.io/aria-practices/#kbd_shortcuts_design_where)
+        - [4.8.2.1 Operating System Key Conflicts](http://w3c.github.io/aria-practices/#kbd_shortcuts_design_where)
+        - [4.8.3 Exposing and Documenting Keyboard Shortcuts](http://w3c.github.io/aria-practices/#kbd_shortcuts_exposing)
+    * There are internal links to section 5, [Grid and Table Properties](http://w3c.github.io/aria-practices/#gridAndTableProperties)
+
+### Issue 413: KeyBoard navigation for xOS
+
+[Issue 413 - KeyBoard navigation for xOS](https://github.com/w3c/aria-practices/issues/413) 
+is about the following text in the introduction of the design pattern section:
+
+> Although users of Mac OS X are familiar with using the Command key instead of the Control key, the Command key is typically reserved for desktop applications and OS-level integration. Until device and platform independence can be addressed in WAI-ARIA 2.0, the primary Control modifier key for WAI-ARIA widget interaction is specified as Control on all platforms, including Mac OS X. 
+
+Discuss options:
+
+1. Revise this paragraph to make it more accurate. Even in native, CMD does not correspond to Control on Windows except for in a few cases like clipboard copy and paste.
+2. Remove this paragraph.
+3. Remove the paragraph and add:
+    A. A section to the keyboard interface section about Mac OS keys
+    B. A note to the new section in each pattern where it could apply.
+4. Other?
 
 ### Examples of ARIA 1.1 Combobox with Listbox Popup
 
