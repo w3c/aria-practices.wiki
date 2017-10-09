@@ -8,7 +8,7 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 ## 2017 Meetings
 
 ### October 2017 Meetings
-
+* [[October 9, 2018 Agenda|October-9,-2017-Meeting]]
 * [[October 2, 2018 Agenda|October-2,-2017-Meeting]]
 
 ### September 2017 Meetings
