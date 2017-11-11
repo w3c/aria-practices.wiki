@@ -7,9 +7,14 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 
 ## 2017 Meetings
 
+### November 2017 Meetings
+
+[[November 13, 2017 Agenda|November-13,-2017-Meeting]]
+
 ### October 2017 Meetings
 
 * [[October 30, 2017 Agenda|October-30,-2017-Meeting]]
+* [October 30, 2017 Minutes](https://www.w3.org/2017/10/30-aria-apg-minutes.html)
 * [[October 23, 2017 Agenda|October-23,-2017-Meeting]]
 * [October 23, 2017 Minutes](https://www.w3.org/2017/10/23-aria-apg-minutes.html)
 * [[October 9, 2017 Agenda|October-9,-2017-Meeting]]

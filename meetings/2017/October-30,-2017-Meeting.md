@@ -12,8 +12,8 @@ Discuss open issues in [current milestone](https://github.com/w3c/aria-practices
 
 ## Meeting Resources
 
-* [This meeting's minutes](https://www.w3.org/2017/10/23-aria-apg-minutes.html)
-* [Prior Meeting (October 9) Minutes](https://www.w3.org/2017/10/09-aria-apg-minutes.html)
+* [This meeting's minutes](https://www.w3.org/2017/10/30-aria-apg-minutes.html)
+* [Prior Meeting (October 23) Minutes](https://www.w3.org/2017/10/23-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
