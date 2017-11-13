@@ -1,8 +1,27 @@
 ## Agenda for November 13, 2017
 
+
+### Feedback from TPAC
+
+Clarify statement about purpose of examples.
+* When AT and UA support is adequate, they are good to emulate for production.
+* When support is insufficient, examples are aimed primarily at AT and UA devs.
+
+On each example page, add 3 links:
+1. Statement about AT and UA support in Read Me First.
+2. Github Project page.
+3. Github new issue
+
+#### Combobox 1.0 examples
+
+Compare list autocomplete in:
+1. [Jon's 1.0 example branch](https://rawgit.com/jongund/aria-practices/combo-examples-1.0/examples/combobox/aria1.0pattern/combobox-autocomplete-list.html)
+2. [Master 1.0 examples](http://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-list.html)
+3. [Master 1.1 examples](http://w3c.github.io/aria-practices/examples/combobox/aria1.1pattern/listbox-combo.html)
+
 ### Current milestone status
 
-Discuss open issues in [current milestone](https://github.com/w3c/aria-practices/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22).
+Discuss other open issues in [current milestone](https://github.com/w3c/aria-practices/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22).
 
 ### Publication Project Status
 
