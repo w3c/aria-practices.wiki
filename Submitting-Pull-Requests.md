@@ -8,7 +8,7 @@ The following information is intended to help you optimize the value of your con
 
 We can all get more done when pull requests are clean. A clean request:
 1. Is based on a fork that is current with w3c/aria-practices/master or the relevant feature branch in w3c/aria-practices.
-2. Follows our code guide and tests clean with JSCS.
+2. Follows our code guide and tests clean with ESLint.
 
 Note: w3c/aria-practices is short hand for the instance of the aria-practices repository that is in the w3c account on github.com.
 
@@ -24,7 +24,7 @@ Instructions below assume that:
     * A remote for your fork that is on GitHub. Instructions below assume it is named "origin".
     * A remote for the upstream w3c/aria-practices repository on GitHub. Instructions below assume it is named "w3c".
     * To make sure you have necessary remotes configured, see [[Git-Remote-Configuration]].
-4. You have installed JSCS.
+4. You have installed ESLint.
 5. To execute any git commands shown below, you have a Git Bash prompt opened in your local clone of aria-practices.
 
 ## Workflow to Ensure Your Pull Request is Current
@@ -83,7 +83,7 @@ Now, you are ready to start making changes. Be sure to do your best to follow th
 
 ### Prepare to Make a Clean Pull Request
 
-First, if you have written any JavaScript, please test to see if your code follows our JavaScript format. As described in the prerequisites section above, aria-practices uses JSCS for this. 
+First, if you have written any JavaScript, please test to see if your code follows our JavaScript format. As described in the prerequisites section above, aria-practices uses ESLint for this. 
 
 To test, with your feature branch active:
 
@@ -91,7 +91,7 @@ To test, with your feature branch active:
 
 If there are errors, you can likely automatically fix most of them with:
 
-`npm run jscs-fix`
+`npm run fix`
 
 If any errors remain after automatic fixes are made, please fix them by hand.
 
