@@ -38,7 +38,7 @@
 1. [Evan: 3 open reviews, 2 open bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Ash0ji)
 1. [James: 2 reviews, 2 editorial](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Ajnurthen)
 1. [Jemma: 2 open](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Aa11ydoer)
-1. [Job: 1 Open](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Ajkva)
+1. [Job: 0 Open](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Ajkva)
 1. [Jon: 1 development open, no reviews](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Ajongund)
 1. [Matt: 3 development, 4 editorial](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3Amcking65)
 1. [Michiel: 1 development](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+1%22+assignee%3AMichielBijl)
@@ -49,7 +49,7 @@
 
 ## Meeting Resources
 
-* [Prior Meeting (October 30) Minutes](https://www.w3.org/2017/10/30-aria-apg-minutes.html)
+* [Prior Meeting (November 13) Minutes](https://www.w3.org/2017/11/13-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
