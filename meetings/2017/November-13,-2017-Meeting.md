@@ -29,6 +29,7 @@ Discuss other open issues in [current milestone](https://github.com/w3c/aria-pra
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2017/11/13-aria-apg-minutes.html)
 * [Prior Meeting (October 30) Minutes](https://www.w3.org/2017/10/30-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
