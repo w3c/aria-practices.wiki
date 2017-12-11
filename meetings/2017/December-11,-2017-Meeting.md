@@ -6,6 +6,9 @@ Two outstanding issues:
 1. Update from James: [Issue 432: Menu Button examples using role=none on `<li>` elements flagged by the Nu Validator](https://github.com/w3c/aria-practices/issues/432)
 2. [Issue 447: Add note addressing validation errors resulting from aria-expanded on menuitem elements to Menu and Menubar patterns and examples](https://github.com/w3c/aria-practices/issues/447). We added the notes, but the ARIA 1.2 editor's draft has since been drafted.
 
+The [editor's draft for ARIA 1.2](http://w3c.github.io/aria/#menuitem) 
+now states that the `menuitem` role supports `aria-expanded`.
+
 What do we do with the notes on pattern and examples that have aria-expanded on menuitem elements? Options:
 1. Delete
 2. Revise wording
