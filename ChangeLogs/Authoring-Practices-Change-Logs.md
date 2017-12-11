@@ -1,9 +1,10 @@
 ## About
 
-Pages listed below chronicle the commits for each public working draft of the ARIA Authoring Practices that has been published to w3.org, starting with the draft published in June 2017. 
+Pages listed below chronicle the commits for each publication of the ARIA Authoring Practices that has been published to w3.org, starting with the draft published in June 2017. 
 Each log entry includes a link to view the commit page on GitHub.com. 
 The GitHub issues mentioned in the commits are links when accessed from the commit page.
 
 ## ARIA Authoring Practices 1.1 Change Logs
 
 * [[June 2017 public working draft change log|Change-Log-for-June-2017-Working-Draft]]
+* [[December 2017 Authoring Practices 1.1 Note Release 1 Change Log|Change-Log-for-December-2017-Note-Release-1]]
