@@ -1,5 +1,15 @@
 ## Agenda for December 11, 2017
 
+### December and early January schedule
+
+* Discuss when to have/cancel meetings during holidays.
+* Definite cancellations: Dec 25 and Jan 1
+* Question: Dec 18 and Jan 8
+
+### Cutting publication branch for first release today!
+
+We we still have a few last minute clean up items, we are in great shape! Thank you to everyone!!
+
 ### Validation issues
 
 Two outstanding issues:
