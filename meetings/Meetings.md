@@ -5,11 +5,19 @@ For meetings held after May 1, 2017, links to detailed agendas and minutes are l
 In addition, all agendas and minutes, dating back to October 17, 2014,  are posted on the 
 [public ARIA mailing list](https://lists.w3.org/Archives/Public/public-aria/) with a subject that includes "ARIA Authoring Practices".
 
+
+## 2018 Meetings
+
+### January 2018
+
+* [[January 8, 2018 Agenda|January-8,-2018-Meeting]]
+
 ## 2017 Meetings
 
 ### December 2017
 
 * [[December 11, 2017 Meeting Agenda|December-11,-2017-Meeting]]
+* [December 11, 2017 Minutes](https://www.w3.org/2017/12/11-aria-apg-minutes.html)
 
 ### November 2017 Meetings
 
