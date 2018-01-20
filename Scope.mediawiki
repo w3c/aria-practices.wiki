@@ -13,7 +13,7 @@ ARIA Practices project plans also include development of additional supporting d
 # A framework for assessing and web site for reporting on how well assistive technologies support APG reference implementations of web GUI components.
 
 This page provides more detail about the overall scope of work planned for the APG and supporting deliverables.
-The timelines for completing this work are outlined in the [Release-Plans].
+The timelines for completing this work are outlined in the [[Release Plans]].
 
 == Role Coverage ==
 
