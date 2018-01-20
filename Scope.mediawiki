@@ -1,10 +1,20 @@
-== Authoring Practices 1.1 Initial Release ==
+== Deliverables ==
 
-The objective of the initial release is to provide authoring guidance for most ARIA features at the time ARIA 1.1 becomes a recommendation. Given the time frame, the size of the ARIA specification, and the number of people participating in the authoring practices task force, some prioritization is essential. 
+The primary deliverable of the ARIA Practices project is a W3C Note that serves as a guide for using ARIA to build accessible rich internet applications.
+The Note is also known as the "APG," which stands for either "ARIA Practices Guide" or "Authoring Practices Guide."
 
-The scope of a minimally viable product is currently defined as follows.
+The planned scope of the APG includes:
+# Examples: Cannonical reference implementations of common web GUI components that employ ARIA.
+# Guidance: Explanations of the purposes and limitations of ARIA roles, states, and properties.
+# How-to's: Approaches to specific aspects of designing and developing accessible rich internet applications, such as using ARIA landmarks and developing keyboard interfaces.
 
-=== Role Coverage ===
+ARIA Practices project plans also include development of additional supporting deliverables:
+# A regression testing framework for the reference examples included in the APG.
+# A framework for assessing and reporting how well assistive technologies support the reference implementations.
+
+This page provides more detail about the planned scope of the APG.
+
+== Role Coverage ==
 
 {|
 !Role Category
@@ -38,7 +48,7 @@ The scope of a minimally viable product is currently defined as follows.
 
 Note: The 12 ARIA 1.1 abstract roles are omitted because they MUST not be used by authors.
 
-=== State and Property Coverage ===
+== State and Property Coverage ==
 
 ARIA 1.1 includes 48 states and properties, 46 of which are included in the initial release scope. See the [https://github.com/w3c/aria-practices/wiki/Guidance-Sections-Development-Status development status of guidance sections].
 
@@ -47,7 +57,7 @@ Two excluded attributes:
 # aria-dropeffect property (deprecated)
 # aria-grabbed state (deprecated)
 
-=== Other Topics ===
+== How-To's and Appendices ==
 
 The following topics and sections are also planned for the initial release.
 
@@ -59,6 +69,8 @@ The following topics and sections are also planned for the initial release.
 # Appendix explaining screen reader modes ([https://github.com/w3c/aria-practices/issues/193 Issue 193])
 # Appendix describing ARIA background topics, e.g., why ARIA is necessary. ([https://github.com/w3c/aria-practices/issues/84 Issue 84])
 
+== Release Plans ==
+On December 14, 2017, the project task force published the first release of the [https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/ WAI-ARIA Authoring Practices 1.1] W3C Note.
 == Authoring Practices 1.1 Release 2 ==
 
 Topics and design patterns planned for the second release of Authoring Practices 1.1 are tracked by the [https://github.com/w3c/aria-practices/milestone/3 1.1 release 2 milestone].
