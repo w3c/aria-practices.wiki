@@ -3,16 +3,17 @@
 The primary deliverable of the ARIA Practices project is a W3C Note that serves as a guide for using ARIA to build accessible rich internet applications.
 The Note is also known as the "APG," which stands for either "ARIA Practices Guide" or "Authoring Practices Guide."
 
-The planned scope of the APG includes:
+The planned scope of the [https://www.w3.org/TR/wai-aria-practices-1.1/ APG] includes:
 # Examples: Cannonical reference implementations of common web GUI components that employ ARIA.
 # Guidance: Explanations of the purposes and limitations of ARIA roles, states, and properties.
 # How-to's: Approaches to specific aspects of designing and developing accessible rich internet applications, such as using ARIA landmarks and developing keyboard interfaces.
 
 ARIA Practices project plans also include development of additional supporting deliverables:
 # A regression testing framework for the reference examples included in the APG.
-# A framework for assessing and reporting how well assistive technologies support the reference implementations.
+# A framework for assessing and web site for reporting on how well assistive technologies support APG reference implementations of web GUI components.
 
-This page provides more detail about the planned scope of the APG.
+This page provides more detail about the overall scope of work planned for the APG and supporting deliverables.
+The timelines for completing this work are outlined in the [Release-Plans].
 
 == Role Coverage ==
 
