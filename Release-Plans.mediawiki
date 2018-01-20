@@ -1,0 +1,11 @@
+== Release 1 ==
+
+On December 14, 2017, the project task force published the first release of the [https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/ WAI-ARIA Authoring Practices 1.1] W3C Note.
+
+== Authoring Practices 1.1 Release 2 ==
+
+Topics and design patterns planned for the second release of Authoring Practices 1.1 are tracked by the [https://github.com/w3c/aria-practices/milestone/3 1.1 release 2 milestone].
+
+== Versions After 1.1 ==
+
+Work planned for versions of the Authoring Practices beyond version 1.1 is captured in the [https://github.com/w3c/aria-practices/milestone/2 2.0 CR milestone].
