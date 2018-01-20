@@ -1,11 +1,27 @@
-== Release 1 ==
+== Plan Overview ==
 
-On December 14, 2017, the project task force published the first release of the [https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/ WAI-ARIA Authoring Practices 1.1] W3C Note.
+# When a new version of ARIA becomes a W3C Recommendation, AKA becomes a standard, it is accompanied by a new version of WAI-ARIA Authoring Practices.
+# Note: WAI-ARIA 1.0 did not include an authoring practices guide; APG 1.0 was not completed.
+# WAI-ARIA 1.1 became a recommendation on December 14, 2017, and it was accompanied by APG 1.1 Release 1.
+# Since APG 1.1 does not yet cover all of ARIA 1.1, additional releases are planned to be made on a roughly 6 month cadence.
+# As ARIA 1.2 is being developed, APG 1.2 will be developed in parallel.
+# Working drafts of APG 1.2 will be published when working drafts of ARIA 1.2 are published.
 
-== Authoring Practices 1.1 Release 2 ==
+== Plans by Version and Release ==
 
-Topics and design patterns planned for the second release of Authoring Practices 1.1 are tracked by the [https://github.com/w3c/aria-practices/milestone/3 1.1 release 2 milestone].
-
-== Versions After 1.1 ==
-
-Work planned for versions of the Authoring Practices beyond version 1.1 is captured in the [https://github.com/w3c/aria-practices/milestone/2 2.0 CR milestone].
+{|
+!Deliverable
+!Milestone Plan
+|-
+![https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/ APG 1.1 Release 1]
+|Published December 14, 2017
+|-
+!APG 1.1 Release 2
+|June 2018 Release Plan
+|-
+!APG 1.2 Working Draft 1
+|
+|-
+!Later versions and releases
+|[https://github.com/w3c/aria-practices/milestone/2 2.0 CR milestone].
+|}
