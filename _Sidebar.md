@@ -3,6 +3,7 @@
 * [[Home|Home]]  
 * About this project
     * [[Scope|Scope]]  
+    * [[Release Plans | Release-Plans]]
     * [[Design Patterns Development Status|Design-Patterns-Development-Status]]  
     * [[Guidance Sections Development-Status|Guidance-Sections-Development-Status]]  
 * Contributing
