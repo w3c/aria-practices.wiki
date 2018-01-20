@@ -59,8 +59,6 @@ Two excluded attributes:
 
 == How-To's and Appendices ==
 
-The following topics and sections are also planned for the initial release.
-
 # ARIA basics: quick start section covering must-know basics.
 # Accessible name calculation in the labeling and describing guidance section.
 # How-to Section: Developing Keyboard Interfaces ([https://github.com/w3c/aria-practices/issues/220 Issue 220])
@@ -68,13 +66,3 @@ The following topics and sections are also planned for the initial release.
 # How-to section: Displaying Images and Symbols That Represent Widget States and Properties ([https://github.com/w3c/aria-practices/issues/274 Issue 274])
 # Appendix explaining screen reader modes ([https://github.com/w3c/aria-practices/issues/193 Issue 193])
 # Appendix describing ARIA background topics, e.g., why ARIA is necessary. ([https://github.com/w3c/aria-practices/issues/84 Issue 84])
-
-== Release Plans ==
-On December 14, 2017, the project task force published the first release of the [https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/ WAI-ARIA Authoring Practices 1.1] W3C Note.
-== Authoring Practices 1.1 Release 2 ==
-
-Topics and design patterns planned for the second release of Authoring Practices 1.1 are tracked by the [https://github.com/w3c/aria-practices/milestone/3 1.1 release 2 milestone].
-
-== Versions After 1.1 ==
-
-Work planned for versions of the Authoring Practices beyond version 1.1 is captured in the [https://github.com/w3c/aria-practices/milestone/2 2.0 CR milestone].
