@@ -29,9 +29,9 @@ Three people have open reviews:
 1. Using wiki to summarize and do high-level mapping.
 1. Using milestones to schedule issues by release.
 1. This is work in progress.
-1. Added deliverables  section to top of [scope page](https://github.com/w3c/aria-practices/wiki/Scope).
+1. Cleaned up and added deliverables  section to top of [scope page](https://github.com/w3c/aria-practices/wiki/Scope).
 1. Added [release planning page](https://github.com/w3c/aria-practices/wiki/Release-Plans).
-1. Added [[APG-1.1-Release-2-Release-Plan]].
+1. Added [[APG 1.1 Release 2 Plan|APG-1.1-Release-2-Plan]].
 
 ### Around the table - next steps
 
