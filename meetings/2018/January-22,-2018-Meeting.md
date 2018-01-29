@@ -39,6 +39,7 @@ Quick around the table to update each other on status and current focus.
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/01/22-aria-apg-minutes.html)
 * [Prior Meeting Minutes (January 8) Minutes](https://lists.w3.org/Archives/Public/public-aria-practices/2018Jan/0004.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
