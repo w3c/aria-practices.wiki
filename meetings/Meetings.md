@@ -10,7 +10,9 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 
 ### January 2018
 
+* [[January 29, 2018 Agenda|January-29,-2018-Meeting]]
 * [[January 22, 2018 Agenda|January-22,-2018-Meeting]]
+* [January 22, 2018 Minutes](https://www.w3.org/2018/01/22-aria-apg-minutes.html)
 * [[January 8, 2018 Agenda|January-8,-2018-Meeting]]
 * [January 8, 2018 Minutes](https://lists.w3.org/Archives/Public/public-aria-practices/2018Jan/0004.html)
 
