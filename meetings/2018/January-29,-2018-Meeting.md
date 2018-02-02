@@ -38,6 +38,7 @@ raised by Shawn Lauriat suggests there are circumstances where specifying mouse 
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/01/29-aria-apg-minutes.html)
 * [Prior Meeting Minutes (January 22) Minutes](https://www.w3.org/2018/01/22-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
