@@ -18,7 +18,7 @@ Evan has proposed a fix for [issue 552 - Modal Dialog Example: Background not en
 Evan raises concerns about whether we want to integrate this fix.
 Let's discuss whether to merge and resolve the issue or whether to let the issue stand.
 
-### Outline vs. boarder for custom focus rings
+### Outline vs. border for custom focus rings
 
 1. We will start the discussion with a review of
 [Issue 402: Menu Button Examples: Change focus indicator to use outline](https://github.com/w3c/aria-practices/issues/402).
