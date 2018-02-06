@@ -17,7 +17,7 @@
 |Published December 14, 2017
 |-
 !APG 1.1 Release 2
-|June 2018 Release Plan
+| [[June 2018 Release Plan | APG-1.1-Release-2-Plan]]
 |-
 !APG 1.2 Working Draft 1
 |
