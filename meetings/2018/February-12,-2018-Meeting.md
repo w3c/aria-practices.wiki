@@ -53,6 +53,7 @@ We have had not any input on this issue. Discuss best course of action.
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/02/12-aria-apg-minutes.html)
 * [Prior Meeting (February 5) Minutes](https://www.w3.org/2018/02/05-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
