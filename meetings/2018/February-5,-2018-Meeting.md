@@ -35,6 +35,7 @@ Let's discuss whether to merge and resolve the issue or whether to let the issue
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/02/05-aria-apg-minutes.html)
 * [Prior Meeting Minutes (January 29) Minutes](https://www.w3.org/2018/01/29-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
