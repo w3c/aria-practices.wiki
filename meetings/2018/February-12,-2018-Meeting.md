@@ -27,8 +27,6 @@ Should we:
 2. Remove the guidance
 3. Change the spec
 
-Note: The above menuitem language is actually incorrect, because if `aria-haspopup="false"`, then that also indicates that menuitem launches a submenu.
-
 ### Heading level for dialog title
 
 [Issue 551 - Modal Dialog Example: Heading level could be H1](https://github.com/w3c/aria-practices/issues/551) 
