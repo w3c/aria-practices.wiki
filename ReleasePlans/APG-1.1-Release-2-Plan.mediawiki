@@ -10,4 +10,4 @@ Targetted for publication in June 2018, the focus of APG 1.1 release 2 is to:
 # Add switch pattern and example.
 # Add treegrid pattern and example.
 
-The Github issues for  all work on release 2 are tracked by the [https://github.com/w3c/aria-practices/milestone/3 1.1 release 2 milestone].
+The Github issues for  all work on release 2 are tracked by the [https://github.com/w3c/aria-practices/milestone/1 1.1 release 2 milestone].
