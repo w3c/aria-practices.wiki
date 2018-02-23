@@ -1,8 +1,17 @@
 ## Agenda for February 26, 2018
 
-### Topics still TBD
+Short agenda today; target is to finish in 30 minutes.
 
-Some tentative topics follow.
+### Around the table
+
+Current APG work, availability in coming weeks, future agenda requests.
+
+### Wrapping up release 1 milestone
+
+* Objectives of remaining open review issues:
+    * Capture mistakes/bugs in the published work into new issues
+    * Document that several task force members (at least 3) have reviewed and concur with published work
+* 11 issues remain in the [release 1 milestone](https://github.com/w3c/aria-practices/milestone/6)
 
 ### Optionality of typeahead in long listboxes
 
@@ -12,6 +21,8 @@ Some tentative topics follow.
 
 ### Future meetings and other business
 
+1. Propose no meeting on March 5 to allow more asynchronus work time and CSUN prep.
+1. March 12: Possible dry run of CSUN presentation to solicit feedback
 1. No meeting on March 19 due to CSUN
 1. Matt out on Mar 26; meeting plan TBD.
 
