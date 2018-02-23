@@ -6,6 +6,12 @@ Short agenda today; target is to finish in 30 minutes.
 
 Current APG work, availability in coming weeks, future agenda requests.
 
+### Update on menubar mouse behavior changes
+
+* In response to Evan's ffeedback and our discussion on Feb 12, Carolyn has made changes to [pull request 593](https://github.com/w3c/aria-practices/pull/593).
+* Test the changes in [Carolyn's repo via RawGit](https://rawgit.com/carmacleod/aria-practices/issue408/examples/menubar/menubar-2/menubar-2.html)
+* Discussion is in [issue 408](https://github.com/w3c/aria-practices/issues/408#issuecomment-367218312).
+
 ### Wrapping up release 1 milestone
 
 * Objectives of remaining open review issues:
