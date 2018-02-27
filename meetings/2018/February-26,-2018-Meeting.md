@@ -34,6 +34,7 @@ Current APG work, availability in coming weeks, future agenda requests.
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/02/26-aria-apg-minutes.html)
 * [Prior meeting (February 12) minutes](https://www.w3.org/2018/02/12-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
