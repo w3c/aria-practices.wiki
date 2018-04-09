@@ -9,6 +9,11 @@ Current APG work, availability in coming weeks, future agenda requests.
 
 Review the summary of current status and future plans for the task force that we assembled for the [CSUN presentation](http://a11y.pro/csun2018/).
 
+### May 1-3 ARIA WG meeting in Toronto
+
+* [Meeting planning wiki](https://www.w3.org/WAI/ARIA/wiki/Meetings/F2F_Spring_2018)
+* Practices topics
+
 ### Future meetings and other business
 
 1. April 16 and 23: regular meetings
