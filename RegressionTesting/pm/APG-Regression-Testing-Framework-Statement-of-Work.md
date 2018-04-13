@@ -151,32 +151,25 @@ aria-practices wiki that describes:
 
 ### Sizing by Project Phase
 
-  Activity                                 Estimated Hours
-  ---------------------------------------- -----------------
-  Explore                                  4
-  Experiment                               8
-  Evaluate Options                         4
-  Design/Configure                         8
-  Coding                                   300
-  Documentation                            6
-  Validation                               8
-  Task Force Reviews and issue responses   12
-  Total                                    340
+Activity and estimated Hours:
+1.  Explore: 4
+1. Experiment: 8
+1. Evaluate Options: 4
+1. Design/Configure: 8
+1. Coding: 300
+1. Documentation: 6
+1. Validation: 8
+1. Task Force Reviews and issue responses: 12
+1. Total: 340
 
 ### Test Suite Development Breakdown
 
-  Sizing Dimension                                     Count
-  ---------------------------------------------------- -------
-  Examples                                             59
-  Approximate keyboard command requirements            407
-  Approximate Role, State, and property requirements   488
+1. Examples: 59
+1. Approximate keyboard command requirements to test: 407
+1. Approximate Role, State, and property requirements to test: 488
 
-Assuming:
+Calculation of coding hours assumes:
 
 1.  1000 requirements to test across 59 examples.
-
 2.  Average of 5 hours per example.
-
 3.  Total hours for test suite coding: 295
-
-
