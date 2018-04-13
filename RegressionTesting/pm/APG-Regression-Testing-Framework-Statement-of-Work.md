@@ -1,6 +1,6 @@
 ﻿## Introduction
 
-The Authoring Practices Task Force is hiring a contract engineer to add regression testing to the APG build process. If you are intrested in this position, contact [Matt King](mailto://mck@fb.com).
+As of April 12, 2018, the Authoring Practices Task Force is hiring a contract engineer to add regression testing to the APG build process. If you are intrested in this position, contact [Matt King](mailto://mck@fb.com).
 
 ## About this Document
 
