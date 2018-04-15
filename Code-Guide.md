@@ -1,4 +1,4 @@
-<header class="masthead">
+﻿<header class="masthead">
 
 <div class="container">
 
@@ -111,7 +111,7 @@ The following priorities have been used to determine these standards:
 
 ### Syntax
 
-*   Use soft tabs with four spaces—they're the only way to guarantee code renders the same in any environment.
+*   Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
 *   Nested elements should be indented once (four spaces).
 *   Always use double quotes, never single quotes, on attributes.
 *   Don't include a trailing slash in self-closing elements—the [HTML5 spec](http://dev.w3.org/html5/spec-author-view/syntax.html#syntax-start-tag) says they're optional.
@@ -359,7 +359,7 @@ Writing markup in a JavaScript file makes the content harder to find, harder to 
 
 ### Syntax
 
-*   Use soft tabs with four spaces—they're the only way to guarantee code renders the same in any environment.
+*   Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
 *   When grouping selectors, keep individual selectors to a single line.
 *   Include one space before the opening brace of declaration blocks for legibility.
 *   Place closing braces of declaration blocks on a new line.
@@ -690,7 +690,7 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 ### Syntax
 
-*   Use soft tabs with four spaces—they're the only way to guarantee code renders the same in any environment.
+*   Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
 *   Do not rely on semi-colon insertion. They may be optional in many places, but your code is more error prone without it.
 *   Add one space between function keyword and opening parentheses – this helps to distinguish between a function call (which have no space) and a function declaration / expression.
 *   Add commas to the end of the line in lists and object literals, not at the beginning.
@@ -834,7 +834,7 @@ Use K&R 1TBS variant positioning of braces, except for not using a cuddled else 
 
 Set your editor to the following settings to avoid common code inconsistencies and dirty diffs:
 
-*   Use soft-tabs set to four spaces.
+*   Use soft-tabs set to two spaces.
 *   Trim trailing white space on save.
 *   Set encoding to UTF-8.
 *   Add new line at end of files.
