@@ -156,8 +156,8 @@ Enforce standards mode and more consistent rendering in every browser possible w
 
     <!DOCTYPE html>
     <html>
-        <head>
-        </head>
+      <head>
+      </head>
     </html>
 
 </figure>
@@ -187,7 +187,7 @@ Head to Sitepoint for a [list of language codes](http://reference.sitepoint.com/
 <figure class="highlight">
 
     <html lang="en-us">
-        <!-- ... -->
+      <!-- ... -->
     </html>
 
 </figure>
@@ -211,7 +211,7 @@ Quickly and easily ensure proper rendering of your content by declaring an expli
 <figure class="highlight">
 
     <head>
-        <meta charset="UTF-8">
+      <meta charset="UTF-8">
     </head>
 
 </figure>
@@ -245,7 +245,7 @@ Per HTML5 spec, typically there is no need to specify a `type` when including CS
 
     <!-- In-document CSS -->
     <style>
-        /* ... */
+      /* ... */
     </style>
 
     <!-- JavaScript -->
@@ -298,7 +298,7 @@ If you _must_ include the attribute's value, and **you don't need to**, follow t
     <input type="checkbox" value="1" checked>
 
     <select>
-        <option value="1" selected>1</option>
+      <option value="1" selected>1</option>
     </select>
 
 </figure>
@@ -323,7 +323,7 @@ Whenever possible, avoid superfluous parent elements when writing HTML. Many tim
 
     <!-- Not so great -->
     <span class="avatar">
-        <img src="...">
+      <img src="...">
     </span>
 
     <!-- Better -->
@@ -384,20 +384,20 @@ Questions on the terms used here? See the [syntax section of the Cascading Style
 
     /* Bad CSS */
     .selector, .selector-secondary, .selector[type=text] {
-        padding:15px;
-        margin:0px 0px 15px;
-        background-color:rgba(0, 0, 0, .5);
-        box-shadow:0px 1px 2px #CCC,inset 0 1px 0 #FFFFFF
+      padding:15px;
+      margin:0px 0px 15px;
+      background-color:rgba(0, 0, 0, .5);
+      box-shadow:0px 1px 2px #CCC,inset 0 1px 0 #FFFFFF
     }
 
     /* Good CSS */
     .selector,
     .selector-secondary,
     .selector[type="text"] {
-        padding: 15px;
-        margin-bottom: 15px;
-        background-color: rgba(0,0,0,0.5);
-        box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
+      padding: 15px;
+      margin-bottom: 15px;
+      background-color: rgba(0,0,0,0.5);
+      box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
     }
 
 </figure>
@@ -432,33 +432,33 @@ For a complete list of properties and their order, please see [Recess](http://tw
 <figure class="highlight">
 
     .declaration-order {
-        /* Positioning */
-        position: absolute;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        left: 0;
-        z-index: 100;
+      /* Positioning */
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 100;
 
-        /* Box-model */
-        display: block;
-        float: right;
-        width: 100px;
-        height: 100px;
+      /* Box-model */
+      display: block;
+      float: right;
+      width: 100px;
+      height: 100px;
 
-        /* Typography */
-        font: normal 13px "Helvetica Neue", sans-serif;
-        line-height: 1.5;
-        color: #333;
-        text-align: center;
+      /* Typography */
+      font: normal 13px "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      color: #333;
+      text-align: center;
 
-        /* Visual */
-        background-color: #f5f5f5;
-        border: 1px solid #e5e5e5;
-        border-radius: 3px;
+      /* Visual */
+      background-color: #f5f5f5;
+      border: 1px solid #e5e5e5;
+      border-radius: 3px;
 
-        /* Misc */
-        opacity: 1;
+      /* Misc */
+      opacity: 1;
     }
 
 </figure>
@@ -492,7 +492,7 @@ For more information, [read this article by Steve Souders](http://www.stevesoude
 
     <!-- Avoid @imports -->
     <style>
-        @import url("more.css");
+      @import url("more.css");
     </style>
 
 </figure>
@@ -520,9 +520,9 @@ Place media queries as close to their relevant rule sets whenever possible. Don'
     .element-selected { ... }
 
     @media (min-width: 480px) {
-        .element { ...}
-        .element-avatar { ... }
-        .element-selected { ... }
+      .element { ...}
+      .element-avatar { ... }
+      .element-selected { ... }
     }
 
 </figure>
@@ -586,19 +586,19 @@ The Mozilla Developer Network has a great article on [shorthand properties](http
 
     /* Bad example */
     .element {
-        margin: 0 0 10px;
-        background: red;
-        background: url("image.jpg");
-        border-radius: 3px 3px 0 0;
+      margin: 0 0 10px;
+      background: red;
+      background: url("image.jpg");
+      border-radius: 3px 3px 0 0;
     }
 
     /* Good example */
     .element {
-        margin-bottom: 10px;
-        background-color: red;
-        background-image: url("image.jpg");
-        border-top-left-radius: 3px;
-        border-top-right-radius: 3px;
+      margin-bottom: 10px;
+      background-color: red;
+      background-image: url("image.jpg");
+      border-top-left-radius: 3px;
+      border-top-right-radius: 3px;
     }
 
 </figure>
@@ -626,13 +626,13 @@ Be sure to write in complete sentences for larger comments and succinct phrases 
     /* Bad example */
     /* Modal header */
     .modal-header {
-        ...
+      ...
     }
 
     /* Good example */
     /* Wrapping element for .modal-title and .modal-close */
     .modal-header {
-        ...
+      ...
     }
 
 </figure>
@@ -703,12 +703,12 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
     /* Good example */
     function (){
-        var foo,
-            bar,
-            baz = {
-                one: 1,
-                two: 2
-            };
+      var foo,
+          bar,
+          baz = {
+            one: 1,
+            two: 2
+          };
     }
 
     /* Bad example */
@@ -750,10 +750,10 @@ Use K&R 1TBS variant positioning of braces, except for not using a cuddled else 
     }
 
     if (foo) {
-        bar();
+      bar();
     }
     else {
-        baz();
+      baz();
     }
 
     while (foo) {
@@ -771,9 +771,9 @@ Use K&R 1TBS variant positioning of braces, except for not using a cuddled else 
     if (foo) bar();
 
     if (foo) {
-        bar();
+      bar();
     } else {
-        baz();
+      baz();
     }
 
     while (foo)
@@ -802,22 +802,22 @@ Use K&R 1TBS variant positioning of braces, except for not using a cuddled else 
 
     /* Good example */
     function () {
-        var foo = 'foo',
-            bar 'bar',
-            baz;
-        var quz;
+      var foo = 'foo',
+          bar 'bar',
+          baz;
+      var quz;
     }
 
     /* Bad example */
     function () {
-        var foo = 'foo';
+      var foo = 'foo';
 
-        if (foo === 'foo') {
-            var bar = 'bar';
-        }
-        else {
-            var bar = 'baz';
-        }
+      if (foo === 'foo') {
+        var bar = 'bar';
+      }
+      else {
+        var bar = 'baz';
+      }
     }
 
 </figure>
