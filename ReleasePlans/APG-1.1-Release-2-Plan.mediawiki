@@ -31,11 +31,11 @@ All issues: [https://github.com/w3c/aria-practices/milestone/1 Github Milestone 
 |Not started
 |No owner
 |-
-![https://github.com/w3c/aria-practices/issues/125 Spinbutton Example (issue 125)
+![https://github.com/w3c/aria-practices/issues/125 Spinbutton Example (issue 125)]
 |Not started
 |Comment on Dec 14, 2017 says Gerard would work on it; checking on that.
 |-
-![https://github.com/w3c/aria-practices/issues/130 Window Splitter Example (issue 130)
+![https://github.com/w3c/aria-practices/issues/130 Window Splitter Example (issue 130)]
 |Not started
 |Assigned to James
 |-
