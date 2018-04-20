@@ -10,4 +10,40 @@ Targetted for publication in June 2018, the focus of APG 1.1 release 2 is to:
 # Add switch pattern and example.
 # Add treegrid pattern and example.
 
-The Github issues for  all work on release 2 are tracked by the [https://github.com/w3c/aria-practices/milestone/1 1.1 release 2 milestone].
+== Status ==
+
+All issues: [https://github.com/w3c/aria-practices/milestone/1 Github Milestone that tracks all release 2 issues]
+
+{|
+!Objective(links to issues)
+!Status
+!comments
+|-
+![https://github.com/w3c/aria-practices/issues?q=is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+2%22+label%3Abug+is%3Aopen Bugs in release 1 examples]
+|Apr 19: 19% Done
+|16 Open issues; some have  pending PR
+|-
+![https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+2%22+label%3Aeditorial Editorial issues in release 1]
+|Not started
+|13 issues on Matt's burndown list
+|-
+![https://github.com/w3c/aria-practices/issues/101 Alert Dialog Example (issue 101]
+|Not started
+|No owner
+|-
+![https://github.com/w3c/aria-practices/issues/125 Spinbutton Example (issue 125)
+|Not started
+|Comment on Dec 14, 2017 says Gerard would work on it; checking on that.
+|-
+![https://github.com/w3c/aria-practices/issues/130 Window Splitter Example (issue 130)
+|Not started
+|Assigned to James
+|-
+![https://github.com/w3c/aria-practices/projects/2 switch pattern and example project]
+|Not started
+|No one assigned to pattern; Michiel assigned to example.
+|-
+![https://github.com/w3c/aria-practices/projects/17#card-9132872 treegrid pattern and example project]
+|JS and CSS Done
+|No owner for drafting pattern and putting example page into standard template
+|}
