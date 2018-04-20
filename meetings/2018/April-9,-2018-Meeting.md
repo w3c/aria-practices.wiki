@@ -23,6 +23,7 @@ Review the summary of current status and future plans for the task force that we
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/04/09-aria-apg-minutes.html)
 * Prior meeting (March 12): no minutes were taken.
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
