@@ -1,11 +1,12 @@
 <nav aria-label="Practices Wiki">
 
 * [[Home|Home]]  
-* About this project
+* About the APG TF Work
     * [[Scope|Scope]]  
     * [[Release Plans | Release-Plans]]
     * [[Design Patterns Development Status|Design-Patterns-Development-Status]]  
     * [[Guidance Sections Development-Status|Guidance-Sections-Development-Status]]  
+    * [Regression Testing Project|APG-Regression-Testing-Framework-Statement-of-Work]
 * Contributing
     * [[APG Editorial Style Guidelines|APG-Editorial-Style-Guidelines]]  
     * [[Code Guide|Code-Guide]]  
