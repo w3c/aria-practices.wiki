@@ -5,6 +5,14 @@
 1. [[Release 2 plan | APG-1.1-Release-2-Plan]]
 1. Update status for projects in flight
 
+### Plan for APG 1.2 first public working draft
+
+* APG 1.2 needs to progress inline with ARIA 1.2; it's in the critical path.
+* APG 1.2 working drafts will:
+    *  be current with APG 1.1 editor's draft
+    * Include guidance and examples for features added to the ARIA 1.2 draft spec
+* [Milestone for 1.2 APG Working Draft 1](https://github.com/w3c/aria-practices/milestone/7)
+
 ### Breadcrumb link indication guidance
 
 * Issue raised by David about providing guidance on the need, or lack of need for link indication in breadcrumbs
