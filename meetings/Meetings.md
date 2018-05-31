@@ -7,6 +7,10 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 
 ## 2018 Meetings
 
+### June 2018 Meetings
+
+* [[June 4, 2018 Agenda | June-4,-2018-Meeting]]
+
 ### May 2018 Meetings
 
 * [[May 21, 2018 Agenda | May-21,-2018-Meeting]]
