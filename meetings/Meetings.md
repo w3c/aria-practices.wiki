@@ -10,6 +10,7 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 ### May 2018 Meetings
 
 * [[May 21, 2018 Agenda | May-21,-2018-Meeting]]
+* [May 21, 2018 minutes](https://www.w3.org/2018/05/21-aria-apg-minutes.html)
 
 ### April 2018 Meetings
 
