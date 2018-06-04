@@ -28,8 +28,8 @@ All issues: [https://github.com/w3c/aria-practices/milestone/1 Github Milestone 
 |13 issues on Matt's burndown list
 |-
 ![https://github.com/w3c/aria-practices/issues/101 Alert Dialog Example (issue 101]
-|Not started
-|No owner
+|In Progress
+|Evan
 |-
 ![https://github.com/w3c/aria-practices/issues/125 Spinbutton Example (issue 125)]
 |Not started
