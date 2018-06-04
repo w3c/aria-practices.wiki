@@ -40,7 +40,7 @@
 
 * July 2: no meeting due to holidays
 * July 23: No meeting since both Matt and James will be on vacation
-* July 23: No meeting since both Matt and James will be on vacation
+* July 30: No meeting since both Matt and James will be on vacation
 
 ## Meeting Resources
 
