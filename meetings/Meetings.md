@@ -2,7 +2,7 @@
 
 ### June 2018 Meetings
 
-*[[June 11, 2018 Agenda | June-11,-2018-Meeting]]
+* [[June 11, 2018 Agenda | June-11,-2018-Meeting]]
 * [[June 4, 2018 Agenda | June-4,-2018-Meeting]]
 * [June 4, 2018 Minutes](https://www.w3.org/2018/06/04-aria-apg-minutes.html)
 
