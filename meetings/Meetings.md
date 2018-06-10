@@ -1,14 +1,8 @@
-## Agendas and Minutes
-
-For meetings held after May 1, 2017, links to detailed agendas and minutes are listed below.
-
-In addition, all agendas and minutes, dating back to October 17, 2014,  are posted on the 
-[public ARIA mailing list](https://lists.w3.org/Archives/Public/public-aria/) with a subject that includes "ARIA Authoring Practices".
-
 ## 2018 Meetings
 
 ### June 2018 Meetings
 
+*[[June 11, 2018 Agenda | June-11,-2018-Meeting]]
 * [[June 4, 2018 Agenda | June-4,-2018-Meeting]]
 * [June 4, 2018 Minutes](https://www.w3.org/2018/06/04-aria-apg-minutes.html)
 
@@ -106,3 +100,9 @@ In addition, all agendas and minutes, dating back to October 17, 2014,  are post
 * [May 15, 2017 Minutes](https://www.w3.org/2017/05/15-aria-apg-minutes.html)
 * [[May 8, 2017 Agenda|May-8,-2017-Meeting]]
 * [May 8, 2017 Minutes](https://www.w3.org/2017/05/08-aria-apg-minutes.html)
+
+## April 2017 and earlier
+
+Agendas and minutes, dating back to October 17, 2014,  are posted on the 
+[public ARIA mailing list](https://lists.w3.org/Archives/Public/public-aria/) with a subject that includes "ARIA Authoring Practices".
+
