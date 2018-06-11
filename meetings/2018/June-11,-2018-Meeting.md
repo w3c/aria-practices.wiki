@@ -13,6 +13,12 @@ Note: This is an early draft; still planning.
 
 ### Treegrid example and pattern
 
+* [Jon's updated version of example page](https://rawgit.com/jongund/aria-practices/treegrid/examples/treegrid/treegrid-1.html)
+* [Example in Current treegrid branch](https://rawgit.com/w3c/aria-practices/treegrid/examples/treegrid/treegrid-1.html)
+* [Issue 132: Develop example of tree grid design pattern](https://github.com/w3c/aria-practices/issues/132)
+
+Question: Should we demonstrate the three modes on one page like in current treegrid branch? Or, should we remove them and have separate example pages.
+
 ### Code reviews for APG regression test project
 
 ### Update Release 2 Progress Tracker
