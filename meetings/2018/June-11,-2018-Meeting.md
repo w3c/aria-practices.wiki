@@ -1,15 +1,36 @@
 ## Agenda for June 11, 2018
 
-Note: This is an early draft; still planning.
-
 ### Structural roles section for APG 1.2
 
 * [Milestone for 1.2 APG Working Draft 1](https://github.com/w3c/aria-practices/milestone/7)
 
-### Navigation menubar note about mouse behavior issues
+### Navigation menubar updates
 
+* Jon created [pull 707](https://github.com/w3c/aria-practices/pull/707) for:
+    * [Issue 592: parent menuitems should contain the `menu` element that contains the items in their submenu](https://github.com/w3c/aria-practices/issues/592)
+    * [Issue 159: Develop navigation menubar example that overloads parent menuitems with a navigationn target](https://github.com/w3c/aria-practices/issues/159)
+* Pull 707 has conflicts.
+* Discuss menuitem on li vs link.
+* Do we want to address 159 in this release; more contraverscy  on that topic since we created the issue. Should 159 be a separate example?
+* Does issue 532 conflict with issue 159:
+    * [Issue 532](https://github.com/w3c/aria-practices/issues/532) suggests using buttons instead of links in the menubar.
+    * [Issue 159](https://github.com/w3c/aria-practices/issues/159) says make links in the menubar work like links as well as open a submenu.
+
+### Escape key in editor menubar
+
+Since we merged in Carolyn's fixes for the editor menubar, is issue 451 closed for the editor menubar?
+* [Editor menubar example](http://w3c.github.io/aria-practices/examples/menubar/menubar-2/menubar-2.html)
+* [Issue 451:When focus is in a menubar, shouldn't escape close any open submenus?](https://github.com/w3c/aria-practices/issues/451)
 
 ### Alert dialog example
+
+* [Issue 101: Develop example of alert dialog design pattern](https://github.com/w3c/aria-practices/issues/101)
+* [Pull request 688 from Evan](https://github.com/w3c/aria-practices/pull/688)
+* [Evan's Alert dialog](https://rawgit.com/sh0ji/aria-practices/alertdialog-example/examples/dialog-modal/alertdialog.html)
+* [Evan's Modal dialog](https://rawgit.com/sh0ji/aria-practices/alertdialog-example/examples/dialog-modal/dialog.html)
+* Ann noted:
+    * In modal dialog, HTML Source Code: all text is displayed in red instead of black, blue and red like in Alert Dialog Example..
+    * On alert dialog page: Role, Property, State, and Tabindex Attributes > aria-describedby="IDREF": remove bullet as there is only one statement for that row.
 
 ### Treegrid example and pattern
 
@@ -20,6 +41,12 @@ Note: This is an early draft; still planning.
 Question: Should we demonstrate the three modes on one page like in current treegrid branch? Or, should we remove them and have separate example pages.
 
 ### Code reviews for APG regression test project
+
+* Once the project is running and the contractor is making pull requests, we will need to have code reviews of contractor's work.
+* Initial reviews are for integration of webdriverIO into Travis.
+* Subsequent reviews are of the actual test assertions to make sure they are complete and testing the right stuff in an effective way.
+* Jesse and Tatiana from Facebook AX engineering will be helping out.
+* Are there others who can commit to some number of reviews of the JavaScript?
 
 ### Update Release 2 Progress Tracker
 
