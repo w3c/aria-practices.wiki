@@ -12,7 +12,7 @@ Targetted for publication in June 2018, the focus of APG 1.1 release 2 is to:
 
 == Status ==
 
-**Updated June 14**
+'''Updated June 14'''
 
 All issues: [https://github.com/w3c/aria-practices/milestone/1 Github Milestone that tracks all release 2 issues]
 
