@@ -61,6 +61,7 @@ Question: Should we demonstrate the three modes on one page like in current tree
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/06/11-aria-apg-minutes.html)
 * [Prior Meeting (June 4) Minutes](https://www.w3.org/2018/06/04-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
