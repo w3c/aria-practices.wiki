@@ -3,6 +3,7 @@
 ### APG 1.2 updates
 
 * [Milestone for 1.2 APG Working Draft 1](https://github.com/w3c/aria-practices/milestone/7)
+* [Pull 719 to setup base for 1.2](https://github.com/w3c/aria-practices/pull/719)
 
 ### Code reviews for APG regression test project
 
@@ -17,6 +18,7 @@
 * Jon created [pull 707](https://github.com/w3c/aria-practices/pull/707) for:
     * [Issue 592: parent menuitems should contain the `menu` element that contains the items in their submenu](https://github.com/w3c/aria-practices/issues/592)
     * [Issue 159: Develop navigation menubar example that overloads parent menuitems with a navigationn target](https://github.com/w3c/aria-practices/issues/159)
+    * [1.1 menu spec](https://www.w3.org/TR/wai-aria-1.1/#menu)
 * Pull 707 has conflicts.
 * Discuss menuitem on li vs link.
 * Do we want to address 159 in this release; more contraverscy  on that topic since we created the issue. Should 159 be a separate example?
