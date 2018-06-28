@@ -1,5 +1,7 @@
 # Button
 
+**NOTE: This is a DRAFT Test Plan that is known to require revisions.**
+
 APG: https://www.w3.org/TR/wai-aria-practices-1.1/#button
 ARIA spec: https://www.w3.org/TR/wai-aria-1.1/#button
 
