@@ -1,13 +1,4 @@
-﻿## Introduction
-
-As of April 12, 2018, the Authoring Practices Task Force is hiring a contract engineer to add regression testing to the APG build process. If you are intrested in this position, contact [Matt King](mailto://mck@fb.com).
-
-## About this Document
-
-This document defines the scope of work for a project to be completed by an engineer contracted to do so on behalf of the [W3C ARIA Authoring Practices Task Force](https://www.w3.org/WAI/ARIA/task-forces/practices/). 
-While the Authoring Practices Task Force is the project owner, it is not the contractee. This document will be an attachment to a contract that names the contractee and contract terms.
-
-## Project Overview
+﻿## Project Overview
 
 The center-piece of [ARIA Authoring Practices
 1.1](https://www.w3.org/TR/wai-aria-practices-1.1/) is a set of [design
