@@ -7,6 +7,7 @@
     * [[Design Patterns Development Status|Design-Patterns-Development-Status]]  
     * [[Guidance Sections Development-Status|Guidance-Sections-Development-Status]]  
     * [[Regression Testing Project Description|APG-Regression-Testing-Framework-Project-Description]]
+    * [[Draft Component Test Plans | Component-Test-Plans]]
 * Contributing
     * [[APG Editorial Style Guidelines|APG-Editorial-Style-Guidelines]]  
     * [[Code Guide|Code-Guide]]  
