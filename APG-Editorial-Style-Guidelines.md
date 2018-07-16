@@ -42,4 +42,3 @@ When making a list of key behaviors in a design pattern:
 * each list item starts with a single key name followed by a colon.
 * Do not include the tab key in the list of keys unless tab key is part of the widget operation (e.g., multi-thumb slider). Tab may or may not move focus in and out of a widget; it depends on context.
 * Example: <kbd>Up Arrow</kbd>: moves focus to the previous item.
-
