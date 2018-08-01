@@ -3,25 +3,52 @@
 # When a new version of ARIA becomes a W3C Recommendation, AKA becomes a standard, it is accompanied by a new version of WAI-ARIA Authoring Practices.
 # Note: WAI-ARIA 1.0 did not include an authoring practices guide; APG 1.0 was not completed.
 # WAI-ARIA 1.1 became a recommendation on December 14, 2017, and it was accompanied by APG 1.1 Release 1.
-# Since APG 1.1 does not yet cover all of ARIA 1.1, additional releases are planned to be made on a roughly 6 month cadence.
-# As ARIA 1.2 is being developed, APG 1.2 will be developed in parallel.
-# Working drafts of APG 1.2 will be published when working drafts of ARIA 1.2 are published.
+# Since APG 1.1 does not yet cover all of ARIA 1.1, additional releases are planned to be made roughly every 6 months until the APG covers all ARIA 1.1 features.
+# At the same time, as APG 1.1 is being completed and ARIA 1.2 is being developed, APG 1.2 is being developed.
+# A working draft of APG 1.2 will accompany each publication of a working draft of the ARIA 1.2 specification.
 
-== Plans by Version and Release ==
+== Releases in Progress ==
 
 {|
 !Deliverable
-!Milestone Plan
+!Release Plan
+|-
+!APG 1.1 Release 3
+| [[APG-1.1-Release-3-Plan December 2018 Release Plan]]
+|-
+!APG 1.2 Working Draft 2
+|[https://github.com/w3c/aria-practices/milestone/9 December 2018 Milestone Issues]
+|}
+
+== Future Releases ==
+
+{|
+!Deliverable
+!Release Plan
+|-
+!APG 1.1 Release 4
+|[https://github.com/w3c/aria-practices/milestone/8 June 2019 Milestone Issues]
+|-
+!APG 2.0
+|[https://github.com/w3c/aria-practices/milestone/2 APG 2.0 Milestone Issues]
+|}
+
+== Completed Releases ==
+
+{|
+!Deliverable
+!Release Plan
 |-
 ![https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/ APG 1.1 Release 1]
 |Published December 14, 2017
 |-
-!APG 1.1 Release 2
-| [[APG-1.1-Release-2-Plan | June 2018 Release Plan]]
-|-
-!APG 1.2 Working Draft 1
+![https://www.w3.org/TR/2018/NOTE-wai-aria-practices-1.1-20180726/ APG 1.1 Release 2]
 |
+* Published July 26, 2018
+* [[APG-1.1-Release-2-Plan | July 2018 Release Plan]]
 |-
-!Later versions and releases
-|[https://github.com/w3c/aria-practices/milestone/2 2.0 CR milestone].
+![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 1]
+|
+* Published July 19, 2018
+* [https://github.com/w3c/aria-practices/milestone/7 APG 1.2 First Working Draft Milestone Issues]
 |}
