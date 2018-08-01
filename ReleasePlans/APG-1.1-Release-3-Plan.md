@@ -1,6 +1,6 @@
 # Plan Summary
 
-**Updated July 31**
+**Updated August 1**
 
 Targetted for completion in December 2018, the [APG 1.1 release 3 milestone](https://github.com/w3c/aria-practices/milestone/3) includes the following objectives.
 
@@ -12,7 +12,8 @@ Targetted for completion in December 2018, the [APG 1.1 release 3 milestone](htt
 | [Restructure accordion to eliminate `dl` element](https://github.com/w3c/aria-practices/issues/815) | |
 | [Add input assistance guidance and example form](https://github.com/w3c/aria-practices/issues/252) | Jon has completed initial proposal |
 | [Add spinbutton example](https://github.com/w3c/aria-practices/issues/125) | Gerard is working on PR |
-| Add switch design pattern and example | |
+| [Add switch design pattern](https://github.com/w3c/aria-practices/issues/162) | Jon has completed initial proposal |
+| [Add Switch Example](https://github.com/w3c/aria-practices/issues/243) | Jon has completed initial proposal |
 | [Add multi-select tree example](https://github.com/w3c/aria-practices/issues/735) | Jon is working on initial proposal |
 | [Add window Splitter example](https://github.com/w3c/aria-practices/issues/130) | |
 | [Add index of roles, states, and properties](https://github.com/w3c/aria-practices/issues/752) | Jon has made initial proposal |
