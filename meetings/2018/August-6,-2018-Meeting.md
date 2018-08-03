@@ -1,5 +1,11 @@
 ## Agenda for August 6, 2018
 
+### Review APG 1.1 Release 3 Plan
+
+* Publication target: December 2018
+* [Plan summary on Wiki](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan)
+* Need links to correct issues for carousel and date picker added to plan by Jon.
+
 ### Handling invalid spinbutton input
 
 * [Issue 704: Spinbutton: What should aria-valuenow be when a user gives invalid input, when should it update?](https://github.com/w3c/aria-practices/issues/704)
