@@ -17,3 +17,5 @@ Targetted for completion in December 2018, the [APG 1.1 release 3 milestone](htt
 | [Add multi-select tree example](https://github.com/w3c/aria-practices/issues/735) | Jon is working on initial proposal |
 | [Add window Splitter example](https://github.com/w3c/aria-practices/issues/130) | |
 | [Add index of roles, states, and properties](https://github.com/w3c/aria-practices/issues/752) | Jon has made initial proposal |
+| [Add image carousel example](https://github.com/w3c/aria-practices/issues/752) | Jon working on an initial proposal |
+| [Add date picker example](https://github.com/w3c/aria-practices/issues/752) | Jon working on an initial proposal |
