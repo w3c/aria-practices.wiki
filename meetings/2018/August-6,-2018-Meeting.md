@@ -4,7 +4,7 @@
 
 * Publication target: December 2018
 * [Plan summary on Wiki](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan)
-* Need links to correct issues for carousel and date picker added to plan by Jon.
+* Confirm Jon working on both patterns and examples (not just examples). Both are required to be included in the release.
 
 ### Handling invalid spinbutton input
 

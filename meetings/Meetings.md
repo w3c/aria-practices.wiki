@@ -2,7 +2,7 @@
 
 ### August 2018 Meetings
 
-* [[August 6, 2018 Agenda|August-6,-2018-Meeting]
+* [[August 6, 2018 Agenda|August-6,-2018-Meeting]]
 
 ### June 2018 Meetings
 
