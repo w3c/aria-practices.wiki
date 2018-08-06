@@ -20,6 +20,22 @@ Questions asked in the issue:
 
 [Issue 811: Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus](https://github.com/w3c/aria-practices/issues/811)
 
+Issue 1: APG [tooltip pattern](https://www.w3.org/TR/wai-aria-practices-1.1/#tooltip) says:
+
+>If the tooltip is invoked when the trigger element receives focus, then it is dismissed when it no longer has focus (onBlur). If the tooltip is invoked with mouseIn, then it is dismissed with on mouseOut.
+
+[WCAG 2.1 1.4.13 Content on Hover or Focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus) says:
+
+>If pointer hover can trigger the additional content, then the pointer can be moved over the additional content without the additional content disappearing. The additional content remains visible until the hover or focus trigger is removed, the user dismisses it, or its information is no longer valid.
+
+In the ARIA spec it is the triggering element (link/button) only that controls the show/hide of the tooltip content (additional content). This conflicts with the WCAG spec where focus needs to encompass the trigger and additional content.
+
+Issue 2: [Understanding Success Criterion 1.4.13: Content on Hover or Focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)
+
+role=tooltip does not allow active embedded elements, however, the WCAG 2.1 spec states:
+
+>Provide a mechanism to easily dismiss the additional content, such as by pressing Escape or selecting a close button.
+
 ### aria-controls and aria-expanded on tabs
 
 * Bryan raised [Issue 459: Manual activation tabs is confusing when aria-selected alone is seperate from focus](https://github.com/w3c/aria-practices/issues/459)
