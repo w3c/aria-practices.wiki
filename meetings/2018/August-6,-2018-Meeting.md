@@ -55,6 +55,7 @@ role=tooltip does not allow active embedded elements, however, the WCAG 2.1 spec
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/08/06-aria-apg-minutes.html)
 * [Prior meeting (Jly 16) minutes](https://www.w3.org/2018/07/16-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
