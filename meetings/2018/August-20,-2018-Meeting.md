@@ -22,7 +22,9 @@
 
 ### Input assistance (forms) pattern and example review
 
-* add links here
+* [Issue 252: Draft guidance section on input assistance and validation states and properties](https://github.com/w3c/aria-practices/issues/252)
+* [Forms pattern work in progress](https://rawgit.com/w3c/aria-practices/issue252-input-assistance/aria-practices.html#forms)
+* [Forms example work in progress](https://rawgit.com/w3c/aria-practices/issue252-input-assistance/examples/forms/popup-error.html)
 
 ### Future meetings and other business
 
