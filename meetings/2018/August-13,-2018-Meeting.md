@@ -1,11 +1,12 @@
 ## Agenda for August 13, 2018
 
-**Incomplete Draft**
-
 ### Empty spinbutton question
 
+* Issue 704 ([Spinbutton: What should aria-valuenow be when a user gives invalid input, when should it update?](https://github.com/w3c/aria-practices/issues/704)) raises questions about delete functions in a spinner. 
+* Does an empty spinner make sense? e.g., what if you want to require user to set a value in a scenario where there is no good default choice?
+* Empty spinners are not allowed because aria-valuenow is a required property.
+* [Related ARIA issue 797: Make aria-valuenow supported instead of required for spinbutton role](https://github.com/w3c/aria/issues/797)
 * [Spec for aria-valuenow](https://www.w3.org/TR/wai-aria-1.1/#aria-valuenow)
-* What should aria-valuenow be when the user deletes the text in the spinbutton?
 
 ### aria-controls and aria-expanded on tabs
 
@@ -22,6 +23,8 @@
 
 ### Carousel review
 
+* [First draft of carousel design pattern in Jon's repo](https://rawgit.com/jongund/aria-practices/carousel-pattern/aria-practices.html#carousel)
+* [First cut of  image carousel example in Jon's repo](https://rawgit.com/jongund/aria-practices/carousel/examples/carousel/carousel-1/carousel.html)
 
 ### Future meetings and other business
 
