@@ -10,9 +10,17 @@
 
 ### aria-controls and aria-expanded on tabs
 
+Discuss aria-controls on tabs:
+
 * Bryan raised [Issue 459: Manual activation tabs is confusing when aria-selected alone is seperate from focus](https://github.com/w3c/aria-practices/issues/459)
 * Should this drive some browser requirements to aria-controls or raise JAWS bug? See [ARIA issue 531](https://github.com/w3c/aria/issues/531)
-* Appropriateness of aria-expanded on tab elements?
+* Matt proposing browser requirement to only expose aria-controls when target is visible.
+
+Discuss aria-expanded on tabs:
+
+* Should we consider using aria-expanded true to indicated current tab?
+* Tabs are not toggles. An expanded tab cannot be collapsed.
+* [Spec for aria-expanded](http://w3c.github.io/aria/#aria-expanded)
 
 ### Purpose and intended effect of separators in menus
 
