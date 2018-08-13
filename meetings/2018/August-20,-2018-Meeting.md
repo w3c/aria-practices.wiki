@@ -1,7 +1,5 @@
 ## Agenda for August 20, 2018
 
-**Incomplete Draft**
-
 ### aria-expanded on tabs
 
 * Bryan raised [Issue 459: Manual activation tabs is confusing when aria-selected alone is seperate from focus](https://github.com/w3c/aria-practices/issues/459)
@@ -18,7 +16,8 @@
 
 ### Switch review
 
-* add links here
+* [Draft of switch pattern in switch branch](https://rawgit.com/w3c/aria-practices/switch/aria-practices.html#switch)
+* [First cut of switch example in switch branch](https://rawgit.com/w3c/aria-practices/switch/examples/switch/switch.html)
 
 ### Input assistance (forms) pattern and example review
 
