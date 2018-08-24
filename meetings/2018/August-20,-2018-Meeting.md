@@ -31,6 +31,7 @@
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/08/20-aria-apg-minutes.html)
 * [Prior meeting (Aug 13) minutes](https://www.w3.org/2018/08/13-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
