@@ -2,6 +2,7 @@
 
 ### August 2018 Meetings
 
+[[August 27, 2018 Agenda|August-27,-2018-Meeting]]
 * [[August 20, 2018 Agenda|August-20,-2018-Meeting]]
 * [August 20, 2018 Minutes](https://www.w3.org/2018/08/20-aria-apg-minutes.html)
 * [[August 13, 2018 Agenda|August-13,-2018-Meeting]]
