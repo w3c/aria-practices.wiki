@@ -1,7 +1,5 @@
 ## Agenda for September 10, 2018
 
-**Incomplete Draft -- Significant Revisions Pending**
-
 ### Alert dismissing and hiding
 
 (Continuation of August 27 discussion)
@@ -28,11 +26,10 @@ Related issues:
 
 ### Toolbar Plan
 
-### Datepicker plan
-
-* [View of Jon's initial proposal for example page in rawgit](https://rawgit.com/jongund/aria-practices/datepicker/examples/datepicker/css/datepicker.css)
-* [Issue 57 calls for a datepicker pattern](https://github.com/w3c/aria-practices/issues/57)
-
+* Current toolbar does not pass regression tests; open bugs in [Issue 847: Toolbar Example: Bugs with keyboard support, aria-disabled, and aria-label](https://github.com/w3c/aria-practices/issues/847).
+* Jon has student working on new toolbar example; demos an editor toolbar.
+* Bocoup contract work on regression tests will wrap up next week.
+* Try to get new toolbar done in time for tests to be developed by Bocoup? Or, fix bugs in existing toolbar?
 
 ### Future meetings and other business
 
@@ -40,6 +37,7 @@ Related issues:
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/09/10-aria-apg-minutes.html)
 * [Prior meeting (August 27) minutes](https://www.w3.org/2018/08/27-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
