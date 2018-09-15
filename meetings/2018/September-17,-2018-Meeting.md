@@ -2,6 +2,12 @@
 
 **Draft Agenda; updates still in progress**
 
+### Regression test project update
+
+* Contract completes on October 1.
+* Training on Sep 24
+* Q/A on October 1
+
 ### Accordion restructuring
 
 In addition to fixing the structure, Jon added some new focus styling.
@@ -22,7 +28,7 @@ In addition to fixing the structure, Jon added some new focus styling.
 The new work:
 
 * [Preview of new toolbar in Jon's repo](https://rawgit.com/jongund/aria-practices/toolbar/examples/toolbar/toolbar.html)
-* [pull request 887 for toolbar update](https://github.com/w3c/aria-practices/pull/887)\
+* [pull request 887 for toolbar update](https://github.com/w3c/aria-practices/pull/887)
 
 ### Review publication plans
 
