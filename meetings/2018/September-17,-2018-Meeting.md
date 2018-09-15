@@ -1,14 +1,33 @@
 ## Agenda for September 17, 2018
 
+**Draft Agenda; updates still in progress**
+
 ### Accordion restructuring
 
+In addition to fixing the structure, Jon added some new focus styling.
+
+* [Preview of Jon's proposal](https://rawgit.com/jongund/aria-practices/accordion/examples/accordion/accordion.html)
+* [Current accordion in master](http://w3c.github.io/aria-practices/examples/accordion/accordion.html)
+* [Pull request 838: Accordion example update to remove DL, DT and DD elements](https://github.com/w3c/aria-practices/pull/838)
+* [Issue 815: Accordion Example: Restructure to remove `dl` element](https://github.com/w3c/aria-practices/issues/815)
 
 ### Toolbar proposal
 
 * Current toolbar does not pass regression tests; open bugs in [Issue 847: Toolbar Example: Bugs with keyboard support, aria-disabled, and aria-label](https://github.com/w3c/aria-practices/issues/847).
 * Jon has student working on new toolbar example; demos an editor toolbar.
-* Bocoup contract work on regression tests will wrap up next week.
-* Try to get new toolbar done in time for tests to be developed by Bocoup? Or, fix bugs in existing toolbar?
+* New example could resolve [issue 541: Toolbar Example: Use button elements and add other types of elements, such as link and checkbox](https://github.com/w3c/aria-practices/issues/541)
+* Bocoup contract work on regression tests will wrap up this week.
+* Current plan: Add new toolbar in time for Valerie to write tests for it; it needs to be ready by Thursday Sep 20.
+
+The new work:
+
+* [Preview of new toolbar in Jon's repo](https://rawgit.com/jongund/aria-practices/toolbar/examples/toolbar/toolbar.html)
+* [pull request 887 for toolbar update](https://github.com/w3c/aria-practices/pull/887)\
+
+### Review publication plans
+
+* APG 1.2 working draft 2 publication planned for early October.
+* APG 1.1 Release 3 plan
 
 ### Future meetings and other business
 
