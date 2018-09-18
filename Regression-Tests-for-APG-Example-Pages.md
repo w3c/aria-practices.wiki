@@ -1,4 +1,4 @@
-The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets. They are not generalizable tests of the design patterns or widgets because they tests only one of many different possible implementations of the design pattern or widget.
+The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets. They are not generalizable tests of the design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
 
 The example implementations can be found under the "Example" heading for each design pattern or widget. For example, in the [Tree View](https://w3c.github.io/aria-practices/#TreeView) design pattern description under the "example" heading, there are links to four example implementations of the Tree View pattern:
 - [File Directory Treeview Example Using Computed Properties](https://w3c.github.io/aria-practices/examples/treeview/treeview-1/treeview-1a.html). 
