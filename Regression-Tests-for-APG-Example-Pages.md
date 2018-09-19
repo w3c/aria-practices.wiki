@@ -1,4 +1,4 @@
-The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
+The APG Regression Tests verify the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
 
 The example implementations can be found under the "Example" heading for each design pattern or widget. For example, in the [Checkbox](https://w3c.github.io/aria-practices/#checkbox) design pattern description under the "example" heading, there are links to two example implementations of the Checkbox pattern:
 - [Simple Two-State Checkbox Example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html). 
