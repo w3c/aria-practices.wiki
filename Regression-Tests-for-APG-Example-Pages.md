@@ -4,7 +4,7 @@ The example implementations can be found under the "Example" heading for each de
 - [Simple Two-State Checkbox Example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html). 
 - [Tri-State Checkbox Example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-2/checkbox-2.html). 
 
-The regression tests test the attributes and keyboard interactions as they are described on the example pages linked above. On each example page you will see tables with names similar to:
+The regression tests verify the attributes and keyboard interactions as they are described on the example pages linked above. On each example page you will see tables with names similar to:
 - "Keyboard Support"
 - "Role, Property, State, and Tabindex Attributes".
 
