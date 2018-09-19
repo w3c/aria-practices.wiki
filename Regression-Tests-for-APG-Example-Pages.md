@@ -1,10 +1,10 @@
-The APG Regression Tests verify the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
+The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
 
 The example implementations can be found under the "Example" heading for each design pattern or widget. For example, in the [Checkbox](https://w3c.github.io/aria-practices/#checkbox) design pattern description under the "example" heading, there are links to two example implementations of the Checkbox pattern:
 - [Simple Two-State Checkbox Example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html). 
 - [Tri-State Checkbox Example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-2/checkbox-2.html). 
 
-The regression tests verify the attributes and keyboard interactions as they are described on the example pages linked above. On each example page you will see tables with names similar to:
+The regression tests test the attributes and keyboard interactions as they are described on the example pages linked above. On each example page you will see tables with names similar to:
 - "Keyboard Support"
 - "Role, Property, State, and Tabindex Attributes".
 
@@ -56,7 +56,7 @@ Each test file under `test/tests/` corresponds to a single example page. Each te
 The ariaTest API:
 
 ```
- const ariaTest = function (desc, page, testId, body, skip)
+ const ariaTest = function (desc, page, testId, body)
 
  Declare a test for a behavior documented on and demonstrated by an
  aria-practices examples page.
@@ -67,7 +67,6 @@ The ariaTest API:
                           within the demonstration page. See 
                           attribute `data-test-id`.
  @param {Function} body - script which implements the test
- @param {string} skip - if present, skip the running the test.
 
 ```
 
@@ -94,9 +93,9 @@ The body function MUST accept one argument: `t`. `t` is the Ava execution object
 
 ### Skipping known failures
 
-`ariaTest.skip`
+`ariaTest.failing`
 
-If the test fails due to a known bug in the example, call `ariaTests.skip`. This uses the native ava test skipping and reporting, which you can read about [here](https://github.com/avajs/ava#skipping-tests). When you add "skip" to test include a comment referencing the issue that documents the bug.
+If the test fails due to a known bug in the example, call `ariaTests.failing`. This uses the native ava test reporting, which you can read about [here](https://github.com/avajs/ava#failing-tests). When you add "failing" to test include a comment referencing the issue that documents the bug.
 
 ### Test page global constants
 
