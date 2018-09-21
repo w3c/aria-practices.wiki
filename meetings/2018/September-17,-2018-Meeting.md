@@ -41,6 +41,7 @@ The new work:
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/09/17-aria-apg-minutes.html)
 * [Prior meeting (September 10) minutes](https://www.w3.org/2018/09/10-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
