@@ -138,3 +138,21 @@ Selectors and dom structures used in "ex" object. Dom specific structure contain
 ### Failing Tests
 
 If a test fails, use [`ariaTest.failing`](https://github.com/w3c/aria-practices/pull/898)
+
+### Coverage Report
+
+Coming soon:
+```
+npm run coverage-report
+```
+
+Reports:
+* Which table rows are missing `data-test-ids`
+* Which examples do not have corresponding tests
+
+### Things to work on
+
+* Some tests are flacky
+    * Loading webpages (handling with longer wait time when running on CI)
+    * Occasional race conditions 
+* Geckodriver could not handle concurrent tests.
