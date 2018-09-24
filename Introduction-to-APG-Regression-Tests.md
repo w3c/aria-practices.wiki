@@ -75,7 +75,8 @@ ariaTest(
   'slider/slider-1.html',                            // Example file
   'key-right-arrow',                                 // data-test-id
   async (t) => {                                     // Declarative test
-    t.plan(1);
+
+    t.plan(1);                                       // https://github.com/avajs/ava#assertion-planning
 
     const sliders = await t.context.session.findElements(By.css(ex.sliderSelector));
 
@@ -92,11 +93,20 @@ ariaTest(
 );
 ```
 
-### Ava `test`
-* We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
-* We wrap the ava `test` call with our own `ariaTest`.
+* Each test is declared in an async function passed to our `ariaTest` API.
+* The other arguments to ariaTest make up the name of the test.
+* Each test file contains a series of ariaTest calls which will be executed in order.
+* Before the declarative test is executed, `ariaTest`:
+    * Loads the example page
+        * url can be reference by `t.context.url`
+    * Verifies the documentation exists by searching for the `data-test-id`
+* More on ariaTest
     * [Documentation on `ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
     * Defined: [test/index.js](https://github.com/w3c/aria-practices/tree/master/test/index.js)
+
+### Ava
+
+* We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
 * Start each test body with a `t.plan()`
 * [Assertion API](https://github.com/avajs/ava#assertions) available via `t` (the ava execution object). 
 
@@ -125,3 +135,6 @@ Selectors and dom structures used in "ex" object. Dom specific structure contain
 * [combobox-autocomplete-both.js](https://github.com/w3c/aria-practices/blob/master/test/tests/combobox-autocomplete-both.js)
 * [dataGrids.js](https://github.com/w3c/aria-practices/pull/885/files#diff-0e29c1c5c990c07f261efcd52b89aa60)
 
+### Failing Tests
+
+If a test fails, use [`ariaTest.failing`](https://github.com/w3c/aria-practices/pull/898)
