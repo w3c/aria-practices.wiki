@@ -74,7 +74,7 @@ Our test framework starts a single session for each example widget and a series 
 ```javascript
 t.context.session.get(t.context.url);
 t.context.session.getUrl();
-t.context.session.findElement();
+t.context.session.findElement(...);
 ```
 
 Selenium can also be used to send scripts to execute within the browser.
