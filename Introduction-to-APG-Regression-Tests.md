@@ -135,7 +135,7 @@ All test seek a balance between readability and maintain ability. These test err
 Selectors and dom structures used in "ex" object. Dom specific structure contained in help functions. If you change the example, we hope the test will remain the same.
 * [slider.js](https://github.com/w3c/aria-practices/blob/master/test/tests/slider-1.js) 
 * [combobox-autocomplete-both.js](https://github.com/w3c/aria-practices/blob/master/test/tests/combobox-autocomplete-both.js)
-* [dataGrids.js](https://github.com/w3c/aria-practices/pull/885/files#diff-0e29c1c5c990c07f261efcd52b89aa60)
+* [dataGrids.js](https://github.com/w3c/aria-practices/blob/bocoup/test/tests/dataGrids.js)
 
 ### Failing Tests
 
