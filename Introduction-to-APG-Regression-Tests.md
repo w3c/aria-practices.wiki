@@ -130,7 +130,7 @@ Keyboard interaction tests: [combobox-autocomplete-both.js](https://github.com/w
 
 ### Test writing norms
 
-All test seek a balance between readability and maintain ability. These test err on the side of readability.
+All test seek a balance between readability and maintainability. These test err on the side of readability.
 
 Selectors and dom structures used in "ex" object. Dom specific structure contained in help functions. If you change the example, we hope the test will remain the same.
 * [slider.js](https://github.com/w3c/aria-practices/blob/master/test/tests/slider-1.js) 
