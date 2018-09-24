@@ -91,11 +91,22 @@ The body function MUST accept one argument: `t`. `t` is the Ava execution object
 * All ava assertions should included clear error messages that can double as documentation of the test.
 * All tests are asynchronous. You might need to use the selenium wait (`t.context.session.wait`) wrapper to wait on a dom change before making an assertion, as an assertion may be made faster than the dom will update. Read more about [asynchronous browser testing here](https://bocoup.com/blog/a-day-at-the-races).
 
-### Skipping known failures
+### Is your test failing from a bug in the example?
 
-`ariaTest.failing`
+Let's say you are writing tests for the (aria 1.0 combobox with auto-complete example)[https://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html]. After writing a test for "Up Arrow" in the [Listbox popup table](https://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html#kbd_label_listbox), you notice that the `aria-activedescendant` attribute fails to update properly. Visually, the focus moves from the first option to the last option after sending the "Up Arrow" key, but your test fails because it tests for the appropriate change in the `aria-activedescendant` value.
 
-If the test fails due to a known bug in the example, call `ariaTests.failing`. This uses the native ava test reporting, which you can read about [here](https://github.com/avajs/ava#failing-tests). When you add "failing" to test include a comment referencing the issue that documents the bug.
+What do you do? You don't want to check in a failing test -- if you do, you'd cause the CI to fail for every subsequent pull request on the repo. So instead..
+
+1. Report the bug. For an example, see (this reporting)[https://github.com/w3c/aria-practices/issues/821] of the bug describe above.
+
+2. Use [Ava's expected failing](https://github.com/avajs/ava#failing-tests) functionality. Call `ariaTest.failing` instead of `ariaTest`, and make sure to leave a comment with the issue describing the bug. The test will be run on each subsequent run of ava, but if it fails as expected the result will be ignored. If the test suddenly passes, this will be reported as a failure with the message: _Test was expected to fail, but succeeded, you should stop marking the test as failing._
+```
+// This test fails due to bug: https://github.com/w3c/aria-practices/issues/821
+ariaTest.failing('Test up key press with focus on listbox', exampleFile, 'listbox-key-up-arrow', async (t) => {
+  t.plan(3);
+  ...
+}
+```
 
 ### Test page global constants
 
