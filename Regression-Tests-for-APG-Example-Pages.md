@@ -97,7 +97,7 @@ Let's say you are writing tests for the (aria 1.0 combobox with auto-complete ex
 
 What do you do? You don't want to check in a failing test -- if you do, you'd cause the CI to fail for every subsequent pull request on the repo. So instead..
 
-1. Report the bug. For an example, see (this reporting)[https://github.com/w3c/aria-practices/issues/821] of the bug describe above.
+1. Report the bug. For an example, see [this reporting](https://github.com/w3c/aria-practices/issues/821) of the bug describe above.
 
 2. Use [Ava's expected failing](https://github.com/avajs/ava#failing-tests) functionality. Call `ariaTest.failing` instead of `ariaTest`, and make sure to leave a comment with the issue describing the bug. The test will be run on each subsequent run of ava, but if it fails as expected the result will be ignored. If the test suddenly passes, this will be reported as a failure with the message: _Test was expected to fail, but succeeded, you should stop marking the test as failing._
 ```
