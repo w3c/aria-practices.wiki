@@ -23,7 +23,7 @@ The regression tests test the behavior of example implementations of an WAI-ARIA
         * Attribute table: `<element or role type>-<attribute>-<attribute-value>`.
         * Keyboard table: `<table header>-<key>`.
 
-# Test framework
+# Tests
 
 ## Location
 
@@ -32,7 +32,9 @@ The regression tests test the behavior of example implementations of an WAI-ARIA
 * All helper functions are located under:
     * [test/utils](https://github.com/w3c/aria-practices/tree/master/test/utils)
 
-## [Test Names and Output](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#understanding-regression-test-results)
+## Test Names and Output
+
+Read about test names and output in [existing documentation](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#understanding-regression-test-results)
 
 Default Ava format:
 ```
@@ -42,10 +44,10 @@ Default Ava format:
 ...
   ✔ slider/slider-1.html [data-test-id="key-right-arrow"]: Right arrow increases slider value by 1 (4.1s)
 ...
-
+  14 tests passed
 ```
 
-TAP format:
+TAP format (specify with `-t`):
 ```
 TAP version 13
 # slider/slider-1.html [data-test-id="slider-role"]: role="slider" on div element
@@ -57,44 +59,62 @@ ok 2 - slider/slider-1.html [data-test-id="tabindex"]: "tabindex" set to "0" on 
 # slider/slider-1.html [data-test-id="key-right-arrow"]: Right arrow increases slider value by 1
 ok 7 - slider/slider-1.html [data-test-id="key-right-arrow"]: Right arrow increases slider value by 1
 ...
-
+1..14
+# tests 14
+# pass 14
+# fail 0
 ```
 
-## Walk through example
+## How to declare "a test"?
 
-See the [slider.js](https://github.com/w3c/aria-practices/blob/master/test/tests/slider-1.js#L60) example for attribute tests.
+```javascript
+ariaTest('Right arrow increases slider value by 1', exampleFile, 'key-right-arrow', async (t) => {
+  t.plan(1);
 
-See the [combobox-autocomplete-both.js](https://github.com/w3c/aria-practices/blob/master/test/tests/combobox-autocomplete-both.js#L158) example for keyboard interaction tests.
+  const sliders = await t.context.session.findElements(By.css(ex.sliderSelector));
 
-## Ava
+  // Send 1 key to red slider
+  const redSlider = sliders[0];
+  await redSlider.sendKeys(Key.ARROW_RIGHT);
 
+  t.is(
+    await redSlider.getAttribute('aria-valuenow'),
+    '1',
+    'After sending 1 arrow right key to the red slider, the value of the red slider should be 1'
+  );
+});
+```
+
+### Ava
 * We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
-* We wrap the ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
-* `t`: the ava execution object:
-```
-t.equal(
-)
-```
+* We wrap the ava `test` call with our own `ariaTest`.
+    * [Documentation on `ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
+    * Defined: [test/index.js](https://github.com/w3c/aria-practices/tree/master/test/index.js)
+* Start each test body with a `t.plan()`
+* [Assertion API](https://github.com/avajs/ava#assertions) available via `t`: the ava execution object. 
 
-## SeleniumJS
+### SeleniumJS
 
 * We use [SeleniumJS](https://www.npmjs.com/package/selenium-webdriver) to interact with and query the state of the web browser. 
 * Selenium talks with Firefox.
     * We use firefox because it has a headless option we can specify when running in the browser.
+* Used to:
+    * Load URL, refresh page
+    * Send key presses and clicks
+    * Query the state of the webpage
+    * Send code to execute in the browser
+* See many code examples in the [existing documentation](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages/_edit#seleniumjs)
 
-## Selenium API
+### Further examples
 
-### [WebDriver Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)
+Attribute tests: [slider.js](https://github.com/w3c/aria-practices/blob/master/test/tests/slider-1.js#L60) 
 
-Our test framework starts a single session for each example widget and a series of tests are then run. The session is a WebDriver object and can be reach in the individual tests via the ava execution object: `t.context.session`. You use the WebDriver object to interact with the browser in various ways. 
-```
-   t.context.session.get(t.context.url);
-   t.context.session.getUrl();
-   t.context.session.findElement();
-```
-```
-```
+Keyboard interaction tests: [combobox-autocomplete-both.js](https://github.com/w3c/aria-practices/blob/master/test/tests/combobox-autocomplete-both.js#L158).
 
+### Test writing norms
 
-* Selenium provides ways to send keys and clicks to elements in the browser. It can also read attributes or get other values from the html.
-* Selenium can also be used to send scripts to execute within the browser.
+Selectors and dom structures used in "ex" object. Dom specific structure contained in help functions. If you change the example, we hope the test will remain the same.
+* [slider.js](https://github.com/w3c/aria-practices/blob/master/test/tests/slider-1.js) 
+* [combobox-autocomplete-both.js](https://github.com/w3c/aria-practices/blob/master/test/tests/combobox-autocomplete-both.js)
+* [dataGrids.js](https://github.com/w3c/aria-practices/pull/885/files#diff-0e29c1c5c990c07f261efcd52b89aa60)
+
