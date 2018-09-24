@@ -43,9 +43,99 @@ To run a specific test, match on the name:
 
 ## Framework
 
-The test use the [Ava API](https://github.com/avajs/ava) for assertions.
+The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
 
-The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
+## Ava
+
+* We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
+* We wrap the ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
+* Start each test body with a `t.plan()`
+* Access [assertion API](https://github.com/avajs/ava#assertions) through `t`: the ava execution object. 
+```javascript
+t.is(
+  await redSlider.getAttribute('aria-valuenow'),
+  '1',
+  'After sending 1 arrow right key to the red slider, the value of the red slider should be 1'
+);
+```
+
+## SeleniumJS
+
+* We use [SeleniumJS](https://www.npmjs.com/package/selenium-webdriver) to interact with and query the state of the web browser. 
+* Selenium talks with Firefox.
+    * We use firefox because it has a headless option we can specify when running in the browser.
+
+## Selenium API
+
+### [WebDriver Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)
+
+Our test framework starts a single session for each example widget and a series of tests are then run. The session is a WebDriver object and can be reach in the individual tests via the ava execution object: `t.context.session`. You use the WebDriver object to interact with the browser in various ways. 
+
+```javascript
+t.context.session.get(t.context.url);
+t.context.session.getUrl();
+t.context.session.findElement();
+```
+
+Selenium can also be used to send scripts to execute within the browser.
+```javascript
+let attributeExists = await t.context.session.executeScript(
+  async function () {
+    const [selector, attribute] = arguments;
+    let el = document.querySelector(selector);
+    return el.hasAttribute('attribute');
+  },
+  elementSelector,
+  attribute
+);
+```
+
+Or, to avoid race conditions using `.wait`:
+```javascript
+await t.context.session.wait(
+  async function () {
+    let newfocus = await t.context.session
+      .findElement(By.css(textboxSelector))
+      .getAttribute('aria-activedescendant');
+     return newfocus != originalFocus;
+  },
+  t.context.waitTime,
+  'Timeout waiting for "aria-activedescendant" value to change from: ' + originalFocus
+);
+
+```
+
+### [WebElement Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
+
+The WebElement is used by Selenium to represent dom elements. You can send clicks or keys to WebElements and query for information about them.
+
+```javascript
+const textboxElement = await t.context.session.findElement(By.css(ex.textboxSelector))
+const listboxElement = await t.context.session.findElement(By.css(ex.listboxSelector))
+
+await textboxElement.sendKeys(Key.ARROW_DOWN);
+
+t.true(
+  await listboxElement.isDisplayed(),
+  'In listbox should display after ARROW_DOWN keypress'
+);
+```
+
+### [Key Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_Key.html)
+
+```javascript
+const { Key } = require('selenium-webdriver');
+await element.sendKeys(Key.ARROW_DOWN);
+await element.sendKeys(Key.chord(Key.CONTROL, Key.HOME));
+```
+
+### [By Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_By.html)
+
+```javascript
+const { By } = require('selenium-webdriver');
+const button = await t.context.session.findElement(By.css('[role="button"]'))
+const example = await t.context.session.findElement(By.id('ex1'))
+```
 
 ## Test files
 
