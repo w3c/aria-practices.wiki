@@ -96,6 +96,11 @@ ariaTest(
 * Each test is declared in an async function passed to our `ariaTest` API.
 * The other arguments to ariaTest make up the name of the test.
 * Each test file contains a series of ariaTest calls which will be executed in order.
+* ariaTest is our wrapper around the [Ava test gramework](https://github.com/avajs/ava).
+    * Ava is an vetted and robust open source project for running tests.
+    * Provides [assertion API](https://github.com/avajs/ava#assertions) which we access via the argument `t`.
+    * Provides test planning: `t.plan(1)`
+    * Ava documentation is very good!
 * Before the declarative test is executed, `ariaTest`:
     * Loads the example page
         * url can be reference by `t.context.url`
@@ -104,23 +109,18 @@ ariaTest(
     * [Documentation on `ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
     * Defined: [test/index.js](https://github.com/w3c/aria-practices/tree/master/test/index.js)
 
-### Ava
-
-* We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
-* Start each test body with a `t.plan()`
-* [Assertion API](https://github.com/avajs/ava#assertions) available via `t` (the ava execution object). 
-
 ### Interact with browser using SeleniumJS
 
 * We use [SeleniumJS](https://www.npmjs.com/package/selenium-webdriver) to interact with and query the state of the web browser. 
-* Selenium talks with Firefox.
-    * We use firefox because it has a headless option we can specify when running in the browser.
 * Used to:
     * Load URL, refresh page
     * Send key presses and clicks
     * Query the state of the webpage
     * Send code to execute in the browser
-* See many code examples in the [existing documentation](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages/_edit#seleniumjs)
+* Selenium API is implemented by Geckodriver, which talks to the Marionette component of a Firefox browser.
+    * We use Firefox because it has a headless option we can specify when running in the browser.
+* Selenium is a standard who's work is on going. Selenium project maintains SeleniumJS.
+* Documentation less good. See many code examples in the [existing documentation](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages/_edit#seleniumjs)
 
 ### Further examples
 
@@ -130,6 +130,8 @@ Keyboard interaction tests: [combobox-autocomplete-both.js](https://github.com/w
 
 ### Test writing norms
 
+All test seek a balance between readability and maintain ability. These test err on the side of readability.
+
 Selectors and dom structures used in "ex" object. Dom specific structure contained in help functions. If you change the example, we hope the test will remain the same.
 * [slider.js](https://github.com/w3c/aria-practices/blob/master/test/tests/slider-1.js) 
 * [combobox-autocomplete-both.js](https://github.com/w3c/aria-practices/blob/master/test/tests/combobox-autocomplete-both.js)
@@ -137,7 +139,7 @@ Selectors and dom structures used in "ex" object. Dom specific structure contain
 
 ### Failing Tests
 
-If a test fails, use [`ariaTest.failing`](https://github.com/w3c/aria-practices/pull/898)
+If a test fails, report a bug and use [`ariaTest.failing`](https://github.com/w3c/aria-practices/pull/898)
 
 ### Coverage Report
 
@@ -155,4 +157,4 @@ Reports:
 * Some tests are flacky
     * Loading webpages (handling with longer wait time when running on CI)
     * Occasional race conditions 
-* Geckodriver could not handle concurrent tests.
+* Firefox would occasionally crash on the CI when running concurrent tests. Geckodriver devs had trouble debugging the issue as I couldn't get the crash logs.
