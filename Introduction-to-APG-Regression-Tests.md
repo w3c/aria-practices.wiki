@@ -67,33 +67,40 @@ ok 7 - slider/slider-1.html [data-test-id="key-right-arrow"]: Right arrow increa
 
 ## How to declare "a test"?
 
+### `ariaTest`
+
 ```javascript
-ariaTest('Right arrow increases slider value by 1', exampleFile, 'key-right-arrow', async (t) => {
-  t.plan(1);
+ariaTest(
+  'Right arrow increases slider value by 1',         // Short description
+  'slider/slider-1.html',                            // Example file
+  'key-right-arrow',                                 // data-test-id
+  async (t) => {                                     // Declarative test
+    t.plan(1);
 
-  const sliders = await t.context.session.findElements(By.css(ex.sliderSelector));
+    const sliders = await t.context.session.findElements(By.css(ex.sliderSelector));
 
-  // Send 1 key to red slider
-  const redSlider = sliders[0];
-  await redSlider.sendKeys(Key.ARROW_RIGHT);
+    // Send 1 key to red slider
+    const redSlider = sliders[0];
+    await redSlider.sendKeys(Key.ARROW_RIGHT);
 
-  t.is(
-    await redSlider.getAttribute('aria-valuenow'),
-    '1',
-    'After sending 1 arrow right key to the red slider, the value of the red slider should be 1'
-  );
-});
+    t.is(
+      await redSlider.getAttribute('aria-valuenow'),
+      '1',
+      'After sending 1 arrow right key to the red slider, the value of the red slider should be 1'
+    );
+  }
+);
 ```
 
-### Ava
+### Ava `test`
 * We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
 * We wrap the ava `test` call with our own `ariaTest`.
     * [Documentation on `ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
     * Defined: [test/index.js](https://github.com/w3c/aria-practices/tree/master/test/index.js)
 * Start each test body with a `t.plan()`
-* [Assertion API](https://github.com/avajs/ava#assertions) available via `t`: the ava execution object. 
+* [Assertion API](https://github.com/avajs/ava#assertions) available via `t` (the ava execution object). 
 
-### SeleniumJS
+### Interact with browser using SeleniumJS
 
 * We use [SeleniumJS](https://www.npmjs.com/package/selenium-webdriver) to interact with and query the state of the web browser. 
 * Selenium talks with Firefox.
