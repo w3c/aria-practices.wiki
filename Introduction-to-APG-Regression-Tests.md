@@ -96,7 +96,7 @@ ariaTest(
 * Each test is declared in an async function passed to our `ariaTest` API.
 * The other arguments to ariaTest make up the name of the test.
 * Each test file contains a series of ariaTest calls which will be executed in order.
-* ariaTest is our wrapper around the [Ava test gramework](https://github.com/avajs/ava).
+* ariaTest is our wrapper around the [Ava test framework](https://github.com/avajs/ava).
     * Ava is an vetted and robust open source project for running tests.
     * Provides [assertion API](https://github.com/avajs/ava#assertions) which we access via the argument `t`.
     * Provides test planning: `t.plan(1)`
