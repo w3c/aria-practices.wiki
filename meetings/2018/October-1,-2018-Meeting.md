@@ -1,12 +1,23 @@
 ## Agenda for October 1, 2018
 
-**Incomplete Draft**
-
 ### Regression test Q&A
 
-### APG 1.2 working draft
+Time for questions for Valerie ... and to say thank you!!!
+
+### APG 1.2 working drafts
+
+* [apg-1.2]() is now current with master.
+* [APG 1.2 working draft 2 milestone](https://github.com/w3c/aria-practices/milestone/9)
+* [APG 1.2 working draft 3 milestone](https://github.com/w3c/aria-practices/milestone/10)
 
 ### APG 1.1 release 3 plan
+
+* The [APG 1.1 release 3 plan](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan) currently has 16 major objectives.
+* There is more in the plan than the TF can deliver at current pace.
+* Discuss:
+    * Prioritization? Especially bugs and feedback vs new content.
+    * How to increase pace?
+    * How to maximize meeting time?
 
 ### Future meetings and other business
 
