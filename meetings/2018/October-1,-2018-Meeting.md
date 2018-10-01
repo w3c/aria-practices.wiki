@@ -4,6 +4,12 @@
 
 Time for questions for Valerie ... and to say thank you!!!
 
+### CSUN 2019
+
+* Proposals due tomorrow at 3:00 PDT
+* Matt/James submitting A/T experience assessment project paper.
+* Others?
+
 ### APG 1.2 working drafts
 
 * [apg-1.2]() is now current with master.
