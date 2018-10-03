@@ -12,7 +12,7 @@ Each row of these tables corresponds to a regression test. The table rows contai
 
 # Understanding regression test results
 
-Test results in travis.ci are reported using the [TAP format](https://testanything.org/). The test names all have the format:
+Test results in travis.ci are reported using the . The test names all have the format:
 
 `<test file name> › <example file location> [data-test-id="<string>"]: <test description>`
 
@@ -39,6 +39,18 @@ To run a specific test, match on the name:
 
   `npm run regression -- --match *treeview-1a*`
 
+## Running tests with headless firefox
+
+By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests. If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI commandline argument.
+
+  `CI=1 npm run regression` 
+
+## Running test with TAP output
+
+If you prefer [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option
+
+  `npm run regression -- --tap`
+
 # Writing Tests
 
 ## Framework
@@ -48,9 +60,9 @@ The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tes
 ## Ava
 
 * We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
-* We wrap the ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
+* We wrap the Ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
 * Start each test body with a `t.plan()`
-* Access [assertion API](https://github.com/avajs/ava#assertions) through `t`: the ava execution object. 
+* Access [assertion API](https://github.com/avajs/ava#assertions) through `t`: the Ava execution object. 
 ```javascript
 t.is(
   await redSlider.getAttribute('aria-valuenow'),
@@ -69,7 +81,7 @@ t.is(
 
 ### [WebDriver Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)
 
-Our test framework starts a single session for each example widget and a series of tests are then run. The session is a WebDriver object and can be reach in the individual tests via the ava execution object: `t.context.session`. You use the WebDriver object to interact with the browser in various ways. 
+Our test framework starts a single session for each example widget and a series of tests are then run. The session is a WebDriver object and can be reach in the individual tests via the Ava execution object: `t.context.session`. You use the WebDriver object to interact with the browser in various ways. 
 
 ```javascript
 t.context.session.get(t.context.url);
@@ -176,9 +188,9 @@ The body function MUST accept one argument: `t`. `t` is the Ava execution object
 
 ### Writing declarative tests
 
-* All `ariaTest` test bodies should begin with `t.plan(n)` where `n` is the number of assertions in the tests. Although tedious to count when writing the test, this "plan" will help prevent false positives in your tests and help you to be confident that every assertion you wrote was executed and passes. Read about [ava assertion planning here](https://github.com/avajs/ava#assertion-planning).
+* All `ariaTest` test bodies should begin with `t.plan(n)` where `n` is the number of assertions in the tests. Although tedious to count when writing the test, this "plan" will help prevent false positives in your tests and help you to be confident that every assertion you wrote was executed and passes. Read about [Ava assertion planning here](https://github.com/avajs/ava#assertion-planning).
 * Test should be well commented. The order of interactions with the browser should be clear while reading the test in case a test fails and a contributor needs to reproduce the error.
-* All ava assertions should included clear error messages that can double as documentation of the test.
+* All Ava assertions should included clear error messages that can double as documentation of the test.
 * All tests are asynchronous. You might need to use the selenium wait (`t.context.session.wait`) wrapper to wait on a dom change before making an assertion, as an assertion may be made faster than the dom will update. Read more about [asynchronous browser testing here](https://bocoup.com/blog/a-day-at-the-races).
 
 ### Is your test failing from a bug in the example?
@@ -189,7 +201,7 @@ What do you do? You don't want to check in a failing test -- if you do, you'd ca
 
 1. Report the bug. For an example, see [this reporting](https://github.com/w3c/aria-practices/issues/821) of the bug describe above.
 
-2. Use [Ava's expected failing](https://github.com/avajs/ava#failing-tests) functionality. Call `ariaTest.failing` instead of `ariaTest`, and make sure to leave a comment with the issue describing the bug. The test will be run on each subsequent run of ava, but if it fails as expected the result will be ignored. If the test suddenly passes, this will be reported as a failure with the message: _Test was expected to fail, but succeeded, you should stop marking the test as failing._
+2. Use [Ava's expected failing](https://github.com/avajs/ava#failing-tests) functionality. Call `ariaTest.failing` instead of `ariaTest`, and make sure to leave a comment with the issue describing the bug. The test will be run on each subsequent run of Ava, but if it fails as expected the result will be ignored. If the test suddenly passes, this will be reported as a failure with the message: _Test was expected to fail, but succeeded, you should stop marking the test as failing._
 ```
 // This test fails due to bug: https://github.com/w3c/aria-practices/issues/821
 ariaTest.failing('Test up key press with focus on listbox', exampleFile, 'listbox-key-up-arrow', async (t) => {
