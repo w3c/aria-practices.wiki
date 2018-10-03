@@ -12,7 +12,9 @@ Each row of these tables corresponds to a regression test. The table rows contai
 
 # Understanding regression test results
 
-Test results in travis.ci are reported using the . The test names all have the format:
+## Test names
+
+All test names all have the format:
 
 `<test file name> › <example file location> [data-test-id="<string>"]: <test description>`
 
@@ -21,6 +23,58 @@ For example, the test name for the test of the `space` key behavior for the [che
 `checkbox-1 › checkbox/checkbox-1/checkbox-1.html [data-test-id="key-space"]: key SPACE selects or unselects checkbox`
 
 To read more about what this test is testing, look for the "space" row in the "Keyboard Support" table in [the example page](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html).
+
+## Test results
+
+The test result are reported using the Ava default test format (see "Running tests" below to switch to TAP output). Example output:
+
+```
+  ✔ feed/feed.html [data-test-id="feed-role"]: role="feed" exists (5.5s)
+  ✔ feed/feed.html [data-test-id="feed-aria-busy"]: aria-busy attribute on feed element (2.1s)
+  ✔ feed/feed.html [data-test-id="article-role"]: role="article" exists (2.2s)
+  ✔ feed/feed.html [data-test-id="article-tabindex"]: tabindex="-1" on article elements (2.2s)
+  ✔ feed/feed.html [data-test-id="article-labelledby"]: aria-labelledby set on article elements (2.2s)
+  ✔ feed/feed.html [data-test-id="article-describedby"]: aria-describedby set on article elements (2.5s)
+  ✔ feed/feed.html [data-test-id="article-aria-posinset"]: aria-posinset on article element (4.3s)
+  ✖ feed/feed.html [data-test-id="article-aria-setsize"]: aria-setsize on article element Article number 1 does not have aria-setsize set correctly, after first load.
+  ✔ feed/feed.html [data-test-id="key-page-down"]: PAGE DOWN moves focus between articles (2.1s)
+  ✔ feed/feed.html [data-test-id="key-page-up"]: PAGE UP moves focus between articles (2.1s)
+  ✔ feed/feed.html [data-test-id="key-control-end"]: CONTROL+END moves focus out of feed (2.1s)
+  ✖ feed/feed.html [data-test-id="feed-aria-labelledby"]: aria-labelledby attribute on feed element Test was expected to fail, but succeeded, you should stop marking the test as failing
+  ✔ feed/feed.html [data-test-id="key-control-home"]: key home moves focus out of feed
+
+  2 tests failed
+  1 known failure
+
+
+  feed/feed.html [data-test-id="key-control-home"]: key home moves focus out of feed
+
+  feed/feed.html [data-test-id="article-aria-setsize"]: aria-setsize on article element
+
+  /home/travis/build/w3c/aria-practices/test/tests/feed.js:157
+
+   156:   for (let index = 1; index <= numArticles; index++) {       
+   157:     t.is(                                                    
+   158:       await articles[index - 1].getAttribute('aria-setsize'),
+
+  Article number 1 does not have aria-setsize set correctly, after first load.
+
+  Difference:
+
+  - '10'
+  + '20'
+
+
+
+  feed/feed.html [data-test-id="feed-aria-labelledby"]: aria-labelledby attribute on feed element
+
+
+  Test was expected to fail, but succeeded, you should stop marking the test as failing
+```
+
+When a test passes, the test name is prepended with a `✔` mark. When fails, it is prepended with a `✖`. The error messages is appended to the end of the test name, and a detailed report of all failures is listed at the end of the file after all of the tests run.
+
+When a test is expected to fail, the test name is still prepended with a `✔` mark but the color of the name is red (when color output is possible). After all tests are run, a summary of "expected to fail" tests are listed before the details about unexpected failures (in this example, only `feed/feed.html [data-test-id="key-control-home"]: key home moves focus out of feed` expected to fail and failed). If a new passes when it is expected to fail, the output is as if it is a failed test with the error message "Test was expected to fail, but succeeded, you should stop marking the test as failing."
 
 # Running Regression Tests Locally
 
@@ -33,23 +87,21 @@ To read more about what this test is testing, look for the "space" row in the "K
 
 To run all tests, run:
 
-  `npm run regression`
+  `$ npm run regression`
 
 To run a specific test, match on the name:
 
-  `npm run regression -- --match *treeview-1a*`
+  `$ npm run regression -- --match *treeview-1a*`
 
-## Running tests with headless firefox
+By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests. If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI environment variable.
 
-By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests. If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI commandline argument.
+To run in firefox headless mode:
 
-  `CI=1 npm run regression` 
+  `$ CI=1 npm run regression` 
 
-## Running test with TAP output
+To run using [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option:
 
-If you prefer [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option
-
-  `npm run regression -- --tap`
+  `$ npm run regression -- --tap`
 
 # Writing Tests
 
