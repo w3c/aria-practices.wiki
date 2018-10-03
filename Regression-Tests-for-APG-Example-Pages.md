@@ -162,6 +162,26 @@ ERROR:
   Please write missing tests for this report to pass.
 ```
 
+## Implementation details of Regression Report
+
+### Example pages: ignoring files or folders
+
+The report script looks for `.html` files in the example directory in order to find the example pages. If a `.html` file in the example directory is not an example page, then you can ignore that file by adding the file path after `example` directory to the following file:
+
+    `test/util/report_files/ignore_html_files`
+
+If you would prefer to ignore a whole directory (such as the `landmarks` directory), you can add the path to the directory after the `example` directory to the following file:
+
+    `test/util/report_files/ignore_test_directories`
+
+### Example pages: finding the documentation tables
+
+The "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" tables are discovered by looking for the `def` class or `attributes` class on a `table` element. These classes are currently only used for these documentation tables, if this changes, the report will produce erroneous results.
+
+### Test existence
+
+As the test names are compiled during runtime, the test name are gathered by running `npm run regresison` with the environment variable `REGRESSION_COVERAGE_REPORT` set. In this scenario, all tests files will run without starting geckodriver or firefox and all tests will fail immediately instead of running the `body` argument of `avaTest`.
+
 # Writing Tests
 
 ## Framework
