@@ -156,6 +156,40 @@ t.is(
 );
 ```
 
+
+## ariaTest
+
+The ariaTest API:
+
+```
+ const ariaTest = function (desc, page, testId, body)
+
+ Declare a test for a behavior documented on and demonstrated by an
+ aria-practices examples page.
+
+ @param {String} desc - short description of the test
+ @param {String} page - path to the example file
+ @param {String} testId - unique identifier for the documented behavior
+                          within the demonstration page. See 
+                          attribute `data-test-id`.
+ @param {Function} body - script which implements the test
+
+```
+
+**page**
+
+The path to the example page after `example/`. `ariaTest` will build the location of this file, assign it to `t.context.url`, and load it into the browser session.
+
+**testId**
+
+In the example page, each `tr` element in the "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables should have `data-test-id` corresponding to this `testId` value. The test will error if the `data-test-id` cannot be found. The rows with that `data-test-id` contains the documentation for the test contained in the `ariaTest` function.
+
+There can be one or more `ariaTest` function calls that refer to a single `data-test-id` in a single file. 
+
+**body**
+
+The body function MUST accept one argument: `t`. `t` is the Ava execution object that contains the Ava Test API. It also contains the selenium session for this tests file under `t.context.session`, which is an object of class WebDriver ([see WebDriver Class documentation](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)).
+
 ## SeleniumJS
 
 * We use [SeleniumJS](https://www.npmjs.com/package/selenium-webdriver) to interact with and query the state of the web browser. 
@@ -237,39 +271,6 @@ const example = await t.context.session.findElement(By.id('ex1'))
 ## Test files
 
 Each test file under `test/tests/` corresponds to a single example page. Each test file contains multiple tests wrapped in an `ariaTest` calls. The `body` argument of the ariaTest is a declarative test of a behavior described in the example.
-
-### ariaTest
-
-The ariaTest API:
-
-```
- const ariaTest = function (desc, page, testId, body)
-
- Declare a test for a behavior documented on and demonstrated by an
- aria-practices examples page.
-
- @param {String} desc - short description of the test
- @param {String} page - path to the example file
- @param {String} testId - unique identifier for the documented behavior
-                          within the demonstration page. See 
-                          attribute `data-test-id`.
- @param {Function} body - script which implements the test
-
-```
-
-**page**
-
-The path to the example page after `example/`. `ariaTest` will build the location of this file, assign it to `t.context.url`, and load it into the browser session.
-
-**testId**
-
-In the example page, each `tr` element in the "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables should have `data-test-id` corresponding to this `testId` value. The test will error if the `data-test-id` cannot be found. The rows with that `data-test-id` contains the documentation for the test contained in the `ariaTest` function.
-
-There can be one or more `ariaTest` function calls that refer to a single `data-test-id` in a single file. 
-
-**body**
-
-The body function MUST accept one argument: `t`. `t` is the Ava execution object that contains the Ava Test API. It also contains the selenium session for this tests file under `t.context.session`, which is an object of class WebDriver ([see WebDriver Class documentation](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)).
 
 ### Writing declarative tests
 
