@@ -142,7 +142,7 @@ ariaTest(
 ## Ava
 
 * We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
-* We wrap the Ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
+* We wrap the Ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#ariatest).
   * Before running the test body, `ariaTest` will:
     * Navigate to the the example page
     * Verify the referenced data-test-id exists in the example page 
