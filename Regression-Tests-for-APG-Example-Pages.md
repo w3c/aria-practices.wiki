@@ -91,27 +91,27 @@ Example output:
 
 To run all tests, run:
 
-  `$ npm run regression`
+    $ npm run regression
 
 To run a specific test, match on the name:
 
-  `$ npm run regression -- --match *treeview-1a*`
+    $ npm run regression -- --match *treeview-1a*
 
 By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests. If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI environment variable.
 
 To run in firefox headless mode:
 
-  `$ CI=1 npm run regression` 
+    $ CI=1 npm run regression 
 
 To run using [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option:
 
-  `$ npm run regression -- --tap`
+    $ npm run regression -- --tap
 
 # Test coverage report
 
 To run the test coverage report:
 
-   `$ npm run regression-report`
+    $ npm run regression-report
 
 The test coverage report will report three things:
 
@@ -162,21 +162,25 @@ ERROR:
   Please write missing tests for this report to pass.
 ```
 
-## Implementation details of Regression Report
+## Configuration of Regression Report
+
+### Example pages: ignoring table rows with `data-test-id`
+
+If there is a table row in a "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table that should NOT have a corresponding test, then use the `test-not-required` data test id. For example, this attribute is used in the [alert example](https://w3c.github.io/aria-practices/examples/alert/alert.html) because the attribute `aria-live="assertive"` is implicit on an element with `role="alert"`. Because it is implicit, it is not testable.
 
 ### Example pages: ignoring files or folders
 
 The report script looks for `.html` files in the example directory in order to find the example pages. If a `.html` file in the example directory is not an example page, then you can ignore that file by adding the file path after `example` directory to the following file:
 
-    `test/util/report_files/ignore_html_files`
+- `test/util/report_files/ignore_html_files`
 
 If you would prefer to ignore a whole directory (such as the `landmarks` directory), you can add the path to the directory after the `example` directory to the following file:
 
-    `test/util/report_files/ignore_test_directories`
+- `test/util/report_files/ignore_test_directories`
 
 ### Example pages: finding the documentation tables
 
-The "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" tables are discovered by looking for the `def` class or `attributes` class on a `table` element. These classes are currently only used for these documentation tables, if this changes, the report will produce erroneous results.
+The "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables are discovered by looking for the `def` class or `attributes` class on a `table` element. These classes are currently only used for these documentation tables, if this changes, the report will produce erroneous results.
 
 ### Test existence
 
