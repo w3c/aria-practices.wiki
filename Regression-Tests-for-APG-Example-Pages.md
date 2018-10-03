@@ -26,7 +26,15 @@ To read more about what this test is testing, look for the "space" row in the "K
 
 ## Test results
 
-The test result are reported using the Ava default test format (see "Running tests" below to switch to TAP output). Example output:
+The test result are reported using the Ava default test format (see "Running tests" below to switch to TAP output). 
+
+When a **test passes**, the test name is prepended with a `✔` character.
+
+When a **test fails**, it is prepended with a `✖` character. The error messages is appended to the end of the test name, and a detailed report of all failures is listed at the end of the file after all of the tests run.
+
+When a **test is expected to fail**, the test name is still prepended with a `✔` character but the color of the name is red (when color output is possible). After all tests are run, a summary of "expected to fail" tests are listed before the details about unexpected failures (in this example, only `feed/feed.html [data-test-id="key-control-home"]: key home moves focus out of feed` expected to fail and failed). If a test passes when it is expected to fail, the output is as if it is a failed test with the error message: "Test was expected to fail, but succeeded, you should stop marking the test as failing."
+
+Example output:
 
 ```
   ✔ feed/feed.html [data-test-id="feed-role"]: role="feed" exists (5.5s)
@@ -71,10 +79,6 @@ The test result are reported using the Ava default test format (see "Running tes
 
   Test was expected to fail, but succeeded, you should stop marking the test as failing
 ```
-
-When a test passes, the test name is prepended with a `✔` mark. When fails, it is prepended with a `✖`. The error messages is appended to the end of the test name, and a detailed report of all failures is listed at the end of the file after all of the tests run.
-
-When a test is expected to fail, the test name is still prepended with a `✔` mark but the color of the name is red (when color output is possible). After all tests are run, a summary of "expected to fail" tests are listed before the details about unexpected failures (in this example, only `feed/feed.html [data-test-id="key-control-home"]: key home moves focus out of feed` expected to fail and failed). If a new passes when it is expected to fail, the output is as if it is a failed test with the error message "Test was expected to fail, but succeeded, you should stop marking the test as failing."
 
 # Running Regression Tests Locally
 
