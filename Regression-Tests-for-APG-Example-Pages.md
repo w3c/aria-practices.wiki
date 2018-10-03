@@ -113,10 +113,39 @@ To run using [TAP format](https://testanything.org/) for test results instead of
 
 The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
 
+## An example test
+
+```javascript
+ariaTest(
+  'Right arrow increases slider value by 1',         // Short description
+  'slider/slider-1.html',                            // Example file
+  'key-right-arrow',                                 // data-test-id
+  async (t) => {                                     // Declarative test
+
+    t.plan(1);                                       // https://github.com/avajs/ava#assertion-planning
+
+    const sliders = await t.context.session.findElements(By.css(ex.sliderSelector));
+
+    // Send 1 key to red slider
+    const redSlider = sliders[0];
+    await redSlider.sendKeys(Key.ARROW_RIGHT);
+
+    t.is(
+      await redSlider.getAttribute('aria-valuenow'),
+      '1',
+      'After sending 1 arrow right key to the red slider, the value of the red slider should be 1'
+    );
+  }
+);
+```
+
 ## Ava
 
 * We use [Ava](https://github.com/avajs/ava) for test framework and assertions.
 * We wrap the Ava `test` call with our own [`ariaTest`](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-files).
+  * Before running the test body, `ariaTest` will:
+    * Navigate to the the example page
+    * Verify the referenced data-test-id exists in the example page 
 * Start each test body with a `t.plan()`
 * Access [assertion API](https://github.com/avajs/ava#assertions) through `t`: the Ava execution object. 
 ```javascript
