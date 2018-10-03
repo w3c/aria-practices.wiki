@@ -164,7 +164,7 @@ ERROR:
 
 ## Configuration of Regression Report
 
-### Example pages: ignoring table rows with `data-test-id`
+### Example pages: ignoring table rows with `data-test-id="test-not-required"`
 
 If there is a table row in a "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table that should NOT have a corresponding test, then use the `test-not-required` data test id. For example, this attribute is used in the [alert example](https://w3c.github.io/aria-practices/examples/alert/alert.html) because the attribute `aria-live="assertive"` is implicit on an element with `role="alert"`. Because it is implicit, it is not testable.
 
