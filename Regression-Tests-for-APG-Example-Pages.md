@@ -6,7 +6,7 @@ The example implementations can be found under the "Example" heading for each de
 
 The regression tests test the attributes and keyboard interactions as they are described on the example pages linked above. On each example page you will see tables with names similar to:
 - "Keyboard Support"
-- "Role, Property, State, and Tabindex Attributes".
+- "Role, Property, State, and Tabindex Attributes"
 
 Each row of these tables corresponds to a regression test. The table rows contain the attribute `data-test-id`, the value of which is referenced in the name of the corresponding regression test. If a test fails, it indicates a bug in the implementation of the example widget according to the description in these tables. Be sure to check, however, that the documentation does not contain any mistakes or bugs as well!
 
@@ -107,13 +107,68 @@ To run using [TAP format](https://testanything.org/) for test results instead of
 
   `$ npm run regression -- --tap`
 
+# Test coverage report
+
+To run the test coverage report:
+
+   `$ npm run regression-report`
+
+The test coverage report will report three things:
+
+1. **Examples without regression tests:** Any example pages which have no associated test file until the `test/tests/` directory.
+2. **Examples missing regression tests:** Any example pages which have an associated test file but some tests are missing (there is not a test for every `data-test-id` found on the example page). The missing `data-test-ids` will be listed. Only missing tests in this category produce a non-zero exit code and a failure in the CI.
+3. **Examples documentation table rows without data-test-ids:** Any example pages that have rows in the "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table WITHOUT a `data-test-id` attribute.
+
+The output of the report:
+
+```
+Examples without regression tests:
+
+dialog-modal/alertdialog.html
+radio/radio-1/radio-1.html
+
+
+Examples missing regression tests:
+
+feed/feed.html:
+    key-control-end
+    key-control-home
+
+
+Examples documentation table rows without data-test-ids:
+
+dialog-modal/alertdialog.html
+    "Keyboard Support" table(s):
+       Tab
+       Shift + Tab
+       Escape
+       Command + S
+       Control + S
+    "Attributes" table(s):
+       alertdialog
+       aria-labelledby=IDREF
+       aria-describedby=IDREF
+       aria-modal=true
+       alert
+
+SUMMARTY:
+
+  41 example pages found.
+  2 example pages have no regression tests.
+  1 example pages are missing approximately 2 out of approximately 572 tests.
+
+ERROR:
+
+  Please write missing tests for this report to pass.
+```
+
 # Writing Tests
 
 ## Framework
 
 The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
 
-## An example test
+## Example test
 
 ```javascript
 ariaTest(
