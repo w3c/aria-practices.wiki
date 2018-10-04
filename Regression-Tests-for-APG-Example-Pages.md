@@ -360,7 +360,7 @@ Each test file under `test/tests/` corresponds to a single example page. Each te
 
 ### Is your test failing from a bug in the example?
 
-Let's say you are writing tests for the (aria 1.0 combobox with auto-complete example)[https://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html]. After writing a test for "Up Arrow" in the [Listbox popup table](https://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html#kbd_label_listbox), you notice that the `aria-activedescendant` attribute fails to update properly. Visually, the focus moves from the first option to the last option after sending the "Up Arrow" key, but your test fails because it tests for the appropriate change in the `aria-activedescendant` value.
+Let's say you are writing tests for the [aria 1.0 combobox with auto-complete example](https://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html). After writing a test for "Up Arrow" in the [Listbox popup table](https://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html#kbd_label_listbox), you notice that the `aria-activedescendant` attribute fails to update properly. Visually, the focus moves from the first option to the last option after sending the "Up Arrow" key, but your test fails because it tests for the appropriate change in the `aria-activedescendant` value.
 
 What do you do? You don't want to check in a failing test -- if you do, you'd cause the CI to fail for every subsequent pull request on the repo. So instead..
 
