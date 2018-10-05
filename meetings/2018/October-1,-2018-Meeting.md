@@ -31,6 +31,7 @@ Time for questions for Valerie ... and to say thank you!!!
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/10/01-aria-apg-minutes.html)
 * [Prior meeting (September 24) minutes](https://www.w3.org/2018/09/24-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
