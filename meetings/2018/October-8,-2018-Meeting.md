@@ -1,15 +1,24 @@
 ## Agenda for October 8, 2018
 
-**Incomplete Draft**
-
 ### New issue triage
 
+* Triaged issues have:
+    * A label indicating issue type: bug, enhancement, editorial, documentation
+    * A label indicating part of APG: code example, pattern, guidance
+    * A milestone indicating our target resolution date
+    * If related to a pattern or code example, it is assigned to a project.
+* Triage 5 or so newest issues
+* [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
 
 ### New toolbar example
 
+* [Pull request 887 for new toolbar](https://github.com/w3c/aria-practices/pull/887)
+* [New toolbar example page in Jon's repo](https://rawgit.com/jongund/aria-practices/toolbar/examples/toolbar/toolbar.html)
 
 ### Carousel example
 
+* [Carousel example page in carousel branch](https://rawgit.com/w3c/aria-practices/carousel/examples/carousel/carousel-1/carousel.html)
+* [Issue 458: Carousel example development issue](https://github.com/w3c/aria-practices/issues/458)
 
 ### Future meetings and other business
 
