@@ -1,5 +1,11 @@
 ## Agenda for October 15, 2018
 
+### APG 1.2 working draft progress review
+
+* Plan to finish updates for working draft bby end of TPAC (Oct 26)
+* APG 1.2 is in the apg-1.2 branch
+* Review work on issues in APG 1.2 working draft 2 milestone
+
 ### New issue triage
 
 * Triage 5 newest issues
