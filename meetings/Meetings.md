@@ -3,6 +3,7 @@
 ### October 2018 Meetings
 
 * [[October 15, 2018 Agenda|October-15,-2018-Meeting]]
+* [October 15, 2018 Minutes](https://www.w3.org/2018/10/15-aria-apg-minutes.html)
 * [[October 8, 2018 Agenda|October-8,-2018-Meeting]]
 * [October 8, 2018 minutes](https://www.w3.org/2018/10/08-aria-apg-minutes.html)
 * [[October 1, 2018 Agenda|October-1,-2018-Meeting]]
