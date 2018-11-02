@@ -1,5 +1,9 @@
 ## 2018 Meetings
 
+### November 2018 Meetings
+
+* [[November 5, 2018 Agenda|November-5,-2018-Meeting]]
+
 ### October 2018 Meetings
 
 * [[October 15, 2018 Agenda|October-15,-2018-Meeting]]
