@@ -1,4 +1,4 @@
-== Guidance Sections Planned for Authoring Practices Initial Release ==
+== Guidance Sections Plan ==
 
 {|
 !Topic
@@ -14,11 +14,13 @@
 * aria-labelledby
 * aria-describedby
 * aria-details
+* Possibly aria-placeholder
 * aria-roledescription
 * Name calculation
+* Name from content vs name from author
 |-
 !User Input Assistance and Validation
-|Not Started
+|WIP by Jon
 <br>[https://github.com/w3c/aria-practices/issues/252 Issue 252]
 |
 * aria-placeholder
@@ -80,7 +82,7 @@
 |aria-level
 |-
 !Describing Tables and grids
-|Not Started
+|Complete
 <br>[https://github.com/w3c/aria-practices/issues/65 Issue 65]
 |
 * aria-sort
