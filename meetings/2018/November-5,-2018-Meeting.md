@@ -29,6 +29,7 @@ Review next revision of new toolbar example based on last week's feedback:
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/11/05-aria-apg-minutes.html)
 * [Prior meeting (October 15) minutes](https://www.w3.org/2018/10/15-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
