@@ -2,6 +2,7 @@
 
 ### November 2018 Meetings
 
+* [[November 12, 2018 Agenda|November-12,-2018-Meeting]]
 * [[November 5, 2018 Agenda|November-5,-2018-Meeting]]
 * [November 5, 2018 Minutes](https://www.w3.org/2018/11/05-aria-apg-minutes.html)
 

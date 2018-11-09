@@ -1,7 +1,5 @@
 ## Agenda for November 5, 2018
 
-**Draft -- some links need updating**
-
 ### New issue triage
 
 * Triage 5 newest issues
