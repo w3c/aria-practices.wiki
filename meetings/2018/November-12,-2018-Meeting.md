@@ -2,7 +2,7 @@
 
 **Draft Agenda**
 
-### New issue triage
+### Issue triage
 
 * Triage 5 newest issues
 * Triaged issues have:
