@@ -1,7 +1,5 @@
 ## Agenda for November 12, 2018
 
-**Draft Agenda**
-
 ### Issue triage
 
 * Triage 5 newest issues
@@ -14,6 +12,7 @@
 
 ### Image carousel example
 
+* [Carousel pattern draft in Jon's fork](https://raw.githack.com/jongund/aria-practices/carousel-pattern/aria-practices.html)
 * [Carousel example page in carousel branch](https://rawgit.com/w3c/aria-practices/carousel/examples/carousel/carousel-1/carousel.html)
 * [Issue 458: Carousel example development issue](https://github.com/w3c/aria-practices/issues/458)
 
