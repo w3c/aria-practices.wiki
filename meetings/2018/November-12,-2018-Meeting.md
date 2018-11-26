@@ -22,8 +22,8 @@
 
 ## Meeting Resources
 
-* [This meeting's minutes](https://www.w3.org/2018/11/05-aria-apg-minutes.html)
-* [Prior meeting (October 15) minutes](https://www.w3.org/2018/10/15-aria-apg-minutes.html)
+* [This meeting's minutes](https://www.w3.org/2018/11/12-aria-apg-minutes.html)
+* [Prior meeting (November 5) minutes](https://www.w3.org/2018/11/05-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
