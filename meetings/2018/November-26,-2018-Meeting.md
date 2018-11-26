@@ -1,5 +1,12 @@
 ## Agenda for November 26, 2018
 
+### aria-at (canIUse) project
+
+* Setting up community interest group.
+* Will need 5 participants for interest group to be started on w3.org; will send invitation to ARIA list.
+* Michael Fairchild from Deque has volunteered to assist with group leadership.
+* Will manage as separate project with its own repo.
+
 ### Branch management
 
 Here's an overview of our latest branch management strategy.
@@ -14,8 +21,19 @@ As long as we are publishing two versions of APG, one for ARIA 1.2 and one for A
 
 ### Release 3 pull request discussion
 
+* [PR 887: toolbar](https://github.com/w3c/aria-practices/pull/887)
+    * Has failing checks
+    * We should at least have stub regression tests
+* [PR 945: carousel](https://github.com/w3c/aria-practices/pull/945)
+    * Has conflicts
+    * 927 also has conflicts
+    * Do we need 927?
+* [PR 947 for index of examples](https://github.com/w3c/aria-practices/pull/947)
+* [PR 946: Add Stylelint](https://github.com/w3c/aria-practices/pull/946)
 
 ### Issue triage
+
+If time remaining ...
 
 * Triage 5 newest issues
 * Triaged issues have:
