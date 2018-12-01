@@ -49,6 +49,7 @@ If time remaining ...
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/11/26-aria-apg-minutes.html)
 * [Prior meeting (November 12) minutes](https://www.w3.org/2018/11/12-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
