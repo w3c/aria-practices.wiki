@@ -28,12 +28,12 @@ Lots of progress, thanks to Jon:
 
 Let's discuss the checklist, what should be added, who should do what and when.
 
-### Carousel
+### Update on other release 3 priorities
 
-### Switch
-
-### Index
-
+* Carousel
+* Switch
+* Index of examples
+* Bug fixes
 ### Issue triage
 
 If time remaining ...
