@@ -3,13 +3,36 @@
 ## aria-at (canIUse) project
 
 * [Call to participate in ARIA and Assistive Technology Community Group](https://www.w3.org/community/aria-at/2018/11/30/call-for-participation-in-aria-and-assistive-technologies-community-group/)
+* If you join as a W3C member, it goes through your AC rep.
 
-### Release 3
+### Release 3 Schedule
 
-* Toolbar
-* Carousel
-* Switch
-* Index
+* We have a significant amount of work nearly ready.
+* Behind on editorial reviews, partly due to Matt having computer problems.
+* So we can get it all in, proposing pushing publication off to early January; will raise in ARIA editor's meeting on Wednesday.
+
+### Radios in toolbars
+
+* [Issue 949 proposes that we change radio pattern for radiogroup inside toolbar](https://github.com/w3c/aria-practices/issues/949)
+* Carolyn points out there is precedence for radios that behave differently in toolbars.
+
+### Toolbar
+
+Lots of progress, thanks to Jon:
+
+* Merged [pull 887](https://github.com/w3c/aria-practices/pull/887) into the feature branch issue541-toolbar-redesign.
+* [Example preview is now available in issue541-toolbar-redesign branch](https://raw.githack.com/w3c/aria-practices/issue541-toolbar-redesign/examples/toolbar/toolbar.html).
+* Closed issue 541: [Toolbar Example: Use button elements and add other types of elements, such as link and checkbox](https://github.com/w3c/aria-practices/issues/541)
+* Closed issue 847: [Toolbar Example: Bugs with keyboard support, aria-disabled, and aria-label](https://github.com/w3c/aria-practices/issues/847)
+* Updated [review issue 539](https://github.com/w3c/aria-practices/issues/539) with link to feature branch and checklist.
+
+Let's discuss the checklist, what should be added, who should do what and when.
+
+### Carousel
+
+### Switch
+
+### Index
 
 ### Issue triage
 
