@@ -21,4 +21,4 @@ Targetted for completion in December 2018, the [APG 1.1 release 3 milestone](htt
 | [Add multi-select tree example](https://github.com/w3c/aria-practices/issues/735) | Jon is working on initial proposal |
 | [Add window Splitter example](https://github.com/w3c/aria-practices/issues/130) | Assigned to James Nurthen |
 | [Add index of roles, states, and properties](https://github.com/w3c/aria-practices/issues/752) | Jon has made initial proposal; review pending. |
-| [Add regression testing to build process](https://github.com/w3c/aria-practices/projects/26) | Matt managing Bocoup Contract to complete in October |
+| [Add regression testing to build process](https://github.com/w3c/aria-practices/projects/26) | Complete - Matt managing Bocoup Contract to complete in October |
