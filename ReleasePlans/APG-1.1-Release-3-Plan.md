@@ -13,7 +13,7 @@ Targetted for completion in December 2018, the [APG 1.1 release 3 milestone](htt
 | [Restructure accordion to eliminate `dl` element](https://github.com/w3c/aria-practices/issues/815) | Complete |
 | [Add carousel pattern](https://github.com/w3c/aria-practices/issues/43) | First draft in review |
 | [Add carousel example](https://github.com/w3c/aria-practices/issues/458) | Jon incorporating feedback from first review |
-| [Add Toolbar example](https://github.com/w3c/aria-practices/issues/539) | Final review about to begin|
+| [Add Toolbar pattern and example](https://github.com/w3c/aria-practices/issues/539) | Final review about to begin|
 | [Add date picker pattern](https://github.com/w3c/aria-practices/issues/57) | Jon's  first draft in review working on first draft |
 | [Add date picker example](https://github.com/w3c/aria-practices/issues/34) | Jon's first draft in review |
 | [Add input assistance guidance and example form](https://github.com/w3c/aria-practices/issues/252) | Jon incorporating feedback from first review |
