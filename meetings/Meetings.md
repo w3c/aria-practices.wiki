@@ -2,7 +2,9 @@
 
 ### December 2018 Meetings
 
+* [[December 17, 2018 Agenda|December-17,-2018-Meeting]]
 * [[December 10, 2018 Agenda|December-10,-2018-Meeting]]
+* [December 10, 2018 minutes](https://www.w3.org/2018/12/10-aria-apg-minutes.html)
 * [[December 3, 2018 Agenda|December-3,-2018-Meeting]]
 * [December 3, 2018 Minutes](https://www.w3.org/2018/12/03-aria-apg-minutes.html)
 
