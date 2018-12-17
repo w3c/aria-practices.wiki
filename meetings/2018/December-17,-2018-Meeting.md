@@ -56,6 +56,7 @@ Upcoming reviews:
 
 Start at 10:20 -- 5 minutes.
 
+* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/carousel-v2/aria-practices.html#carousel)
 * Separated terms into their own subsection following the examples subsection
 * in other patterns where we have term definitions, e.g., accordion, the definitions are the last part of the description.
 * Proposing a terms section to:
