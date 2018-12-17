@@ -10,7 +10,7 @@ Start at 10:03 -- 2 minutes.
 
 Start at 10:05 -- 3 minutes.
 
-* [Survey]()
+* [Survey](https://goo.gl/forms/DcaQcfKlx97Zh2LW2)
 * Choose your 3 preferred options.
 * If needed, we will run a second survey with only 3 options.
 
