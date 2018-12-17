@@ -56,7 +56,7 @@ Upcoming reviews:
 
 Start at 10:20 -- 5 minutes.
 
-* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/carousel-v2/aria-practices.html#carousel)
+* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/issue43-add-carousel-pattern/aria-practices.html#carousel)
 * Separated terms into their own subsection following the examples subsection
 * in other patterns where we have term definitions, e.g., accordion, the definitions are the last part of the description.
 * Proposing a terms section to:
@@ -67,7 +67,7 @@ Start at 10:20 -- 5 minutes.
 
 Start at 10:25 -- 10 minutes.
 
-* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/carousel-v2/aria-practices.html#carousel)
+* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/issue43-add-carousel-pattern/aria-practices.html#carousel)
 * Due to wide variety of designs, removed the specific tab sequence guidance.
 * Because we don't know what components will be in a carousel, referencing other patterns.
 
@@ -75,7 +75,7 @@ Start at 10:25 -- 10 minutes.
 
 Start at 10:35 -- 20 minutes
 
-* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/carousel-v2/aria-practices.html#carousel)
+* [Current draft of carousel pattern](https://raw.githack.com/w3c/aria-practices/issue43-add-carousel-pattern/aria-practices.html#carousel)
 * Made multiple changes that need discussion
 * Added guidance to use aria-roledescription:
     * Matches aria-roledescription guidance in [ARIA spec](http://w3c.github.io/aria/#aria-roledescription)
