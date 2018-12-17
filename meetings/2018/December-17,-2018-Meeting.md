@@ -19,17 +19,38 @@ Start at 10:05 -- 3 minutes.
 Start at 10:08 -- 12 minutes.
 
 * Monday December 17: Last day to start final editorial reviews for New patterns, examples, and guidance sections.
-    * Radio pattern change in review: [pull request 952](https://github.com/w3c/aria-practices/pull/952)
-    * Carousel pattern in review
-    * Carousel example
-    * Toolbar example
-    * Index
-    * Other? [Plan page on wiki](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan)
 * Tuesday Jan 8: Final reviews close; approved changes are merged to master, change logs are complete.
 * Wednesday Jan 9: Matt sends CFC request to Joanie.
 * Thursday Jan 10: Encourage reviews for CFC in ARIA WG meeting.
 * Wednesday Jan 16: CFC closes.
 * Thursday Jan 17: Assuming WG consensus to publish, Michael Publishes on w3.org.
+
+Outstanding Reviews:
+
+* Revised radio pattern in review: [pull request 952](https://github.com/w3c/aria-practices/pull/952)
+    * Reviews by Ann and Mark complete, thank you!
+    * Waiting on review from Carolyn.
+* New carousel pattern in review: [Pull Request #957](https://github.com/w3c/aria-practices/pull/957)
+    * Waiting on 4 reviews (Ann, Jon, Mark, Michiel)
+* New indexes of examples in review: [Pull Request #951](https://github.com/w3c/aria-practices/pull/951)
+    * Are the package.json changes necessary?
+    * Sort role, state and property arrays? Investigate aria.query?
+
+Upcoming reviews:
+
+1. Carousel example 1:
+    1. Need Jon to copy examples/carousel/example-1 into the issue458-add-carousel-example branch (See [comment in issue 43](https://github.com/w3c/aria-practices/issues/43#issuecomment-446748139))
+    2. Then might need Jon to make adjustments to match pattern after today's discussions of carousel.
+    3. Then Matt will make final edits, create pull request, and assign reviewers.
+2. Redesigned Toolbar example
+    1. Matt still needs to make final edits, create pull request, and assign reviewers.
+3. Possibly carousel example 2
+    1. Need Jon to copy examples/carousel/example-2 into the issue955-add-tabbed-carousel-example branch (See [comment in issue 43](https://github.com/w3c/aria-practices/issues/43#issuecomment-446748139))
+    2. Then might need Jon to make adjustments to match pattern after today's discussions of carousel.
+    3. Then Matt will make final edits, create pull request, and assign reviewers.
+4. Possibly date picker
+5. Only other work to make it into release 3 will probably be simple bugs and editorial issues.
+6. [Plan page on wiki](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan)
 
 ### Terms subsection in carousel pattern
 
