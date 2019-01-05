@@ -99,6 +99,7 @@ Start at 10:55 -- 5 minutes.
 
 ## Meeting Resources
 
+* [This meeting's minutes](https://www.w3.org/2018/12/17-aria-apg-minutes.html)
 * [Prior meeting (December 10) minutes](https://www.w3.org/2018/12/10-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
