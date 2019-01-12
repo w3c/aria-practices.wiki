@@ -3,6 +3,7 @@
 ### January 2019 Meetings
 
 * [[January 7, 2019 Agenda|January-7,-2019-Meeting]]
+* [January 7, 2019 Minutes](https://www.w3.org/2019/01/07-aria-apg-minutes.html)
 
 ## 2018 Meetings
 
