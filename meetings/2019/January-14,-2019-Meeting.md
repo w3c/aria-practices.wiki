@@ -1,7 +1,5 @@
 ## Agenda for January 14, 2019
 
-**DRAFT AGENDA; Revisions Pending**
-
 Setup and review agenda -- 3 minutes.
 
 ### Final Release 3 Prep
@@ -14,20 +12,33 @@ Start at 10:03 -- 22 minutes.
 * Monday Jan 21: CFC closes.
 * Tuesday Jan 22: Assuming WG consensus to publish, Michael Publishes on w3.org.
 
-Release 3 major features:
+Release 3 major changes and additions:
 
-* Revised radio pattern: [pull request 952](https://github.com/w3c/aria-practices/pull/952)
-* New carousel pattern: [Pull Request #957](https://github.com/w3c/aria-practices/pull/957)
-* Carousel example 1
+* Restructured accordion merged into master: [Pull request 900](https://github.com/w3c/aria-practices/pull/900)
+* Revised radio pattern:
+    * [pull request 952](https://github.com/w3c/aria-practices/pull/952)
+    * 3 of 4 requested reviews complete.
+    * Merge?
 * Redesigned Toolbar example
+    * [Pull request 950](https://github.com/w3c/aria-practices/pull/950)
+    * Two of 5 requested reviews complete.
+    * Merge?
+* New carousel pattern:
+    * [Pull Request #957](https://github.com/w3c/aria-practices/pull/957)
+    * 3 of 4 requested reviews complete.
+    * merge?
+* Carousel example 1
+    * [Pull request 958](https://github.com/w3c/aria-practices/pull/958)
+    * 3 of 5 requested reviews complete
+    * Merge?
 * New indexes of examples merged into master: [Pull Request #951](https://github.com/w3c/aria-practices/pull/951)
-* Restructured accordion merged into master
 
 ### Release 4 plan
 
 Start at 10:25 -- 15 minutes.
 
-[Release 3 Plan page on wiki](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan)
+* [Release 3 Plan page on wiki](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-3-Plan)
+* Start discussion of priorities for similar release 4 plan
 
 ### How the task force works
 
