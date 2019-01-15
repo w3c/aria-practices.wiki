@@ -9,3 +9,4 @@ The GitHub issues mentioned in the commits are links when accessed from the comm
 * [[June 2017 public working draft change log|Change-Log-for-June-2017-Working-Draft]]
 * [[December 2017 Authoring Practices 1.1 Note Release 1 Change Log|Change-Log-for-December-2017-Note-Release-1]]
 * [[July 2018 Authoring Practices 1.1 Note Release 2 Change Log|Change-Log-for-July-2018-APG-1.1-Note-Release-2]]
+* [[January 2019 Authoring Practices 1.1 Note Release 3 Change Log|Change-Log-for-January-2019-APG-1.1-Note-Release-3]]
