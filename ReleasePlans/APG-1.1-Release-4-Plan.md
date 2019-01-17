@@ -1,8 +1,8 @@
 # Plan Summary
 
-**Updated August 26, 2018**
+**Updated January 17, 2019**
 
-Targetted for completion in December 2018, the [APG 1.1 release 4 milestone](https://github.com/w3c/aria-practices/milestone/8) includes the following objectives.
+Targetted for completion in July 2019, the [APG 1.1 release 4 milestone](https://github.com/w3c/aria-practices/milestone/8) includes the following objectives.
 
 | Objective | Status and Comments |
 | --- | --- |
