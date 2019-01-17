@@ -6,7 +6,7 @@ Targetted for completion in July 2019, the [APG 1.1 release 4 milestone](https:/
 
 | Objective | Status and Comments |
 | --- | --- |
-| Fix [bugs in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+3%22+label%3Abug+label%3A%22code+example%22) | 13 open/3 closed |
+| Fix [bugs in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Abug+label%3A%22code+example%22) | 13 open/3 closed |
 | Address outstanding [questions about published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+3%22+label%3Aquestion) | 37 open/1 closed |
 | Fix [editorial issues in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+3%22+label%3Aeditorial) | 14 open/0 closed |
 | [Add regression testing to build process](https://github.com/w3c/aria-practices/projects/26) | Ready to ship - Six features to do remain in the project |
