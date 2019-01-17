@@ -16,7 +16,7 @@
 !APG 1.1 Release 4
 |[[APG-1.1-Release-4-Plan|July 2019 Release Plan]]
 |-
-!APG 1.2 Working Draft 2
+!APG 1.2 Working Draft 3
 |[https://github.com/w3c/aria-practices/milestone/9 December 2018 Milestone]
 |}
 
@@ -25,9 +25,6 @@
 {|
 !Deliverable
 !Release Plan
-|-
-!APG 1.1 Release 4
-|[https://github.com/w3c/aria-practices/milestone/8 June 2019 Milestone]
 |-
 !APG 2.0
 |[https://github.com/w3c/aria-practices/milestone/2 APG 2.0 Milestone]
