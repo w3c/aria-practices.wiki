@@ -44,9 +44,6 @@
 * Published July 26, 2018
 * [[APG-1.1-Release-2-Plan | July 2018 Release Plan]]
 |-
-![https://www.w3.org/TR/2018/NOTE-wai-aria-practices-1.1-20180726/ APG 1.1 Release 3]
-|
-|-
 ![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 1]
 |
 * Published July 19, 2018
