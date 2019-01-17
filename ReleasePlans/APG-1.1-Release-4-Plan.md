@@ -11,7 +11,6 @@ Targetted for completion in July 2019, the [APG 1.1 release 4 milestone](https:/
 | Fix [editorial issues in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+3%22+label%3Aeditorial) | 14 open/0 closed |
 | [Add regression testing to build process](https://github.com/w3c/aria-practices/projects/26) | Ready to ship - Six features to do remain in the project |
 | [Restructure accordion to eliminate `dl` element](https://github.com/w3c/aria-practices/issues/815) | Complete |
-| [Add toolbar pattern and example](https://github.com/w3c/aria-practices/issues/539) | Final review |
 | [Add date picker pattern](https://github.com/w3c/aria-practices/issues/57) | Jon's  first draft in review working on first draft |
 | [Add date picker example](https://github.com/w3c/aria-practices/issues/34) | Jon's first draft in review |
 | [Add input assistance guidance and example form](https://github.com/w3c/aria-practices/issues/252) | Jon incorporating feedback from first review |
