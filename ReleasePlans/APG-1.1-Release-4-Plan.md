@@ -13,7 +13,7 @@ Targetted for completion in July 2019, the [APG 1.1 release 4 milestone](https:/
 | [Add date picker example(#34)](https://github.com/w3c/aria-practices/issues/34) | Jon's first draft in review |
 | [Add input assistance guidance and example form(#252)](https://github.com/w3c/aria-practices/issues/252) | Jon incorporating feedback from first review |
 | [Add spinbutton example(#125)](https://github.com/w3c/aria-practices/issues/125) | Gerard is working on PR |
-| [Add switch design pattern(#162)](https://github.com/w3c/aria-practices/issues/162) | Review in progress |
+| [Add switch design pattern(#162)](https://github.com/w3c/aria-practices/issues/162) | First draft is done |
 | [Add Switch Example(#243)](https://github.com/w3c/aria-practices/issues/243) | Jon incorporating feedback from first review |
 | [Add multi-select tree example(#735)](https://github.com/w3c/aria-practices/issues/735) | Jon is working on initial proposal |
 | [Add window Splitter example9(#130)](https://github.com/w3c/aria-practices/issues/130) | Assigned to James Nurthen |
