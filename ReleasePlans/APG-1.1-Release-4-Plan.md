@@ -9,13 +9,13 @@ Targetted for completion in July 2019, the [APG 1.1 release 4 milestone](https:/
 | Fix [bugs in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Abug+label%3A%22code+example%22) | 3 open/0 closed |
 | Address outstanding [questions about published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Aquestion) | 0 open/0 closed |
 | Fix [editorial issues in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+3%22+label%3Aeditorial) | 14 open/0 closed |
-| [Add date picker pattern](https://github.com/w3c/aria-practices/issues/57) | Jon's  first draft in review working on first draft |
-| [Add date picker example](https://github.com/w3c/aria-practices/issues/34) | Jon's first draft in review |
+| [Add date picker pattern(#57)](https://github.com/w3c/aria-practices/issues/57) | Jon's  first draft in review working on first draft |
+| [Add date picker example(#34)](https://github.com/w3c/aria-practices/issues/34) | Jon's first draft in review |
 | [Add input assistance guidance and example form](https://github.com/w3c/aria-practices/issues/252) | Jon incorporating feedback from first review |
-| [Add spinbutton example](https://github.com/w3c/aria-practices/issues/125) | Gerard is working on PR |
-| [Add switch design pattern](https://github.com/w3c/aria-practices/issues/162) | Review in progress |
-| [Add Switch Example](https://github.com/w3c/aria-practices/issues/243) | Jon incorporating feedback from first review |
-| [Add multi-select tree example](https://github.com/w3c/aria-practices/issues/735) | Jon is working on initial proposal |
-| [Add window Splitter example](https://github.com/w3c/aria-practices/issues/130) | Assigned to James Nurthen |
+| [Add spinbutton example(#125)](https://github.com/w3c/aria-practices/issues/125) | Gerard is working on PR |
+| [Add switch design pattern(#162)](https://github.com/w3c/aria-practices/issues/162) | Review in progress |
+| [Add Switch Example(#243)](https://github.com/w3c/aria-practices/issues/243) | Jon incorporating feedback from first review |
+| [Add multi-select tree example(#735)](https://github.com/w3c/aria-practices/issues/735) | Jon is working on initial proposal |
+| [Add window Splitter example9(#130)](https://github.com/w3c/aria-practices/issues/130) | Assigned to James Nurthen |
 
 
