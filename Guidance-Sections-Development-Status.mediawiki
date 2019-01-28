@@ -19,7 +19,7 @@
 * Name calculation
 * Name from content vs name from author
 |-
-!User Input Assistance and Validation
+!Validating and Assisting User Input
 |WIP by Jon
 <br>[https://github.com/w3c/aria-practices/issues/252 Issue 252]
 |
@@ -28,7 +28,7 @@
 * aria-invalid
 * aria-errormessage
 |-
-!Describing Widget Features
+!Communicating Widget Capabilities, e.g., Autocompletion, Multiple Selection
 |Not Started
 * [https://github.com/w3c/aria-practices/issues/77 Issue 77]
 * [https://github.com/w3c/aria-practices/issues/167 Issue 167]
@@ -42,7 +42,7 @@
 * aria-multiselectable
 * aria-orientation
 |-
-!Describing Range Widgets, e.g., Sliders
+!Communicating Limits and Values for Range Elements
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/255 Issue 255]
 |
@@ -51,7 +51,7 @@
 * aria-valuenow
 * aria-valuetext
 |-
-!Communicating Widget States
+!Communicating Widget States, e.g., Selected, Checked, Disabled
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/254 Issue 254]
 |
@@ -81,7 +81,7 @@
 <br>[https://github.com/w3c/aria-practices/issues/259 Issue 259]
 |aria-level
 |-
-!Describing Tables and grids
+!Communicating Table and grid Attributes
 |Complete
 <br>[https://github.com/w3c/aria-practices/issues/65 Issue 65]
 |
@@ -93,7 +93,7 @@
 * aria-rowindex
 * aria-rowspan
 |-
-!Communicating Dynamic Content Changes, e.g., Alerts, Chat Messages
+!Communicating Dynamic Content Changes, e.g., Live Regions, Alerts, Chats
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/78 Issue 78]
 |
@@ -112,7 +112,7 @@
 <br>[https://github.com/w3c/aria-practices/issues/260 Issue 260]
 |aria-modal
 |-
-!Hiding Content from Assistive Technologies
+!Controling Visibility of Content to Assistive Technologies, e.g., aria-hidden
 |Not Started
 <br>[https://github.com/w3c/aria-practices/issues/258 Issue 258]
 |aria-hidden
