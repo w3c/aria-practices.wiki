@@ -30,11 +30,14 @@ Start at 10:13 -- 20 minutes
 
 Start at 10:33 -- 24 minutes.
 
+* [Date picker combobox grid example that uses a button in a gridcell to represent a day](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
+* [Alternative date picker combobox grid example that uses just the gridcell to represent a day](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples-no-button/examples/datepicker/datepicker.html)
+
 ### Future meetings and other business
 
 Start at 10:57 -- 3 minutes.
 
-* Next meeting: February 11: Agenda includes PR review tutorial, Other topics?
+* Next meeting: [[February 11 Agenda|February-11,-2019-Meeting]] includes PR review tutorial, Other topics?
 * No meeting February 18 do to US President's day holiday
 * Other business for future agendas?
 
