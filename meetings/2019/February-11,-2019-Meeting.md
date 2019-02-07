@@ -16,7 +16,7 @@ Start at 10:06 - 5 minutes
 
 ### Issue triage
 
-Start at 10:11 -- 20 minutes
+Start at 10:11 -- 10 minutes
 
 * Triage open issues missing labels
 * Triaged issues have:
@@ -25,6 +25,16 @@ Start at 10:11 -- 20 minutes
     * A milestone indicating target resolution date
     * If related to a pattern or code example, it is assigned to a project.
 * [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
+
+### Date Picker Combo Box Example
+
+Start at 10:21 -- 10 minutes
+
+*[Develop example of date picker design pattern using a combobox that opens a dialog](https://github.com/w3c/aria-practices/issues/34)
+* Questions we have:
+    *Where should focus go after a date is chosen from the grid in the dialog? If it goes to the text field, that pops open mobile keyboards. If it goes to the down arrow icon, it is confusing for screen reader and keyboard users who moved focus into the dialog from the text field with down arrow.
+    * When should the dialog be visually displayed? It is very common for calendars to display when the text field is focused or clicked. Does that mean the user has to move focus out of the input to get the calendar to disappear?
+* [A link to the comment](https://github.com/w3c/aria-practices/issues/34#issuecomment-460387017)
 
 ### Editorial guidelines -- Comma and Quote Placement
 
