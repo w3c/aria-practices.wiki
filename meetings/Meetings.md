@@ -4,6 +4,7 @@
 
 * [[February 11 Agenda|February-11,-2019-Meeting]]
 * [[February 4, 2019 Agenda|February-4,-2019-Meeting]]
+* [February 4, 2019 Minutes](https://www.w3.org/2019/02/04-aria-apg-minutes.html)
 
 ### January 2019 Meetings
 
