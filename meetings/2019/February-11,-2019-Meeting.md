@@ -54,7 +54,9 @@ Start at 10:36 -- 4 minutes.
 
 Start at 10:40 -- 20 minutes
 
-People who are proficient at PR review may drop if they like.
+People who are proficient at PR review may drop if they like. Although, it would be nice to have a couple to stay around and contribute to the discussion.
+
+[Training Pull Request 985](https://github.com/w3c/aria-practices/pull/985)
 
 ## Meeting Resources
 
