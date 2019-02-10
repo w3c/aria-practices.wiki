@@ -10,9 +10,11 @@ Start at 10:03 -- 3 minutes
 
 Start at 10:06 - 5 minutes
 
-* Branch clean up and maintenance
-* Editor config integration into build process
-* CSpell integration into build process
+* Update on [pull 856 to integrate editor config into build process](https://github.com/w3c/aria-practices/pull/856)
+   * Are there unintentional changes to binaries?
+   * Do we have eclint and eslint fixing running automatically? If so, when? Where is that controlled?
+* After merging 856 to master, Matt will merge to all active branches.
+* Next house keeping task: [Pull 841to integrate CSpell into build process](https://github.com/w3c/aria-practices/pull/841)
 
 ### Issue triage
 
@@ -44,9 +46,9 @@ Start at 10:31 -- 5 minutes
 Start at 10:36 -- 4 minutes.
 
 * No meeting February 18 due to US President's day holiday.
-* Next meeting: February 25: Agenda includes editorial process ttutorial, other topics?
-* No meeting March 11 do to CSUN
+* Next meeting: [[February 25 agenda|February-25,-2019-Meeting]]. Other topics?
 * Other business for future agendas?
+* No meeting March 11 do to CSUN
 
 ### PR Review Tutorial
 
