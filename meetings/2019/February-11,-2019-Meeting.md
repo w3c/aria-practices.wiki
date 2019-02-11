@@ -40,9 +40,9 @@ Start at 10:21 -- 10 minutes
 
 ### Editorial guidelines -- Comma and Quote Placement
 
-* The specific section to look at is [CMS section 6.9](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec009.html).
-
 Start at 10:31 -- 5 minutes
+
+* The specific section to look at is [CMS section 6.9](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec009.html).
 
 ### Future meetings and other business
 
