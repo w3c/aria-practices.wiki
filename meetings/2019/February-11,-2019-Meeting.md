@@ -16,9 +16,19 @@ Start at 10:06 - 5 minutes
 * After merging 856 to master, Matt will merge to all active branches.
 * Next house keeping task: [Pull 841to integrate CSpell into build process](https://github.com/w3c/aria-practices/pull/841)
 
-### Issue triage
+
+### Date Picker Combo Box Example
 
 Start at 10:11 -- 10 minutes
+
+* [Develop example of date picker design pattern using a combobox that opens a dialog issue #34](https://github.com/w3c/aria-practices/issues/34)
+* Questions we have:
+    * Where should focus go after a date is chosen from the grid in the dialog? If it goes to the text field, that pops open mobile keyboards. If it goes to the down arrow icon, it is confusing for screen reader and keyboard users who moved focus into the dialog from the text field with down arrow.
+    * When should the dialog be visually displayed? It is very common for calendars to display when the text field is focused or clicked. Does that mean the user has to move focus out of the input to get the calendar to disappear?
+
+### Issue triage
+
+Start at 10:21 -- 10 minutes
 
 * Triage open issues missing labels
 * Triaged issues have:
@@ -27,15 +37,6 @@ Start at 10:11 -- 10 minutes
     * A milestone indicating target resolution date
     * If related to a pattern or code example, it is assigned to a project.
 * [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
-
-### Date Picker Combo Box Example
-
-Start at 10:21 -- 10 minutes
-
-* [Develop example of date picker design pattern using a combobox that opens a dialog issue #34](https://github.com/w3c/aria-practices/issues/34)
-* Questions we have:
-    * Where should focus go after a date is chosen from the grid in the dialog? If it goes to the text field, that pops open mobile keyboards. If it goes to the down arrow icon, it is confusing for screen reader and keyboard users who moved focus into the dialog from the text field with down arrow.
-    * When should the dialog be visually displayed? It is very common for calendars to display when the text field is focused or clicked. Does that mean the user has to move focus out of the input to get the calendar to disappear?
 
 ### Editorial guidelines -- Comma and Quote Placement
 
