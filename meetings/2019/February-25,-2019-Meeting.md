@@ -54,9 +54,7 @@ Goal: Help more people participate and contribute; help project subteams deliver
 
 Start at 10:55 -- 5 minutes.
 
-*CodePen link: https://codepen.io/Moiety/pen/LaPvWy
-*Debug link: https://s.codepen.io/Moiety/debug/4b0ba1c28c9d8e50cf7e54f925728aea
-
+*[Tooltip example at CodePen](https://codepen.io/Moiety/pen/LaPvWy)
 
 ## Meeting Resources
 
