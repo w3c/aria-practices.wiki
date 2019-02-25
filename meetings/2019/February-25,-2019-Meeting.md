@@ -43,7 +43,7 @@ Start at 10:37 -- 5 minutes.
 Start at 10:42 -- 3 minutes.
 
 * Next meeting is on March 4: Agenda topics?
-* No meeting March 11 do to CSUN
+* No meeting March 11 due to CSUN
 * Other business for future agendas?
 
 ### Editorial process training
