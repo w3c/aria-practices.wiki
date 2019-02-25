@@ -31,9 +31,16 @@ Discuss what should be included in a date picker pattern. Given there are so man
 * Does it need a keyboard section?
 * Does it need a  roles, states, and properties section?
 
+### Tooltip Pattern Example
+
+Start at 10:37 -- 5 minutes.
+
+* [Tooltip example at CodePen](https://codepen.io/Moiety/pen/LaPvWy)
+
+
 ### Future meetings and other business
 
-Start at 10:37 -- 3 minutes.
+Start at 10:42 -- 3 minutes.
 
 * Next meeting is on March 4: Agenda topics?
 * No meeting March 11 do to CSUN
@@ -41,7 +48,7 @@ Start at 10:37 -- 3 minutes.
 
 ### Editorial process training
 
-Start at 10:40 -- 15 minutes.
+Start at 10:45 -- 15 minutes.
 
 Goal: Help more people participate and contribute; help project subteams deliver more in less time by submitting PRs that need less editorial work.
 
@@ -50,11 +57,6 @@ Goal: Help more people participate and contribute; help project subteams deliver
 * Style consistency
 * Information architecture Consistency
 
-### Tooltip Pattern Example
-
-Start at 10:55 -- 5 minutes.
-
-* [Tooltip example at CodePen](https://codepen.io/Moiety/pen/LaPvWy)
 
 ## Meeting Resources
 
