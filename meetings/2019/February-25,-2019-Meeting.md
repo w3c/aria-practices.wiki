@@ -41,7 +41,7 @@ Start at 10:37 -- 3 minutes.
 
 ### Editorial process training
 
-Start at 10:40 -- 20 minutes.
+Start at 10:40 -- 15 minutes.
 
 Goal: Help more people participate and contribute; help project subteams deliver more in less time by submitting PRs that need less editorial work.
 
@@ -49,6 +49,14 @@ Goal: Help more people participate and contribute; help project subteams deliver
 * What do we look for in editorial review?
 * Style consistency
 * Information architecture Consistency
+
+### Tooltip Pattern Example
+
+Start at 10:55 -- 5 minutes.
+
+*CodePen link: https://codepen.io/Moiety/pen/LaPvWy
+*Debug link: https://s.codepen.io/Moiety/debug/4b0ba1c28c9d8e50cf7e54f925728aea
+
 
 ## Meeting Resources
 
