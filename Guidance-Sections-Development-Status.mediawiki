@@ -6,7 +6,7 @@
 !Covers Attributes
 |-
 !Labeling and Describing
-|Not Started
+|WIP by zcorpan
 * [https://github.com/w3c/aria-practices/issues/74 Issue 74]
 * [https://github.com/w3c/aria-practices/issues/70 Issue 70]
 |
