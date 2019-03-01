@@ -32,6 +32,8 @@ Start at 10:10 -- 10  minutes
 
 Start at 10:30 -- 10 minutes
 
+* [Date Picker Design Pattern](https://raw.githack.com/w3c/aria-practices/issue57-date-picker-design-pattern/aria-practices.html#date_picker) 
+
 ### Labeling and Describing Guidance
 
 Start at 10:20 -- 10 Minutes
