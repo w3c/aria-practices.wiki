@@ -35,7 +35,6 @@ Start at 10:37 -- 5 minutes.
 
 * [Tooltip example at CodePen](https://codepen.io/Moiety/pen/LaPvWy)
 
-
 ### Future meetings and other business
 
 Start at 10:42 -- 3 minutes.
@@ -48,13 +47,14 @@ Start at 10:42 -- 3 minutes.
 
 Start at 10:45 -- 15 minutes.
 
+Note: post-poned to March 4 due to lack of time.
+
 Goal: Help more people participate and contribute; help project subteams deliver more in less time by submitting PRs that need less editorial work.
 
 * Discuss editorial guidelines.
 * What do we look for in editorial review?
 * Style consistency
 * Information architecture Consistency
-
 
 ## Meeting Resources
 
