@@ -40,8 +40,8 @@ Start at 10:30 -- 10 minutes
 
 Start at 10:40 -- 3 minutes.
 
-* Next meeting is on March 18: Agenda topics?
 * No meeting March 11 due to CSUN
+* [[Draft agenda for Next meeting on March 18|March-18,-2019-Meeting]]
 * Other business for future agendas?
 
 ### Editorial process training
