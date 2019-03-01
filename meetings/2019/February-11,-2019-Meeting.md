@@ -63,6 +63,7 @@ People who are proficient at PR review may drop if they like. Although, it would
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/02/11-aria-apg-minutes.html)
 * [Prior meeting (February 4) minutes](https://www.w3.org/2019/02/04-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)

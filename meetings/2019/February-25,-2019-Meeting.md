@@ -1,7 +1,5 @@
 ## Agenda for February 25, 2019
 
-**Draft Agenda**
-
 Setup and review agenda -- 3 minutes.
 
 ### House keeping update
@@ -60,6 +58,8 @@ Goal: Help more people participate and contribute; help project subteams deliver
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/02/25-aria-apg-minutes.html)
+* [Prior meeting (February 11) minutes](https://www.w3.org/2019/02/11-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
