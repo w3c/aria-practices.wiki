@@ -28,13 +28,13 @@ Start at 10:10 -- 10  minutes
     * If related to a pattern or code example, it is assigned to a project.
 * [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
 
-### Labeling and Describing Guidance
-
-Start at 10:20 -- 10 Minutes
-
 ### Date Picker Example
 
 Start at 10:30 -- 10 minutes
+
+### Labeling and Describing Guidance
+
+Start at 10:20 -- 10 Minutes
 
 ### Future meetings and other business
 
