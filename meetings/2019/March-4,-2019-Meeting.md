@@ -1,18 +1,19 @@
 ## Agenda for March 4, 2019
 
-**Incomplete Draft**
-
 Setup and review agenda -- 3 minutes.
 
 ### Introductions
 
 Start at 10:03 -- 3 minutes
 
+We have a new member from Bocoup -- Simon Pieters (AKA zcorpan on GitHub).
+
 ### House keeping update
 
 Start at 10:06 -- 4 minutes
 
 * Wrap up EditorConfig integration into Travis
+   * Question: do we want git touching all files to normalize line endings?
 * CSpell integration into build process
 * Rename aria-practices.html to index.html
 
@@ -37,6 +38,8 @@ Start at 10:30 -- 10 minutes
 ### Labeling and Describing Guidance
 
 Start at 10:20 -- 10 Minutes
+
+* [Partial draft of labeling guidance](https://github.com/w3c/aria-practices/blob/713aa1feae522bac2b340efce0a39361d55b7a3d/draft-labelling-describing.md)
 
 ### Future meetings and other business
 
