@@ -55,6 +55,7 @@ Start at 10:43 -- 17 minutes.
 
 Goal: Help more people participate and contribute; help project subteams deliver more in less time by submitting PRs that need less editorial work.
 
+* [Style conventions for the ARIA Authoring Practices Guide](https://github.com/w3c/aria-practices/wiki/APG-Editorial-Style-Guidelines)
 * Discuss editorial guidelines.
 * What do we look for in editorial review?
 * Style consistency
