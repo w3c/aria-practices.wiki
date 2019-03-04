@@ -31,13 +31,13 @@ Start at 10:10 -- 10  minutes
 
 ### Date Picker Example
 
-Start at 10:30 -- 10 minutes
+Start at 10:20 -- 10 minutes
 
 * [Date Picker Design Pattern](https://raw.githack.com/w3c/aria-practices/issue57-date-picker-design-pattern/aria-practices.html#date_picker) 
 
 ### Labeling and Describing Guidance
 
-Start at 10:20 -- 10 Minutes
+Start at 10:30 -- 10 Minutes
 
 * [Partial draft of labeling guidance](https://github.com/w3c/aria-practices/blob/713aa1feae522bac2b340efce0a39361d55b7a3d/draft-labelling-describing.md)
 
