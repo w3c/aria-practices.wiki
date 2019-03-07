@@ -33,9 +33,8 @@ Examples:
 * "moves focus to the next element"
 * "activates the button that has focus"
 * "executes the command associated with the button" 
-Do not word like:
-* <kbd>Up Arrow</kbd>: will move to the previous item.
-* Not: <kbd>Up Arrow</kbd> moves you up.
+* Good phrasing: "<kbd>Up Arrow</kbd>: will move to the previous item."
+* Bad phrasing: "<kbd>Up Arrow</kbd> moves you up."
 
 When making a list of key behaviors in a design pattern:
 * Formatted as a list.
