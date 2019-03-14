@@ -46,6 +46,7 @@
 !Communicating Limits and Values for Range Elements
 |WIP by Bocoup
 <br>[https://github.com/w3c/aria-practices/issues/255 Issue 255]
+<br>[https://github.com/w3c/aria-practices/pull/1000 PR 1000]
 |
 * aria-valuemax
 * aria-valuemin
