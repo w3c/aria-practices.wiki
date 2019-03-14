@@ -6,9 +6,10 @@
 !Covers Attributes
 |-
 !Labeling and Describing
-|WIP by zcorpan
+|WIP by Bocoup
 * [https://github.com/w3c/aria-practices/issues/74 Issue 74]
 * [https://github.com/w3c/aria-practices/issues/70 Issue 70]
+* [https://github.com/w3c/aria-practices/pull/994 PR 994]
 |
 * aria-label
 * aria-labelledby
@@ -43,7 +44,7 @@
 * aria-orientation
 |-
 !Communicating Limits and Values for Range Elements
-|Not Started
+|WIP by Bocoup
 <br>[https://github.com/w3c/aria-practices/issues/255 Issue 255]
 |
 * aria-valuemax
@@ -52,7 +53,7 @@
 * aria-valuetext
 |-
 !Communicating Widget States, e.g., Selected, Checked, Disabled
-|Not Started
+|WIP by Bocoup
 <br>[https://github.com/w3c/aria-practices/issues/254 Issue 254]
 |
 * aria-selected
@@ -113,7 +114,7 @@
 |aria-modal
 |-
 !Controling Visibility of Content to Assistive Technologies, e.g., aria-hidden
-|Not Started
+|WIP by Bocoup
 <br>[https://github.com/w3c/aria-practices/issues/258 Issue 258]
 |aria-hidden
 |-
