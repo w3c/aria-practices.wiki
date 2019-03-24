@@ -24,8 +24,13 @@ Start at 10:07 -- 15  minutes
 
 ### Date Picker Design Pattern and Example
 
-Start at 10:22 -- 10 minutes
+Start at 10:22 -- 5 minutes
 * [Updated date picker example](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
+
+### Carousel Example
+
+Start at 10:27 -- 5 minutes
+[Updated carousel example](https://raw.githack.com/w3c/aria-practices/issue1007-visible-pause-carousel/examples/carousel/carousel-1/carousel-1.html)
 
 ### Review of Bocoup Sprint 1
 
