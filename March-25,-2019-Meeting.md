@@ -1,7 +1,5 @@
 ## Agenda for March 25, 2019
 
-**Incomplete Draft**
-
 Setup and review agenda -- 3 minutes.
 
 ### House keeping update
