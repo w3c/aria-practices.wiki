@@ -34,7 +34,7 @@ Start at 10:32 -- 25 Minutes
 
 Start at 10:57 -- 3 minutes.
 
-* Next meeting is on March 25: Agenda topics?
+* Next meeting is on April 1: Agenda topics?
 * Other business for future agendas?
 
 ## Meeting Resources
