@@ -22,9 +22,10 @@ Start at 10:07 -- 15  minutes
     * If related to a pattern or code example, it is assigned to a project.
 * [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
 
-### Date Picker Design Pattern
+### Date Picker Design Pattern and Example
 
 Start at 10:22 -- 10 minutes
+* [Updated date picker example](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
 
 ### Review of Bocoup Sprint 1
 
