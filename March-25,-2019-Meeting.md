@@ -34,7 +34,7 @@ Start at 10:27 -- 5 minutes
 
 Start at 10:32 -- 25 Minutes
 
-* [labeling and describing](https://github.com/w3c/aria-practices/pull/994)
+* [Labeling and describing](https://github.com/w3c/aria-practices/pull/994)
 * [Guidelines for range related properties](https://github.com/w3c/aria-practices/pull/1000)
 * [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1003)
 
