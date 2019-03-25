@@ -31,10 +31,13 @@ Start at 10:27 -- 5 minutes
 * [Updated carousel example](https://raw.githack.com/w3c/aria-practices/issue1007-visible-pause-carousel/examples/carousel/carousel-1/carousel-1.html)
 
 ### Review of Bocoup Sprint 1
+
+Start at 10:32 -- 25 Minutes
+
 * [labeling and describing](https://github.com/w3c/aria-practices/pull/994)
 * [Guidelines for range related properties](https://github.com/w3c/aria-practices/pull/1000)
 * [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1003)
-Start at 10:32 -- 25 Minutes
+
 
 ### Future meetings and other business
 
