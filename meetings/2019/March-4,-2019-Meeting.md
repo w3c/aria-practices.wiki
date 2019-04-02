@@ -45,8 +45,8 @@ Start at 10:30 -- 10 Minutes
 
 Start at 10:40 -- 3 minutes.
 
-* No meeting March 11 due to CSUN
-* [[Draft agenda for Next meeting on March 18|March-18,-2019-Meeting]]
+* No meeting March 11 nor March 18 due to CSUN
+* [[Draft agenda for Next meeting on March 25|March-25,-2019-Meeting]]
 * Other business for future agendas?
 
 ### Editorial process training
@@ -63,6 +63,7 @@ Goal: Help more people participate and contribute; help project subteams deliver
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/03/04-aria-apg-minutes.html)
 * [Prior meeting (February 25) minutes](https://www.w3.org/2019/02/25-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)

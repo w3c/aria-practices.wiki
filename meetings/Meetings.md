@@ -3,7 +3,9 @@
 ### March 2019 Meetings
 
 * [[March 25, 2019 Agenda|March-25,-2019-Meeting]]
+* [March 25, 2019 Minutes](https://www.w3.org/2019/03/25-aria-apg-minutes.html)
 * [[March 4, 2019 Agenda|March-4,-2019-Meeting]]
+* [March 4, 2019 Minutes](https://www.w3.org/2019/03/04-aria-apg-minutes.html)
 
 ### February 2019 Meetings
 
