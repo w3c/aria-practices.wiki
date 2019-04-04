@@ -7,9 +7,9 @@ Setup and review agenda -- 3 minutes.
 
 Start at 10:03 -- 10 minutes
 
-Meter, subscript, superscript, insertion, and deletion are all now im ARIA 1.2 master.
-
-Discuss what type of guidance is needed for each and the plan to provide it so these roles can be included in the next ARIA 1.2 working draft publication.
+* Meter, subscript, superscript, insertion, and deletion are all now im ARIA 1.2 master.
+* See [ARIA 1.2 plans for role parity](https://github.com/w3c/aria/wiki/Plans-regarding-role-parity)
+* Discuss what type of guidance is needed for each and the plan to provide it so these roles can be included in the next ARIA 1.2 working draft publication.
 
 ### Labeling and describing guidance
 
