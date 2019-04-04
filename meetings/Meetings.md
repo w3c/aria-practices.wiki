@@ -2,7 +2,10 @@
 
 ### April 2019 Meetings
 
+* [[April 23, 2019 Agenda|April-23,-2019-Meeting]]
+* [[April 9, 2019 Agenda|April-9,-2019-Meeting]]
 * [[April 2, 2019 Agenda|April-2,-2019-Meeting]]
+* [ April 2, 2019 Minutes](https://www.w3.org/2019/04/02-aria-apg-minutes.html)
 
 ### March 2019 Meetings
 
