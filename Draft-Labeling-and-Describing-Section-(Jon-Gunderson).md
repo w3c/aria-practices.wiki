@@ -265,5 +265,10 @@ In the `aria-errormessage` example the error message is rendered visually and th
 
 ### `title` attribute example
 
+The `title` attribute will define an accessible description when it is not being used as part of the accessible name computation.   The `title` is used by most browser to create a visible tooltip and so authors should be aware that the tooltip information will be communicated to assistive technology users as an accessible description.  In the following example the accessible name is defined by the `aria-label` attribute and the `title` attribute will define the accessible description "Come and explore the all new Our World social media service".
 
+Example:
+```
+<a aria-label="our world social media" href="#" title="Come and explore the all new Our World social media service"><span class="icon-our-world"></span></div>
+```
 
