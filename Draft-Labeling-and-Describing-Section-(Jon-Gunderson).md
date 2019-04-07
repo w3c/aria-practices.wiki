@@ -40,7 +40,7 @@ The `aria-label` technique is useful when:
 
 ### `aria-labelledby` attribute
 
-The `aria-labelledby` attribute references other content elements on the page to define an accessible name through the use of IDREFs.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The technique requires having ids on the content elements for the control or widget to reference.   
+The `aria-labelledby` attribute references other content elements on the page to define an accessible name through the use of IDREFs.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The technique requires having ids on the content elements for the control or widget to reference.  The `aria-labelledby` technique includes the ability to reference other form controls and widgets and instead of the text content of the element being used in the name computation, the value of the form control is used.  For example, referencing a textbox with the value "3" would result in the number "3" being included in the concatenation of the text for the accessible name.     
 
 The following `aria-labelledby` example demonstrates defining the accessible name "Maxium Price" to a slider widget by referencing the `max_price` IDREF on the `div` element. 
 
@@ -149,7 +149,16 @@ Example:
 
 Grouping labels provide a accessible name for a group of controls and is based on the concepts of `fieldset/legend` group labeling elements in HTML5.   Screen readers typically speak group labels once when keyboard focus moves from an element outside the group to one of the form controls or widgets inside the group of controls.  This is an important technique to help users of assistive identify form controls and widgets with the same accessible name with in a web page.   A common example is  shipping and billing address.  The shipping and billing address form fields contain the same controls (e.g. name, address, city, state, country, zip code).  The use of grouping labels helps users of screen reader understand when they are in the billing address versus the shipping address field.   
 
-### `group` and `radiogroup` elements
+### `group` and `radiogroup` roles
+
+The `group` and `radiogroup` roles are used on container elements for the collection of related form controls.  
+
+Example:
+
+```
+
+
+```
 
 ### `fieldset/legend` elements (ARIA 1.2)
 
