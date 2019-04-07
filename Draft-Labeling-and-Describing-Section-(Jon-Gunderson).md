@@ -147,13 +147,14 @@ Example:
  
 ## Grouping Labels
 
-Grouping label 
-
-### `fieldset/legend` elements
+Grouping labels provide a accessible name for a group of controls and is based on the concepts of `fieldset/legend` group labeling elements in HTML5.   Screen readers typically speak group labels once when keyboard focus moves from an element outside the group to one of the form controls or widgets inside the group of controls.  This is an important technique to help users of assistive identify form controls and widgets with the same accessible name with in a web page.   A common example is  shipping and billing address.  The shipping and billing address form fields contain the same controls (e.g. name, address, city, state, country, zip code).  The use of grouping labels helps users of screen reader understand when they are in the billing address versus the shipping address field.   
 
 ### `group` and `radiogroup` elements
 
-### `legend` role
+### `fieldset/legend` elements (ARIA 1.2)
+
+### `legend` role (ARIA 1.2)
+
 
 ## Accessible Description
 
