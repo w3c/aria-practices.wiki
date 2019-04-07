@@ -6,11 +6,12 @@ This section will describe the following labeling techniques and their priority 
 
 * Text Content
 * `aria-label` attribute
-* `aria-labelledby` attibute
+* `aria-labelledby` attribute
 * `title` attribute`
 * `label` element
 * `label` role
 
+In general the visible label should be used to provide the accessible label to assistive technologies.   The synchronization of the visible label and the accessible label helps reduce confusion when screen reader users and sighted users are working with each other on the same form or web application.  There are cases where there are no visible labels or the visible labels are insufficient to describe the purpose of the form controls and widgets to users of assistive technologies.
 
 ### Text Content
 
@@ -34,6 +35,7 @@ Example:
 
 The `aria-label` technique is useful when:
 1. Visible text content is not available for a label.
+1. Visible labels are insufficient in describing the purpose of the form control.
 2. Repairing existing web resources with unlabeled form controls and widgets and updating or adding content is being minimized.
 
 ### `aria-labelledby` attribute
