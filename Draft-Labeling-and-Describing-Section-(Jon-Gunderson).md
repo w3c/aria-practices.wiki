@@ -7,7 +7,7 @@ Screen readers speak or display in Braille the role and accessible name of HTML 
 ### `label` role
 
 
-### Grouping Labels
+## Grouping Labels
 
 
 ## Accessible Description
