@@ -58,7 +58,7 @@ The following `aria-labelledby` example demonstrates defining the accessible nam
 
 ```
 
-The following `aria-labelledby` example demonstrates a set of questions laid out in table format referencing multiple content elements.  The computed accessible name for the first checkbox is "yes 9:00am daily meeting availability" and the second checkbox is "maybe 9:00am daily meeting availability". 
+The following `aria-labelledby` example demonstrates a set of questions laid out in tabular layout referencing multiple content elements.  The computed accessible name by concatenating the text content of the IDREFS, so the for the first checkbox is references `yes`, `t1` and `dma` IDs and computes the accessible name "yes 9:00am daily meeting availability" and the second checkbox is changes the first reference to `maybe` and computes the accessible name "maybe 9:00am daily meeting availability". 
 
 ```
 <p id="dma">Daily meeting availability:</p>
