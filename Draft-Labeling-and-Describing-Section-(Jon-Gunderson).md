@@ -156,9 +156,7 @@ The `group` and `radiogroup` roles are used on container elements for the collec
 The following example is a group of radio button widgets within a `radiogroup` grouping role with the related radio buttons descendants of the grouping element.   A screen reader would speak the question "What is 2 times 3" when focus first moved to one of the radio buttons in the group. 
 
 Example:
-
 ```
-
 <div role="radiogroup" aria-labelledby="quest">
 
   <div id="quest">How much is 2 times 3</div>
@@ -168,13 +166,52 @@ Example:
   <div role="radio">6</div>
   <div role="radio">9</div>
 </div>
-
 ```
-
-### `fieldset/legend` elements (ARIA 1.2)
 
 ### `legend` role (ARIA 1.2)
 
+The `legend` role has been proposed as a new role in ARIA 1.2 and provides a means to define an accessible name for the `group` and `radiogroup` roles through one of two methods:
+
+1. The element with role `legend` is a descendant element of the element with the grouping role.
+1. The element with role `legend` is referenced by the element with the grouping role using `aria-labelledby` technique.
+
+The following example is a group of radio button widgets within a `radiogroup` grouping role with the related radio buttons descendants of the grouping element.  In this example the element with role `legend` is defining the accessible name for the element with the `radiogroup` role.   A screen reader would speak the question "What is 2 times 3" when focus first moved to one of the radio buttons in the group. 
+
+Example:
+```
+<div role="radiogroup">
+
+  <div role="legend">How much is 2 times 3</div>
+
+  <div role="radio">2</div>
+  <div role="radio">3</div>
+  <div role="radio">6</div>
+  <div role="radio">9</div>
+</div>
+```
+
+The use of the `legend` role in this example does not require the use of IDs and IREFs.
+
+### `fieldset/legend` elements (ARIA 1.2)
+
+The `fieldset` element has the default role of `group` and the `legend` has the default role of `legend' so they can be used instead of the role attributes for defining a grouping label for a set of form controls.
+
+The following example is a group of radio button widgets using a `fieldset` element and a descendant `legend' element.   A screen reader would speak the question "What is 2 times 3" when focus first moved to one of the radio buttons in the group. 
+
+Example:
+```
+<fieldset>
+
+  <legend>How much is 2 times 3</legend>
+
+  <div role="radio">2</div>
+  <div role="radio">3</div>
+  <div role="radio">6</div>
+  <div role="radio">9</div>
+</fieldset>
+```
+
+The use of the use of the `fieldset` and `legend` elements uses HTML elements with the native semantics for defining a group label for related form controls and widgets.
 
 ## Accessible Description
 
