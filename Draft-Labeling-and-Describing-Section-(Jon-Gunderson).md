@@ -151,12 +151,23 @@ Grouping labels provide a accessible name for a group of controls and is based o
 
 ### `group` and `radiogroup` roles
 
-The `group` and `radiogroup` roles are used on container elements for the collection of related form controls.  
+The `group` and `radiogroup` roles are used on container elements for the collection of related form controls.  The accessible name for the group uses the same accessible name techniques found in the previous section on "Accessible Name".
+
+The following example is a group of radio button widgets within a `radiogroup` grouping role with the related radio buttons descendants of the grouping element.   A screen reader would speak the question "What is 2 times 3" when focus first moved to one of the radio buttons in the group. 
 
 Example:
 
 ```
 
+<div role="radiogroup" aria-labelledby="quest">
+
+  <div id="quest">How much is 2 times 3</div>
+
+  <div role="radio">2</div>
+  <div role="radio">3</div>
+  <div role="radio">6</div>
+  <div role="radio">9</div>
+</div>
 
 ```
 
