@@ -48,7 +48,12 @@ The following `aria-labelledby` example demonstrates defining the accessible nam
 
 <div id="max_price">Maximum Price</div>
 ...
-<div role="slider" aria-labelledby="max_price" aria-valuemin="0" aria-valuenow="100" aria-valuemax="500"></div>
+<div role="slider" 
+     aria-labelledby="max_price" 
+     aria-valuemin="0" 
+     aria-valuenow="100" 
+     aria-valuemax="500">
+</div>
 ...
 
 ```
