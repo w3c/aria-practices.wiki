@@ -230,8 +230,13 @@ In the `aria-describedby` attribute example the description describes the date f
 ```
 <label>
   Date
-  <input type="text" placeholder="mmm/dd/yyyy" value="2019 September 29th" aria-describedby="date_format">
-  <span class="sr-only" id="date_format">the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year</span>
+  <input type="text" 
+         placeholder="mmm/dd/yyyy" 
+         aria-describedby="date_format">
+  <span class="sr-only" 
+        id="date_format">
+    the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year
+  </span>
 </label>  
 ```
 
@@ -242,9 +247,19 @@ In the `aria-errormessage` example the error message is rendered visually and th
 ```
 <label>
   Date
-  <input type="text" placeholder="mmm/dd/yyyy" value="2019 September 29th" aria-describedby="date_format" aria-errormessage="date-error">
-  <span class="sr-only" id="date_format">the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year</span>
-  <span id="date_error" role="status">The date you entered in not a valid date format, the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year</span>
+  <input type="text" 
+         placeholder="mmm/dd/yyyy" 
+         value="2019 September 29th" 
+         aria-describedby="date_format" 
+         aria-errormessage="date-error">
+  <span id="date_format"
+        class="sr-only" >
+    the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year
+  </span>
+  <span id="date_error" 
+        role="status">
+    The date you entered in not a valid date format, the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year
+  </span>
 </label>  
 ```
 
