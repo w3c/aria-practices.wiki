@@ -44,8 +44,8 @@ The `aria-labelledby` attribute references other content elements on the page to
 
 The following `aria-labelledby` example demonstrates defining the accessible name "Maxium Price" to a slider widget by referencing the `max_price` IDREF on the `div` element. 
 
+Example:
 ```
-
 <div id="max_price">Maximum Price</div>
 ...
 <div role="slider" 
@@ -58,8 +58,9 @@ The following `aria-labelledby` example demonstrates defining the accessible nam
 
 ```
 
-The following `aria-labelledby` example demonstrates a set of questions laid out in tabular layout referencing multiple content elements.  The computed accessible name by concatenating the text content of the IDREFS, so the for the first checkbox is references `yes`, `t1` and `dma` IDs and computes the accessible name "yes 9:00am daily meeting availability" and the second checkbox is changes the first reference to `maybe` and computes the accessible name "maybe 9:00am daily meeting availability". 
+The following `aria-labelledby` example demonstrates a set of questions laid out in tabular layout referencing multiple content elements.  The `aria-labelledby` technique overrides all other accessible naming techniques.  The computed accessible name by concatenating the text content of the IDREFS, so the for the first checkbox is references `yes`, `t1` and `dma` IDs and computes the accessible name "yes 9:00am daily meeting availability" and the second checkbox is changes the first reference to `maybe` and computes the accessible name "maybe 9:00am daily meeting availability". 
 
+Example:
 ```
 <p id="dma">Daily meeting availability:</p>
 <table role="presentation">
@@ -102,10 +103,27 @@ The following `aria-labelledby` example demonstrates a set of questions laid out
 
 ### `title` attribute
 
+The `title` attribute is only used in the accessible name computation if no other labeling techniques are available to compute and accessible name.  I is similar to using `aria-label` attribute, but many browsers use the `title` attribute to generate a visible tooltip when a user hovers a pointing device over the element.  The following example demonstrates adding an accessible name to a social media link that uses a CSS content technique for he visible label using the `title` attribute. 
+
+Example:
+```
+<a title="our world social media" href="#"><span class="icon-our-world"></span></div>
+```
+
 ### `Label` Element (ARIA 1.2)
+
+The use of the `label` element define an accessible name for widgets in addition to standard HTML form controls is being proposed in the ARIA 1.2.  The `label` element can be used in two ways to provide an accessible name:
+
+1. By reference using the `label` elements `for` attribute.
+1. By encapsulation when the `label` element is an ancestor of aria widget roles that support the encapsulation techniques, for example `checkbox`, 'radio` and `link` roles. 
 
 ### `label` role (ARIA 1.2)
 
+The use of the `label` role to define an accessible name for a ARIA widget is proposed in the ARIA 1.2.  The `label` role can be used in two ways to provide an accessible name:
+
+1. By reference using the element with role `label` using an `aria-labelledby` technique.
+1. By encapsulation when the element with role `label` is an ancestor of an aria widget role that support the encapsulation technique, for example `checkbox`, 'radio` and `link` roles. 
+ 
 ## Grouping Labels
 
 ### `fieldset/legend` elements
