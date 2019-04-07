@@ -269,6 +269,10 @@ The `title` attribute will define an accessible description when it is not being
 
 Example:
 ```
-<a aria-label="our world social media" href="#" title="Come and explore the all new Our World social media service"><span class="icon-our-world"></span></div>
+<a aria-label="our world social media" 
+   href="#" 
+   title="Come and explore the all new Our World social media service">
+  <span class="icon-our-world"></span>
+</div>
 ```
 
