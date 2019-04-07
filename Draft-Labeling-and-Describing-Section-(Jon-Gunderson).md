@@ -11,7 +11,7 @@ This section will describe the following labeling techniques and their priority 
 * `label` element
 * `label` role
 
-In general the visible label should be used to provide the accessible label to assistive technologies.   The synchronization of the visible label and the accessible label helps reduce confusion when screen reader users and sighted users are working with each other on the same form or web application.  There are cases where there are no visible labels or the visible labels are insufficient to describe the purpose of the form controls and widgets to users of assistive technologies.  Web resources that were designed with out accessibility features may be easier to remediate using the `aria-label` and `aria-labelledby` techniques since it minimizes modifying existing markup on the page or application. 
+In general the visible label should be used to provide the accessible name to assistive technologies.   The synchronization of the visible label and the accessible name helps reduce confusion when screen reader users and sighted users are working with each other on the same form or web application.  There are cases where there are no visible labels or the visible labels are insufficient to describe the purpose of the form controls and widgets.  Web resources that were designed with out accessibility features may be easier to remediate using the `aria-label` and `aria-labelledby` techniques since it minimizes modifying existing markup on the page or application. 
 
 ### Text Content
 
@@ -40,7 +40,47 @@ The `aria-label` technique is useful when:
 
 ### `aria-labelledby` attribute
 
-The
+The `aria-labelledby` attribute references other content elements on the page to define an accessible name.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The following `aria-labelledby` example demonstrates a set of questions laid out in table format.
+
+```
+<p id="dma">Daily meeting availability:</p>
+<table role="presentation">
+<tr>
+  <td></td>
+  <td id="yes">Yes</td>
+  <td id="maybe">Maybe</td>
+  <td id="no">No</td>
+</tr>
+<tr>
+  <td id="t1">
+    9:00am 
+  </td>
+  <td>
+    <input type="checkbox" aria-labelledby="yes t1 dma">
+  <td>
+  <td>
+    <input type="checkbox" aria-labelledby="maybe t1 dma">
+  <td>
+  <td>
+    <input type="checkbox" aria-labelledby="no t1 dma">
+  <td>
+</tr>
+<tr>
+  <td id="t2">
+    10:00am 
+  </td>
+  <td>
+    <input type="checkbox" aria-labelledby="yes t2 dma">
+  <td>
+  <td>
+    <input type="checkbox" aria-labelledby="maybe t2 dma">
+  <td>
+  <td>
+    <input type="checkbox" aria-labelledby="no t2 dma">
+  <td>
+</tr>
+...
+```
 
 ### `title` attribute
 
