@@ -221,10 +221,34 @@ Accessible descriptions is a text string commonly used to provide additional inf
 1. `aria-errormessage` attribute is essentially the same as `aria-descibedby` attribute, but it provides a means for screen readers to identify the description as an error message.  Screen reader are often configured by their users not speak accessible descriptions, especially on familiar web pages and applications to reduce the amount of verbal "noise" they need to listen too.  But error messages are different, they should not be ignored, so by identify error information screen readers can speak this information even when other description information is not spoken.
 1. `title` attribute is used for the accessible description when it is not being used to compute the accessible name.
   
-### `aria-describedby` attribute
+### `aria-describedby` attribute example
 
-### `aria-errormessage` attribute
+A typical screen reader when configured a
 
-### `title` attribute
+In the `aria-describedby` attribute example the description describes the date format that is displayed using the `placeholder` attribute for people who can see the form control.  The description is hidden off screen using the "sr-only" class name, who's properties are defined by the author in a CSS style sheet. 
+
+```
+<label>
+  Date
+  <input type="text" placeholder="mmm/dd/yyyy" value="2019 September 29th" aria-describedby="date_format">
+  <span class="sr-only" id="date_format">the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year</span>
+</label>  
+```
+
+### `aria-errormessage` attribute example
+
+In the `aria-errormessage` example the error message is rendered visually and the `aria-errormessage` attribute references the visible message.  The `span` element also defines the `status` role, so the error message will be spoken when it first appears on the screen.  The error message will be spoken when the textbox receives keyboard focus.
+
+```
+<label>
+  Date
+  <input type="text" placeholder="mmm/dd/yyyy" value="2019 September 29th" aria-describedby="date_format" aria-errormessage="date-error">
+  <span class="sr-only" id="date_format">the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year</span>
+  <span id="date_error" role="status">The date you entered in not a valid date format, the format for the date is 1 or 2 digit month, back slash, 1 or 2 digit day, back slash and 4 digit year</span>
+</label>  
+```
+
+### `title` attribute example
+
 
 
