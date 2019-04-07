@@ -25,14 +25,20 @@ The text content technique is very powerful and useful to an author, since it re
 
 ### `aria-label` attribute
 
-For aria widget roles that can have their accessible name defined from "content", like `checkbox`, `radio` and `link`, the descendant text content of the element is used to compute the accessible name.   The following `checkbox` role example demonstrates the use of the text content technique to provide a screen reader with the information to speak or display in Braille "I agree to terms of service".
+The `aria-label` attribute is explicitly defines the accessible name for a form control or widget using a text string.   The `aria-label` technique overrides the "text content", `label` element and `label` role techniques.  The following example demonstrates using the `aria-label` for a social media link that uses a CSS content techniques for the visual label.
 
 Example:
 ```
-<div role="checkbox">I agree to terms of service</div>
+<a aria-label="our world social media" href="#"><span class="icon-our-world"></span></div>
 ```
 
+The `aria-label` technique is useful when:
+1. Visible text content is not available for a label.
+2. Repairing existing web resources with unlabeled form controls and widgets and updating or adding content is being minimized.
+
 ### `aria-labelledby` attribute
+
+The
 
 ### `title` attribute
 
