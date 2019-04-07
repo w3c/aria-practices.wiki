@@ -117,14 +117,37 @@ The use of the `label` element define an accessible name for widgets in addition
 1. By reference using the `label` elements `for` attribute.
 1. By encapsulation when the `label` element is an ancestor of aria widget roles that support the encapsulation techniques, for example `checkbox`, 'radio` and `link` roles. 
 
+The following example demonstrating using the `label` element encapsulation technique to define the accessible name "I want to receive text message announcements on flight and schedule changes"
+
+Example:
+```
+<label>
+  <div role="checkbox" aria-checked="false">
+  I want to receive text message announcements on flight and schedule changes
+</label>
+```
+
+
 ### `label` role (ARIA 1.2)
 
 The use of the `label` role to define an accessible name for a ARIA widget is proposed in the ARIA 1.2.  The `label` role can be used in two ways to provide an accessible name:
 
 1. By reference using the element with role `label` using an `aria-labelledby` technique.
 1. By encapsulation when the element with role `label` is an ancestor of an aria widget role that support the encapsulation technique, for example `checkbox`, 'radio` and `link` roles. 
+
+The following example demonstrating using the `label` role technique to define the accessible name "I want to receive text message announcements on flight and schedule changes"
+
+Example:
+```
+<div role="label">
+  <div role="checkbox" aria-checked="false">
+  I want to receive text message announcements on flight and schedule changes
+</div>
+```
  
 ## Grouping Labels
+
+Grouping label 
 
 ### `fieldset/legend` elements
 
