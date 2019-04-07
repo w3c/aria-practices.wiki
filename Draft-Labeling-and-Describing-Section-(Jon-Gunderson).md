@@ -14,7 +14,7 @@ This section will describe the following labeling techniques and their priority 
 
 ### Text Content
 
-For aria widget roles that can have their accessible name define from "content", like `checkbox`, `radio` and `link`, the descendant text content of the element with the widget role is used to compute the accessible name.   In the following example of a `checkbox` role, the accessible name read or displayed by the screen reader will be "I agree to terms of service". 
+For aria widget roles that can have their accessible name defined from "content", like `checkbox`, `radio` and `link`, the descendant text content of the element is used to compute the accessible name.   The following `checkbox` role example demonstrates the use of the text content technique to provide a screen reader with the information to speak or display in Braille "I agree to terms of service". 
 
 Example:
 ```
