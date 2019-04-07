@@ -40,7 +40,20 @@ The `aria-label` technique is useful when:
 
 ### `aria-labelledby` attribute
 
-The `aria-labelledby` attribute references other content elements on the page to define an accessible name.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The following `aria-labelledby` example demonstrates a set of questions laid out in table format.
+The `aria-labelledby` attribute references other content elements on the page to define an accessible name through the use of IDREFs.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The technique requires having ids on the content elements for the control or widget to reference.   
+
+The following `aria-labelledby` example demonstrates defining the accessible name "Maxium Price" to a slider widget. 
+
+```
+
+<div id="max_price">Maximum Price</div>
+...
+<div role="slider" aria-labelledby="max_price" aria-valuemin="0" aria-valuenow="100" aria-valuemax="500"></div>
+...
+
+```
+
+The following `aria-labelledby` example demonstrates a set of questions laid out in table format referencing multiple content elements.  The computed accessible name for the first checkbox is "yes 9:00am daily meeting availability" and the second checkbox is "maybe 9:00am daily meeting availability". 
 
 ```
 <p id="dma">Daily meeting availability:</p>
