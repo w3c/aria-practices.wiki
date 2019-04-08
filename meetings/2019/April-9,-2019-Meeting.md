@@ -13,7 +13,7 @@ Start at 11:03 -- 10 minutes
 
 ### Issue triage
 
-Start at 10:13 -- 17  minutes
+Start at 11:13 -- 17  minutes
 
 * Triage open issues missing labels
 * Triaged issues have:
