@@ -11,9 +11,21 @@ Start at 10:03 -- 10 minutes
 * See [ARIA 1.2 plans for role parity](https://github.com/w3c/aria/wiki/Plans-regarding-role-parity)
 * Discuss what type of guidance is needed for each and the plan to provide it so these roles can be included in the next ARIA 1.2 working draft publication.
 
+### Issue triage
+
+Start at 10:13 -- 17  minutes
+
+* Triage open issues missing labels
+* Triaged issues have:
+    * One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
+    * One of the labels that indicates part of APG: code example, pattern, guidance
+    * A milestone indicating target resolution date
+    * If related to a pattern or code example, it is assigned to a project.
+* [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
+
 ### Labeling and describing guidance
 
-Start at 10:13 -- 22 minutes
+Start at 10:30 -- 22 minutes
 
 Detailed discussion of current draft of labeling and describing guidance:
 * Structure and approach
@@ -24,18 +36,6 @@ Links:
 * [Guidance content preview](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
 * [Jon Gunderson's suggestion](https://github.com/w3c/aria-practices/wiki/Draft-Labeling-and-Describing-Section-(Jon-Gunderson)) 
 * [Pull request 994](https://github.com/w3c/aria-practices/pull/994)
-
-### Issue triage
-
-Start at 10:35 -- 20  minutes
-
-* Triage open issues missing labels
-* Triaged issues have:
-    * One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
-    * One of the labels that indicates part of APG: code example, pattern, guidance
-    * A milestone indicating target resolution date
-    * If related to a pattern or code example, it is assigned to a project.
-* [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
 
 ### Future meetings and other business
 
