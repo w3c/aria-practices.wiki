@@ -5,7 +5,7 @@ Setup and review agenda -- 3 minutes.
 
 ### ARIA 1.2 roles
 
-Start at 10:03 -- 10 minutes
+Start at 11:03 -- 10 minutes
 
 * Meter, subscript, superscript, insertion, and deletion are all now im ARIA 1.2 master.
 * See [ARIA 1.2 plans for role parity](https://github.com/w3c/aria/wiki/Plans-regarding-role-parity)
@@ -25,7 +25,7 @@ Start at 10:13 -- 17  minutes
 
 ### Labeling and describing guidance
 
-Start at 10:30 -- 22 minutes
+Start at 11:30 -- 22 minutes
 
 Detailed discussion of current draft of labeling and describing guidance:
 * Structure and approach
@@ -39,7 +39,7 @@ Links:
 
 ### Future meetings and other business
 
-Start at 10:55 -- 5 minutes.
+Start at 11:55 -- 5 minutes.
 
 * Next meeting is on April 16: Agenda topics?
 * Other business for future agendas?
