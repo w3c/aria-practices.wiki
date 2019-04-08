@@ -22,7 +22,7 @@ Detailed discussion of current draft of labeling and describing guidance:
 
 Links:
 * [Guidance content preview](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
-* [Jon Gunderson's suggestion](https://github.com/w3c/aria-practices/wiki/Draft-Labeling-and-Describing-Section-(Jon-Gunderson) 
+* [Jon Gunderson's suggestion](https://github.com/w3c/aria-practices/wiki/Draft-Labeling-and-Describing-Section-(Jon-Gunderson)) 
 * [Pull request 994](https://github.com/w3c/aria-practices/pull/994)
 
 ### Issue triage
