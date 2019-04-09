@@ -17,7 +17,7 @@ In general the visible label should be used to provide the accessible name to as
 
 For aria widget roles that can have their accessible name defined from "content", like `checkbox`, `radio` and `link`, the descendant text content of the element is used to compute the accessible name.   The following `checkbox` role example demonstrates the use of the text content technique to provide a screen reader with the information to speak or display in Braille "I agree to terms of service". 
 
-Example:
+#### Example: Text Content
 ```
 <div role="checkbox">I agree to terms of service</div>
 ```
@@ -28,7 +28,7 @@ The text content technique is very powerful and useful to an author, since it re
 
 The `aria-label` attribute is explicitly defines the accessible name for a form control or widget using a text string.   The `aria-label` technique overrides the "text content", `label` element and `label` role techniques.  The following example demonstrates using the `aria-label` for a social media link that uses a CSS content techniques for the visual label.
 
-#### Example 1:
+#### Example: `aria-label` attribute
 ```
 <a aria-label="our world social media" href="#"><span class="icon-our-world"></span></div>
 ```
@@ -42,7 +42,8 @@ The `aria-label` technique is useful when:
 
 The `aria-labelledby` attribute references other content elements on the page to define an accessible name through the use of IDREFs.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The technique requires having ids on the content elements for the control or widget to reference.  The `aria-labelledby` technique includes the ability to reference other form controls and widgets and instead of the text content of the element being used in the name computation, the value of the form control is used.  For example, referencing a textbox with the value "3" would result in the number "3" being included in the concatenation of the text for the accessible name.     
 
-#### Example 2:
+#### Example 1: `aria-labellledby` attribute
+
 The following `aria-labelledby` example demonstrates defining the accessible name "Maxium Price" to a slider widget by referencing the `max_price` IDREF on the `div` element. 
 
 ```
@@ -58,7 +59,8 @@ The following `aria-labelledby` example demonstrates defining the accessible nam
 
 ```
 
-#### Example 3:
+#### Example 2: `aria-labelledby` attribute
+
 The following `aria-labelledby` example demonstrates a set of questions laid out in tabular layout referencing multiple content elements.  The `aria-labelledby` technique overrides all other accessible naming techniques.  The computed accessible name by concatenating the text content of the IDREFS, so the for the first checkbox is references `yes`, `t1` and `dma` IDs and computes the accessible name "yes 9:00am daily meeting availability" and the second checkbox is changes the first reference to `maybe` and computes the accessible name "maybe 9:00am daily meeting availability". 
 
 ```
@@ -105,7 +107,7 @@ The following `aria-labelledby` example demonstrates a set of questions laid out
 
 The `title` attribute is only used in the accessible name computation if no other labeling techniques are available to compute and accessible name.  I is similar to using `aria-label` attribute, but many browsers use the `title` attribute to generate a visible tooltip when a user hovers a pointing device over the element.  The following example demonstrates adding an accessible name to a social media link that uses a CSS content technique for he visible label using the `title` attribute. 
 
-#### Example 4:
+#### Example: `title` attribute
 ```
 <a title="our world social media" href="#"><span class="icon-our-world"></span></div>
 ```
@@ -117,9 +119,9 @@ The use of the `label` element define an accessible name for widgets in addition
 1. By reference using the `label` elements `for` attribute.
 1. By encapsulation when the `label` element is an ancestor of aria widget roles that support the encapsulation techniques, for example `checkbox`, 'radio` and `link` roles. 
 
+#### Example: `label` element
 The following example demonstrating using the `label` element encapsulation technique to define the accessible name "I want to receive text message announcements on flight and schedule changes"
 
-Example:
 ```
 <label>
   <div role="checkbox" aria-checked="false">
@@ -135,9 +137,10 @@ The use of the `label` role to define an accessible name for a ARIA widget is pr
 1. By reference using the element with role `label` using an `aria-labelledby` technique.
 1. By encapsulation when the element with role `label` is an ancestor of an aria widget role that support the encapsulation technique, for example `checkbox`, 'radio` and `link` roles. 
 
+#### Example: `label` role
+
 The following example demonstrating using the `label` role technique to define the accessible name "I want to receive text message announcements on flight and schedule changes"
 
-Example:
 ```
 <div role="label">
   <div role="checkbox" aria-checked="false">
