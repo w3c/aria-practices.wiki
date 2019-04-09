@@ -178,9 +178,10 @@ The `legend` role has been proposed as a new role in ARIA 1.2 and provides a mea
 1. The element with role `legend` is a descendant element of the element with the grouping role.
 1. The element with role `legend` is referenced by the element with the grouping role using `aria-labelledby` technique.
 
+#### Example: `radiogroup` role
+
 The following example is a group of radio button widgets within a `radiogroup` grouping role with the related radio buttons descendants of the grouping element.  In this example the element with role `legend` is defining the accessible name for the element with the `radiogroup` role.   A screen reader would speak the question "What is 2 times 3" when focus first moved to one of the radio buttons in the group. 
 
-Example:
 ```
 <div role="radiogroup">
 
@@ -199,9 +200,10 @@ The use of the `legend` role in this example does not require the use of IDs and
 
 The `fieldset` element has the default role of `group` and the `legend` has the default role of `legend' so they can be used instead of the role attributes for defining a grouping label for a set of form controls.
 
+#### Example: `fieldset/legend` elements
+
 The following example is a group of radio button widgets using a `fieldset` element and a descendant `legend' element.   A screen reader would speak the question "What is 2 times 3" when focus first moved to one of the radio buttons in the group. 
 
-Example:
 ```
 <fieldset>
 
@@ -224,7 +226,7 @@ Accessible descriptions is a text string commonly used to provide additional inf
 1. `aria-errormessage` attribute is essentially the same as `aria-descibedby` attribute, but it provides a means for screen readers to identify the description as an error message.  Screen reader are often configured by their users not speak accessible descriptions, especially on familiar web pages and applications to reduce the amount of verbal "noise" they need to listen too.  But error messages are different, they should not be ignored, so by identify error information screen readers can speak this information even when other description information is not spoken.
 1. `title` attribute is used for the accessible description when it is not being used to compute the accessible name.
   
-### `aria-describedby` attribute example
+### Example: `aria-describedby` attribute
 
 A typical screen reader when configured a
 
@@ -243,7 +245,7 @@ In the `aria-describedby` attribute example the description describes the date f
 </label>  
 ```
 
-### `aria-errormessage` attribute example
+### Example: `aria-errormessage` attribute
 
 In the `aria-errormessage` example the error message is rendered visually and the `aria-errormessage` attribute references the visible message.  The `span` element also defines the `status` role, so the error message will be spoken when it first appears on the screen.  The error message will be spoken when the textbox receives keyboard focus.
 
@@ -266,7 +268,7 @@ In the `aria-errormessage` example the error message is rendered visually and th
 </label>  
 ```
 
-### `title` attribute example
+### Example: `title` attribute
 
 The `title` attribute will define an accessible description when it is not being used as part of the accessible name computation.   The `title` is used by most browser to create a visible tooltip and so authors should be aware that the tooltip information will be communicated to assistive technology users as an accessible description.  In the following example the accessible name is defined by the `aria-label` attribute and the `title` attribute will define the accessible description "Come and explore the all new Our World social media service".
 
