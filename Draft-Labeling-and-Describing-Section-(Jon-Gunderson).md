@@ -22,7 +22,7 @@ Example:
 <div role="checkbox">I agree to terms of service</div>
 ```
 
-The text content technique is very powerful and useful to an author, since it requires no additional markup than what the author would provide for the visible label for people who can see the page is the same is the same as the label being provided to users of screen readers and other assistive technology.
+The text content technique is very powerful and useful to an author, since it requires no additional markup other than what the author is already providing for the visible label.   The visible label is the same as the accessible name being provided to users of screen readers and other assistive technology.
 
 ### `aria-label` attribute
 
