@@ -42,7 +42,7 @@ The `aria-label` technique is useful when:
 
 The `aria-labelledby` attribute references other content elements on the page to define an accessible name through the use of IDREFs.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The technique requires having ids on the content elements for the control or widget to reference.  The `aria-labelledby` technique includes the ability to reference other form controls and widgets and instead of the text content of the element being used in the name computation, the value of the form control is used.  For example, referencing a textbox with the value "3" would result in the number "3" being included in the concatenation of the text for the accessible name.     
 
-#### Example 1: `aria-labellledby` attribute
+#### Example 1: `aria-labelledby` attribute
 
 The following `aria-labelledby` example demonstrates defining the accessible name "Maxium Price" to a slider widget by referencing the `max_price` IDREF on the `div` element. 
 
