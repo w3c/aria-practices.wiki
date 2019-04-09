@@ -28,7 +28,7 @@ The text content technique is very powerful and useful to an author, since it re
 
 The `aria-label` attribute is explicitly defines the accessible name for a form control or widget using a text string.   The `aria-label` technique overrides the "text content", `label` element and `label` role techniques.  The following example demonstrates using the `aria-label` for a social media link that uses a CSS content techniques for the visual label.
 
-Example:
+#### Example 1:
 ```
 <a aria-label="our world social media" href="#"><span class="icon-our-world"></span></div>
 ```
@@ -42,9 +42,9 @@ The `aria-label` technique is useful when:
 
 The `aria-labelledby` attribute references other content elements on the page to define an accessible name through the use of IDREFs.   The content of the reference elements are concatenated in the order of the IDREFs to create the accessible name.   The technique requires having ids on the content elements for the control or widget to reference.  The `aria-labelledby` technique includes the ability to reference other form controls and widgets and instead of the text content of the element being used in the name computation, the value of the form control is used.  For example, referencing a textbox with the value "3" would result in the number "3" being included in the concatenation of the text for the accessible name.     
 
+#### Example 2:
 The following `aria-labelledby` example demonstrates defining the accessible name "Maxium Price" to a slider widget by referencing the `max_price` IDREF on the `div` element. 
 
-Example:
 ```
 <div id="max_price">Maximum Price</div>
 ...
@@ -58,9 +58,9 @@ Example:
 
 ```
 
+#### Example 3:
 The following `aria-labelledby` example demonstrates a set of questions laid out in tabular layout referencing multiple content elements.  The `aria-labelledby` technique overrides all other accessible naming techniques.  The computed accessible name by concatenating the text content of the IDREFS, so the for the first checkbox is references `yes`, `t1` and `dma` IDs and computes the accessible name "yes 9:00am daily meeting availability" and the second checkbox is changes the first reference to `maybe` and computes the accessible name "maybe 9:00am daily meeting availability". 
 
-Example:
 ```
 <p id="dma">Daily meeting availability:</p>
 <table role="presentation">
@@ -105,7 +105,7 @@ Example:
 
 The `title` attribute is only used in the accessible name computation if no other labeling techniques are available to compute and accessible name.  I is similar to using `aria-label` attribute, but many browsers use the `title` attribute to generate a visible tooltip when a user hovers a pointing device over the element.  The following example demonstrates adding an accessible name to a social media link that uses a CSS content technique for he visible label using the `title` attribute. 
 
-Example:
+#### Example 4:
 ```
 <a title="our world social media" href="#"><span class="icon-our-world"></span></div>
 ```
