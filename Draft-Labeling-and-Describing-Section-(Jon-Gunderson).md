@@ -11,7 +11,7 @@ This section will describe the following labeling techniques and their priority 
 * `label` element
 * `label` role
 
-In general the visible label should be used to provide the accessible name to assistive technologies.   The synchronization of the visible label and the accessible name helps reduce confusion when screen reader users and sighted users are working with each other on the same form or web application.  There are cases where there are no visible labels or the visible labels are insufficient to describe the purpose of the form controls and widgets.  Web resources that were designed with out accessibility features may be easier to remediate using the `aria-label` and `aria-labelledby` techniques since it minimizes modifying existing markup on the page or application. 
+In general the visible label should be used to provide the accessible name to assistive technologies.   The synchronization of the visible label and the accessible name helps reduce confusion when screen reader users and sighted users abre working with each other on the same form or web application.  There are cases where there are no visible labels or the visible labels are insufficient to describe the purpose of the form controls and widgets and in this case authors can use the `aria-label` attribute or off-screen text references .  Web resources that were designed with out accessibility features may be easier to remediate using the `aria-label` and `aria-labelledby` techniques since it minimizes modifying existing markup on the page or application. 
 
 ### Text Content
 
