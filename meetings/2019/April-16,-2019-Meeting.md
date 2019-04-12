@@ -32,6 +32,7 @@ Start at 11:55 -- 5 minutes.
 * [[Agenda for next meeting on April 23|April-23,-2019-Meeting]]
 * Additional topics?
 * Other business for future agendas?
+* No meeting April 30 due to ARIA Working Group face-to-face meeting in San Francisco.
 
 ## Meeting Resources
 

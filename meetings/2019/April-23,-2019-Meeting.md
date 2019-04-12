@@ -20,7 +20,8 @@ Setup and review agenda -- 3 minutes.
 
 Start at 10:55 -- 5 minutes.
 
-* Next meeting is on April 30: Agenda topics?
+* No meeting April 30 due to ARIA Working Group face-to-face meeting in San Francisco.
+* Next meeting is on May 7; agenda topics?
 * Other business for future agendas?
 
 ## Meeting Resources
