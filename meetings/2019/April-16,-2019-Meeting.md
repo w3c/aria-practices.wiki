@@ -4,7 +4,7 @@ Setup and review agenda -- 3 minutes.
 
 ### Release 4 plan review and update
 
-Start at 10:03 -- 27 minutes
+Start at 11:03 -- 27 minutes
 
 * Walk through [release 4 plan](https://github.com/w3c/aria-practices/wiki/APG-1.1-Release-4-Plan).
 * Discuss plan for each element of next release targeted for end of June.
