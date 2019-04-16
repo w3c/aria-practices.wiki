@@ -1,14 +1,14 @@
 # Plan Summary
 
-**Updated January 17, 2019**
+**Updated April 16, 2019**
 
 Targetted for completion in July 2019, the [APG 1.1 release 4 milestone](https://github.com/w3c/aria-practices/milestone/8) includes the following objectives.
 
 | Objective | Status and Comments |
 | --- | --- |
-| Fix [bugs in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Abug+label%3A%22code+example%22) | 3 open/0 closed |
-| Address outstanding [questions about published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Aquestion) | 0 open/0 closed |
-| Fix [editorial issues in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+3%22+label%3Aeditorial) | 14 open/0 closed |
+| Fix [bugs in published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Abug+label%3A%22code+example%22) | 17 open/0 closed |
+| Address outstanding [questions about published releases](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+milestone%3A%221.1+APG+Release+4%22+label%3Aquestion) | 37 open/0 closed |
+| Fix [editorial issues in published releases](https://github.com/w3c/aria-practices/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+label%3Aeditorial+milestone%3A%221.1+APG+Release+4%22) | 15 open/0 closed |
 | [Add date picker pattern(#57)](https://github.com/w3c/aria-practices/issues/57) | Not started |
 | [Add date picker example(#34)](https://github.com/w3c/aria-practices/issues/34) | Jon's first draft in review |
 | [Add carousel example with tabs as slide control (#955)](https://github.com/w3c/aria-practices/issues/955) | Issue was created |
