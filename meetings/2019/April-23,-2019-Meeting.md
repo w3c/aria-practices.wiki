@@ -2,23 +2,27 @@
 
 Setup and review agenda -- 3 minutes.
 
-### Potential topics
+### Coordination with Education and Outreach WG
+Start at 11:03 -- 10 minutes.
+* Eric Eggert will join us to discuss ARIA APG education material.
+* Topic: Tutorial for what makes good "accessible names"
 
-* Coordination with Education and Outreach WG
+### Date picker status update
+Start at 11:13 -- 5 minutes
+[Date Picker Example](https://github.com/w3c/aria-practices/issues/34)
 
-### Issue triage
+### Range related property discussion 
+Start at 11:18 -- 12 minutes
+[Range related property pull request](https://github.com/w3c/aria-practices/pull/1000)
 
-* Triage open issues missing labels
-* Triaged issues have:
-    * One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
-    * One of the labels that indicates part of APG: code example, pattern, guidance
-    * A milestone indicating target resolution date
-    * If related to a pattern or code example, it is assigned to a project.
-* [Unlabeled issues](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
+### Labeling and describing Discussion
+Start at 11:30 -- 20 minutes
+[Simon's PR] (https://github.com/w3c/aria-practices/pull/994)
+[Document to review](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
 
 ### Future meetings and other business
 
-Start at 10:55 -- 5 minutes.
+Start at 11:50 -- 10 minutes
 
 * No meeting April 30 due to ARIA Working Group face-to-face meeting in San Francisco.
 * Next meeting is on May 7; agenda topics?
