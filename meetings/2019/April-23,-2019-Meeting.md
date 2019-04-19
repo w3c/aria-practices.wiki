@@ -12,12 +12,12 @@ Start at 11:03 -- 10 minutes.
 Start at 11:13 -- 5 minutes
 * [Date picker example](https://github.com/w3c/aria-practices/issues/34)
 
-### Range related property discussion 
+### Range related property
 Start at 11:18 -- 12 minutes
 * [Pull request](https://github.com/w3c/aria-practices/pull/1000)
 * [Document to review](https://github.com/w3c/aria-practices/blob/518530c832075ffb1f8d04fd832065174d9ef9d7/range_related_properties.md)
 
-### Labeling and describing discussion
+### Labeling and describing
 Start at 11:30 -- 20 minutes
 * [Pull request](https://github.com/w3c/aria-practices/pull/994)
 * [Document to review](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
