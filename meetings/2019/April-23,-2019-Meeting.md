@@ -15,10 +15,11 @@ Start at 11:13 -- 5 minutes
 ### Range related property discussion 
 Start at 11:18 -- 12 minutes
 * [Range related property pull request](https://github.com/w3c/aria-practices/pull/1000)
+* [Document to review](https://github.com/w3c/aria-practices/blob/518530c832075ffb1f8d04fd832065174d9ef9d7/range_related_properties.md)
 
 ### Labeling and describing Discussion
 Start at 11:30 -- 20 minutes
-* [Simon's PR] (https://github.com/w3c/aria-practices/pull/994)
+* [Pull Request](https://github.com/w3c/aria-practices/pull/994)
 * [Document to review](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
 
 ### Future meetings and other business
