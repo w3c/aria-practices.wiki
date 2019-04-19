@@ -1,6 +1,6 @@
 ## Agenda for April 23, 2019
 
-Setup and review agenda -- 3 minutes.
+Setup and review agenda -- 3 minutes
 
 ### Coordination with Education and Outreach WG
 Start at 11:03 -- 10 minutes.
