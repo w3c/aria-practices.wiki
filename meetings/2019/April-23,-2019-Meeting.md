@@ -10,7 +10,7 @@ Start at 11:03 -- 10 minutes.
 
 ### Date picker status update
 Start at 11:13 -- 5 minutes
-* [Date Picker Example](https://github.com/w3c/aria-practices/issues/34)
+* [Date picker Example](https://github.com/w3c/aria-practices/issues/34)
 
 ### Range related property discussion 
 Start at 11:18 -- 12 minutes
@@ -19,7 +19,7 @@ Start at 11:18 -- 12 minutes
 
 ### Labeling and describing discussion
 Start at 11:30 -- 20 minutes
-* [Pull Request](https://github.com/w3c/aria-practices/pull/994)
+* [Pull request](https://github.com/w3c/aria-practices/pull/994)
 * [Document to review](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
 
 ### Future meetings and other business
