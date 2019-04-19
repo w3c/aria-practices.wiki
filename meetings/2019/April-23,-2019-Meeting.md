@@ -4,7 +4,7 @@ Setup and review agenda -- 3 minutes.
 
 ### Coordination with Education and Outreach WG
 Start at 11:03 -- 10 minutes.
-* Eric Eggert will join us to discuss ARIA APG education material.
+* Eric Eggert will join us to discuss ARIA APG education material
 * Topic: Tutorial for what makes good "accessible names"
 * Update on WAI tutorial plans 
 
