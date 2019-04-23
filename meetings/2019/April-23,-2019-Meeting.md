@@ -3,32 +3,50 @@
 Setup and review agenda -- 3 minutes
 
 ### Coordination with Education and Outreach Working Group
+
 Start at 11:03 -- 10 minutes.
+
 * Eric Eggert will join us to discuss ARIA APG education material
-* Topic: Tutorial for what makes good "accessible names"
-* Update on WAI tutorial plans 
+* Discuss plans for updates to WAI tutorials
+* Discuss potential tutorial on writing good accessible names
+
+### Reviewers needed for revised carousel
+
+Start at 11:13 -- 5 minutes
+
+* Jon has submitted [PR 1018](https://github.com/w3c/aria-practices/pull/1018) to resolve [issue 1007](https://github.com/w3c/aria-practices/issues/1007).
+* Would like 3 reviewers on the PR
+* Scope reminder: limit feedback on PR to scope of issue 1007. Other carousel feedback goes in [issue 971](https://github.com/w3c/aria-practices/issues/971).
 
 ### Date picker status update
-Start at 11:13 -- 5 minutes
-* [Date picker issue](https://github.com/w3c/aria-practices/issues/34)
-* [Date picker pattern draft - Mark and Jon](https://raw.githack.com/w3c/aria-practices/issue57-date-picker-design-pattern/aria-practices.html#date_picker)
+
+Start at 11:18 -- 5 minutes
+
+* [Issue 34: Develop example of date picker design pattern using a combobox that opens a dialog](https://github.com/w3c/aria-practices/issues/34)
+* [Draft date picker combobox example](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
+* [Issue 57: Draft Date Picker design pattern](https://github.com/w3c/aria-practices/issues/57)
+* [Draft of date picker pattern - Mark and Jon](https://raw.githack.com/w3c/aria-practices/issue57-date-picker-design-pattern/aria-practices.html#date_picker)
 
 ### Range related property
-Start at 11:18 -- 12 minutes
-* [Pull request](https://github.com/w3c/aria-practices/pull/1000)
+
+Start at 11:23 -- 12 minutes
+
+* [Pull request 1000](https://github.com/w3c/aria-practices/pull/1000)
 * [Document to review](https://github.com/w3c/aria-practices/blob/518530c832075ffb1f8d04fd832065174d9ef9d7/range_related_properties.md)
 
-### Labeling and describing
-Start at 11:30 -- 20 minutes
-* [Pull request](https://github.com/w3c/aria-practices/pull/994)
+### Naming and describing
+
+Start at 11:35 -- 20 minutes
+
+* [Pull request 994](https://github.com/w3c/aria-practices/pull/994)
 * [Document to review](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
 
 ### Future meetings and other business
 
-Start at 11:50 -- 10 minutes
+Start at 11:55 -- 5 minutes
 
 * No meeting April 30 due to ARIA Working Group face-to-face meeting in San Francisco.
-* Next meeting is on May 7; agenda topics?
+* [[Draft agenda for next meeting on May 7|May-7,-2019-Meeting]]: additional topics?
 * Other business for future agendas?
 
 ## Meeting Resources
