@@ -20,30 +20,30 @@ Start at 11:13 -- 5 minutes
 
 ### Date picker status update
 
-Start at 11:18 -- 5 minutes
+Start at 11:18 -- 12 minutes
 
 * [Issue 34: Develop example of date picker design pattern using a combobox that opens a dialog](https://github.com/w3c/aria-practices/issues/34)
 * [Draft date picker combobox example](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
 * [Issue 57: Draft Date Picker design pattern](https://github.com/w3c/aria-practices/issues/57)
 * [Draft of date picker pattern - Mark and Jon](https://raw.githack.com/w3c/aria-practices/issue57-date-picker-design-pattern/aria-practices.html#date_picker)
 
-### Range related property
+### Range related properties guidance
 
-Start at 11:23 -- 12 minutes
+Start at 11:30 -- 12 minutes
 
 * [Pull request 1000](https://github.com/w3c/aria-practices/pull/1000)
 * [Document to review](https://github.com/w3c/aria-practices/blob/518530c832075ffb1f8d04fd832065174d9ef9d7/range_related_properties.md)
 
-### Naming and describing
+### aria-level guidance
 
-Start at 11:35 -- 20 minutes
+Start at 11:42 -- 12 minutes
 
-* [Pull request 994](https://github.com/w3c/aria-practices/pull/994)
-* [Document to review](https://github.com/w3c/aria-practices/blob/3e08581f6579de1f7d38849f9a0eb1951b819050/draft-labelling-describing.md)
+* [Draft pull request 1003](https://github.com/w3c/aria-practices/pull/1003)
+* [Document to review](https://github.com/w3c/aria-practices/blob/3804336ce1ff8eeeed1919e6c1cbd87e6f5840ec/describing-hierachical-structure-with-aria-level.md)
 
 ### Future meetings and other business
 
-Start at 11:55 -- 5 minutes
+Start at 11:54 -- 6 minutes
 
 * No meeting April 30 due to ARIA Working Group face-to-face meeting in San Francisco.
 * [[Draft agenda for next meeting on May 7|May-7,-2019-Meeting]]: additional topics?
