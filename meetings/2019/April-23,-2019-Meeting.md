@@ -10,7 +10,8 @@ Start at 11:03 -- 10 minutes.
 
 ### Date picker status update
 Start at 11:13 -- 5 minutes
-* [Date picker example](https://github.com/w3c/aria-practices/issues/34)
+* [Date picker issue](https://github.com/w3c/aria-practices/issues/34)
+* [Date picker example](https://raw.githack.com/w3c/aria-practices/issue57-date-picker-design-pattern/aria-practices.html#date_picker)
 
 ### Range related property
 Start at 11:18 -- 12 minutes
