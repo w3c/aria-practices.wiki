@@ -1,4 +1,4 @@
-## Agenda for May 6, 2019
+## Agenda for May 7, 2019
 
 Setup and review agenda -- 3 minutes.
 
@@ -23,7 +23,7 @@ Start at 11:30 -- 25  minutes
 
 Start at 11:55 -- 5 minutes.
 
-* Next meeting: May 13
+* Next meeting: May 14, 2019
 * Other business for future agendas?
 
 ## Meeting Resources
