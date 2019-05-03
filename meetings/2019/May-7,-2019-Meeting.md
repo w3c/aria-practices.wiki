@@ -9,12 +9,18 @@ Setup and review agenda -- 3 minutes.
 
 ### Update on date picker
 
+Update from Jon and Mark on pattern and combobox example.
+
 ### Disclosure-based site navigation
+
 
 ### Update on Bocoup work on guidance sections
 
+* Discuss which sections need task force feedback.
+* Discuss any open issues or questions blocking progress.
 
 ### Pull request review process
+
 
 ### Issue triage
 
