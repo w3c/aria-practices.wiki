@@ -2,13 +2,19 @@
 
 Setup and review agenda -- 3 minutes.
 
-### Candidate topics
+### Review carousel feedback
 
-* Review carousel feedback: [Issue 971: Collect feedback on auto-rotating image carousel example introduced in APG 1.1 Release 3 (January 2019)](https://github.com/w3c/aria-practices/issues/971)
-* Date Picker Example
-* Pull request review process and the scope
-* Range discussion 
-* Disclosure-based site navigation
+* [Issue 971: Collect feedback on auto-rotating image carousel example introduced in APG 1.1 Release 3 (January 2019)](https://github.com/w3c/aria-practices/issues/971)
+
+
+### Update on date picker
+
+### Disclosure-based site navigation
+
+### Update on Bocoup work on guidance sections
+
+
+### Pull request review process
 
 ### Issue triage
 
