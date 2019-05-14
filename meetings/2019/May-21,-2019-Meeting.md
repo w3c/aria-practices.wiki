@@ -3,12 +3,15 @@
 Setup and review agenda -- 3 minutes.
 
 ### Date picker example review
-[Date picker issue 34](https://github.com/w3c/aria-practices/issues/34)
-[Date picker example with combobox](https://github.com/w3c/aria-practices/pull/1017)
-### Alert dialog
+* [Date picker issue 34](https://github.com/w3c/aria-practices/issues/34)
+* [Date picker example with combobox](https://github.com/w3c/aria-practices/pull/1017)
+
+### Alert dialog issue
 [Alert Dialog](https://github.com/w3c/aria-practices/issues/756)
-### Content info
+
+### Content info issue
 [Content info](https://github.com/w3c/aria-practices/issues/642)
+
 ### Triage open issues missing labels
 
 * Triage open issues missing labels
@@ -28,7 +31,7 @@ Start at 11:57 -- 3 minutes.
 
 ## Meeting Resources
 
-* [[All Meetings|Meetings]]
+* [Prior meeting (May 14) minutes](https://www.w3.org/2019/05/14-aria-apg-minutes.html)
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
 * [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
