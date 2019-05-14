@@ -7,7 +7,6 @@ Setup and review agenda -- 3 minutes.
 ### [Content info](https://github.com/w3c/aria-practices/issues/642)
 ### Triage open issues missing labels
 
-### Issue triage
 
 
 
