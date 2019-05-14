@@ -5,8 +5,9 @@ Setup and review agenda -- 3 minutes.
 ### Potential topics
 
 * open question issues
-* PR reviews
+* PR reviews (date picker-combobox) 
 * Issue triage
+
 
 ### Future meetings and other business
 
