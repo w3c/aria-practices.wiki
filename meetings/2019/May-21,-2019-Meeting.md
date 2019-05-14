@@ -2,16 +2,11 @@
 
 Setup and review agenda -- 3 minutes.
 
-### Potential topics
+### Topics - 20 minutes.
+* [Issues for milestone 2.1](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20sort%3Aupdated-desc%20milestone%3A%221.1%20APG%20Release%204%22%20label%3Aquestion)
 
-* Issue triage 
-
-https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20sort%3Aupdated-desc%20milestone%3A%221.1%20APG%20Release%204%22%20label%3Aquestion
-
-#### https://github.com/w3c/aria-practices/issues/756
-#### https://github.com/w3c/aria-practices/issues/642
-
-
+#### [Alert Dialog](https://github.com/w3c/aria-practices/issues/756)
+#### [Content info](https://github.com/w3c/aria-practices/issues/642)
 
 ### Future meetings and other business
 
