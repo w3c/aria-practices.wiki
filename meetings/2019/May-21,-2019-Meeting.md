@@ -3,12 +3,13 @@
 Setup and review agenda -- 3 minutes.
 
 ### Date picker example review
-### [Alert Dialog](https://github.com/w3c/aria-practices/issues/756)
-### [Content info](https://github.com/w3c/aria-practices/issues/642)
+[Date picker issue 34](https://github.com/w3c/aria-practices/issues/34)
+[Date picker example with combobox](https://github.com/w3c/aria-practices/pull/1017)
+### Alert dialog
+[Alert Dialog](https://github.com/w3c/aria-practices/issues/756)
+### Content info
+[Content info](https://github.com/w3c/aria-practices/issues/642)
 ### Triage open issues missing labels
-
-
-
 
 * Triage open issues missing labels
 * Triaged issues have:
