@@ -4,11 +4,14 @@
 
 * [[May 21, 2019 Agenda|May-21,-2019-Meeting]]
 * [[May 14, 2019 Agenda|May-14,-2019-Meeting]]
+* [May 14, 2019 Minutes](https://www.w3.org/2019/05/14-aria-apg-minutes.html)
 * [[May 7, 2019 Agenda|May-7,-2019-Meeting]]
+* [May 7, 2019 Minutes](https://www.w3.org/2019/05/07-aria-apg-minutes.html)
 
 ### April 2019 Meetings
 
 * [[April 23, 2019 Agenda|April-23,-2019-Meeting]]
+* [April 23, 2019 Minutes](https://www.w3.org/2019/04/23-aria-apg-minutes.html)
 * [[April 16, 2019 Agenda|April-16,-2019-Meeting]]
 * [April 16, 2019 Minutes](https://www.w3.org/2019/04/16-aria-apg-minutes.html)
 * [[April 9, 2019 Agenda|April-9,-2019-Meeting]]
