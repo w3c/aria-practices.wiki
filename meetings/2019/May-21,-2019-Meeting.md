@@ -7,12 +7,17 @@ Setup and review agenda -- 3 minutes.
 ### [Content info](https://github.com/w3c/aria-practices/issues/642)
 ### Triage open issues missing labels
 
-Triaged issues have:
-One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
-One of the labels that indicates part of APG: code example, pattern, guidance
-A milestone indicating target resolution date
-If related to a pattern or code example, it is assigned to a project.
-Unlabeled issues needing triage
+### Issue triage
+
+
+
+* Triage open issues missing labels
+* Triaged issues have:
+    * One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
+    * One of the labels that indicates part of APG: code example, pattern, guidance
+    * A milestone indicating target resolution date
+    * If related to a pattern or code example, it is assigned to a project.
+* [Unlabeled issues needing triage](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
 
 ### Future meetings and other business
 
