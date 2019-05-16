@@ -14,7 +14,7 @@ Setup and review agenda -- 3 minutes.
 
 ### Triage open issues missing labels
 
-* Triage open issues missing labels
+* Triage open issues
 * Triaged issues have:
     * One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
     * One of the labels that indicates part of APG: code example, pattern, guidance
