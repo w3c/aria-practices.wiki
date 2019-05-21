@@ -4,7 +4,7 @@ Setup and review agenda -- 3 minutes.
 
 ### Date picker example review
 * [Date picker issue 34](https://github.com/w3c/aria-practices/issues/34)
-* [Date picker example with combobox](https://github.com/w3c/aria-practices/pull/1017)
+* [Date picker example with combobox](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker-combobox.html)
 
 ### Alert dialog issue
 [Alert Dialog](https://github.com/w3c/aria-practices/issues/756)
