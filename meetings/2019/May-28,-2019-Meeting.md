@@ -2,9 +2,16 @@
 
 Setup and review agenda -- 5 minutes.
 
+### PR Reviews
+
+Start at 11:05 - 5 minutes
+
+* Need reviewer for [Pull request 998: Toolbar Example: Add missing descriptive tooltips](https://github.com/w3c/aria-practices/pull/998)
+* Need reviews on [Pull request 1018: Image Carousel Example: Use buttons for controls and make rotation control always visible](https://github.com/w3c/aria-practices/pull/1018)
+
 ### Naming and describing guidance section
 
-Start at 11:05 -- 20 minutes
+Start at 11:10 -- 20 minutes
 
 [Preview link in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#names_and_descriptions)
 
@@ -14,7 +21,7 @@ We will discuss some fundamental questions raised by Ann's feedback:
 
 ### Rationale behind children presentational not being true on menuitem
 
-Start at 11:25 - 15 minutes
+Start at 11:30 - 10 minutes
 
 * [Issue 989: Navigation Menu Button: menuitem role automatically hides semantics?](https://github.com/w3c/aria-practices/issues/989)
 * Is it because of child menu elements?
@@ -36,7 +43,7 @@ Start at 11:40 - 15 minutes
 
 Start at 11:55 -- 5 minutes.
 
-* Next meeting: June 3
+* Review topics for [[next meeting on June 3|June-3,-2019-Meeting]]
 * Other business for future agendas?
 
 ## Meeting Resources

@@ -6,6 +6,8 @@ Setup and review agenda -- 3 minutes.
 
 ### Potential topics ...
 
+* [Issue 1025: Allow 1.1 values for aria-haspopup in 1.0 pattern](https://github.com/w3c/aria-practices/issues/1025)
+* aria-labelledby restrictions and warnings
 * Unanswered question issues
 * PR reviews
 * Merging date picker
