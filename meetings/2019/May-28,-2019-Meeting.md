@@ -1,14 +1,28 @@
 ## Agenda for May 28, 2019
 
-Setup and review agenda -- 3 minutes.
+Setup and review agenda -- 5 minutes.
 
 ### Naming and describing guidance section
 
-* [Preview link in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#names_and_descriptions)
-* Discuss information architecture.
-* Section by section review of complete sections.
+Start at 11:05 -- 20 minutes
+
+[Preview link in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#names_and_descriptions)
+
+We will discuss some fundamental questions raised by Ann's feedback:
+* Are there preferred techniques?
+* Should there be some type of section ordering based on preference?
+
+### Rationale behind children presentational not being true on menuitem
+
+Start at 11:25 - 15 minutes
+
+* [Issue 989: Navigation Menu Button: menuitem role automatically hides semantics?](https://github.com/w3c/aria-practices/issues/989)
+* Is it because of child menu elements?
+* Didn't we changed APG examples to have submenus as siblings because it isn't clear spec supports submenus as children?
 
 ### Issue triage
+
+Start at 11:40 - 15 minutes
 
 * Triage open issues missing labels
 * Triaged issues have:
