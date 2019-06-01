@@ -43,11 +43,12 @@ Start at 11:40 - 15 minutes
 
 Start at 11:55 -- 5 minutes.
 
-* Review topics for [[next meeting on June 3|June-3,-2019-Meeting]]
+* Review topics for [[next meeting on June 4|June-4,-2019-Meeting]]
 * Other business for future agendas?
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/05/28-aria-apg-minutes.html)
 * [Prior meeting (May 21) minutes](https://www.w3.org/2019/05/21-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)

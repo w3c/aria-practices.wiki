@@ -2,11 +2,13 @@
 
 ### June 2019 Meetings
 
-* [[June 3, 2019 Agenda|June-3,-2019-Meeting]]
+* [[June 11, 2019 Agenda|June-1,-2019-Meeting]]
+* [[June 4, 2019 Agenda|June-4,-2019-Meeting]]
 
 ### May 2019 Meetings
 
 * [[May 28, 2019 Agenda|May-28,-2019-Meeting]]
+* [May 28, 2019 Minutes](https://www.w3.org/2019/05/28-aria-apg-minutes.html)
 * [[May 21, 2019 Agenda|May-21,-2019-Meeting]]
 * [May 21, 2019 Minutes](https://www.w3.org/2019/05/21-aria-apg-minutes.html)
 * [[May 14, 2019 Agenda|May-14,-2019-Meeting]]
