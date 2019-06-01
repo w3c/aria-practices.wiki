@@ -2,14 +2,15 @@
 
 **Draft Agenda Placeholder Page**
 
-Setup and review agenda -- 3 minutes.
+Setup and review agenda -- 5 minutes.
 
 ### Potential topics ...
 
 * Bocoup work review
+* Date picker
+* [Issue 979: Clarify the use of role=tooltip](https://github.com/w3c/aria/issues/979#issuecomment-492148341)
 * Unanswered question issues
 * PR reviews
-* Merging date picker
 
 ### Issue triage
 
