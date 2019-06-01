@@ -1,18 +1,33 @@
 ## Agenda for June 4, 2019
 
-**Draft Agenda Placeholder Page**
+Setup and review agenda -- 5 minutes.
 
-Setup and review agenda -- 3 minutes.
+### Values of haspopup other than true for ARIA 1.0 comboboxes
 
-### Potential topics ...
+Start at 11:05 -- 10 minutes
 
 * [Issue 1025: Allow 1.1 values for aria-haspopup in 1.0 pattern](https://github.com/w3c/aria-practices/issues/1025)
-* aria-labelledby restrictions and warnings
-* Unanswered question issues
-* PR reviews
-* Merging date picker
+* Discuss ramifications.
+
+### Naming and describing guidance section
+
+Start at 11:15 -- 20 minutes
+
+[Preview link in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#names_and_descriptions)
+
+We will discuss guidance and warnings for aria-label and aria-labelledby.
+
+### Rationale behind children presentational not being true on menuitem
+
+Start at 11:35 - 10 minutes
+
+* [Issue 989: Navigation Menu Button: menuitem role automatically hides semantics?](https://github.com/w3c/aria-practices/issues/989)
+* Is it because of child menu elements?
+* Didn't we changed APG examples to have submenus as siblings because it isn't clear spec supports submenus as children?
 
 ### Issue triage
+
+Start at 11:45 -- 10 minutes.
 
 * Triage open issues missing labels
 * Triaged issues have:
