@@ -26,7 +26,8 @@ Setup and review agenda -- 3 minutes.
 
 Start at 11:55 -- 5 minutes.
 
-* Next meeting: June 10
+* Discuss topics for [[next meeting on June 11|June-11,-2019-Meeting]]
+* Meet June 18? Matt unable to attend due to M-Enabling Conference.
 * Other business for future agendas?
 
 ## Meeting Resources
