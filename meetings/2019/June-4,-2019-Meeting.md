@@ -9,17 +9,35 @@ Start at 11:05 -- 10 minutes
 * [Issue 1025: Allow 1.1 values for aria-haspopup in 1.0 pattern](https://github.com/w3c/aria-practices/issues/1025)
 * Discuss ramifications.
 
-### Naming and describing guidance section
+### Draft aria-labelledby guidance
 
-Start at 11:15 -- 20 minutes
+Start at 11:15 -- 15 minutes
 
-[Preview link in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#names_and_descriptions)
+* [Preview of aria-labelledby section in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_with_aria-labelledby)
+* We will discuss guidance and warnings for aria-label and aria-labelledby.
+* They currently do not reflect limitations on references to explicitly vs implicitly hidden content; perhaps an ARIA spec discussion?
+* Currently they do not accurately reflect caviots provided by Bryan.
+    1.	The aria-labelledby referrals can only be followed once, and not on any subsequent elements if encountered there such as by chaining aria-labelledby attributes together on different elements. Only the first will be followed and no others.
+    2.	You cannot nest aria-labelledby references, where you have aria-labelledby on the root node as well as on a child node of the root node. In this last case, only the root node will be traversed and none of the child nodes will be parsed.
+    3.	Any node that is parsed in the tree as a child or owned element via aria-owns, or as part of an aria-labelledby or aria-describedby traversal, can only be processed once and will be ignored by any other references to itself later by any other attribute or process during this computation. This prevents infinite loops from occurring. So, only the first instance of this node will be processed when encountered in the order of the naming computation, and not by any others after that.
 
-We will discuss guidance and warnings for aria-label and aria-labelledby.
+### Guidance on Composing Effective and User-friendly Accessible Names
+
+Start at 11:30 -- 10 minutes.
+
+* [Preview link for naming effectively section](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
+* Discuss main points and solicit PR comments.
+
+### Naming Guidance by Role
+
+Start at 11:40 -- 5 minutes
+
+* [Preview link of naming guidance by role section in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
+* Review rows up through contentinfo
 
 ### Rationale behind children presentational not being true on menuitem
 
-Start at 11:35 - 10 minutes
+Start at 11:45 - 10 minutes
 
 * [Issue 989: Navigation Menu Button: menuitem role automatically hides semantics?](https://github.com/w3c/aria-practices/issues/989)
 * Is it because of child menu elements?
@@ -27,7 +45,7 @@ Start at 11:35 - 10 minutes
 
 ### Issue triage
 
-Start at 11:45 -- 10 minutes.
+(If there is any time remaining)
 
 * Triage open issues missing labels
 * Triaged issues have:
