@@ -11,17 +11,23 @@ Start at 11:05 -- 10 minutes
 
 ### Guidance on Composing Effective and User-friendly Accessible Names
 
-Start at 11:30 -- 10 minutes.
+Start at 11:15 -- 10 minutes.
 
 * [Preview link for naming effectively section](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
 * Discuss main points and solicit PR comments.
 
 ### Naming Guidance by Role
 
-Start at 11:40 -- 5 minutes
+Start at 11:25 -- 10 minutes
 
 * [Preview link of naming guidance by role section in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
 * Review rows up through contentinfo
+
+### Disclosure Menu Example
+
+Start at 11:35 -- 10 minutes
+*[Preview link of disclosure menu](https://github.com/w3c/aria-practices/pull/1036)
+
 
 ### Rationale behind children presentational not being true on menuitem
 
@@ -33,6 +39,8 @@ Start at 11:45 - 10 minutes
 
 
 ### Issue triage
+
+Start at 11:45 - 10 minutes
 
 * Triage open issues missing labels
 * Triaged issues have:
