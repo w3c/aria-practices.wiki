@@ -53,7 +53,7 @@ Start at 11:45 - 10 minutes
 
 Start at 11:55 -- 5 minutes.
 
-* Next meeting: June 18
+* Discuss topics for [[next meeting on June 18|June-18,-2019-Meeting]]
 * Conflicts with M-Enabling for Matt
 * Other business for future agendas?
 
