@@ -2,12 +2,9 @@
 
 Setup and review agenda -- 5 minutes.
 
-### Values of haspopup other than true for ARIA 1.0 comboboxes
+### Tooltips on toolbar
 
-Start at 11:05 -- 10 minutes
-
-* [Issue 1025: Allow 1.1 values for aria-haspopup in 1.0 pattern](https://github.com/w3c/aria-practices/issues/1025)
-* Discuss ramifications.
+Discuss Jon's changes to toolbar 
 
 ### Draft aria-labelledby guidance
 
@@ -65,6 +62,7 @@ Start at 11:55 -- 5 minutes.
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/06/04-aria-apg-minutes.html)
 * [Prior meeting (May 28) minutes](https://www.w3.org/2019/05/28-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)

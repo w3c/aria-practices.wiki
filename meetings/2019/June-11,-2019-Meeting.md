@@ -12,6 +12,13 @@ Setup and review agenda -- 5 minutes.
 * Unanswered question issues
 * PR reviews
 
+### Values of haspopup other than true for ARIA 1.0 comboboxes
+
+Start at 11:05 -- 10 minutes
+
+* [Issue 1025: Allow 1.1 values for aria-haspopup in 1.0 pattern](https://github.com/w3c/aria-practices/issues/1025)
+* Discuss ramifications.
+
 ### Issue triage
 
 * Triage open issues missing labels
@@ -32,6 +39,7 @@ Start at 11:55 -- 5 minutes.
 
 ## Meeting Resources
 
+* [Prior meeting (June 4) minutes](https://www.w3.org/2019/06/04-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
