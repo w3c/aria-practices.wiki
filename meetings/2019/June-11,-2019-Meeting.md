@@ -1,7 +1,5 @@
 ## Agenda for June 11, 2019
 
-**Draft Agenda Placeholder Page**
-
 Setup and review agenda -- 5 minutes.
 
 ### Values of haspopup other than true for ARIA 1.0 comboboxes
