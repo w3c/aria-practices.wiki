@@ -19,6 +19,29 @@ Start at 11:05 -- 10 minutes
 * [Issue 1025: Allow 1.1 values for aria-haspopup in 1.0 pattern](https://github.com/w3c/aria-practices/issues/1025)
 * Discuss ramifications.
 
+### Guidance on Composing Effective and User-friendly Accessible Names
+
+Start at 11:30 -- 10 minutes.
+
+* [Preview link for naming effectively section](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
+* Discuss main points and solicit PR comments.
+
+### Naming Guidance by Role
+
+Start at 11:40 -- 5 minutes
+
+* [Preview link of naming guidance by role section in labeling and describing branch](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
+* Review rows up through contentinfo
+
+### Rationale behind children presentational not being true on menuitem
+
+Start at 11:45 - 10 minutes
+
+* [Issue 989: Navigation Menu Button: menuitem role automatically hides semantics?](https://github.com/w3c/aria-practices/issues/989)
+* Is it because of child menu elements?
+* Didn't we changed APG examples to have submenus as siblings because it isn't clear spec supports submenus as children?
+
+
 ### Issue triage
 
 * Triage open issues missing labels
