@@ -6,9 +6,10 @@ Setup and review agenda -- 5 minutes.
 
 ### Potential topics ...
 
-* Bocoup work review
 * Date picker
-* [Issue 979: Clarify the use of role=tooltip](https://github.com/w3c/aria/issues/979#issuecomment-492148341)
+* Toolbar
+* Disclosure site nav
+* Bocoup work review
 * Unanswered question issues
 * PR reviews
 
@@ -31,7 +32,6 @@ Start at 11:55 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Prior meeting (June 4) minutes](https://www.w3.org/2019/06/04-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
