@@ -27,7 +27,7 @@ Start at 11:25 -- 10 minutes
 
 Start at 11:35 -- 10 minutes
 * [Preview link of disclosure menu](https://github.com/w3c/aria-practices/pull/1036)
-* [Issue 1028](https://github.com/w3c/aria-practices/pull/1036)
+* [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
 
 ### Rationale behind children presentational not being true on menuitem
 
