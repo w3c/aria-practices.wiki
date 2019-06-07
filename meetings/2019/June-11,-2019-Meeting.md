@@ -27,7 +27,7 @@ Start at 11:25 -- 10 minutes
 
 Start at 11:35 -- 10 minutes
 * [Preview link of disclosure menu](https://github.com/w3c/aria-practices/pull/1036)
-
+* [Issue 1028](https://github.com/w3c/aria-practices/pull/1036)
 
 ### Rationale behind children presentational not being true on menuitem
 
@@ -40,7 +40,6 @@ Start at 11:45 - 10 minutes
 
 ### Issue triage
 
-Start at 11:45 - 10 minutes
 
 * Triage open issues missing labels
 * Triaged issues have:
