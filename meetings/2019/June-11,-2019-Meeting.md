@@ -4,14 +4,6 @@
 
 Setup and review agenda -- 5 minutes.
 
-### Potential topics ...
-
-* Bocoup work review
-* Date picker
-* [Issue 979: Clarify the use of role=tooltip](https://github.com/w3c/aria/issues/979#issuecomment-492148341)
-* Unanswered question issues
-* PR reviews
-
 ### Values of haspopup other than true for ARIA 1.0 comboboxes
 
 Start at 11:05 -- 10 minutes
