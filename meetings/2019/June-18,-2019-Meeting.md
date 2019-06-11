@@ -12,12 +12,7 @@ Setup and review agenda -- 5 minutes.
 Start at 11:05 - 5 minutes
 
 * Aims for CfC(Call for Consensus)on July 10 - 11 and publish the draft on the week of 22 July
-* Goals to include in new publication
-
-** Disclosure Menu
-** Date Picker example
-** Tooltips on Toolbar example
-** Labeling and Description
+* Goals to include in next publication(Disclosure Menu, Date Picker, Tooltips on Toolbar example, Labeling and Description)
 
 ### Disclosure Menu Exmaple
 
@@ -39,10 +34,11 @@ Start at 11:25 - 10 minutes
 * [Preview link of tooltips](https://raw.githack.com/w3c/aria-practices/issue986-toolbar-button-tooltips/examples/toolbar/toolbar.html)
 * [Issue 998 Tooltip](https://github.com/w3c/aria-practices/pull/998)
 
-### Feedback and Suggestion for Labeling and Description
+### Feedback or Suggestion for "Labeling and Description"
 
 Start at 11:35 - 11:45
-* Any feedback? 
+* [Guidance on Composing Effective and User-friendly Accessible Names](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
+* [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
 
 ### Future meetings and other business
 
