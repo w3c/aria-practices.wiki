@@ -2,11 +2,6 @@
 
 Setup and review agenda -- 5 minutes.
 
-### Potential topics ...
-
-* Unanswered question issues
-* PR reviews
-
 ### ARIA-APG Publication Schedule
 
 Start at 11:05 - 5 minutes
