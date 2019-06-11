@@ -1,31 +1,52 @@
 ## Agenda for June 18, 2019
 
-**Draft Agenda Placeholder Page**
-
 Setup and review agenda -- 5 minutes.
 
 ### Potential topics ...
 
-* Date picker
-* Toolbar
-* Disclosure site nav
-* Bocoup work review
 * Unanswered question issues
 * PR reviews
 
-### Issue triage
+### ARIA-APG Publication Schedule
 
-* Triage open issues missing labels
-* Triaged issues have:
-    * One of the labels that indicates type of issue: bug, enhancement, editorial, documentation, maintenance
-    * One of the labels that indicates part of APG: code example, pattern, guidance
-    * A milestone indicating target resolution date
-    * If related to a pattern or code example, it is assigned to a project.
-* [Unlabeled issues needing triage](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Alabel)
+Start at 11:05 - 5 minutes
+
+* Aims for CfC(Call for Consensus)on July 10 - 11 and publish the draft on the week of 22 July
+* Goals to include in new publication
+
+** Disclosure Menu
+** Date Picker example
+** Tooltips on Toolbar example
+** Labeling and Description
+
+### Disclosure Menu Exmaple
+
+Start at 11:10 - 5 minutes
+
+* [Preview link of disclosure menu](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
+* [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
+
+### Date Picker Example
+
+Start at 11:15 - 10 minutes
+
+* [Preview link of date picker](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
+* [Issue 34 Date picker](https://github.com/w3c/aria-practices/issues/34) 
+
+### Tooltips in Toobar Example
+
+Start at 11:25 - 10 minutes
+* [Preview link of tooltips](https://raw.githack.com/w3c/aria-practices/issue986-toolbar-button-tooltips/examples/toolbar/toolbar.html)
+* [Issue 998 Tooltip](https://github.com/w3c/aria-practices/pull/998)
+
+### Feedback and Suggestion for Labeling and Description
+
+Start at 11:35 - 11:45
+* Any feedback? 
 
 ### Future meetings and other business
 
-Start at 11:55 -- 5 minutes.
+Start at 11:45 -- 5 minutes.
 
 * Next meeting: June 25
 * Other business for future agendas?
