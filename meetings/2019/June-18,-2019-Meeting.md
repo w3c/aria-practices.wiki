@@ -20,8 +20,9 @@ Start at 11:10 - 5 minutes
 
 Start at 11:15 - 10 minutes
 
-* [Preview link of date picker](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker.html)
+* [Preview link of date picker]()
 * [Issue 34 Date picker](https://github.com/w3c/aria-practices/issues/34) 
+* [Pull request 1017](https://github.com/w3c/aria-practices/pull/1017)
 
 ### Tooltips in Toobar Example
 
