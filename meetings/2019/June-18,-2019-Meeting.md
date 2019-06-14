@@ -16,7 +16,7 @@ Start at 11:10 - 5 minutes
 * [Preview link of disclosure menu](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
 
-### Date Picker Example
+### Date Picker Example(Combobox)
 
 Start at 11:15 - 10 minutes
 
