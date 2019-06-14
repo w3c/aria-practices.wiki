@@ -9,7 +9,7 @@ Start at 11:05 - 5 minutes
 * Aims for CfC(Call for Consensus)on July 10 - 11 and publish the draft on the week of 22 July
 * Goals to include in next publication(Disclosure Menu, Date Picker, Tooltips on Toolbar example, Labeling and Description)
 
-### Disclosure Menu Exmaple
+### Disclosure Menu Example
 
 Start at 11:10 - 5 minutes
 
