@@ -11,14 +11,14 @@ Start at 11:05 - 5 minutes
 
 ### Disclosure Menu Example
 
-Start at 11:10 - 5 minutes
+Start at 11:10 - 10 minutes
 
 * [Preview link of disclosure menu](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
 
 ### Date Picker Example(Combobox)
 
-Start at 11:15 - 10 minutes
+Start at 11:20 - 10 minutes
 
 * [Preview link of date picker](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/datepicker/datepicker-combobox.html)
 * [Issue 34 Date picker](https://github.com/w3c/aria-practices/issues/34) 
@@ -26,19 +26,19 @@ Start at 11:15 - 10 minutes
 
 ### Tooltips in Toobar Example
 
-Start at 11:25 - 10 minutes
+Start at 11:30 - 10 minutes
 * [Preview link of John's tooltips](https://raw.githack.com/w3c/aria-practices/issue986-toolbar-button-tooltips/examples/toolbar/toolbar.html)
 * [Issue 986 Tooltip](https://github.com/w3c/aria-practices/pull/986)
 
 ### Feedback or Suggestion for "Labeling and Description"
 
-Start at 11:35 - 11:40
+Start at 11:40 - 11:45
 * [Guidance on Composing Effective and User-friendly Accessible Names](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
 * [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
 
 ### Future meetings and other business
 
-Start at 11:40 -- 5 minutes.
+Start at 11:45 -- 5 minutes.
 
 * Next meeting: June 25
 * Other business for future agendas?
