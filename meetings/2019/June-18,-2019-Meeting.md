@@ -32,13 +32,13 @@ Start at 11:25 - 10 minutes
 
 ### Feedback or Suggestion for "Labeling and Description"
 
-Start at 11:35 - 11:45
+Start at 11:35 - 11:40
 * [Guidance on Composing Effective and User-friendly Accessible Names](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
 * [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
 
 ### Future meetings and other business
 
-Start at 11:45 -- 5 minutes.
+Start at 11:40 -- 5 minutes.
 
 * Next meeting: June 25
 * Other business for future agendas?
