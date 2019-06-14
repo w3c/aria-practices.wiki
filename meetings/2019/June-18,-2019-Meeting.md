@@ -28,7 +28,7 @@ Start at 11:15 - 10 minutes
 
 Start at 11:25 - 10 minutes
 * [Preview link of tooltips](https://raw.githack.com/w3c/aria-practices/issue986-toolbar-button-tooltips/examples/toolbar/toolbar.html)
-* [Issue 998 Tooltip](https://github.com/w3c/aria-practices/pull/998)
+* [Issue 986 Tooltip](https://github.com/w3c/aria-practices/pull/986)
 
 ### Feedback or Suggestion for "Labeling and Description"
 
