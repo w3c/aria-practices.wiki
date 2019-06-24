@@ -23,9 +23,9 @@ Start at 11:10 -- 10 minutes.
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
 * How should we use the word "menu" given there are no elements with the menu role? Should we add a note in the intro?
 
-### Naming guidance by role table
+### Naming and describing issues
 
-Start at 11:20 - 10 minutes
+Start at 11:20 - 30 minutes
 
 * [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
 
