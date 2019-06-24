@@ -6,14 +6,19 @@ Setup and review agenda -- 5 minutes.
 
 Start at 11:05 -- 5 minutes.
 
-* Aims for CfC(Call for Consensus)on July 10 - 11 and publish the draft on the week of 22 July
-* Goals to include in next publication(Disclosure Menu, Date Picker, Tooltips on Toolbar example, Labeling and Description)
+* Aims for APG 1.1 R4 CfC(Call for Consensus) starting July 10 and publication during week of July 22
+* Top priorities for R4 publication include:
+    * Updated simple carousel
+    * Combobox Date Picker
+    * Tooltips on Toolbar example
+    * Naming and describing guidance
+    * Disclosure Menu
+* Secondary priorities include additional guidance sections, other bug fixes in queue, date picker spin button
 
-### Disclosure Menu Example
-
+### Disclosure navigation menu example
 Start at 11:10 -- 10 minutes.
 
-* [Preview link of disclosure menu](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
+* [Preview link of disclosure navigation menu example](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
 
 ### Feedback or Suggestion for "Labeling and Description"
