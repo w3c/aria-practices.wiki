@@ -16,15 +16,22 @@ Start at 11:05 -- 5 minutes.
 * Secondary priorities include additional guidance sections, other bug fixes in queue, date picker spin button
 
 ### Disclosure navigation menu example
+
 Start at 11:10 -- 10 minutes.
 
 * [Preview link of disclosure navigation menu example](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
+* How should we use the word "menu" given there are no elements with the menu role? Should we add a note in the intro?
 
-### Feedback or Suggestion for "Labeling and Description"
+### Naming guidance by role table
+
+Start at 11:20 - 10 minutes
+
+* [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
+
 
 * [Guidance on Composing Effective and User-friendly Accessible Names](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_effectively)
-* [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
+
 
 ### Future meetings and other business
 
