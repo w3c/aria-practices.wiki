@@ -4,9 +4,15 @@
 
 Setup and review agenda -- 5 minutes.
 
+### Announcement - Regression test development training available in July
+
+Start at 11:05 -- 3 minutes
+
+Valerie Young from Bocoup will be available in July for review of and coaching on development of regression tests for examples. We need to know who would be interested in separate meetings on this topic to coordinate schedules.
+
 ### ARIA-APG Publication Schedule
 
-Start at 11:05 -- 5 minutes.
+Start at 11:08 -- 5 minutes.
 
 * Aims for APG 1.1 R4 CfC(Call for Consensus) starting July 10 and publication during week of July 22
 * Top priorities for R4 publication include:
@@ -19,7 +25,7 @@ Start at 11:05 -- 5 minutes.
 
 ### Disclosure navigation menu example
 
-Start at 11:10 -- 10 minutes.
+Start at 11:13 -- 10 minutes.
 
 * [Preview link of disclosure navigation menu example](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
@@ -27,7 +33,7 @@ Start at 11:10 -- 10 minutes.
 
 ### Naming and describing issues
 
-Start at 11:20 - 30 minutes
+Start at 11:23 - 32 minutes
 
 * [Naming Guidance by Role](https://raw.githack.com/w3c/aria-practices/zcorpan/labelling-describing/aria-practices.html#naming_role_guidance)
 
