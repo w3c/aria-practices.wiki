@@ -79,8 +79,9 @@
 * aria-setsize
 |-
 !Indicating Level in Hierarchies
-|Not Started
-<br>[https://github.com/w3c/aria-practices/issues/259 Issue 259]
+|WIP by bocoup
+* [https://github.com/w3c/aria-practices/issues/259 Issue 259]
+* [https://github.com/w3c/aria-practices/pull/1003 Pull 1003]
 |aria-level
 |-
 !Communicating Table and grid Attributes
