@@ -35,20 +35,27 @@ Start at 11:15 -- 5 minutes.
 * [Preview link of disclosure navigation menu example](https://raw.githack.com/smhigley/aria-practices/1028-disclosure-menu-example/examples/disclosure/disclosure-navigation.html)
 * [Issue 1028 disclosure menu example](https://github.com/w3c/aria-practices/pull/1036)
 
-### Three Date pickers
+### Date pickers
 
-Start at 11:20 -- 10 minutes.
+Start at 11:20 -- 5 minutes
+
+### Naming and describing feedback
+
+Start at 11:25 -- 10 minutes
+
+* Include accname summaries?
+* aria-details guidance?
 
 ### Guidance for range related properties
 
-Start at 11:30 -- 10 minutes.
+Start at 11:35 -- 10 minutes.
 
 * [View draft of range related properties guidance](https://github.com/w3c/aria-practices/blob/6a027619bd469a234f700cfa6712d4eec500871e/range_related_properties.md)
 * ARIA 1.1 and 1.2 requirements differ; should we save this for APPG 1.2?
 
 ### Guidance for aria-level
 
-Start at 11:40 -- 10 minutes.
+Start at 11:45 -- 10 minutes.
 
 * [PR 1003](https://github.com/w3c/aria-practices/pull/1003)
 * [View draft aria-level guidance](https://pr-preview.s3.amazonaws.com/bocoup/aria-practices/pull/1003.html)
