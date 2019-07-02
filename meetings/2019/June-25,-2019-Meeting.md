@@ -1,7 +1,5 @@
 ## Agenda for June 25, 2019
 
-**Draft Agenda**
-
 Setup and review agenda -- 5 minutes.
 
 ### Announcement - Regression test development training available in July
@@ -50,6 +48,7 @@ Start at 11:55 -- 5 minutes.
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/06/25-aria-apg-minutes.html)
 * [Prior meeting (June 18) minutes](https://www.w3.org/2019/06/18-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
