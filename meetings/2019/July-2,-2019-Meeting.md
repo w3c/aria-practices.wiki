@@ -1,4 +1,4 @@
-## Agenda for June 25, 2019
+## Agenda for July 2, 2019
 
 **Draft Agenda**
 
