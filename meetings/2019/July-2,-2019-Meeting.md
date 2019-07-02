@@ -21,12 +21,12 @@ Start at 11:08 -- 7 minutes.
     * Updated simple carousel
     * Tooltips on Toolbar example
     * Disclosure Menu
-    * Datepicker dialog
-    * date picker spin button
+    * Datepicker Dialog
+    * Date picker Spin Button
 * Secondary priorities include:
     * Combobox Date Picker
-    *  additional guidance sections
-    * other bug fixes in queue
+    * Additional guidance sections
+    * Other bug fixes in queue
 
 ### Disclosure navigation menu example
 
