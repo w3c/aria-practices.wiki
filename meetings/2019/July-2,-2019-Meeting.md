@@ -45,7 +45,7 @@ Start at 11:08 -- 7 minutes.
 
 * [PR 1003](https://github.com/w3c/aria-practices/pull/1003)
 * [View draft aria-level guidance](https://pr-preview.s3.amazonaws.com/bocoup/aria-practices/pull/1003.html)
-* Ready for review.
+* Ready for review
 * Discuss tablist and grid guidance
 
 ### Future meetings and other business
