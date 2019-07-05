@@ -37,14 +37,14 @@ Start at 11:10 -- 10 minutes.
 
 ### Other naming and describing feedback
 
-Start at 11:20 -- 15 minutes.
+Start at 11:20 -- 10 minutes.
 
 * [PR 1050](https://github.com/w3c/aria-practices/issues/1050)
 * [Revisions to address feedback in issue 1050](https://github.com/w3c/aria-practices/pull/1062) 
 
 ### Reviews for R4 Publicaiton examples
 
-Start at 11:35 -- 15 minutes.
+Start at 11:30 -- 15 minutes.
 
 * [Auto-Rotating Image Carousel](https://github.com/w3c/aria-practices/pull/1018)
 * [Tooltip on Toolbar](https://github.com/w3c/aria-practices/pull/1069)
@@ -53,7 +53,7 @@ Start at 11:35 -- 15 minutes.
 
 ### Guidance for aria-level
 
-Start at 11:50 -- 10 minutes.
+Start at 11:45 -- 10 minutes.
 
 * [PR 1003](https://github.com/w3c/aria-practices/pull/1003)
 * [View draft aria-level guidance](https://pr-preview.s3.amazonaws.com/bocoup/aria-practices/pull/1003.html)
