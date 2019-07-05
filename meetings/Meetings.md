@@ -2,6 +2,7 @@
 
 ### July 2019 Meetings
 
+* [[July 9, 2019 Agenda|July-9,-2019-Meeting]]
 * [[July 2, 2019 Agenda|July-2,-2019-Meeting]]
 
 ### June 2019 Meetings
