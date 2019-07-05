@@ -12,7 +12,6 @@ Start at 11:05 -- 3 minutes.
 * Next meeting: July 23
 * Other business for future agendas?
 
-
 ### ARIA-APG Publication Schedule
 
 Start at 11:08 -- 2 minutes.
@@ -31,14 +30,24 @@ Start at 11:08 -- 2 minutes.
 
 ### Should aria-details be part of accessible descriptions section?
 
-Start at 11:10
+Start at 11:10 -- 10 minutes.
 
+* Gathered info regarding aria-details
 
 ### Other naming and describing feedback
 
+Start at 11:20 -- 15 minutes.
+
+* [PR 1050](https://github.com/w3c/aria-practices/issues/1050)
+* [Revisions to address feedback in issue 1050](https://github.com/w3c/aria-practices/pull/1062) 
+
 ### Date picker questions
 
+Start at 11:35 -- 10 minutes.
+
 ### Guidance for aria-level
+
+Start at 11:45 -- 10 minutes.
 
 * [PR 1003](https://github.com/w3c/aria-practices/pull/1003)
 * [View draft aria-level guidance](https://pr-preview.s3.amazonaws.com/bocoup/aria-practices/pull/1003.html)
