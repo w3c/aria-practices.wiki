@@ -42,7 +42,7 @@ Start at 11:20 -- 15 minutes.
 * [PR 1050](https://github.com/w3c/aria-practices/issues/1050)
 * [Revisions to address feedback in issue 1050](https://github.com/w3c/aria-practices/pull/1062) 
 
-### Reviews for R4 Publicaiton example
+### Reviews for R4 Publicaiton examples
 
 Start at 11:35 -- 15 minutes.
 
