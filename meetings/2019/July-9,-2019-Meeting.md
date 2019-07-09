@@ -1,7 +1,5 @@
 ## Agenda for July 9, 2019
 
-**Draft Agenda**
-
 Setup and review agenda -- 5 minutes.
 
 ### Future meeting agendas
@@ -18,37 +16,44 @@ Start at 11:08 -- 2 minutes.
 
 * Aims for APG 1.1 R4 CfC(Call for Consensus) starting July 10 and publication during week of July 22
 * Top priorities for R4 publication include:
-    * Naming and describing guidance (PR 994 merged)
-    * Updated simple carousel
-    * Tooltips on Toolbar example
-    * Disclosure Menu
-    * Datepicker Dialog
-    * Date picker Spin Button
+    * Naming and describing guidance (PR 994 merged with PR 1062 to follow)
+    * Updated simple carousel (PR 1018)
+    * Tooltips on Toolbar example (PR 1069)
+    * Disclosure Menu (PR 1070)
+    * Datepicker Dialog (PR 1054)
+    * Date picker Spin Button (PR 1053)
 * Secondary priorities include:
     * aria-level guidance
     * Other bug fixes in queue
 
 ### Should aria-details be part of accessible descriptions section?
 
-Start at 11:10 -- 10 minutes.
+Start at 11:10 -- 15 minutes.
 
 * [Section 5.1 on aria-details](http://w3c.github.io/aria-practices/#describing_with_aria-details)
 * [aria-details mapping](https://github.com/w3c/aria-practices/issues/1050#issuecomment-507402479)
 
 ### Other naming and describing feedback
 
-Start at 11:20 -- 10 minutes.
+Start at 11:25 -- 5 minutes.
 
-* [PR 1050](https://github.com/w3c/aria-practices/issues/1050)
-* [Revisions to address feedback in issue 1050](https://github.com/w3c/aria-practices/pull/1062) 
+* [Feedback issue 1050](https://github.com/w3c/aria-practices/issues/1050)
+* [PR 1062 with revisions to address feedback in issue 1050](https://github.com/w3c/aria-practices/pull/1062) 
 
-### Reviews for R4 Publicaiton examples
+### Date picker dialog
+
+Start at 11:30 - 5 minutes
+
+* [PR 1054 to add date picker dialog example](https://github.com/w3c/aria-practices/pull/1054)
+* [Link to view example WIP](https://raw.githack.com/w3c/aria-practices/issue1046-datepicker-dialog/examples/dialog-modal/datepicker-dialog.html)
+* Should we remove aria-controls from previous/next month/year buttons inside dialog?
+
+### Reviews for other R4 examples
 
 Start at 11:30 -- 15 minutes.
 
 * [Auto-Rotating Image Carousel](https://github.com/w3c/aria-practices/pull/1018)
 * [Tooltip on Toolbar](https://github.com/w3c/aria-practices/pull/1069)
-* [Date Picker Dialog Box Example](https://github.com/w3c/aria-practices/pull/1054)
 * [Date Picker Spin Button](https://github.com/w3c/aria-practices/pull/1053)
 
 ### Guidance for aria-level
