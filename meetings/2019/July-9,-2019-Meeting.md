@@ -16,9 +16,9 @@ Start at 11:08 -- 2 minutes.
 
 * Aims for APG 1.1 R4 CfC(Call for Consensus) starting July 10 and publication during week of July 22
 * Top priorities for R4 publication include:
-    * Naming and describing guidance (PR 994 merged with PR 1062 to follow)
     * Updated simple carousel (PR 1018)
-    * Tooltips on Toolbar example (PR 1069)
+    * Updated toolbar example to add tooltips (PR 1069)
+    * Naming and describing guidance (PR 994 merged with PR 1062 to follow)
     * Disclosure Menu (PR 1070)
     * Datepicker Dialog (PR 1054)
     * Date picker Spin Button (PR 1053)
@@ -47,11 +47,14 @@ Start at 11:30 - 5 minutes
 * [PR 1054 to add date picker dialog example](https://github.com/w3c/aria-practices/pull/1054)
 * [Link to view example WIP](https://raw.githack.com/w3c/aria-practices/issue1046-datepicker-dialog/examples/dialog-modal/datepicker-dialog.html)
 * Should we remove aria-controls from previous/next month/year buttons inside dialog?
+* How should we refer to the button that opens the dialog, "Calendar" or "Choose Date"?
+* Editorial preference question: When refering to names of elements in prose, e.g., Next Month button, should the name be quoted or otherwise styled?
 
 ### Reviews for other R4 examples
 
 Start at 11:30 -- 15 minutes.
 
+* [PR 1070: disclosure menu example](https://github.com/w3c/aria-practices/pull/1070)
 * [Auto-Rotating Image Carousel](https://github.com/w3c/aria-practices/pull/1018)
 * [Tooltip on Toolbar](https://github.com/w3c/aria-practices/pull/1069)
 * [Date Picker Spin Button](https://github.com/w3c/aria-practices/pull/1053)
