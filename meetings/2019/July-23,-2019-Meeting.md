@@ -26,16 +26,23 @@ Start at 11:10 -- 8 minutes
 * Is this the behavior we want?
 * Alternatively, clicking those days could do nothing, or clicking could cause them to be selected.
 
+### Escape behavior in combobox
+
+Start at 11:18 -- 12 minutes
+
+* [Issue 1066: Combobox: Why escape key should clear current selection](https://github.com/w3c/aria-practices/issues/1066)
+* Proposes that escape should not clear combobox entry
+
 ### ARIA list structure
 
-start at 11:18 -- 7 minutes
+start at 11:30 -- 5 minutes
 
 * [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
 * ARIA WG asked APG TF to investigate.
 
 ### Guidance for aria-level
 
-Start at 11:25 - 20 minutes 
+Start at 11:35 - 15 minutes 
 
 * [Review WIP on aria-level guidance](https://raw.githack.com/w3c/aria-practices/issue259-aria-level-guidance/aria-practices.html#aria-level)
 * Discuss type of language to use for aria-level guidance for tablist and grid.
@@ -43,7 +50,7 @@ Start at 11:25 - 20 minutes
 
 ### Reflect on release 4 cycle
 
-Start at 11:45 -- 10 minutes
+Start at 11:50 -- 10 minutes
 
 Open discussion of:
 * How to work better
