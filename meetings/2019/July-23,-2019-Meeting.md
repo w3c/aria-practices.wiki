@@ -26,41 +26,17 @@ Start at 11:08 -- 2 minutes.
 * Is this the behavior we want?
 * Alternatively, clicking those days could do nothing, or clicking could cause them to be selected.
 
-### ARIA Issue 1011
+### Combobox date picker update
 
+* Goal: use as example to model desired revisions to combobox spec where aria-controls replaces aria-owns in the 1.0 model.
+* [View WIP](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/combobox/aria1.1pattern/combo-11-datepicker.html)
+* [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
+* Review recent updates
 
-### Should aria-details be part of accessible descriptions section?
+### ARIA list structure
 
-Start at 11:10 -- 15 minutes.
-
-* [Section 5.1 on aria-details](http://w3c.github.io/aria-practices/#describing_with_aria-details)
-* [aria-details mapping](https://github.com/w3c/aria-practices/issues/1050#issuecomment-507402479)
-
-### Other naming and describing feedback
-
-Start at 11:25 -- 5 minutes.
-
-* [Feedback issue 1050](https://github.com/w3c/aria-practices/issues/1050)
-* [PR 1062 with revisions to address feedback in issue 1050](https://github.com/w3c/aria-practices/pull/1062) 
-
-### Date picker dialog
-
-Start at 11:30 - 5 minutes
-
-* [PR 1054 to add date picker dialog example](https://github.com/w3c/aria-practices/pull/1054)
-* [Link to view example WIP](https://raw.githack.com/w3c/aria-practices/issue1046-datepicker-dialog/examples/dialog-modal/datepicker-dialog.html)
-* Should we remove aria-controls from previous/next month/year buttons inside dialog?
-* How should we refer to the button that opens the dialog, "Calendar" or "Choose Date"?
-* Editorial preference question: When refering to names of elements in prose, e.g., Next Month button, should the name be quoted or otherwise styled?
-
-### Reviews for other R4 examples
-
-Start at 11:30 -- 15 minutes.
-
-* [PR 1070: disclosure menu example](https://github.com/w3c/aria-practices/pull/1070)
-* [Auto-Rotating Image Carousel](https://github.com/w3c/aria-practices/pull/1018)
-* [Tooltip on Toolbar](https://github.com/w3c/aria-practices/pull/1069)
-* [Date Picker Spin Button](https://github.com/w3c/aria-practices/pull/1053)
+* [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
+* ARIA WG asked APG TF to investigate.
 
 ### Guidance for aria-level
 
