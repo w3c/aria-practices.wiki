@@ -18,6 +18,14 @@ Start at 11:08 -- 2 minutes.
 * CFC approved; in final stages of publication preparation.
 * Expect publication to w3.org this week.
 
+### Disabled Days in Date Picker Dialog
+
+* In commit [ecdb87a](https://github.com/w3c/aria-practices/commit/ecdb87a55dceed94ce0460bafc80d99c96757f3a), we fixed a bug in the calendar grid of the [date picker dialog example](http://w3c.github.io/aria-practices/examples/dialog-modal/datepicker-dialog.html).
+* Days from the previous or next month in the grid are disabled, e.g., are not focusable. Clicking them was generating an error.
+* The fix causes the calendar to display the previous month if a day from the previous month is clicked or the next month to display if a day from the next month is clicked.
+* Is this the behavior we want?
+* Alternatively, clicking those days could do nothing, or clicking could cause them to be selected.
+
 ### ARIA Issue 1011
 
 
