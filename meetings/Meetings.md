@@ -4,6 +4,7 @@
 
 * [[July 23, 2019 Agenda|July-23,-2019-Meeting]]
 * [[July 9, 2019 Agenda|July-9,-2019-Meeting]]
+* [July 9, 2019 Minutes](https://www.w3.org/2019/07/09-aria-apg-minutes.html)
 * [[July 2, 2019 Agenda|July-2,-2019-Meeting]]
 * [July 2, 2019 Minutes](https://www.w3.org/2019/07/02-aria-apg-minutes.html)
 
