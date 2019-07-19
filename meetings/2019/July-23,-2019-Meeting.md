@@ -18,7 +18,7 @@ Start at 11:08 -- 2 minutes.
 * CFC approved; in final stages of publication preparation.
 * Expect publication to w3.org this week.
 
-### Issue 1011
+### ARIA Issue 1011
 
 
 ### Should aria-details be part of accessible descriptions section?
