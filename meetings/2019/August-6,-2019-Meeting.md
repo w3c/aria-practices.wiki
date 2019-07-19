@@ -1,0 +1,30 @@
+## Agenda for August 6, 2019
+
+
+**Partial Draft**
+
+Setup and review agenda -- 5 minutes.
+
+### Future meeting agendas
+
+Start at 11:05 -- 3 minutes.
+
+* Next meeting: August 13
+* Any topic requests for future agendas?
+
+### Combobox date picker update
+
+* Goal: use as example to model desired revisions to combobox spec where aria-controls replaces aria-owns in the 1.0 model.
+* [View WIP](https://raw.githack.com/w3c/aria-practices/issue34-date-picker-examples/examples/combobox/aria1.1pattern/combo-11-datepicker.html)
+* [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
+* Review recent updates
+
+## Meeting Resources
+
+* [[All Meetings|Meetings]]
+* [All Git Issues](https://github.com/w3c/aria-practices/issues)
+* [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
+* [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
+* [Current Public Working Draft on w3.org/tr](http://www.w3.org/TR/wai-aria-practices-1.1/)
+* [Defects open in bugzilla](https://www.w3.org/Bugs/Public/buglist.cgi?component=Practices&list_id=45642&product=ARIA&resolution=---)
+
