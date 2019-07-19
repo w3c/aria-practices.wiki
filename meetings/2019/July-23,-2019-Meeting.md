@@ -11,12 +11,15 @@ Start at 11:05 -- 3 minutes.
 * Next meeting: July 30
 * Any topic requests for future agendas?
 
-### ARIA-APG Publication Schedule
+### ARIA-APG Release 4 Publication
 
 Start at 11:08 -- 2 minutes.
 
 * CFC approved; in final stages of publication preparation.
 * Expect publication to w3.org this week.
+
+### Issue 1011
+
 
 ### Should aria-details be part of accessible descriptions section?
 
