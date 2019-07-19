@@ -8,25 +8,15 @@ Setup and review agenda -- 5 minutes.
 
 Start at 11:05 -- 3 minutes.
 
-* No meeting July 16 due to vacation conflicts.
-* Next meeting: July 23
-* Other business for future agendas?
+* Next meeting: July 30
+* Any topic requests for future agendas?
 
 ### ARIA-APG Publication Schedule
 
 Start at 11:08 -- 2 minutes.
 
-* Aims for APG 1.1 R4 CfC(Call for Consensus) starting July 10 and publication during week of July 22
-* Top priorities for R4 publication include:
-    * Updated simple carousel (PR 1018)
-    * Updated toolbar example to add tooltips (PR 1069)
-    * Naming and describing guidance (PR 994 merged with PR 1062 to follow)
-    * Disclosure Menu (PR 1070)
-    * Datepicker Dialog (PR 1054)
-    * Date picker Spin Button (PR 1053)
-* Secondary priorities include:
-    * aria-level guidance
-    * Other bug fixes in queue
+* CFC approved; in final stages of publication preparation.
+* Expect publication to w3.org this week.
 
 ### Should aria-details be part of accessible descriptions section?
 
