@@ -1,0 +1,51 @@
+This page is an overview of the infrastructure used to maintain the health of this repository. 
+
+# Github Apps
+
+## Greenkeeper
+The Greenkeeper app is enable on this repository to update npm dependencies. You can read about how it works in the [initial PR enabling Greenkeeper](https://github.com/w3c/aria-practices/pull/1103). In summary: if a npm dependency has a new release, then Greenkeeper will open a PR with the bump version number in [package.json](https://github.com/w3c/aria-practices/blob/master/package.json). This will trigger all tests to run. It's possible the version bump of a dependency will introduce a breaking change which will have to be investigated and fixed manually.
+
+## Travis
+Travis is used for continuous testing on this repository. Travis jobs are configured in [.travis.yaml](https://github.com/w3c/aria-practices/blob/master/.travis.yml).
+
+# NPM Modules
+
+## ava
+
+[AVA](https://github.com/avajs/ava) is a testing framework used to run regression tests of the example widgets in  the `examples/` directory, read more about our [testing framework here](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages).
+
+## cheerio
+
+[Cheerio](https://github.com/cheeriojs/cheerio) is used to parse html by the [regression report](https://github.com/w3c/aria-practices/blob/master/test/util/report.js) and the [script](https://github.com/w3c/aria-practices/blob/master/scripts/reference-tables.js) that creates the examples/index.js file.
+
+## eslint
+
+[ESLint](https://eslint.org/) is a javascript linter which runs during `npm run lint`.
+
+## geckodriver
+
+Geckodriver is used to control firefox for the regression tests of the widgets in the `examples/` directory, read more about our [testing framework here](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages).
+
+## glob
+
+[glob](https://www.npmjs.com/package/glob) is used in the [script](https://github.com/w3c/aria-practices/blob/master/scripts/reference-tables.js) that creates the examples/index.js file.
+
+## husky
+
+## lint-staged
+
+## selenium-webdriver
+
+Selenium Webdriver is our browser testing framework, read more about the [framework here](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages).
+
+## stylelint
+
+CSS linter which runs during `npm run lint`.
+
+## stylelint-config-standard
+
+CSS linter which runs during `npm run lint`.
+
+## vnu-jar
+
+HTML linter which runs during `npm run lint`.
