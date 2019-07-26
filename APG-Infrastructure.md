@@ -32,7 +32,11 @@ Geckodriver is used to control firefox for the regression tests of the widgets i
 
 ## husky
 
+TO DO: What is this for?
+
 ## lint-staged
+
+TO DO: What is this for?
 
 ## selenium-webdriver
 
