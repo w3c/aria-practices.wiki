@@ -1,7 +1,9 @@
 ## Agenda for August 6, 2019
 
 
-### Setup and review agenda -- 5 minutes.
+### Setup and review agenda
+
+Start at 11:00 -- 5 minutes.
 
 ### Future meeting agendas
 
