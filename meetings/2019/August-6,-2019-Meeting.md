@@ -36,12 +36,12 @@ Start at 11:38 -- 10 minutes.
 * We know many of these will not work simply because they are new.
 * What kind of language should we have to alert authors to known lack of support, if any.
 
-### Follow up discussion group in list
+### Follow up discussion: use of "group" within "list"
 
 Start at 11:48 -- 10 minutes.
 
-* Sarah and Evan
 * [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
+* Sarah and Evan's research
 
 ## Meeting Resources
 
