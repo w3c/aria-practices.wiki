@@ -2,6 +2,7 @@
 
 ### July 2019 Meetings
 
+* [[August 6, 2019 Agenda|August-6,-2019-Meeting]]
 * [[July 30, 2019 Agenda|July-30,-2019-Meeting]]
 * July 23, 2019 Agenda (No Meeting)
 * [[July 9, 2019 Agenda|July-9,-2019-Meeting]]
