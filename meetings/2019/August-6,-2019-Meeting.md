@@ -19,6 +19,12 @@ Start at 11:05 -- 3 minutes.
 * [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
 * Review recent updates
 
+### APG 1.2 Priorities
+
+* [Issue 1107: Determine whether patterns and examples are needed for insertion and deletion roles](https://github.com/w3c/aria-practices/issues/1107)
+
+#### 
+
 ## Meeting Resources
 
 * [[All Meetings|Meetings]]
