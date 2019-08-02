@@ -1,4 +1,4 @@
-## Agenda for July 23, 2019
+## Agenda for July 30, 2019
 
 Setup and review agenda -- 5 minutes.
 
@@ -6,7 +6,7 @@ Setup and review agenda -- 5 minutes.
 
 Start at 11:05 -- 3 minutes.
 
-* Next meeting: July 30
+* Next meeting: August 6
 * Any topic requests for future agendas?
 
 ### ARIA-APG Release 4 Publication
@@ -61,6 +61,7 @@ Open discussion of:
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/07/30-aria-apg-minutes.html)
 * [Prior meeting (July 9) minutes](https://www.w3.org/2019/07/09-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
