@@ -6,7 +6,7 @@ Setup and review agenda -- 5 minutes.
 
 Start at 11:05 -- 3 minutes.
 
-* Next meeting: Aug 6
+* Next meeting: August 6
 * Any topic requests for future agendas?
 
 ### ARIA-APG Release 4 Publication
@@ -61,6 +61,7 @@ Open discussion of:
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/07/30-aria-apg-minutes.html)
 * [Prior meeting (July 9) minutes](https://www.w3.org/2019/07/09-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
@@ -68,4 +69,3 @@ Open discussion of:
 * [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
 * [Current Public Working Draft on w3.org/tr](http://www.w3.org/TR/wai-aria-practices-1.1/)
 * [Defects open in bugzilla](https://www.w3.org/Bugs/Public/buglist.cgi?component=Practices&list_id=45642&product=ARIA&resolution=---)
-
