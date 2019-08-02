@@ -22,8 +22,18 @@ Start at 11:05 -- 3 minutes.
 ### APG 1.2 Priorities
 
 * [Issue 1107: Determine whether patterns and examples are needed for insertion and deletion roles](https://github.com/w3c/aria-practices/issues/1107)
+* [Update section on providing accessible names and descriptions for ARIA 1.2](https://github.com/w3c/aria-practices/issues/1077)
 
-#### 
+#### APG language for thinly supported ARIA features
+
+* We have to add guidance for all new ARIA 1.2 features, e.g., label role.
+* We know many of these will not work simply because they are new.
+* What kind of language should we have to alert authors to known lack of support, if any.
+
+#### Follow up discussion group in list
+
+* Sarah and Evan
+* ARIA issue 1011
 
 ## Meeting Resources
 
