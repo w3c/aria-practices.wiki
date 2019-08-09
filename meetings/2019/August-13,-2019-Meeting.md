@@ -1,6 +1,5 @@
 ## Agenda for August 13, 2019 (Meeting Draft)
 
-
 ### Setup and review agenda
 
 Start at 11:00 -- 5 minutes.
@@ -17,10 +16,11 @@ Start at 11:05 -- 3 minutes.
 Start at 11:08 -- 10 minutes.
 
 
-
-### Project Priority Section by Bocoup 
+### Insertion and deletion role guidance
 
 Start at 11:18 -- 10 minutes.
+
+[issue 1107: Determine whether patterns and examples are needed for insertion and deletion roles](https://github.com/w3c/aria-practices/issues/1107)
 
 ### APG 1.1 vs APG 1.2 Coverage documentation
 
