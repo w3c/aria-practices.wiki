@@ -28,7 +28,7 @@ Start at 11:18 -- 10 minutes.
 ### APG 1.1 vs APG 1.2 Coverage documentation
 
 Start at 11:28 -- 10 minutes.
-
+* [Coverage](https://raw.githack.com/w3c/aria-practices/issue1123-roles-properties-states-coverage-report-script/coverage/index.html)
 ### Follow up discussion: use of "group" within "list"
 
 Start at 11:48 -- 10 minutes.
