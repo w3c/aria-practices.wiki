@@ -1,4 +1,4 @@
-## Agenda for August 13, 2019 (Meeting Draft)
+## Agenda for August 13, 2019
 
 ### Setup and review agenda
 
