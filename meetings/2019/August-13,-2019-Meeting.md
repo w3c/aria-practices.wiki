@@ -13,9 +13,10 @@ Start at 11:03 -- 2 minutes.
 
 ### Tab Carousel Example
 
-Start at 11:05 -- 10 minutes.
-[Pull request](https://github.com/w3c/aria-practices/pull/1120)
-[Carousel using a Tablist] (https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
+Start at 11:05 -- 10 minutes.\
+
+* [Pull request](https://github.com/w3c/aria-practices/pull/1120)
+* [Carousel using a Tablist] (https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
 
 ### Insertion and deletion role guidance
