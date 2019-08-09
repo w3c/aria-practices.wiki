@@ -21,17 +21,17 @@ Start at 11:05 -- 10 minutes.
 
 ### Insertion and deletion role guidance
 
-Start at 11:18 -- 10 minutes.
+Start at 11:15 -- 10 minutes.
 
 [issue 1107: Determine whether patterns and examples are needed for insertion and deletion roles](https://github.com/w3c/aria-practices/issues/1107)
 
 ### APG 1.1 vs APG 1.2 Coverage documentation
 
-Start at 11:28 -- 10 minutes.
+Start at 11:25 -- 10 minutes.
 * [Coverage](https://raw.githack.com/w3c/aria-practices/issue1123-roles-properties-states-coverage-report-script/coverage/index.html)
 ### Follow up discussion: use of "group" within "list"
 
-Start at 11:48 -- 10 minutes.
+Start at 11:35 -- 10 minutes.
 
 * [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
 * Sarah and Evan's research
