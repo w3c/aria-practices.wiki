@@ -29,12 +29,19 @@ Start at 11:15 -- 10 minutes.
 
 Start at 11:25 -- 10 minutes.
 * [Coverage](https://raw.githack.com/w3c/aria-practices/issue1123-roles-properties-states-coverage-report-script/coverage/index.html)
+
 ### Follow up discussion: use of "group" within "list"
 
 Start at 11:35 -- 10 minutes.
 
 * [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
 * Sarah and Evan's research
+
+### Delay Before Displaying Tooltip
+
+Start at 11:45 -- 5 minutes.
+
+* [Issue 1099](https://github.com/w3c/aria-practices/issues/1099)
 
 ## Meeting Resources
 
