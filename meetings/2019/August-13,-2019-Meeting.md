@@ -11,7 +11,7 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: August 20
 * Any topic requests for future agendas?
 
-### Combobox:ESC key clear current selection
+### Combobox: ESC key clear current selection
 
 Start at 11:05 -- 5 minutes.
 
