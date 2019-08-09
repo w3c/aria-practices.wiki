@@ -11,9 +11,15 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: August 20
 * Any topic requests for future agendas?
 
+### Combobox:ESC key clear current selection
+
+Start at 11:05 -- 5 minutes.
+
+* [Issue 1066](https://github.com/w3c/aria-practices/issues/1066)
+
 ### Tab Carousel Example
 
-Start at 11:05 -- 10 minutes.
+Start at 11:10 -- 10 minutes.
 
 * [Pull request](https://github.com/w3c/aria-practices/pull/1120)
 * [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
@@ -21,26 +27,26 @@ Start at 11:05 -- 10 minutes.
 
 ### Insertion and deletion role guidance
 
-Start at 11:15 -- 10 minutes.
+Start at 11:20 -- 10 minutes.
 
 [Issue 1107](https://github.com/w3c/aria-practices/issues/1107)
 : Determine whether patterns and examples are needed for insertion and deletion roles
 
 ### APG 1.1 vs APG 1.2 Coverage documentation
 
-Start at 11:25 -- 10 minutes.
+Start at 11:30 -- 10 minutes.
 * [Coverage](https://raw.githack.com/w3c/aria-practices/issue1123-roles-properties-states-coverage-report-script/coverage/index.html)
 
 ### Follow up discussion: use of "group" within "list"
 
-Start at 11:35 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 * [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
 * Sarah and Evan's research
 
 ### Delay Before Displaying Tooltip
 
-Start at 11:45 -- 5 minutes.
+Start at 11:50 -- 5 minutes.
 
 * [Issue 1099](https://github.com/w3c/aria-practices/issues/1099)
 
