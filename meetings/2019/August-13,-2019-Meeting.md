@@ -23,7 +23,8 @@ Start at 11:05 -- 10 minutes.
 
 Start at 11:15 -- 10 minutes.
 
-[issue 1107: Determine whether patterns and examples are needed for insertion and deletion roles](https://github.com/w3c/aria-practices/issues/1107)
+[Issue 1107](https://github.com/w3c/aria-practices/issues/1107)
+: Determine whether patterns and examples are needed for insertion and deletion roles]
 
 ### APG 1.1 vs APG 1.2 Coverage documentation
 
