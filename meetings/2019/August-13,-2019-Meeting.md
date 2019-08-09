@@ -2,18 +2,20 @@
 
 ### Setup and review agenda
 
-Start at 11:00 -- 5 minutes.
+Start at 11:00 -- 3 minutes.
 
 ### Future meeting agendas
 
-Start at 11:05 -- 3 minutes.
+Start at 11:03 -- 2 minutes.
 
 * Next meeting: August 20
 * Any topic requests for future agendas?
 
 ### Tab Carousel Example
 
-Start at 11:08 -- 10 minutes.
+Start at 11:05 -- 10 minutes.
+[Pull request](https://github.com/w3c/aria-practices/pull/1120)
+[Carousel using a Tablist] (https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
 
 ### Insertion and deletion role guidance
@@ -25,14 +27,6 @@ Start at 11:18 -- 10 minutes.
 ### APG 1.1 vs APG 1.2 Coverage documentation
 
 Start at 11:28 -- 10 minutes.
-
-### APG language for new ARIA features
-
-Start at 11:38 -- 10 minutes.
-
-* We have to add guidance for all new ARIA 1.2 features, e.g., label role.
-* We know many of these will not work simply because they are new.
-* What kind of language should we have to alert authors to known lack of support, if any.
 
 ### Follow up discussion: use of "group" within "list"
 
