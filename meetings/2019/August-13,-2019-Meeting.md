@@ -11,11 +11,10 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: August 20
 * Any topic requests for future agendas?
 
-### Combobox ESC key clear current selection
+### APG 1.1 vs APG 1.2 Coverage documentation
 
-Start at 11:05 -- 5 minutes.
-
-* [Issue 1066](https://github.com/w3c/aria-practices/issues/1066)
+Start at 11:30 -- 10 minutes.
+* [Coverage](https://raw.githack.com/w3c/aria-practices/issue1123-roles-properties-states-coverage-report-script/coverage/index.html)
 
 ### Tab Carousel Example
 
@@ -25,17 +24,19 @@ Start at 11:10 -- 10 minutes.
 * [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
 
+### Combobox ESC key clear current selection
+
+Start at 11:05 -- 5 minutes.
+
+* [Issue 1066](https://github.com/w3c/aria-practices/issues/1066)
+
+
 ### Insertion and deletion role guidance
 
 Start at 11:20 -- 10 minutes.
 
 [Issue 1107](https://github.com/w3c/aria-practices/issues/1107)
 : Determine whether patterns and examples are needed for insertion and deletion roles
-
-### APG 1.1 vs APG 1.2 Coverage documentation
-
-Start at 11:30 -- 10 minutes.
-* [Coverage](https://raw.githack.com/w3c/aria-practices/issue1123-roles-properties-states-coverage-report-script/coverage/index.html)
 
 ### Follow up discussion: use of "group" within "list"
 
