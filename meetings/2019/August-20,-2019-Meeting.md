@@ -37,6 +37,12 @@ Start at 11:30 -- 15 minutes.
 
 * [Third Working Draft](https://github.com/w3c/aria-practices/milestone/10)
 
+### Tabbed Carousel
+
+Start at 11:45 -- 10 minutes.
+
+* [Pull request](https://github.com/w3c/aria-practices/pull/1120)
+
 ## Meeting Resources
 
 * [[All Meetings|Meetings]]
