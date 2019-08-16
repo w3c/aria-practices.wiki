@@ -15,7 +15,7 @@ Start at 11:03 -- 2 minutes.
 
 Start at 11:05 -- 10 minutes.
 
-[Issue 1107](https://github.com/w3c/aria-practices/issues/1107)
+* [Issue 1107](https://github.com/w3c/aria-practices/issues/1107)
 : Determine whether patterns and examples are needed for insertion and deletion roles
 
 ### Follow up discussion: use of "group" within "list"
