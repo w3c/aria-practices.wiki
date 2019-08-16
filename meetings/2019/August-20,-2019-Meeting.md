@@ -31,7 +31,7 @@ Start at 11:25 -- 5 minutes.
 
 * [Issue 1099](https://github.com/w3c/aria-practices/issues/1099)
 
-### Review of Third Working Draft Milestone.
+### Review of Third Working Draft Milestone
 
 * [Third Working Draft](https://github.com/w3c/aria-practices/milestone/10)
 ## Meeting Resources
