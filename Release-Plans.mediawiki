@@ -43,17 +43,17 @@
 ![https://www.w3.org/TR/2018/NOTE-wai-aria-practices-1.1-20180726/ APG 1.1 Release 2]
 |
 * Published July 26, 2018
-* [[APG-1.1-Release-2-Plan | July 2018 Release Plan]]
+* [[APG-1.1-Release-2-Plan | Release 2 Plan]]
 |-
 ![https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190207/ APG 1.1 Release 3]
 |
 * Published February 7, 2019
-* [[APG-1.1-Release-3-Plan | August 2018 Release Plan]]
+* [[APG-1.1-Release-3-Plan | Release 3  Plan]]
 |-
 ![https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190207/ APG 1.1 Release 4]
 |
 * Published August 14, 2019
-* [[APG-1.1-Release-4-Plan | August 2018 Release Plan]]
+* [[APG-1.1-Release-4-Plan | Release 4 Plan]]
 |-
 ![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 1]
 |
