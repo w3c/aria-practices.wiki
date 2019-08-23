@@ -43,6 +43,10 @@ Start at 11:35 -- 5 minutes.
 
 * [Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
 
+### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
+
+* [Issue](https://github.com/w3c/aria-practices/issues/811)
+
 ## Meeting Resources
 
 * [Prior Meeting (August 20) Minutes](https://www.w3.org/2019/08/20-aria-apg-minutes.html)
