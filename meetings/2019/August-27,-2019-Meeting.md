@@ -1,4 +1,4 @@
-## Agenda for August 27, 2019 (Draft)
+## Agenda for August 27, 2019
 
 ### Setup and review agenda
 
