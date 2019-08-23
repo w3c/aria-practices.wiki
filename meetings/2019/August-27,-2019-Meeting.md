@@ -13,21 +13,34 @@ Start at 11:03 -- 2 minutes.
 
 ### Third Working Draft Milestone Review
 
-Start at 11:30 -- 15 minutes.
+Start at 11:05 -- 10 minutes.
 
 * [Third Working Draft](https://github.com/w3c/aria-practices/milestone/10)
 * Includes issues needed for ARIA 1.2
 
 ### Tab Carousel Example
 
-Start at 11:10 -- 10 minutes.
+Start at 11:15 -- 10 minutes.
 
 * [Pull request](https://github.com/w3c/aria-practices/pull/1120)
 * [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
-### Pull Request Review
-* [Combobox pattern] (https://github.com/w3c/aria-practices/pull/1129)
-* [Coverage report of roles and properties and states](https://github.com/w3c/aria-practices/pull/1124)
+### Combobox pattern
+
+Start at 11:25 -- 5 minutes.
+
+* [Combobox pattern](https://github.com/w3c/aria-practices/pull/1129)
+
+### Coverage report
+
+Start at 11:30 -- 5 minutes.
+
+* [Coverage report of roles, properties and states](https://github.com/w3c/aria-practices/pull/1124)
+
+### Datepicker Dialog
+
+Start at 11:35 -- 5 minutes.
+
 * [Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
 
 ## Meeting Resources
