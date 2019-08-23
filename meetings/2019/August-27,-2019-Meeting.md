@@ -11,37 +11,19 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: August 27
 * Any topic requests for future agendas?
 
-### Insertion and deletion role guidance
-
-Start at 11:05 -- 10 minutes.
-
-* [Issue 1107](https://github.com/w3c/aria-practices/issues/1107)
-: Determine whether patterns and examples are needed for insertion and deletion roles
-
-### Follow up discussion: use of "group" within "list"
-
-Start at 11:15 -- 10 minutes.
-
-* [ARIA issue 1011: Use of group within list is unclear](https://github.com/w3c/aria/issues/1011)
-* Sarah and Evan's research
-
-### Delay Before Displaying Tooltip
-
-Start at 11:25 -- 5 minutes.
-
-* [Issue 1099](https://github.com/w3c/aria-practices/issues/1099)
-
 ### Third Working Draft Milestone Review
 
 Start at 11:30 -- 15 minutes.
 
 * [Third Working Draft](https://github.com/w3c/aria-practices/milestone/10)
+* Includes issues needed for ARIA 1.2
 
-### Authoring Practices issues needed for 1.2 
+### Tab Carousel Example
 
-Start at 11:45 -- 10 minutes.
+Start at 11:10 -- 10 minutes.
 
-* [Authoring Practices for 1.2](https://github.com/w3c/aria/wiki/1.2-Non-editorial-features-and-other-changes#missing-only-authoring-practices)
+* [Pull request](https://github.com/w3c/aria-practices/pull/1120)
+* [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
 ## Meeting Resources
 
