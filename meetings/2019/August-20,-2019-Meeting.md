@@ -1,4 +1,4 @@
-## Agenda for August 20, 2019 (Draft)
+
 
 ### Setup and review agenda
 
