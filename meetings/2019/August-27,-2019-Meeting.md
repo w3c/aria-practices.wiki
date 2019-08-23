@@ -8,7 +8,7 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: August 27
+* Next meeting: September 3
 * Any topic requests for future agendas?
 
 ### Third Working Draft Milestone Review
