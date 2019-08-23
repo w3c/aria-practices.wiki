@@ -45,6 +45,8 @@ Start at 11:35 -- 5 minutes.
 
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
+Start at 11:40 -- 5 minutes.
+
 * [Issue](https://github.com/w3c/aria-practices/issues/811)
 
 ## Meeting Resources
