@@ -25,6 +25,11 @@ Start at 11:10 -- 10 minutes.
 * [Pull request](https://github.com/w3c/aria-practices/pull/1120)
 * [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
+### Pull Request Review
+* [Combobox pattern] (https://github.com/w3c/aria-practices/pull/1129)
+* [Coverage report of roles and properties and states](https://github.com/w3c/aria-practices/pull/1124)
+* [Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
+
 ## Meeting Resources
 
 * [Prior Meeting (August 20) Minutes](https://www.w3.org/2019/08/20-aria-apg-minutes.html)
