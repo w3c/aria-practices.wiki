@@ -47,7 +47,7 @@ Start at 11:30 -- 5 minutes.
 Start at 11:35 -- 5 minutes.
 
 * [Pull request 1122: Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
-
+* [Preview work in compare branch](https://raw.githack.com/w3c/aria-practices/issue1121-datepicker-dialog-hide-disabled-dates/examples/dialog-modal/datepicker-dialog.html)
 
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
