@@ -9,13 +9,14 @@ Start at 11:00 -- 3 minutes.
 Start at 11:03 -- 2 minutes.
 
 * Next meeting: September 3
+* No meeting on Sep 17 due to TPAC
 * Any topic requests for future agendas?
 
 ### Third Working Draft Milestone Review
 
 Start at 11:05 -- 10 minutes.
 
-* [Third Working Draft](https://github.com/w3c/aria-practices/milestone/10)
+* [Third Working Draft milestone](https://github.com/w3c/aria-practices/milestone/10)
 * Includes issues needed for ARIA 1.2
 
 ### Tab Carousel Example
@@ -29,19 +30,24 @@ Start at 11:15 -- 10 minutes.
 
 Start at 11:25 -- 5 minutes.
 
-* [Combobox pattern](https://github.com/w3c/aria-practices/pull/1129)
+* [Pull request 1029: modifies escape key wording in combobox pattern](https://github.com/w3c/aria-practices/pull/1129)
+* Makes clearing textbox optional, an only if the popup is not displayed.
+* New wording: Escape : Dismisses the popup if it is visible. Optionally, if the popup is hidden before Escape  is pressed, clears the textbox. 
+* [Preview](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1129.html#textbox-keyboard-interaction)
 
 ### Coverage report
 
 Start at 11:30 -- 5 minutes.
 
 * [Coverage report of roles, properties and states](https://github.com/w3c/aria-practices/pull/1124)
+* Adds support for guidance sections
 
 ### Datepicker Dialog
 
 Start at 11:35 -- 5 minutes.
 
-* [Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
+* [Pull request 1122: Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
+
 
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
