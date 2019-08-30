@@ -1,8 +1,13 @@
 ## 2019 Meetings
 
+### September 2019 Meetings
+
+* [[September 3, 2019 Agenda|September-3,-2019-Meeting]]
+
 ### August 2019 Meetings
 
 * [[August 27, 2019 Agenda|August-27,-2019-Meeting]]
+* [August 27, 2019 Minutes](https://www.w3.org/2019/08/27-aria-apg-minutes.html)
 * [[August 20, 2019 Agenda|August-20,-2019-Meeting]]
 * [August 20, 2019 Minutes](https://www.w3.org/2019/08/20-aria-apg-minutes.html)
 * [[August 13, 2019 Agenda|August-13,-2019-Meeting]]
