@@ -21,14 +21,14 @@ Start at 11:05 -- 10 minutes.
 
 ### APG language for new ARIA features
 
-Start at 11:15 -- 5 minutes.
+Start at 11:15 -- 10 minutes.
 
 * [Issue 1150](https://github.com/w3c/aria-practices/issues/1150)
 * [August 6, 2019 Meeting Minutes](https://www.w3.org/2019/08/06-aria-apg-minutes.html#item03)
 
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
-Start at 11:20 -- 10 minutes.
+Start at 11:25 -- 10 minutes.
 
 * [Issue](https://github.com/w3c/aria-practices/issues/811)
 
