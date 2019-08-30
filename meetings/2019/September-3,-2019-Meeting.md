@@ -8,7 +8,7 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: September 3
+* Next meeting: September 10
 * No meeting on Sep 17 due to TPAC
 * Any topic requests for future agendas?
 
@@ -21,37 +21,14 @@ Start at 11:05 -- 10 minutes.
 
 ### Tab Carousel Example
 
-Start at 11:15 -- 10 minutes.
+Start at 11:15 -- 5 minutes.
 
 * [Pull request](https://github.com/w3c/aria-practices/pull/1120)
 * [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
-### Combobox pattern
-
-Start at 11:25 -- 5 minutes.
-
-* [Pull request 1029: modifies escape key wording in combobox pattern](https://github.com/w3c/aria-practices/pull/1129)
-* Makes clearing textbox optional, an only if the popup is not displayed.
-* New wording: Escape : Dismisses the popup if it is visible. Optionally, if the popup is hidden before Escape  is pressed, clears the textbox. 
-* [Preview](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1129.html#textbox-keyboard-interaction)
-
-### Coverage report
-
-Start at 11:30 -- 5 minutes.
-
-* [Coverage report of roles, properties and states](https://github.com/w3c/aria-practices/pull/1124)
-* Adds support for guidance sections
-
-### Datepicker Dialog
-
-Start at 11:35 -- 5 minutes.
-
-* [Pull request 1122: Datepicker dialog hide disabled dates](https://github.com/w3c/aria-practices/pull/1122)
-* [Preview work in compare branch](https://raw.githack.com/w3c/aria-practices/issue1121-datepicker-dialog-hide-disabled-dates/examples/dialog-modal/datepicker-dialog.html)
-
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
-Start at 11:40 -- 5 minutes.
+Start at 11:20 -- 10 minutes.
 
 * [Issue](https://github.com/w3c/aria-practices/issues/811)
 
