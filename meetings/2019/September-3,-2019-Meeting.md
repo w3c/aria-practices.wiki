@@ -19,12 +19,12 @@ Start at 11:05 -- 10 minutes.
 * [Third Working Draft milestone](https://github.com/w3c/aria-practices/milestone/10)
 * Includes issues needed for ARIA 1.2
 
-### Tab Carousel Example
+### APG language for new ARIA features
 
 Start at 11:15 -- 5 minutes.
 
-* [Pull request](https://github.com/w3c/aria-practices/pull/1120)
-* [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
+* [Issue](https://github.com/w3c/aria-practices/issues/1150)
+* [August 6, 2019 Meeting Minutes](https://www.w3.org/2019/08/06-aria-apg-minutes.html#item03)
 
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
