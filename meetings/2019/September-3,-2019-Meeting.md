@@ -26,7 +26,6 @@ Start at 11:15 -- 10 minutes.
 * [Pull request](https://github.com/w3c/aria-practices/pull/1120)
 * [Carousel using a Tablist](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
-
 ### Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus
 
 Start at 11:25 -- 10 minutes.
@@ -39,6 +38,12 @@ Start at 11:35 -- 5 minutes.
 
 * [Issue 1150](https://github.com/w3c/aria-practices/issues/1150)
 * [August 6, 2019 Meeting Minutes](https://www.w3.org/2019/08/06-aria-apg-minutes.html#item03)
+
+### Spin button example problems in Safari
+
+Start at 11:35 -- 10 minutes
+
+[Pull request  1154: Fix issue where spin button date and year are not initializing properly](https://github.com/w3c/aria-practices/pull/1154)
 
 ## Meeting Resources
 
