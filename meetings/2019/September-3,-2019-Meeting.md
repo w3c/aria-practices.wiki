@@ -45,6 +45,11 @@ Start at 11:35 -- 10 minutes
 
 [Pull request  1154: Fix issue where spin button date and year are not initializing properly](https://github.com/w3c/aria-practices/pull/1154)
 
+### open examples in CodePen
+
+* [PR #1110 has proof of concept](https://github.com/w3c/aria-practices/pull/1110)
+* [Preview slider example with codepen added](https://raw.githack.com/w3c/aria-practices/issue1102-open-example-codepen/examples/slider/multithumb-slider.html)
+
 ## Meeting Resources
 
 * [Prior Meeting (August 27) Minutes](https://www.w3.org/2019/08/27-aria-apg-minutes.html)
