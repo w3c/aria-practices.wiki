@@ -32,7 +32,9 @@ And, if the request is related to a design pattern implementation example, addin
 
 ## 3 - Ensure relevant reviews are complete
 
-Placeholder link to our review process documentation.
+1. Make sure that the list of reviews needed is correct, per the [[pull request review process|Pull-Request-Review-Process]].
+2. Make sure all reviews are complete.
+3. Make sure all reviews requesting changes have had appropriate follow up.
 
 ## 4 - Prefer rebase for keeping compare branch current
 
