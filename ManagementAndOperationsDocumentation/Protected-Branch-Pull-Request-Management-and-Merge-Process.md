@@ -68,7 +68,7 @@ When squashing, use one of the [title formats](#title_formats) described below.
 ## <a id="commit_descriptions"></a> 7 - Use APG commit description conventions
 
 Occasionally, the commit title says all that needs to be said.
-But, most of the time, it is very beneficial to include a detailed description of changes.
+But, most of the time, it is beneficial to include a detailed description of changes.
 In some cases, the description should also include the rationale for the choice of implementation approach.
 
 If the commit has related issues, always include references to the related issues with `#123` where `123` is the issue number. These will be links when viewing the commit on GitHub.
@@ -104,23 +104,23 @@ For a pull request titled, "Image Carousel Example: Use buttons for controls and
 ## <a id="title_formats"></a> Pull Request and Commit Title Formats
 
 We have 3 broad categories of pull requests:
-1. Part scope: The request scope is limited to a specific part (e.g., section or example page) of the APG. It may include many kinds of changes to resolve one (ideally) or more issues with that part.
-2. Change scope: The request scope is defined by a single specific change that is made to multiple parts of the APG. In general, more narrowly targetted part-scoping is prefferable. However, if the change is very narrowly defined, e.g., change all occurrences of string x to string y,  and needs to be made in many parts, then change-scoping is appropriate.
-3. Addition scope: This is basically a part-scoped request except that instead of revising existing content, it is adding a completely new part (e.g., section, example page, capability, etc.).
+1. __Part scope:__ The request scope is limited to a specific part (e.g., section or example page) of the APG. It may include many kinds of changes to resolve one (ideally) or more issues with that part.
+2. __Change scope:__ The request scope is defined by a single specific change that is made to multiple parts of the APG. In general, more narrowly targetted part-scoping is prefferable. However, if the change is very narrowly defined, e.g., change all occurrences of string x to string y,  and needs to be made in many parts, then change-scoping is appropriate.
+3. __Addition scope:__ This is basically a part-scoped request except that instead of revising existing content, it is adding a completely new part (e.g., section, example page, capability, etc.).
 
 We have pull request and commit title formats for each type of request.
 
-Part scope formats:
-* request title: `Part_Name: Change_Summary for issue 123`
-* Commit title: `Part_Name: Change_Summary (pull #123)`
+__Part scope titles:__
+* __request format:__ `Part_Name: Change_Summary for issue 123`
+* __Commit format:__ `Part_Name: Change_Summary (pull #123)`
 
-Change scope formats:
-* Request title: `Change_Type: Change_Summary for issue 123`
-* Commit title: `Change_Type: Change_Summary (pull #123`
+__Change scope titles:__
+* __Request format:__ `Change_Type: Change_Summary for issue 123`
+* __Commit format:__ `Change_Type: Change_Summary (pull #123`
 
-3. Addition scope formats:
-* Request title: `Add Part_Description for issue 123)`
-* Commit title: `Add Part_Description (pull #123)`
+__Addition scope titles:__
+* __Request format:__ `Add Part_Description for issue 123)`
+* __Commit format:__ `Add Part_Description (pull #123)`
 
 The title should be describing what the PR does, not what the contributor did. Keep titles relatively short -- in the neighborhood of 60 characters. However, a longer title is better than a mysterious title.
 
