@@ -23,6 +23,7 @@ Start at 11:05 -- 10 minutes.
 Start at 11:15 -- 15 minutes.
 
 1. Full coverage of ARIA spec
+1. Integration of assistive technology support tables
 1. Code readability
 1. APG Usability
 1. Integration with other W3C accessibility educational resources
