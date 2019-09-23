@@ -47,7 +47,7 @@ git rebase origin/master
 git push --force-with-lease
 ```
 
-If the compare branch is in a fork and the submitter is not available to update it, the only efficient option is to use the "Update Branch" button in the GitHub UI to updae the compare branch, which will merge the base branch into the compare branch. Alternatively, change the base to a new feature branch, merge (without squashing), and open a new PR from the feature branch. This is a last resort because the contributor will not be creditted with a merge to the default branch.
+If the compare branch is in a fork and the submitter is not available to update it, the only efficient option is to use the "Update Branch" button in the GitHub UI to updae the compare branch, which will merge the base branch into the compare branch. Alternatively, change the base to a new feature branch, merge (without squashing) into the feature branch, and open a new PR with the feature branch as the compare branch and the original base. This is a last resort because the contributor will not be creditted with a merge to the default branch.
 
 If all reviews are complete, you know all checks will pass, and the compare branch is ready for merge, then it really doesn't matter if you merge or rebase to update the compare branch because its commits will all get squashed anyway.
 
@@ -59,7 +59,7 @@ So, when merging a pull request into a protected branch, be sure the **merge met
 
 ## 6 - Use APG commit title conventions
 
-Commit titles in the publication branches are formatted as headings in a detailed change log that gets published on the wiki ([see example](https://github.com/w3c/aria-practices/wiki/Change-Log-for-July-2019-APG-1.1-Note-Release-4)).
+Commit titles in the publication branches are formatted as headings in a detailed change log that gets published on the wiki ([see example change log](https://github.com/w3c/aria-practices/wiki/Change-Log-for-July-2019-APG-1.1-Note-Release-4)).
 The detailed change logs are referenced from the change summary sections of the appendix.
 The goal is to make it easy for readers to know what was changed, how it was changed, and quickly discern whether or not they want to dig deeper into a specific change.
 
@@ -71,15 +71,15 @@ Occasionally, the commit title says all that needs to be said.
 But, most of the time, it is very beneficial to include a detailed description of changes.
 In some cases, the description should also include the rationale for the choice of implementation approach.
 
-Always include references to related issues with `#123` where `123` is the issue number. These will be links when viewing the commit on GitHub.
+If the commit has related issues, always include references to the related issues with `#123` where `123` is the issue number. These will be links when viewing the commit on GitHub.
 
 Typical format is a phrase referencing the issue followed by a list of the changes, e.g.:
 
 >Resolves issue #123 by:
 >* Description of change 1.
-*> Description of change 2.
+>* Description of change 2.
 
-Some examples of simple descriptions are ...
+Here are some examples of commit descriptions.
 
 For a commit titled, "Date picker dialog example: Fix aria-selected bug -- issue 1072 (pull #1074)":
 
@@ -89,7 +89,7 @@ For a commit titled, "Add datepicker based on dialog pattern for issue 1046 (pul
 
 >To resolve issue #1046, adds a modal dialog example that implements a date picker. The modal dialog includes a calendar grid that implements the grid pattern.
 
-Example of a more detailed description for a pull request titled, "Image Carousel Example: Use buttons for controls and make rotation control always visible (pull #1018)":
+For a pull request titled, "Image Carousel Example: Use buttons for controls and make rotation control always visible (pull #1018)":
 
 >Resolves issue #1007 by:
 >
