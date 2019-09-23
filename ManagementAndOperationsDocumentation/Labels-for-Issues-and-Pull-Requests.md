@@ -34,13 +34,13 @@ Changes related to APG appendix sections
 
 Related to build process automation, including build scripts, linting, syntax automated tests, etc.
 
-### code example
-
-Related to a design pattern implementation example page
-
 ### dependencies
 
 Pull requests that update a dependency file in a third-party package
+
+### example of pattern implementation
+
+Related to a design pattern implementation example page
 
 ### greenkeeper
 
@@ -92,7 +92,7 @@ Issue asking a question
 
 ## Labels to identify why an issue is closed without action
 
-## duplicate
+### duplicate
 
 An issue closed because it is equivalent to another issue
 
