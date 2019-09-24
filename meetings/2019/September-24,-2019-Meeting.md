@@ -24,7 +24,7 @@ Start at 11:15 -- 15 minutes.
 
 1. Full coverage of ARIA spec
 1. Integration of assistive technology support tables
-1. Code readability
+1. Code quality and readability
 1. APG Usability
 1. Integration with other W3C accessibility educational resources
 
@@ -40,6 +40,16 @@ Start at 11:35 -- 5 minutes
 
 * [PR #1110 has proof of concept](https://github.com/w3c/aria-practices/pull/1110)
 * [Preview slider example with codepen added](https://raw.githack.com/w3c/aria-practices/issue1102-open-example-codepen/examples/slider/multithumb-slider.html)
+
+### Issue 1150 - support warning
+
+Start at 11:40 -- 10 minutes
+
+Initial draft resolution to [issue 1150](https://github.com/w3c/aria-practices/issues/1150) from Mark:
+
+>This widget may have support gaps that can only be filled by the development of new technologies. Authors should fully test this widget before using it for a production ready project. Likewise, it may be poorly supported by certain browsers or assistive technologies.
+
+[Preview warning in the slider pattern](https://raw.githack.com/w3c/aria-practices/issue1150-provide-warning-for-support-gaps/aria-practices.html#slider).
 
 ## Meeting Resources
 
