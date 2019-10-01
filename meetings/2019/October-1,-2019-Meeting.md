@@ -38,9 +38,10 @@ Start at 11:20 -- 5 minutes
 
 ### Meter pattern and example
 
-Start at 11:25 -- 10 minutes
+Start at 11:25 -- 20 minutes
 
-[Meter example](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
+* [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
+* [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
 
 ## Meeting Resources
 
