@@ -40,7 +40,7 @@ Start at 11:20 -- 5 minutes
 
 Start at 11:25 -- 10 minutes
 
-
+[Meter example](https://rawcdn.githack.com/w3c/aria-practices/1f7d940ca9872ff2f240c65ce4520338fbdbd3c6/examples/meter/meter.html)
 
 ## Meeting Resources
 
