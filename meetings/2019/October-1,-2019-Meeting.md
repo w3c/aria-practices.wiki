@@ -43,6 +43,13 @@ Start at 11:25 -- 20 minutes
 * [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
 
+### Tab panel 
+
+Start at 11:45 -- 15 minutes
+
+[Pull request](https://github.com/w3c/aria-practices/pull/1120)
+[Tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
+
 ## Meeting Resources
 
 * [Prior Meeting (September 24) Minutes](https://www.w3.org/2019/09/24-aria-apg-minutes.html)
