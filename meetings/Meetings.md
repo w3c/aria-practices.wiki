@@ -2,6 +2,7 @@
 
 ### October 2019 Meetings
 
+* [[October 8, 2019 Agenda|October-8,-2019-Meeting]]
 * [[October 1, 2019 Agenda|October-1,-2019-Meeting]]
 
 ### September 2019 Meetings
