@@ -20,14 +20,14 @@ Start at 11:05 -- 10 minutes.
 
 ### Meter pattern and example
 
-Start at  -- 20 minutes
+Start at 11:15 -- 15 minutes
 
 * [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
 
 ### open examples in CodePen
 
-Start at 11:15 -- 5 minutes
+Start at 11:30 -- 5 minutes
 
 * [PR #1110 has proof of concept](https://github.com/w3c/aria-practices/pull/1110)
 * [Preview slider example with codepen added](https://raw.githack.com/w3c/aria-practices/issue1102-open-example-codepen/examples/slider/multithumb-slider.html)
