@@ -32,21 +32,9 @@ Start at 11:15 -- 5 minutes
 * [PR #1110 has proof of concept](https://github.com/w3c/aria-practices/pull/1110)
 * [Preview slider example with codepen added](https://raw.githack.com/w3c/aria-practices/issue1102-open-example-codepen/examples/slider/multithumb-slider.html)
 
-### Issue 1150 - support warning
-
-Start at 11:20 -- 5 minutes
-
-* [Pull request 1186](https://github.com/w3c/aria-practices/pull/1186)
-* Initial draft resolution to [issue 1150](https://github.com/w3c/aria-practices/issues/1150) from Mark:
-
->Widgets implemented using this pattern may not currently be fully supported by assisitive technologies operated based on touch interaction. Authors should fully test this widget before using it for a production ready project.
-
-[Preview warning in the slider pattern](https://raw.githack.com/w3c/aria-practices/issue1150-provide-warning-for-support-gaps/aria-practices.html#slider).
-
-
 ### Tabbed Carousel Panel 
 
-Start at 11:45 -- 15 minutes
+Start at 11:20 -- 15 minutes
 
 * [Pull request](https://github.com/w3c/aria-practices/pull/1120)
 * [Tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
