@@ -27,11 +27,17 @@ Start at 11:15 -- 3 minutes
 
 ### Meter pattern and example
 
-Start at 11:18 -- 15 minutes
+Start at 11:18 -- 10 minutes
 
 * [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
 * [Pull request](https://github.com/w3c/aria-practices/pull/1190)
+
+### Pull request Review process
+
+Start at 11:28 -- 5 minutes
+
+* [PR Review Process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process)
 
 ### Tabbed Carousel Panel 
 
