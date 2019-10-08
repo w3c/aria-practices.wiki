@@ -31,7 +31,8 @@ Start at 11:18 -- 10 minutes
 
 * [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
-* [Pull request](https://github.com/w3c/aria-practices/pull/1190)
+* [PR 1189: Add meter pattern](https://github.com/w3c/aria-practices/pull/1189)
+* [PR 1190: Add meter example](https://github.com/w3c/aria-practices/pull/1190)
 
 ### Pull request Review process
 
@@ -43,8 +44,8 @@ Start at 11:28 -- 5 minutes
 
 Start at 11:33 -- 7 minutes
 
-* [Pull request](https://github.com/w3c/aria-practices/pull/1120)
-* [Tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
+* [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
+* [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
 
 ### Guidance for ARIA row index and col index text
 
