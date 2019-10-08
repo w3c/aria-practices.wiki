@@ -2,6 +2,8 @@
 
 The types of reviews and approvals required by a request depend on the types of additions or revisions included in the pull request. Following is a description of what is covered by each review.
 
+Editors can create a review tracker in a pull request by using the [[pull request review checklist|Pull-Request-Review-Checklist]].
+
 <a id="editorial_review"></a>
 ## Editorial review
 

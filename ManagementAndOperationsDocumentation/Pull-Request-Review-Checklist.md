@@ -7,6 +7,8 @@ APG editors can use the below markdown to generate a review progress tracker. To
 4. Paste into an appropriate place.
 5. Remove the review items that do not apply.
 6. Save the comment.
+7. As reviews are assigned, add the reviewer id.
+8. As reviews are completed, mark the item complete.
 
 ### Review checklist
 
