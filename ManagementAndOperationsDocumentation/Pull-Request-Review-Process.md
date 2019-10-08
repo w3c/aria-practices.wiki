@@ -1,16 +1,45 @@
-__Placeholder Draft Page__
+## Overview
 
-The types of reviews and approvals required by a request depend on the types of additions or revisions included in the pull request.
+The types of reviews and approvals required by a request depend on the types of additions or revisions included in the pull request. Following is a description of what is covered by each review.
 
+<a id="editorial_review"></a>
 ## Editorial review
 
+Review all prose to ensure they are:
+* Clear and understandable.
+* Phrasing is consistent throughout the guide.
+* Accurately represent the meaning of the ARIA specification.
+* Consistent with W3C and APG editorial guidelines.
+
+<a id="functional_review"></a>
 ## Functional review
 
+Exercise the example with keyboard, mouse, and touch in Chrome, Firefox, and Safari to ensure:
+* Keyboard behaviors match the pattern documentation.
+* Mouse and touch behaviors match expected norms.
+
+<a id="design_review"></a>
 ## Visual design review
 
+Review the visual presentation  to assess whether look and feel is similar to typical modern implementations of the widget. Allow for adjustments to accommodate accessibility requirements in cases where most modern implementations are not sufficiently accessible.
+
+<a id="accessibility_review"></a>
 ## Accessibility review
 
+* Review for compliance with applicable WCAG requirements.
+* Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
+
+<a id="code_review"></a>
 ## Code review
 
+Review clarity of JavaScript and CSS source based on expectations defined in the [[APG Code Guide|Code-Guide]].
+
+<a id="test_review"></a>
 ## Test review
 
+Ensure AVA regression tests:
+* Have appropriate data-test-id attributes on every row of the keyboard and attribute documentation tables in the HTML file.
+* Are defined in a js file that is named correctly.
+* Test the behavior as documented.
+* Exercise boundary conditions.
+* Run successfully.
