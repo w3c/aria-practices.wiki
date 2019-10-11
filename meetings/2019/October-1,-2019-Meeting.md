@@ -52,6 +52,7 @@ Start at 11:45 -- 15 minutes
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2019/10/01-aria-apg-minutes.html)
 * [Prior Meeting (September 24) Minutes](https://www.w3.org/2019/09/24-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
