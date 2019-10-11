@@ -39,10 +39,8 @@ Review clarity of JavaScript and CSS source based on expectations defined in the
 <a id="test_review"></a>
 ## Test review
 
-Ensure AVA regression tests:
-
 Confirm the following:
-* There is a data-test-id attributes on every row of the keyboard and attribute documentation tables in the HTML file
+* There is a data-test-id attributes on every row of the keyboard and attribute documentation tables in the example's HTML file
     * if the the attribute is testable (for example, if it is implicit), then it should have `test-not-required`
 * There is a test for every data-test-id.
 * The test files are name correctly (prefixed by the example directory and an underscore).
