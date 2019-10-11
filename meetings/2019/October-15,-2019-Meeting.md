@@ -49,6 +49,13 @@ Start at 11:25 -- 5 minutes
 * [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
 * [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
 
+### Contrast in Accordion
+
+Start at 11:30 -- 5 minutes
+
+* [Preview updated example](https://raw.githack.com/w3c/aria-practices/issue1132-colour-contrast/examples/accordion/accordion.html)
+* [PR 1200: Accordion Example: Correct color contrast](https://github.com/w3c/aria-practices/pull/1200)
+
 ## Meeting Resources
 
 * [Prior Meeting (October 8) Minutes](https://www.w3.org/2019/10/08-aria-apg-minutes.html)
