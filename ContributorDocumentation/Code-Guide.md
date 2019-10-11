@@ -702,7 +702,7 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 <figure class="highlight">
 
     /* Good example */
-    function (){
+    function () {
       var foo,
           bar,
           baz = {
