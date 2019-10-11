@@ -40,8 +40,17 @@ Review clarity of JavaScript and CSS source based on expectations defined in the
 ## Test review
 
 Ensure AVA regression tests:
-* Have appropriate data-test-id attributes on every row of the keyboard and attribute documentation tables in the HTML file.
-* Are defined in a js file that is named correctly.
-* Test the behavior as documented.
+
+Confirm the following:
+* There is a data-test-id attributes on every row of the keyboard and attribute documentation tables in the HTML file
+    * if the the attribute is testable (for example, if it is implicit), then it should have `test-not-required`
+* There is a test for every data-test-id.
+* The test files are name correctly (prefixed by the example directory and an underscore).
+* Test the behavior as documented in the tables.
 * Exercise boundary conditions.
 * Run successfully.
+
+Check out the appropriate working branch locally and run `npm run regression-report`. The [regression report](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#test-coverage-report) will check the following:
+* whether data-test-ids are missing
+* whether tests are missing
+* whether test files are name correctly
