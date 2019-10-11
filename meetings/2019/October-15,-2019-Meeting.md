@@ -13,21 +13,22 @@ Start at 11:03 -- 2 minutes.
 
 ### Third Working Draft Milestone Review
 
-Start at 11:05 -- 10 minutes.
+Start at 11:05 -- 5 minutes.
 
 * [Third Working Draft milestone](https://github.com/w3c/aria-practices/milestone/10)
 * Includes issues needed for ARIA 1.2
 
 ### Open examples in CodePen
 
-Start at 11:15 -- 3 minutes
+Start at 11:10 -- 3 minutes
 
+* Review updated button style and position
 * [PR #1110 has proof of concept](https://github.com/w3c/aria-practices/pull/1110)
 * [Preview slider example with codepen added](https://raw.githack.com/w3c/aria-practices/issue1102-open-example-codepen/examples/slider/multithumb-slider.html)
 
 ### Meter pattern and example
 
-Start at 11:18 -- 10 minutes
+Start at 11:13 -- 5 minutes
 
 * [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
@@ -36,14 +37,14 @@ Start at 11:18 -- 10 minutes
 
 ### Tabbed Carousel Panel 
 
-Start at 11:33 -- 7 minutes
+Start at 11:18 -- 7 minutes
 
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 * [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
 
 ### Guidance for aria-colindextext and aria-rowindextext
 
-Start at 11:40 -- 10 minutes
+Start at 11:25 -- 5 minutes
 
 * [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
 * [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
