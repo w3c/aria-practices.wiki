@@ -48,7 +48,9 @@ Start at 11:25 -- 5 minutes
 * [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
 * [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
 
+### Datepicker
 
+* [Increase colour contrast ratio to pass WCAG(#1170)](https://github.com/w3c/aria-practices/pull/1172)
 
 ## Meeting Resources
 
