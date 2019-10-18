@@ -13,7 +13,7 @@ Start at 11:03 -- 2 minutes.
 
 ### Third Working Draft Milestone Review
 
-Start at 11:05 -- 5 minutes.
+Start at 11:05 -- 15 minutes.
 
 * [Third Working Draft](https://github.com/w3c/aria-practices/milestone/10)
 * [Add grouped listbox example](https://github.com/w3c/aria-practices/pull/1191)
@@ -22,7 +22,7 @@ Start at 11:05 -- 5 minutes.
 
 ### Meter pattern and example
 
-Start at 11:13 -- 5 minutes
+Start at 11:20 -- 10 minutes
 
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
 * [PR 1190: Add meter example](https://github.com/w3c/aria-practices/pull/1190)
@@ -36,14 +36,14 @@ Start at 11:30 -- 5 minutes
 
 ### Tabbed Carousel Panel 
 
-Start at 11:18 -- 7 minutes
+Start at 11:35 -- 10 minutes
 
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 * [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
 
 ### Guidance for aria-colindextext and aria-rowindextext
 
-Start at 11:25 -- 5 minutes
+Start at 11:45 -- 5 minutes
 
 * [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
 * [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
