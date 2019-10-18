@@ -22,10 +22,15 @@ Start at 11:05 -- 5 minutes.
 
 Start at 11:13 -- 5 minutes
 
-* [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
 * [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
-* [PR 1189: Add meter pattern](https://github.com/w3c/aria-practices/pull/1189)
 * [PR 1190: Add meter example](https://github.com/w3c/aria-practices/pull/1190)
+
+### Contrast in Accordion
+
+Start at 11:30 -- 5 minutes
+
+* [Preview updated example](https://raw.githack.com/w3c/aria-practices/issue1132-colour-contrast/examples/accordion/accordion.html)
+* [PR 1200: Accordion Example: Correct color contrast](https://github.com/w3c/aria-practices/pull/1200)
 
 ### Tabbed Carousel Panel 
 
@@ -41,12 +46,7 @@ Start at 11:25 -- 5 minutes
 * [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
 * [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
 
-### Contrast in Accordion
 
-Start at 11:30 -- 5 minutes
-
-* [Preview updated example](https://raw.githack.com/w3c/aria-practices/issue1132-colour-contrast/examples/accordion/accordion.html)
-* [PR 1200: Accordion Example: Correct color contrast](https://github.com/w3c/aria-practices/pull/1200)
 
 ## Meeting Resources
 
