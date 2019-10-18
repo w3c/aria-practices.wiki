@@ -34,21 +34,22 @@ Start at 11:30 -- 5 minutes
 * [Preview updated example](https://raw.githack.com/w3c/aria-practices/issue1132-colour-contrast/examples/accordion/accordion.html)
 * [PR 1200: Accordion Example: Correct color contrast](https://github.com/w3c/aria-practices/pull/1200)
 
-### Tabbed Carousel Panel 
-
-Start at 11:35 -- 10 minutes
-
-* [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
-* [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
-
 ### Guidance for aria-colindextext and aria-rowindextext
 
-Start at 11:45 -- 5 minutes
+Start at 11:35 -- 5 minutes
 
 * [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
 * [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
 
-### Datepicker
+### Tabbed Carousel Panel 
+
+Start at 11:40 -- 10 minutes
+
+* [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
+* [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
+
+
+### Datepicker(Tentative)
 
 * [Increase colour contrast ratio to pass WCAG(#1170)](https://github.com/w3c/aria-practices/pull/1172)
 
