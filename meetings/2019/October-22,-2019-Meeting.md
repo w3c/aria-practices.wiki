@@ -51,7 +51,7 @@ Start at 11:40 -- 10 minutes
 
 ### Datepicker(Tentative)
 
-* [Increase colour contrast ratio to pass WCAG(#1170)](https://github.com/w3c/aria-practices/pull/1172)
+* [Increase colour contrast ratio to pass WCAG (#1170)](https://github.com/w3c/aria-practices/pull/1172)
 
 ## Meeting Resources
 
