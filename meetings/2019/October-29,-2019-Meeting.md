@@ -18,15 +18,6 @@ Start at 11:05 -- 5 minutes.
 * [Third Working Draft milestone](https://github.com/w3c/aria-practices/milestone/10)
 * Includes issues needed for ARIA 1.2
 
-### Meter pattern and example
-
-Start at 11:13 -- 5 minutes
-
-* [Meter pattern preview](https://raw.githack.com/w3c/aria-practices/979-meter-pattern/aria-practices.html#meter)
-* [Meter example preview](https://raw.githack.com/w3c/aria-practices/issue979-add-meter-example/examples/meter/meter.html)
-* [PR 1189: Add meter pattern](https://github.com/w3c/aria-practices/pull/1189)
-* [PR 1190: Add meter example](https://github.com/w3c/aria-practices/pull/1190)
-
 ### Tabbed Carousel Panel 
 
 Start at 11:18 -- 7 minutes
@@ -34,19 +25,17 @@ Start at 11:18 -- 7 minutes
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 * [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
 
-### Guidance for aria-colindextext and aria-rowindextext
+### Issue 1150 - support warning
 
-Start at 11:25 -- 5 minutes
+Start at 11:?? -- 5 minutes
 
-* [Preview revised grid and table properties section](https://raw.githack.com/w3c/aria-practices/issue1075-indextext-guidance/aria-practices.html#gridAndTableProperties)
-* [PR 1204: Add guidance for aria-colindextext and aria-rowindextext for issue 1075](https://github.com/w3c/aria-practices/pull/1204)
+Current proposed text for resolution to [issue 1150](https://github.com/w3c/aria-practices/issues/1150):
 
-### Contrast in Accordion
+>...
 
-Start at 11:30 -- 5 minutes
+[Preview warning in the slider pattern](https://raw.githack.com/w3c/aria-practices/issue1150-provide-warning-for-support-gaps/aria-practices.html#slider).
 
-* [Preview updated example](https://raw.githack.com/w3c/aria-practices/issue1132-colour-contrast/examples/accordion/accordion.html)
-* [PR 1200: Accordion Example: Correct color contrast](https://github.com/w3c/aria-practices/pull/1200)
+### APG 1.2 Release 1 milestone
 
 ## Meeting Resources
 
