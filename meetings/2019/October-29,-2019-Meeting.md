@@ -35,11 +35,11 @@ Current proposed text for resolution to [issue 1150](https://github.com/w3c/aria
 
 [Preview warning in the slider pattern](https://raw.githack.com/w3c/aria-practices/issue1150-provide-warning-for-support-gaps/aria-practices.html#slider).
 
-### APG 1.2 Release 1 milestone
+### APG 1.2 Release Planning
 
 Start at 11:25 -- 20 minutes
 
-[1.2 Release 1](https://github.com/w3c/aria-practices/milestone/2)
+[1.2 Release](https://github.com/w3c/aria-practices/milestone/2)
 
 ## Meeting Resources
 
