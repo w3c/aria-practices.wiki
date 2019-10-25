@@ -37,6 +37,10 @@ Current proposed text for resolution to [issue 1150](https://github.com/w3c/aria
 
 ### APG 1.2 Release 1 milestone
 
+Start at 11:25 -- 20 minutes
+
+[1.2 Release 1](https://github.com/w3c/aria-practices/milestone/2)
+
 ## Meeting Resources
 
 * [Prior Meeting (October 22) Minutes](https://www.w3.org/2019/10/22-aria-apg-minutes.html)
