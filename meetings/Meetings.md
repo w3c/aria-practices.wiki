@@ -2,7 +2,9 @@
 
 ### October 2019 Meetings
 
+* [[October 29, 2019 Agenda|October-29,-2019-Meeting]]
 * [[October 22, 2019 Agenda|October-22,-2019-Meeting]]
+* [October 22, 2019 Minutes](https://www.w3.org/2019/10/22-aria-apg-minutes.html)
 * [[October 15, 2019 Agenda|October-15,-2019-Meeting]]
 * [October 15, 2019 Minutes](https://www.w3.org/2019/10/15-aria-apg-minutes.html)
 * [[October 8, 2019 Agenda|October-8,-2019-Meeting]]
