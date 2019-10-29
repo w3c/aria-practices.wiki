@@ -25,7 +25,7 @@ Start at 11:10 -- 10 minutes
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 * [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
 
-### Maming guidance for blockquote, meter and time roles 
+### Naming guidance for blockquote, meter and time roles 
 
 Start at 11:20 -- 10 minutes
 
