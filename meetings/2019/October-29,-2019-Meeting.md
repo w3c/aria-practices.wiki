@@ -25,15 +25,11 @@ Start at 11:10 -- 10 minutes
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 * [Preview tabbed carousel](https://www.w3.org/TR/wai-aria-practices-1.2/#tabpanel)
 
-### Issue 1150 - support warning
+### Maming guidance for blockquote, meter and time roles 
 
-Start at 11:20 -- 5 minutes
+Start at 11:20 -- 10 minutes
 
-Current proposed text for resolution to [issue 1150](https://github.com/w3c/aria-practices/issues/1150):
-
->...
-
-[Preview warning in the slider pattern](https://raw.githack.com/w3c/aria-practices/issue1150-provide-warning-for-support-gaps/aria-practices.html#slider).
+[PR 1231: Add naming guidance for blockquote, meter and time roles](https://github.com/w3c/aria-practices/pull/1231)
 
 ### APG 1.2 Release Planning
 
