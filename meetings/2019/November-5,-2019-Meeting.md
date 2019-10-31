@@ -44,8 +44,6 @@ Updated based on last week's discussion. Ready to merge?
 
 ### APG 1.2 Release Planning
 
-Start at 11:25 -- 20 minutes
-
 [1.2 Release](https://github.com/w3c/aria-practices/milestone/2)
 
 ## Meeting Resources
