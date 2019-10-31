@@ -22,7 +22,25 @@ Start at 11:05 -- 5 minutes.
 
 Start at 11:10 -- 5 minutes
 
+Updated based on last week's discussion. Ready to merge?
+
 [PR 1231: Add naming guidance for blockquote, meter and time roles](https://github.com/w3c/aria-practices/pull/1231)
+
+### Support gap warning and support level note
+
+10 minutes
+
+[PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
+
+### Guidance on aria-lebel
+
+10 minutes
+
+[PR 1109: Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
+
+### Guidance on widget state attributes
+
+[PR 1057: Communicating Widget States](https://github.com/w3c/aria-practices/pull/1057)
 
 ### APG 1.2 Release Planning
 
