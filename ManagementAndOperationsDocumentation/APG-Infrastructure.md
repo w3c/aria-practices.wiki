@@ -8,6 +8,9 @@ The Greenkeeper app is enable on this repository to update npm dependencies. You
 ## Travis
 Travis is used for continuous testing on this repository. Travis jobs are configured in [.travis.yaml](https://github.com/w3c/aria-practices/blob/master/.travis.yml).
 
+## Preview Bot
+(Preview bot)[https://github.com/tobie/pr-preview] will produce a link to the new specification and a diff between the new and old specification on PRs that edit the spec. It then edits the PR description to add these links.
+
 # NPM Modules
 
 ## ava
