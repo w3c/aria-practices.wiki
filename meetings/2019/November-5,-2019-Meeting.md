@@ -32,7 +32,7 @@ Start at 11:15 -- 10 minutes
 
 [PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
 
-### Guidance on aria-lebel
+### Guidance on aria-level
 
 Start at 11:25 -- 10 minutes
 
