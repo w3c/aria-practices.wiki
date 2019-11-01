@@ -54,6 +54,7 @@ Review clarity of JavaScript and CSS source based on expectations defined in the
     * The test is easy to read (if the test fails in the future, the action of the test should be manually repeatable by a future programmer trying to address the bug).
     * The test appropriate tests the behavior referenced in the example page's attributes or keyboard interaction tables.
     * The test covers all boundary conditions of the describe behavior, instead of only one example of the behavoir.
-    * There are two code paths for most possible interactions with the example widget. One is using a mouse (clicking on parts of the widget, such as a menu) and the other is via the keyboard (sending key events instead of clicking). Both code paths should be reasonably covered. 
+    * There are two code paths for most possible interactions with the example widget. One is using a mouse (clicking on parts of the widget, such as a menu) and the other is via the keyboard (sending key events instead of clicking). Both code paths should be reasonably covered.
+    * As the tester and reviewer's discretion, tests of widget behavior not describe in the example page keyboard interaction and attribute tables can be written. These tests should have data-test-id set to "test-additional-behavior" to indicate they test behavior not tracked in the tables. These intention of these test must be particularly clear as there is no additional documentation for them.
 
 4. Finally, run the tests and confirm they pass.
