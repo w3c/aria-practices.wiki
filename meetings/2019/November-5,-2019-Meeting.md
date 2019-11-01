@@ -28,21 +28,25 @@ Updated based on last week's discussion. Ready to merge?
 
 ### Support gap warning and support level note
 
-10 minutes
+Start at 11:15 -- 10 minutes
 
 [PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
 
 ### Guidance on aria-lebel
 
-10 minutes
+Start at 11:25 -- 10 minutes
 
 [PR 1109: Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 
 ### Guidance on widget state attributes
 
+Start at 11:35 -- 10 minutes
+
 [PR 1057: Communicating Widget States](https://github.com/w3c/aria-practices/pull/1057)
 
 ### APG 1.2 Release Planning
+
+Start at 11:45 -- 10 minutes
 
 [1.2 Release](https://github.com/w3c/aria-practices/milestone/2)
 
