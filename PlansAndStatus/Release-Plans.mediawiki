@@ -50,7 +50,7 @@
 * Published February 7, 2019
 * [[APG-1.1-Release-3-Plan | Release 3  Plan]]
 |-
-![https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190207/ APG 1.1 Release 4]
+![https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/ APG 1.1 Release 4]
 |
 * Published August 14, 2019
 * [[APG-1.1-Release-4-Plan | Release 4 Plan]]
