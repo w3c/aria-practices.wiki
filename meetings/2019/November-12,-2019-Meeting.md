@@ -27,6 +27,13 @@ Start at 11:15 -- 10 minutes
 
 ### ARIA 1.2 combobox
 
+Goals:
+1. In APG 1.2 3rd public working draft (this week): Include 1.2 version of pattern and examples
+2. In APG 1.2 release 1: Add example of combobox that opens a dialog (Jon's date picker example)
+3. In APG 1.2 release 1: Close all open combobox issues.
+
+* [PR 1255: Update pattern and examples](https://github.com/w3c/aria-practices/pull/1255)
+* [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
 ### APG 1.2 Release Planning
 
