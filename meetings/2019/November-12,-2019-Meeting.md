@@ -21,11 +21,13 @@ Start at 11:05 -- 5 minutes.
 
 ### Support gap warning and support level note
 
-Start at 11:15 -- 10 minutes
+Start at 11:10 -- 5 minutes
 
 [PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
 
 ### ARIA 1.2 combobox
+
+Start at 11:15 - 25 minutes
 
 Goals:
 1. In APG 1.2 3rd public working draft (this week): Include 1.2 version of pattern and examples
@@ -37,7 +39,7 @@ Goals:
 
 ### APG 1.2 Release Planning
 
-Start at 11:45 -- 10 minutes
+Start at 11:40 -- 20 minutes
 
 [1.2 Release](https://github.com/w3c/aria-practices/milestone/2)
 
