@@ -11,4 +11,7 @@ The GitHub issues mentioned in the commits are links when accessed from the comm
 * [[July 2018 Authoring Practices 1.1 Note Release 2 Change Log|Change-Log-for-July-2018-APG-1.1-Note-Release-2]]
 * [[January 2019 Authoring Practices 1.1 Note Release 3 Change Log|Change-Log-for-January-2019-APG-1.1-Note-Release-3]]
 * [[July 2019 Authoring Practices 1.1 Note Release 4 Change Log|Change-Log-for-July-2019-APG-1.1-Note-Release-4]]
+
+## ARIA Authoring Practices 1.2 Change Logs
+
  * [[November 2019 Authoring Practices 1.2 Working Draft 3 Change Log|Change-Log-for-November-2019-APG-1.2-Working-Draft-3]]
