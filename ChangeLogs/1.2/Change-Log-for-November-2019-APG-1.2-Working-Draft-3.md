@@ -1,4 +1,4 @@
-## Initial Changes for v1.2 (pull #719)
+﻿## Initial Changes for v1.2 (pull #719)
 
 By James Nurthen on Tue Jun 19 17:12:25 2018 -0700
 
@@ -501,3 +501,44 @@ Finish resolving #1077 by adding rows to the naming guidance by role table for b
 By Matt King on Thu Nov 7 15:58:55 2019 -0800
 
 [View commit 3b71c9ae](http://github.com/w3c/aria-practices/commit/3b71c9ae2875b875ae26d91b7f2f991bde0dbbc4)
+
+## Appendix sections: Fix indentation level in HTML source (pull #1252)
+
+By Matt King on Thu Nov 7 17:11:29 2019 -0800
+
+[View commit 2f5ae535](http://github.com/w3c/aria-practices/commit/2f5ae5359c084d78235519442a9a8c323164a326)
+
+## Linting for build process: enable eslint no-fallthrough option (pull #1219)
+
+By Nick Schonning on Fri Nov 8 00:30:00 2019 -0500
+
+[View commit b04f43d9](http://github.com/w3c/aria-practices/commit/b04f43d9f9b3d66cdb68e84dd9f540ea9c74bd7d)
+
+## Add example listbox with grouped options and fix 2 listbox bugs (pull #1191)
+
+By Sarah Higley on Thu Nov 7 22:24:34 2019 -0800
+
+Resolves #913 by adding example of the listbox pattern that includes options that are contained by labeled groups.
+Includes regression tests for the new example.
+
+Additionally, fixes these bugs in the behavior of options that are clicked with the mouse:
+- Clicking any option below the initially visible options results in the first option being selected instead of the clicked option
+- Clicking any option within the initially visible area briefly selects the first option before moving selection to the clicked option
+
+These bugs are fixed By:
+- not immediately selecting the first option when the listbox receives focus (bringing it more inline with native `<select multiple>`
+- only initiating automatic listbox scroll when interacting with the keyboard
+
+[View commit d8a61c2c](http://github.com/w3c/aria-practices/commit/d8a61c2c7f77926b5c2c929bd4f1f53ee90da8bd)
+
+## Button Design Pattern: Editorial revision to put example links in a list
+
+By Matt King on Thu Nov 7 23:26:58 2019 -0800
+
+[View commit cc2ea168](http://github.com/w3c/aria-practices/commit/cc2ea16828b7a116904d93a46c4571e96642145a)
+
+## ReSpec Config: Set editors draft to github.io since master now has 1.2 content
+
+By Matt King on Thu Nov 7 23:38:29 2019 -0800
+
+[View commit 280f66f9](http://github.com/w3c/aria-practices/commit/280f66f9e75b05dfda39764d53c5b3546d635f70)
