@@ -1,0 +1,56 @@
+## Agenda for November 19, 2019
+
+### Setup and review agenda
+
+Start at 11:00 -- 3 minutes.
+
+### Future meeting agendas
+
+Start at 11:03 -- 2 minutes.
+
+* Next meeting: December 3
+* No meeting on November 26
+* Any topic requests for future agendas?
+
+### aria-level Guidance
+
+Start at 11:05 -- 10 minutes
+
+
+### aria-live guidance
+
+Start at 11:15 -- 10 minutes
+
+
+### Support gap warning and support level note
+
+Start at 11:25 -- 5 minutes
+
+[PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
+
+### ARIA 1.2 combobox
+
+Start at 11:30 - 10 minutes
+
+Goals:
+1. In APG 1.2 release 1: Add example of combobox that opens a dialog (Jon's date picker example)
+2. In APG 1.2 release 1: Close all open combobox issues.
+
+* [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
+
+### APG 1.2 Release Planning
+
+Start at 11:40 -- 20 minutes
+
+[1.2 Release](https://github.com/w3c/aria-practices/milestone/2)
+
+## Meeting Resources
+
+* [Prior Meeting (November 12) Minutes](https://www.w3.org/2019/11/12-aria-apg-minutes.html)
+* [[All Meetings|Meetings]]
+* [All Git Issues](https://github.com/w3c/aria-practices/issues)
+* [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
+* [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
+* [Current Public Working Draft on w3.org/tr](http://www.w3.org/TR/wai-aria-practices-1.1/)
+* [Defects open in bugzilla](https://www.w3.org/Bugs/Public/buglist.cgi?component=Practices&list_id=45642&product=ARIA&resolution=---)
+
