@@ -542,3 +542,54 @@ By Matt King on Thu Nov 7 23:26:58 2019 -0800
 By Matt King on Thu Nov 7 23:38:29 2019 -0800
 
 [View commit 280f66f9](http://github.com/w3c/aria-practices/commit/280f66f9e75b05dfda39764d53c5b3546d635f70)
+
+## Appendix: Add change log for APG 1.2 Working Draft 3(pull #1257)
+
+By Matt King on Sun Nov 10 23:41:11 2019 -0800
+
+Adds complete change history since the first public working draft of APG 1.1.
+Includes new change history section for all changes in APG 1.2 that are not in APG 1.1.
+
+[View commit ce3fac96](http://github.com/w3c/aria-practices/commit/ce3fac96d44541193644e1cd5c40bbfa2bd51fc6)
+
+## Menu pattern: Add statement that behavior is like native OS menus (pull #1232)
+
+By Carolyn MacLeod on Mon Nov 11 04:27:35 2019 -0500
+
+For issue #353,modify menu pattern to include:
+>Menu widgets behave like native operating system menus, 
+>such as the menus that pull down from the menubars commonly found at the top of many desktop application windows.
+
+[View commit a2b4df9e](http://github.com/w3c/aria-practices/commit/a2b4df9e8c3e4e2c04ff5b12dee29fe1c2d34488)
+
+## Tabs pattern: Add aria-orientation reference to note about arrow key behavior (pull #1193)
+
+By Adrian Roselli on Mon Nov 11 04:46:09 2019 -0500
+
+For issue 976, add a reference to aria-orientation 
+in the note that describes how vertically orienting tabs changes arrow key behavior.
+
+[View commit 2b1c5b12](http://github.com/w3c/aria-practices/commit/2b1c5b12df5c4decd3f5eda11375d7f9329ee612)
+
+## Combobox Pattern and Examples: Convert to support draft ARIA 1.2 specification (pull #1255)
+
+By Matt King on Thu Nov 14 20:02:02 2019 -0800
+
+To resolve #1250 and resolve #1244:
+1. Revise the combobox pattern to remove the ARIA 1.0 and ARIA 1.1 guidance and replace with ARIA 1.2 guidance. Keeps a note about ARIA 1.0.
+2. In examples, remove ARIA 1.0 and ARIA 1.1 pattern subdirectories and examples.
+3. Convert the 3 ARIA 1.0 listbox popup examples into a 1.2 example.
+4. Convert the ARIA 1.1 grid popup example into a 1.2 example.
+5. Revise regression tests for combobox examples to test the 1.2 versions.
+
+[View commit 632bc8a9](http://github.com/w3c/aria-practices/commit/632bc8a9184da96a02fa76959155eee510635cc5)
+
+## Editorial: Final prep of master for working draft publication (pull #1269)
+
+By Matt King on Thu Nov 14 22:19:05 2019 -0800
+
+* Update index of examples
+* Structural roles section: Remove link to feedback issue 739 and 3 rows for association list
+* Rebuild example index after merge of new combobox examples
+
+[View commit 089638b0](http://github.com/w3c/aria-practices/commit/089638b04cca1fccdcefeac4e7497ed87d6ad8d8)
