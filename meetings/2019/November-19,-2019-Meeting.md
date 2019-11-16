@@ -50,7 +50,17 @@ Goals:
 
 Start at 11:45 -- 15 minutes
 
-[1.2 Release](https://github.com/w3c/aria-practices/milestone/2)
+APG 1.2 release 1 will be published when ARIA 1.1 becomes a recommendation (February?).
+
+We need to make priority/timing decisions on:
+1. Filling state and property coverage gaps with new guidance sections
+2. Significant new examples (date picker combo, tabbed carousel)
+3. Bug prioritization process
+4. Code quality auditing and improvement project
+5. IE support: Drop in R1 (Feb), R2 (Jul)?
+6. [ES6 syntax (issue 1230)](https://github.com/w3c/aria-practices/issues/1230)
+
+[1.2 Release milestone](https://github.com/w3c/aria-practices/milestone/2)
 
 ## Meeting Resources
 
