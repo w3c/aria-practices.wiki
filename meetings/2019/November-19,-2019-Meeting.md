@@ -12,33 +12,33 @@ Start at 11:03 -- 2 minutes.
 * No meeting on November 26
 * Any topic requests for future agendas?
 
-### aria-level Guidance
-
-Start at 11:05 -- 10 minutes
-
-[PR 1109: Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
-
-### aria-live guidance
-
-Start at 11:15 -- 10 minutes
-
-[PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
-
 ### Tabbed Carousel
 
-Start at 11:25 -- 10 minutes
+Start at 11:05 -- 10 minutes
 
 [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 
 ### ARIA 1.2 combobox
 
-Start at 11:35 - 10 minutes
+Start at 11:15 - 10 minutes
 
 Goals:
 1. In APG 1.2 release 1: Add example of combobox that opens a dialog (Jon's date picker example)
 2. In APG 1.2 release 1: Close all open combobox issues.
 
 * [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
+
+### aria-level Guidance
+
+Start at 11:25 -- 10 minutes
+
+[PR 1109: Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
+
+### aria-live guidance
+
+Start at 11:35 -- 10 minutes
+
+[PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
 
 ### APG 1.2 Release Planning
 
