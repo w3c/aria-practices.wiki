@@ -26,15 +26,9 @@ Start at 11:15 -- 10 minutes
 
 ### Tabbed Carousel
 
-Start at 11:25 -- 5 minutes
+Start at 11:25 -- 10 minutes
 
 [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
-
-### Support gap warning and support level note
-
-Start at 11:30 -- 5 minutes
-
-[PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
 
 ### ARIA 1.2 combobox
 
