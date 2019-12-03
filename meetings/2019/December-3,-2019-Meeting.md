@@ -24,6 +24,7 @@ Start at 11:05 -- 10 minutes
 Start at 11:15 -- 10 minutes
 
 * [Preview draft](https://github.com/w3c/aria-practices/blob/zcorpan/live-regions/live-regions.md)
+* [Issue 78](https://github.com/w3c/aria-practices/issues/78)
 * [PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
 
 ### Guidance on use of widget states
