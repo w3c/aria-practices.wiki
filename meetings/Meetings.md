@@ -1,5 +1,9 @@
 ## 2019 Meetings
 
+### December 2019 Meetings
+
+* [[December 3, 2019 Agenda|December-3,-2019-Meeting]]
+
 ### November 2019 Meetings
 
 * [[November 19, 2019 Agenda|November-19,-2019-Meeting]]
