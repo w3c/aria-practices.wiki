@@ -23,14 +23,22 @@ Start at 11:05 -- 10 minutes
 
 Start at 11:15 -- 10 minutes
 
-[PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
+* [Preview draft](https://github.com/w3c/aria-practices/blob/zcorpan/live-regions/live-regions.md)
+* [PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
 
 ### Guidance on use of widget states
 
-Start at 11:25 -- 10 minutes
+Start at 11:25 -- 5 minutes
 
 * [Preview of draft](https://github.com/w3c/aria-practices/blob/c356a98dc1f4c4e851ec93d7572c46333de12184/widget-states.md)
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
+
+### Guidance for range related properties
+
+Start at 11:30 -- 5 minutes
+
+* [Preview section 8: Communicating Value for Range Widgets](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1279.html#range_related_properties)
+* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
 
 ### Combobox updates
 
