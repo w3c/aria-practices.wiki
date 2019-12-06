@@ -20,16 +20,24 @@ Start at 11:05 - 10 minutes
 * [Preview section 8: Communicating Value for Range Widgets](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1279.html#range_related_properties)
 * [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
 
+### Focus guidance for tabpanels
+
+Start at 11:15 - 5 minutes
+
+* [Preview draft](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1274.html#tabpanel)
+* [PR 1274](https://github.com/w3c/aria-practices/pull/1274)
+
+
 ### Tabbed Carousel
 
-Start at 11:15 -- 10 minutes
+Start at 11:20 -- 10 minutes
 
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 * [Preview example page](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
 
 ### ARIA 1.2 combobox
 
-Start at 11:25 - 10 minutes
+Start at 11:30 - 10 minutes
 
 * [PR 1276: fix escape key and other bugs](https://github.com/w3c/aria-practices/pull/1276)
 * [Preview first of 3 examples](https://raw.githack.com/w3c/aria-practices/issue1066-combobox-fix-escape-key-and-other-bugs/examples/combobox/combobox-autocomplete-both.html)
@@ -37,7 +45,7 @@ Start at 11:25 - 10 minutes
 
 ### aria-live guidance
 
-Start at 11:35 -- 10 minutes
+Start at 11:40 -- 10 minutes
 
 [PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
 
