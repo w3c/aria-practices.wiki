@@ -32,6 +32,7 @@ Start at 11:15 -- 10 minutes
 Start at 11:25 - 10 minutes
 
 * [PR 1276: fix escape key and other bugs](https://github.com/w3c/aria-practices/pull/1276)
+* [Preview first of 3 examples](https://raw.githack.com/w3c/aria-practices/issue1066-combobox-fix-escape-key-and-other-bugs/examples/combobox/combobox-autocomplete-both.html)
 * [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
 ### aria-live guidance
