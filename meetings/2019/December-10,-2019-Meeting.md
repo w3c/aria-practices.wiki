@@ -46,8 +46,9 @@ Start at 11:30 - 10 minutes
 ### aria-live guidance
 
 Start at 11:40 -- 10 minutes
-
-[PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
+* [Preview draft](https://github.com/w3c/aria-practices/blob/zcorpan/live-regions/live-regions.md)
+* [Issue 78](https://github.com/w3c/aria-practices/issues/78)
+* [PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
 
 ## Meeting Resources
 
