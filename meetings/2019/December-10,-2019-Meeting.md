@@ -8,37 +8,37 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: December 10
+* Next meeting: December 17
 * Any topic requests for future agendas?
-* No meeting December 24 or 31
+* No meeting December 24, December 31, and January 7
+
+
+### Guidance for range related properties
+
+Start at 11:05 - 10 minutes
+
+* [Preview section 8: Communicating Value for Range Widgets](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1279.html#range_related_properties)
+* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
+
+### Tabbed Carousel
+
+Start at 11:15 -- 10 minutes
+
+* [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
+* [Preview example page](https://raw.githack.com/w3c/aria-practices/issue955-add-tabbed-carousel-example/examples/carousel/carousel-2-tablist.html)
+
+### ARIA 1.2 combobox
+
+Start at 11:25 - 10 minutes
+
+* [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
+
 
 ### aria-live guidance
 
 Start at 11:15 -- 10 minutes
 
 [PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
-
-### Tabbed Carousel
-
-Start at 11:25 -- 5 minutes
-
-[PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
-
-### Support gap warning and support level note
-
-Start at 11:30 -- 5 minutes
-
-[PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
-
-### ARIA 1.2 combobox
-
-Start at 11:35 - 10 minutes
-
-Goals:
-1. In APG 1.2 release 1: Add example of combobox that opens a dialog (Jon's date picker example)
-2. In APG 1.2 release 1: Close all open combobox issues.
-
-* [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
 ## Meeting Resources
 
