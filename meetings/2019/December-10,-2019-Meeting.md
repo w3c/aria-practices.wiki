@@ -31,12 +31,12 @@ Start at 11:15 -- 10 minutes
 
 Start at 11:25 - 10 minutes
 
+* [PR 1276: fix escape key and other bugs](https://github.com/w3c/aria-practices/pull/1276)
 * [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
-
 
 ### aria-live guidance
 
-Start at 11:15 -- 10 minutes
+Start at 11:35 -- 10 minutes
 
 [PR 1027: Guideline for live regions](https://github.com/w3c/aria-practices/pull/1027)
 
