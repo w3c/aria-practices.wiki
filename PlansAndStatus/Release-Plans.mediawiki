@@ -55,8 +55,11 @@
 |-
 ![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 1]
 |
+- * Published July 19, 2018
+|-
 ![/ APG 1.2 Working Draft 2]
-* Published Dec, 2018
+|
+- * Published Dec, 2018
 
 |}
 
