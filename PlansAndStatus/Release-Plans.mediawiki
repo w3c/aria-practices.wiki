@@ -17,7 +17,7 @@
 |[[APG-1.1-Release-4-Plan|July 2019 Release Plan]]
 |-
 !APG 1.2 Release 1
-|[2020 Release Plan]]
+|Coming soon
 |}
 
 == Future Releases ==
@@ -26,8 +26,8 @@
 !Deliverable
 !Release Plan
 |-
-!APG 2.0
-|[https://github.com/w3c/aria-practices/milestone/2 APG 2.0 Milestone]
+!APG 1.2 Release 2
+|[]
 |}
 
 == Completed Releases ==
@@ -59,7 +59,7 @@
 |
 * Published July 19, 2018
 |-
-![/ APG 1.2 Working Draft 2]
+![coming soon / APG 1.2 Working Draft 2]
 |
 * Published Dec, 2018
 
