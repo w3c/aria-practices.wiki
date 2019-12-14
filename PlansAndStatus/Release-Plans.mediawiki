@@ -27,7 +27,7 @@
 !Release Plan
 |-
 !APG 1.2 Release 2
-|[]
+|Coming soon
 |}
 
 == Completed Releases ==
