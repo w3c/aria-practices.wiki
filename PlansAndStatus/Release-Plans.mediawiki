@@ -59,9 +59,9 @@
 |
 * Published July 19, 2018
 |-
-![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 2]
+![https://www.w3.org/TR/2019/WD-wai-aria-practices-1.2-20191218/ APG 1.2 Working Draft 2]
 |
-* Published Dec, 2018
+* Published Dec 18, 2018
 
 |}
 
