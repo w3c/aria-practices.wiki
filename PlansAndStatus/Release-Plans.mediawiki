@@ -14,7 +14,7 @@
 !Release Plan
 |-
 !APG 1.2 Release 1
-|[https://github.com/w3c/aria-practices/milestone/2 APG 1.2 Release 1 milestone plan]
+|[https://github.com/w3c/aria-practices/milestone/2 Milestone plan for APG 1.2 Release 1]
 |}
 
 == Future Releases ==
@@ -24,7 +24,7 @@
 !Release Plan
 |-
 !APG 1.2 Release 2
-|[https://github.com/w3c/aria-practices/milestone/11 APG 1.2 release 2 milestone plan]
+|[https://github.com/w3c/aria-practices/milestone/11 Milestone plan for APG 1.2 release 2]
 |}
 
 == Completed Releases ==
@@ -40,17 +40,17 @@
 ![https://www.w3.org/TR/2018/NOTE-wai-aria-practices-1.1-20180726/ APG 1.1 Release 2]
 |
 * Published July 26, 2018
-* [[APG-1.1-Release-2-Plan | Release 2 Plan]]
+* [[APG-1.1-Release-2-Plan | Plan for APG 1.1 Release 2]]
 |-
 ![https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190207/ APG 1.1 Release 3]
 |
 * Published February 7, 2019
-* [[APG-1.1-Release-3-Plan | Release 3  Plan]]
+* [[APG-1.1-Release-3-Plan | Plan for APG 1.1 Release 3]]
 |-
 ![https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/ APG 1.1 Release 4]
 |
 * Published August 14, 2019
-* [[APG-1.1-Release-4-Plan | Release 4 Plan]]
+* [[APG-1.1-Release-4-Plan | Plan for APG 1.1 Release 4]]
 |-
 ![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 1]
 |
@@ -60,7 +60,7 @@
 ![https://www.w3.org/TR/2019/WD-wai-aria-practices-1.2-20191218/ APG 1.2 Working Draft 2]
 |
 * Published Dec 18, 2018
-* [https://github.com/w3c/aria-practices/milestone/9 Milestone Plan for APG 1.2 Working Draft 3]
+* [https://github.com/w3c/aria-practices/milestone/9 Milestone Plan for APG 1.2 Working Draft 2]
 |-
 ![https://www.w3.org/TR/2019/WD-wai-aria-practices-1.2-20191218/ APG 1.2 Working Draft 3]
 |
