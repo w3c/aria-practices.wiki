@@ -3,8 +3,8 @@
 # When a new version of ARIA becomes a W3C Recommendation, AKA becomes a standard, it is accompanied by a new version of WAI-ARIA Authoring Practices.
 # Note: WAI-ARIA 1.0 did not include an authoring practices guide; APG 1.0 was not completed.
 # WAI-ARIA 1.1 became a recommendation on December 14, 2017, and it was accompanied by APG 1.1 Release 1.
-# Since APG 1.1 does not yet cover all of ARIA 1.1, additional releases are planned to be made roughly every 6 months until the APG covers all ARIA 1.1 features.
-# At the same time, as APG 1.1 is being completed and ARIA 1.2 is being developed, APG 1.2 is being developed.
+# Since APG 1.1 does not cover all of ARIA 1.1, additional releases were made roughly every 6 months to make progress toward closing the coverage gap.
+# In parallel with development of APG 1.1, APG 1.2 is also being developed to cover ARIA 1.2.
 # A working draft of APG 1.2 will accompany each publication of a working draft of the ARIA 1.2 specification.
 
 == Releases in Progress ==
@@ -13,11 +13,8 @@
 !Deliverable
 !Release Plan
 |-
-!APG 1.1 Release 4
-|[[APG-1.1-Release-4-Plan|July 2019 Release Plan]]
-|-
 !APG 1.2 Release 1
-|Link will be available soon
+|[https://github.com/w3c/aria-practices/milestone/2 APG 1.2 Release 1 milestone plan]
 |}
 
 == Future Releases ==
@@ -27,7 +24,7 @@
 !Release Plan
 |-
 !APG 1.2 Release 2
-|Coming soon
+|[https://github.com/w3c/aria-practices/milestone/11 APG 1.2 release 2 milestone plan]
 |}
 
 == Completed Releases ==
@@ -62,6 +59,5 @@
 ![https://www.w3.org/TR/2019/WD-wai-aria-practices-1.2-20191218/ APG 1.2 Working Draft 2]
 |
 * Published Dec 18, 2018
-
 |}
 
