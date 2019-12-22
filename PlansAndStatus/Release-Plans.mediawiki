@@ -55,9 +55,16 @@
 ![https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20180719/ APG 1.2 Working Draft 1]
 |
 * Published July 19, 2018
+* [https://github.com/w3c/aria-practices/milestone/7 Milestone Plan for APG 1.2 Working Draft 1]
 |-
 ![https://www.w3.org/TR/2019/WD-wai-aria-practices-1.2-20191218/ APG 1.2 Working Draft 2]
 |
 * Published Dec 18, 2018
+* [https://github.com/w3c/aria-practices/milestone/9 Milestone Plan for APG 1.2 Working Draft 3]
+|-
+![https://www.w3.org/TR/2019/WD-wai-aria-practices-1.2-20191218/ APG 1.2 Working Draft 3]
+|
+* Published December 18, 2019
+* [https://github.com/w3c/aria-practices/milestone/10 Milestone Plan for APG 1.2 Working Draft 3]
 |}
 
