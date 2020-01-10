@@ -1,4 +1,4 @@
-## Agenda for December 17, 2019
+## Agenda for January 14, 2020
 
 ### Setup and review agenda
 
@@ -8,9 +8,8 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: January 14
+* Next meeting: January 21
 * Any topic requests for future agendas?
-* No meeting December 24, December 31, and January 7
 
 ### aria-live guidance
 
@@ -34,15 +33,15 @@ Start at 11:30 -- 5 minutes
 
 Start at 11:35 - 10 minutes
 
-Goals:
-1. In APG 1.2 release 1: Add example of combobox that opens a dialog (Jon's date picker example)
-2. In APG 1.2 release 1: Close all open combobox issues.
+APG 1.2 Release 1 combobox goals:
+1. Add example of combobox that opens a dialog (Jon's date picker example)
+2. Close all open combobox issues.
 
 * [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
 ## Meeting Resources
 
-* [Prior Meeting (December 3) Minutes](https://www.w3.org/2019/12/03-aria-apg-minutes.html)
+* [Prior Meeting (December 10) Minutes](https://www.w3.org/2019/12/10-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
