@@ -11,7 +11,7 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: January 21
 * Any topic requests for future agendas?
 
-### 2019 lookback and 2020 look ahead
+### 2019 look back and 2020 look ahead
 
 Start at 11:05 -- 10 minutes
 
