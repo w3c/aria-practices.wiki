@@ -11,6 +11,13 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: January 28
 * Any topic requests for future agendas?
 
+### 1.2 Releaes 1(Due by March 10, 2020)
+
+Start at 11:03 -- 2 minutes.
+
+* [1.2 Release 1 review](https://github.com/w3c/aria-practices/milestone/2)
+
+
 ### Dropping IE support
 
 Start at 11:05 -- 10 minutes
