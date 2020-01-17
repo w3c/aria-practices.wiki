@@ -47,6 +47,7 @@ APG 1.2 Release 1 combobox goals:
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2020/01/14-aria-apg-minutes.html)
 * [Prior Meeting (December 10) Minutes](https://www.w3.org/2019/12/10-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
