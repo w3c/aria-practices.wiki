@@ -8,7 +8,7 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: January 28
+* Next meeting: January 28: [[draft agenda|January-28,-2020-Meeting]]
 * Any topic requests for future agendas?
 
 ### Release plans
