@@ -14,7 +14,14 @@
 !Release Plan
 |-
 !APG 1.2 Release 1
-|[https://github.com/w3c/aria-practices/milestone/2 Milestone plan for APG 1.2 Release 1]
+|
+* Target: March 2020
+* [[APG-1.2-Release-1-Plan|Plan summary and priorities]]
+* [https://github.com/w3c/aria-practices/milestone/2 GitHub milestone listing all issues for APG 1.2 Release 1]
+|-
+!APG 1.3 Working Draft 1
+* Target March 2020
+* |[https://github.com/w3c/aria-practices/milestone/12 Github milestone listing all issues for APG 1.3 Working Draft 1]
 |}
 
 == Future Releases ==
@@ -23,8 +30,20 @@
 !Deliverable
 !Release Plan
 |-
+!APG 1.3 Working Draft 2
+|
+* Target: June 2020
+* [https://github.com/w3c/aria-practices/milestone/13 Github milestone for APG 1.2 WD2 issues]
+|-
 !APG 1.2 Release 2
-|[https://github.com/w3c/aria-practices/milestone/11 Milestone plan for APG 1.2 release 2]
+|
+* Target July 2020
+* [https://github.com/w3c/aria-practices/milestone/11 Github milestone for APG 1.2 R2 issues]
+|-
+!APG 1.3 Release 1
+|
+* Target: December 2020
+* [https://github.com/w3c/aria-practices/milestone/14 Github milestone for APG 1.3 R1 issues]
 |}
 
 == Completed Releases ==
