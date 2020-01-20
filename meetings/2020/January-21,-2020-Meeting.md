@@ -11,9 +11,16 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: January 28
 * Any topic requests for future agendas?
 
+### Release plans
+
+Start at 11:05 - 5 minutes
+
+* [[Overview of current and future releases|Release-Plans]]
+* [[APG 1.2 release 1 priorities|APG-1.2-Release-1-Plan]]
+
 ### Dropping IE support
 
-Start at 11:05 -- 10 minutes
+Start at 11:10 -- 10 minutes
 
 * Consensus that it is time in APG 1.2 release 1?
 * Where do we need to make changes?
@@ -21,19 +28,19 @@ Start at 11:05 -- 10 minutes
 
 ### Tabbed Carousel
 
-Start at 11:15 -- 10 minutes
+Start at 11:20 -- 10 minutes
 
 [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 
 ### Support gap warning and support level note
 
-Start at 11:25 -- 10 minutes
+Start at 11:30 -- 10 minutes
 
 [PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
 
 ### ARIA 1.2 combobox
 
-Start at 11:35 - 15 minutes
+Start at 11:40 - 10 minutes
 
 APG 1.2 Release 1 combobox goals:
 1. Add example of combobox that opens a dialog (Jon's date picker example)
