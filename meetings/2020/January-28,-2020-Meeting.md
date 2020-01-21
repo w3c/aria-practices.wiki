@@ -11,16 +11,22 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: February 4
 * Any topic requests for future agendas?
 
+### APG 1.2 Release 1 Plan
+
+Start at 11:05 -- 5 minutes.
+
+* [Plan Summary](https://github.com/w3c/aria-practices/wiki/APG-1.2-Release-1-Plan)
+
 ### Tabbed Carousel
 
-Start at 11:05 -- 5 minutes
+Start at 11:10 -- 5 minutes
 
 * Fast check in on review status for PR.
 * [PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
 
 ### Updating carousel pattern based on feedback
 
-Start at 11:10 - 30 minutes
+Start at 11:15 - 30 minutes
 
 * We first published the carousel pattern in APG 1.1 Release 3 (January 2019).
 * [We received valuable feedback in issue 970](https://github.com/w3c/aria-practices/issues/970)
@@ -28,7 +34,7 @@ Start at 11:10 - 30 minutes
 
 ### ARIA 1.2 combobox
 
-Start at 11:40 - 15 minutes
+Start at 11:45 - 10 minutes
 
 APG 1.2 Release 1 combobox goals:
 1. Add example of combobox that opens a dialog (Jon's date picker example)
