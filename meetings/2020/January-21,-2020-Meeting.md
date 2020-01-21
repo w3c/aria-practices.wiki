@@ -30,13 +30,20 @@ Start at 11:10 -- 10 minutes
 
 Start at 11:20 -- 10 minutes
 
-[PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120)
+[PR 1120: Add tabbed carousel example for issue 955](https://github.com/w3c/aria-practices/pull/1120):
+* Check review status
+* Approach to implementing multiple visual designs on one example
 
 ### Support gap warning and support level note
 
 Start at 11:30 -- 10 minutes
 
-[PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
+Current text ([see in context](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1186.html#slider)):
+
+>Users of touch-based assistive technologies may not be able to fully operate widgets that implement this pattern because APIs for capturing the necessary gestures and commands from assistive technologies are not yet available. Authors should fully test widgets using this pattern with assistive technoligies before considering incorporation into production systems.
+
+* Which patterns should have this warning?
+* [PR 1186: provide warning for support gaps for Issue1150](https://github.com/w3c/aria-practices/pull/1186)
 
 ### ARIA 1.2 combobox
 
