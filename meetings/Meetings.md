@@ -1,9 +1,14 @@
 ## 2020 Meetings
 
+### February 2020 Meetings
+
+* [[February 4, 2020 Agenda|February-4,-2020-Meeting]]
+
 ### January 2020 Meetings
 
 * [[January 28, 2019 Agenda|January-28,-2020-Meeting]]
 * [[January 21, 2020 Agenda|January-21,-2020-Meeting]]
+* [January 21, 2020 Minutes](https://www.w3.org/2020/01/21-aria-apg-minutes.html)
 * [[January 14, 2020 Agenda|January-14,-2020-Meeting]]
 * [January 14, 2020 Minutes](https://www.w3.org/2020/01/14-aria-apg-minutes.html)
 

@@ -8,7 +8,7 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: February 4
+* Next meeting: February 4 ([[Draft Agenda|February-4,-2020-Meeting]])
 * Any topic requests for future agendas?
 
 ### APG 1.2 Release 1 Plan
