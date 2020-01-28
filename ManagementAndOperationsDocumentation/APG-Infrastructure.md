@@ -56,3 +56,7 @@ CSS linter which runs during `npm run lint`.
 ## vnu-jar
 
 HTML linter which runs during `npm run lint`.
+
+## [npm-merge-driver](https://www.npmjs.com/package/npm-merge-driver)
+
+This utility will help us with problems when Greenkeeper (see section on Github apps) has updated a dependency and creates a merge conflict in the auto-generated `package-lock.json` npm file. The merge conflict is automatically fixed by this utility.
