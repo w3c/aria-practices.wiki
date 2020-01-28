@@ -13,9 +13,11 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: February 11
 * Any topic requests for future agendas?
 
-### Do more patterns need the warning about touch-based interoperability gaps due to missing APIs?
+### Warning about touch-based interoperability gaps
 
 Start at 11:05 -- 10 minutes.
+
+Do more patterns need the warning about touch-based interoperability gaps due to missing APIs?
 
 * PR 1186 added a warning to the slider patterns.
 * Do we need this warning on the tree pattern?
