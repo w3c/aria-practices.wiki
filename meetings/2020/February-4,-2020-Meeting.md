@@ -15,7 +15,7 @@ Start at 11:03 -- 2 minutes.
 
 ### Do more patterns need the warning about touch-based interoperability gaps due to missing APIs?
 
-10 minutes
+Start at 11:05 -- 10 minutes.
 
 * PR 1186 added a warning to the slider patterns.
 * Do we need this warning on the tree pattern?
@@ -23,17 +23,20 @@ Start at 11:03 -- 2 minutes.
 
 ### More prominent note about use of examples in production
 
-10 minutes
+Start at 11:15 -- 10 minutes.
 
 [Issue 1228: Stronger support / testing / best practices text on every example](https://github.com/w3c/aria-practices/issues/1228)
 
 ### Dropping IE support
 
-5 minutes
+Start at 11:25 -- 5 minutes.
+
+[Issue 1304](https://github.com/w3c/aria-practices/issues/1304)
 
 ### ARIA 1.2 combobox
 
-10 minutes
+Start at 11:30 -- 20 minutes.
+
 APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395):
 1. Add example of combobox that opens a dialog (Jon's date picker example)
 2. Close all open combobox issues.
