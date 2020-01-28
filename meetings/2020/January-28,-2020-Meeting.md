@@ -15,6 +15,8 @@ Start at 11:03 -- 2 minutes.
 
 Start at 11:05 -- 5 minutes.
 
+* [APG 1.2 release 1 milestone](https://github.com/w3c/aria-practices/milestone/2)
+* [Bugs assigned to 1.2 R1 milestone](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%221.2+Release+1%22++label%3Abug)
 * [Plan Summary](https://github.com/w3c/aria-practices/wiki/APG-1.2-Release-1-Plan)
 
 ### Tabbed Carousel
@@ -34,13 +36,20 @@ Start at 11:15 - 30 minutes
 
 ### ARIA 1.2 combobox
 
-Start at 11:45 - 10 minutes
+Start at 11:45 - 15 minutes
 
-APG 1.2 Release 1 combobox goals:
+APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395):
 1. Add example of combobox that opens a dialog (Jon's date picker example)
 2. Close all open combobox issues.
 
-* [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
+Check review status of [PR 1276](https://github.com/w3c/aria-practices/pull/1276).
+
+Using [latest combobox builds in Jon's branch for PR 1276](https://raw.githack.com/w3c/aria-practices/issue1066-combobox-fix-escape-key-and-other-bugs/examples/combobox/combobox-autocomplete-both.html), do the following issues exist?
+* [#1261: Focus problem when clicking on combobox dropdown button with mouse](https://github.com/w3c/aria-practices/issues/1261)
+* [#988: Combobox Example 3: List with Inline Autocomplete doesn't work with mouse](https://github.com/w3c/aria-practices/issues/988)
+* [#983: ARIA 1.1 Combobox with Listbox Popup Examples - Mouse Hover style vs key board selection style](https://github.com/w3c/aria-practices/issues/983)
+* [#982: ARIA 1.1 Combobox with Listbox Popup Examples - issue with onBlur](https://github.com/w3c/aria-practices/issues/982)
+* [#785: Bug in examples: textbox "id" test for combobox/aria1.1pattern/listbox-combo.html](https://github.com/w3c/aria-practices/issues/785)
 
 ## Meeting Resources
 
