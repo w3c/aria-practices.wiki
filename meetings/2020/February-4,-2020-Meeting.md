@@ -15,11 +15,13 @@ Start at 11:03 -- 2 minutes.
 
 Start at 11:05 -- 10 minutes.
 
-Do more patterns need the warning about touch-based interoperability gaps due to missing APIs?
+Do more patterns need the warning about touch-based interoperability gaps due to missing APIs drafted for [issue 1150](https://github.com/w3c/aria-practices/issues/1150)?
 
-* PR 1186 added a warning to the slider patterns.
+>Users of touch-based assistive technologies may not be able to fully operate widgets that implement this pattern because APIs for capturing the necessary gestures and commands from assistive technologies are not yet available. Authors should fully test widgets using this pattern with assistive technologies before considering incorporation into production systems.
+
+* PR 1186 added above to the slider patterns.
+* the [PR comments](https://github.com/w3c/aria-practices/pull/1186) have some useful information related to other  patterns.
 * Do we need this warning on the tree pattern?
-* Issue 1150
 
 ### More prominent note about use of examples in production
 
