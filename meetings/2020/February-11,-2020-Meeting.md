@@ -15,6 +15,8 @@ Start at 11:03 -- 2 minutes.
 
 ### APG 1.2 Release 1 Plan Status
 
+Start at 11:05 -- 5 minutes.
+
 [[Release Plan|APG-1.2-Release-1-Plan]]
 
 ### ARIA 1.2 combobox
