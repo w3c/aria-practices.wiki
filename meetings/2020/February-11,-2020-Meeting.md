@@ -13,6 +13,10 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: February 18
 * Any topic requests for future agendas?
 
+### APG 1.2 Release 1 Plan Status
+
+[[Release Plan|APG-1.2-Release-1-Plan]]
+
 ### ARIA 1.2 combobox
 
 APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395):

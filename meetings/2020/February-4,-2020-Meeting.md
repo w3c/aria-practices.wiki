@@ -41,9 +41,14 @@ APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/p
 1. Add example of combobox that opens a dialog (Jon's date picker example)
 2. Close all open combobox issues.
 
-Check on:
-* [Status of combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
-* [Status of combobox date picker](https://github.com/w3c/aria-practices/pull/1017)
+Check review status of [PR 1276](https://github.com/w3c/aria-practices/pull/1276).
+
+Using [latest combobox builds in Jon's branch for PR 1276](https://raw.githack.com/w3c/aria-practices/issue1066-combobox-fix-escape-key-and-other-bugs/examples/combobox/combobox-autocomplete-both.html), do the following issues exist?
+* [#1261: Focus problem when clicking on combobox dropdown button with mouse](https://github.com/w3c/aria-practices/issues/1261)
+* [#988: Combobox Example 3: List with Inline Autocomplete doesn't work with mouse](https://github.com/w3c/aria-practices/issues/988)
+* [#983: ARIA 1.1 Combobox with Listbox Popup Examples - Mouse Hover style vs key board selection style](https://github.com/w3c/aria-practices/issues/983)
+* [#982: ARIA 1.1 Combobox with Listbox Popup Examples - issue with onBlur](https://github.com/w3c/aria-practices/issues/982)
+* [#785: Bug in examples: textbox "id" test for combobox/aria1.1pattern/listbox-combo.html](https://github.com/w3c/aria-practices/issues/785)
 
 ## Meeting Resources
 
