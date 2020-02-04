@@ -21,6 +21,8 @@ Start at 11:05 -- 5 minutes.
 
 ### ARIA 1.2 combobox
 
+Start at 11:10 -- 15 minutes.
+
 APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395):
 1. Add example of combobox that opens a dialog (Jon's date picker example)
 2. Close all open combobox issues.
@@ -29,11 +31,17 @@ Check on:
 * [Status of combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
 * [Status of combobox date picker](https://github.com/w3c/aria-practices/pull/1017)
 
-### range related properties Guidance Section
+### Guidance Section - range related properties 
 
-### aria-level Guidance Section
+Start at 11:25 -- 10 minutes.
 
-### Widget States Guidance Section
+### Guidance Section - aria-level 
+
+Start at 11:35 -- 10 minutes.
+
+### Guidance Section - Widget States 
+
+Start at 11:45 -- 10 minutes.
 
 * Covers selected, checked, pressed, expanded, disabled, readonly
 
