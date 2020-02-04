@@ -1,7 +1,5 @@
 ## Agenda for February 4, 2020
 
-**Partial Draft**
-
 ### Setup and review agenda
 
 Start at 11:00 -- 3 minutes.
@@ -10,7 +8,7 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: February 11
+* Next meeting: February 11 - [[draft agenda|February-11,-2020-Meeting]]
 * Any topic requests for future agendas?
 
 ### Warning about touch-based interoperability gaps
