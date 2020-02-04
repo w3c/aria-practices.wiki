@@ -34,17 +34,17 @@ Check on:
 ### Guidance Section - range related properties 
 
 Start at 11:25 -- 10 minutes.
-* [range related properties](https://github.com/w3c/aria-practices/issues/255)
+* [range related properties - issue #255](https://github.com/w3c/aria-practices/issues/255)
 
 ### Guidance Section - aria-level 
 
 Start at 11:35 -- 10 minutes.
-* [aria-level Guidance](https://github.com/w3c/aria-practices/issues/259)
+* [aria-level Guidance - issue #259](https://github.com/w3c/aria-practices/issues/259)
 
 ### Guidance Section - Widget States 
 
 Start at 11:45 -- 10 minutes.
-* [Widget status](https://github.com/w3c/aria-practices/issues/254)
+* [Widget status - issue #254](https://github.com/w3c/aria-practices/issues/254)
 
 * Covers selected, checked, pressed, expanded, disabled, readonly
 
