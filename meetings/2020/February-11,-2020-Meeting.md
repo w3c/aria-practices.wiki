@@ -1,6 +1,5 @@
 ## Agenda for February 11, 2020
 
-**Partial Draft**
 
 ### Setup and review agenda
 
