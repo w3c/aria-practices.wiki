@@ -13,11 +13,15 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: February 25
 * Any topic requests for future agendas?
 
-### APG 1.2 Release 1 Plan Status
+### APG 1.2 Release 1 Plan Summary
 
 [[Release Plan|APG-1.2-Release-1-Plan]]
 
-### Review of Coverage report
+### Review of Coverage report 
+
+### Guidance Section - range related properties 
+
+### Carousel review
 
 ### ARIA 1.2 combobox
 
@@ -29,13 +33,9 @@ Check on:
 * [Status of combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
 * [Status of combobox date picker](https://github.com/w3c/aria-practices/pull/1017)
 
-### range related properties Guidance Section
 
-### aria-level Guidance Section
 
-### Widget States Guidance Section
 
-* Covers selected, checked, pressed, expanded, disabled, readonly
 
 ## Meeting Resources
 
