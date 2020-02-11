@@ -11,11 +11,11 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: February 25
 * Any topic requests for future agendas?
 
-### APG 1.2 Release 1 Plan Summary
+### APG 1.2 Release 1 Plan
 
 Start at 11:05 -- 5 minutes.
 
-[[Release Plan|APG-1.2-Release-1-Plan]]
+* [[Release Plan|APG-1.2-Release-1-Plan]]
 
 ### Review of Coverage Report 
 
