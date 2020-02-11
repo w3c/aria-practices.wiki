@@ -16,7 +16,8 @@ Start at 11:03 -- 2 minutes.
 
 Start at 11:05 -- 5 minutes.
 
-[[Release Plan|APG-1.2-Release-1-Plan]]
+* Status of [[Release Plan|APG-1.2-Release-1-Plan]]
+* Status of [tabbed carousel](https://github.com/w3c/aria-practices/pull/1120)
 
 ### ARIA 1.2 combobox
 
