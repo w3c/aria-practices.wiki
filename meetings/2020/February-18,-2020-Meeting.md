@@ -13,19 +13,19 @@ Start at 11:03 -- 2 minutes.
 * Next meeting: February 25
 * Any topic requests for future agendas?
 
-### APG 1.2 Release 1 Plan Summary
+### APG 1.2 Release 1 Plan Summary - 5min
 
 [[Release Plan|APG-1.2-Release-1-Plan]]
 
-### Review of Coverage Report 
+### Review of Coverage Report - 5min
 
 * [Issue](https://github.com/w3c/aria-practices/pull/1124)
 
-### Guidance Section - range related properties 
+### Guidance Section - range related properties - 10min
 
-### Carousel review
+### Carousel review - 10 min
 
-### ARIA 1.2 combobox
+### ARIA 1.2 combobox -10 min
 
 APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395):
 1. Add example of combobox that opens a dialog (Jon's date picker example)
