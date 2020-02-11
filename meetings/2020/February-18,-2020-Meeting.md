@@ -21,7 +21,7 @@ Start at 11:05 -- 5 minutes.
 
 Start at 11:10 -- 5 minutes.
 
-* [Issue](https://github.com/w3c/aria-practices/pull/1124)
+* [Add coverage report of roles, properties, and states for Issue 1123](https://github.com/w3c/aria-practices/pull/1124)
 
 ### Guidance Section - range related properties
 
@@ -30,6 +30,7 @@ Start at 11:15 -- 10 minutes.
 ### Carousel review
 
 Start at 11:25 -- 10 minutes.
+* PR 1120 (https://github.com/w3c/aria-practices/pull/1120)
 
 ### ARIA 1.2 combobox 
 
@@ -45,14 +46,14 @@ Check on:
 
 ### Guidance Section - aria-level 
 
-Start at 11:35 -- 10 minutes.
+Start at 11:45 -- 10 minutes.
 
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
 * [aria-level Guidance - issue #259](https://github.com/w3c/aria-practices/issues/259)
 
 ### Guidance Section - Widget States 
 
-Start at 11:45 -- 10 minutes.
+Start at 11:55 -- 5 minutes.
 
 * Covers selected, checked, pressed, expanded, disabled, readonly
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
