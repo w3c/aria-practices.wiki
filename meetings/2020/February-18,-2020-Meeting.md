@@ -27,7 +27,7 @@ Start at 11:10 -- 5 minutes.
 
 Start at 11:15 -- 10 minutes.
 
-### Carousel review
+### Tabbed Carousel Review
 
 Start at 11:25 -- 10 minutes.
 * PR 1120 (https://github.com/w3c/aria-practices/pull/1120)
