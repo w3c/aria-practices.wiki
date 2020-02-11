@@ -27,7 +27,8 @@ APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/p
 2. Close all open combobox issues.
 
 Check on:
-* [Status of combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
+* [Status of pr 1276](https://github.com/w3c/aria-practices/pull/1276#partial-pull-merging)
+* [Status of other combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
 * [Status of combobox date picker](https://github.com/w3c/aria-practices/pull/1017)
 
 ### Guidance Section - range related properties 
