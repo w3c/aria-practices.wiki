@@ -17,7 +17,7 @@ Start at 11:03 -- 2 minutes.
 
 [[Release Plan|APG-1.2-Release-1-Plan]]
 
-### Review of Coverage report 
+### Review of Coverage Report 
 
 ### Guidance Section - range related properties 
 
