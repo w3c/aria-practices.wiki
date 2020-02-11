@@ -19,6 +19,8 @@ Start at 11:03 -- 2 minutes.
 
 ### Review of Coverage Report 
 
+* [Issue](https://github.com/w3c/aria-practices/pull/1124)
+
 ### Guidance Section - range related properties 
 
 ### Carousel review
