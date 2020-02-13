@@ -21,6 +21,10 @@ Travis is used for continuous testing on this repository. Travis jobs are config
 
 [Cheerio](https://github.com/cheeriojs/cheerio) is used to parse html by the [regression report](https://github.com/w3c/aria-practices/blob/master/test/util/report.js) and the [script](https://github.com/w3c/aria-practices/blob/master/scripts/reference-tables.js) that creates the examples/index.js file.
 
+## cspell
+
+[cspell](https://www.npmjs.com/package/cspell) is a spell checker which runs during `npm run lint`.
+
 ## eslint
 
 [ESLint](https://eslint.org/) is a javascript linter which runs during `npm run lint`.
