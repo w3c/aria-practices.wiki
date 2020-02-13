@@ -95,7 +95,7 @@ To run all tests, run:
 
 To run a sub set of tests, you can match on keywords in the test files:
 
-    $ npm run regression -- --match *treeview-1a*
+    $ npm run regression -- --match "*treeview-1a*"
 
 NOTE: In this example any test file with the string "treeview-1a" will be run.  If you want to run a specific test file, make sure you have a unique text string in that file to match on, that is not in the other test files.  For example, using role names like "button" or "grid" will match multiple test files.
 
