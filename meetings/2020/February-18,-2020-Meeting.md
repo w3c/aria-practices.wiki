@@ -27,10 +27,14 @@ Start at 11:10 -- 5 minutes.
 
 Start at 11:15 -- 10 minutes.
 
+* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
+* [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
+
 ### Tabbed Carousel Review
 
 Start at 11:25 -- 10 minutes.
-* PR 1120 (https://github.com/w3c/aria-practices/pull/1120)
+
+[PR 1120](https://github.com/w3c/aria-practices/pull/1120)
 
 ### ARIA 1.2 combobox 
 
@@ -41,8 +45,10 @@ APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/p
 2. Close all open combobox issues.
 
 Check on:
-* [Status of combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
+* Assignee for [issue 1332 - Combobox examples with both and list autocomplete: Editing value in text input does not correctly update suggestion list](https://github.com/w3c/aria-practices/issues/1332)
+* JavaScript and Test contributors for [PR 1334: Combobox with grid popup: Make escape key behavior consistent with pattern](https://github.com/w3c/aria-practices/pull/1334)
 * [Status of combobox date picker](https://github.com/w3c/aria-practices/pull/1017)
+* [Status of combobox bugs](https://github.com/w3c/aria-practices/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+project%3Aw3c%2Faria-practices%2F7+label%3Abug)
 
 ### Guidance Section - aria-level 
 
@@ -58,7 +64,6 @@ Start at 11:55 -- 5 minutes.
 * Covers selected, checked, pressed, expanded, disabled, readonly
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
 * [Widget status - issue #254](https://github.com/w3c/aria-practices/issues/254)
-
 
 
 ## Meeting Resources
