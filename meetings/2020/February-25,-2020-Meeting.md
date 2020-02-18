@@ -17,7 +17,7 @@ Start at 11:05 -- 5 minutes.
 
 * [[Release Plan|APG-1.2-Release-1-Plan]]
 
-### Review of Coverage Report 
+### Warning PR 1228 
 
 Start at 11:10 -- 5 minutes.
 
@@ -36,7 +36,7 @@ Start at 11:25 -- 10 minutes.
 
 [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
 
-### ARIA 1.2 combobox 
+### ARIA 1.2 combobox Triage
 
 Start at 11:35 -- 10 minutes.
 
