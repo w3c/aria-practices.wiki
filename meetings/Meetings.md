@@ -4,7 +4,9 @@
 
 * [[February 25, 2020 Agenda|February-25,-2020-Meeting]]
 * [[February 18, 2020 Agenda|February-18,-2020-Meeting]]
+* [February 18, 2020 Minutes](https://www.w3.org/2020/02/18-aria-apg-minutes.html)
 * [[February 11, 2020 Agenda|February-11,-2020-Meeting]]
+* [February 11, 2020 Minutes](https://www.w3.org/2020/02/11-aria-apg-minutes.html)
 * [[February 4, 2020 Agenda|February-4,-2020-Meeting]]
 * [February 4, 2020 Minutes](https://www.w3.org/2020/02/04-aria-apg-minutes.html)
 
