@@ -58,7 +58,7 @@ Check on:
 
 ### Guidance Section - aria-level 
 
-Start at 11:45 -- 10 minutes.
+Start at 11:50 -- 5 minutes.
 
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
 * [aria-level Guidance - issue #259](https://github.com/w3c/aria-practices/issues/259)
