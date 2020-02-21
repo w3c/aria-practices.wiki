@@ -8,7 +8,7 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: February 25
+* Next meeting: March 3
 * Any topic requests for future agendas?
 
 ### APG 1.2 Release 1 Plan
@@ -17,28 +17,34 @@ Start at 11:05 -- 5 minutes.
 
 * [[Release Plan|APG-1.2-Release-1-Plan]]
 
-### Warning PR 1228 
+### Support warning
 
 Start at 11:10 -- 5 minutes.
+
+[Issue 1228: Stronger support / testing / best practices text on every example](https://github.com/w3c/aria-practices/issues/1228)
+
+### Coverage report
+
+Start at 11:15 -- 5 minutes.
 
 * [Add coverage report of roles, properties, and states for Issue 1123](https://github.com/w3c/aria-practices/pull/1124)
 
 ### Guidance Section - range related properties
 
-Start at 11:15 -- 10 minutes.
+Start at 11:20 -- 10 minutes.
 
 * [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
 * [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
 
 ### Tabbed Carousel Review
 
-Start at 11:25 -- 10 minutes.
+Start at 11:30 -- 10 minutes.
 
 [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
 
 ### ARIA 1.2 combobox Triage
 
-Start at 11:35 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 APG 1.2 goals for the [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395):
 1. Add example of combobox that opens a dialog (Jon's date picker example)
