@@ -1,0 +1,66 @@
+## Agenda for March 3, 2020
+
+### Setup and review agenda
+
+Start at 11:00 -- 3 minutes.
+
+### Future meeting agendas
+
+Start at 11:03 -- 2 minutes.
+
+* Next meeting: March 17 or 24?
+* No meeting March 10 due to CSUN
+* Any topic requests for future agendas?
+
+### ARIA-AT Update
+
+Start at 11:05 -- 5 minutes
+
+* [Prototype of basics on GitHub.io](https://w3c.github.io/aria-at/)
+* [Repo](https://github.com/w3c/aria-at)
+
+### APG 1.2 Release 1 Plan
+
+Start at 11:10 -- 10 minutes.
+
+* [[Release Plan|APG-1.2-Release-1-Plan]]
+* Status of tabbed carousel (Sarah): [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
+* Status of combobox date picker (Jon): [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
+* Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
+
+### Guidance Section - range related properties
+
+Start at 11:20 -- 5 minutes.
+
+* Status and next step?
+* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
+* [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
+
+### Guidance Section - aria-level 
+
+Start at 11:25 -- 5 minutes.
+
+* Status and next step?
+* [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
+* [aria-level Guidance - issue #259](https://github.com/w3c/aria-practices/issues/259)
+
+### Guidance Section - Widget States 
+
+Start at 11:30 -- 20 minutes.
+
+* Review content for selected, checked, pressed, expanded, disabled, readonly
+* [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
+* [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
+* [Widget status - issue #254](https://github.com/w3c/aria-practices/issues/254)
+
+## Meeting Resources
+
+* [Minutes for this meeting](https://www.w3.org/2020/03/03-aria-apg-minutes.html)
+* [Prior Meeting (February 25) Minutes](https://www.w3.org/2020/02/25-aria-apg-minutes.html)
+* [[All Meetings|Meetings]]
+* [All Git Issues](https://github.com/w3c/aria-practices/issues)
+* [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
+* [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
+* [Current Public Working Draft on w3.org/tr](http://www.w3.org/TR/wai-aria-practices-1.1/)
+* [Defects open in bugzilla](https://www.w3.org/Bugs/Public/buglist.cgi?component=Practices&list_id=45642&product=ARIA&resolution=---)
+
