@@ -12,6 +12,8 @@ Start at 11:03 -- 2 minutes.
 * No meeting March 10 due to CSUN
 * Any topic requests for future agendas?
 
+**NOTE:** US changes to day light savings on March 8
+
 ### ARIA-AT Update
 
 Start at 11:05 -- 5 minutes
