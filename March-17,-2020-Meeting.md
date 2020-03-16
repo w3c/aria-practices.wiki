@@ -13,13 +13,6 @@ Start at 11:03 -- 2 minutes.
 
 **NOTE:** US changes to day light savings on March 8
 
-### ARIA-AT Update
-
-Start at 11:05 -- 5 minutes
-
-* [Prototype of basics on GitHub.io](https://w3c.github.io/aria-at/)
-* [Repo](https://github.com/w3c/aria-at)
-
 ### APG 1.2 Release 1 Plan
 
 Start at 11:10 -- 10 minutes.
@@ -27,7 +20,7 @@ Start at 11:10 -- 10 minutes.
 * [[Release Plan|APG-1.2-Release-1-Plan]]
 * Status of tabbed carousel (Sarah): [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
 * Status of combobox date picker (Jon): [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
-* Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)- [In progress](https://github.com/w3c/aria-practices/projects/7#column-1413592)
+* Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395) - [In progress](https://github.com/w3c/aria-practices/projects/7#column-1413592)
 
 ### Guidance Section - range related properties
 
