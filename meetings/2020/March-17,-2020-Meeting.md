@@ -8,10 +8,8 @@ Start at 11:00 -- 3 minutes.
 
 Start at 11:03 -- 2 minutes.
 
-* Next meeting: March 24?
+* Next meeting: March 24
 * Any topic requests for future agendas?
-
-**NOTE:** US changes to day light savings on March 8
 
 ### APG 1.2 Release 1 Plan
 
@@ -27,8 +25,8 @@ Start at 11:10 -- 10 minutes.
 Start at 11:20 -- 5 minutes.
 
 * [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
-* Comparisoin: [Jon's suggested table](https://github.com/w3c/aria-practices/pull/1279#issuecomment-596641576)
- vs [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
+* Comparison: [Jon's suggested table](https://github.com/w3c/aria-practices/pull/1279#issuecomment-596641576)
+* vs [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
 
 ### Guidance Section - aria-level 
 
