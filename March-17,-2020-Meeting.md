@@ -33,9 +33,9 @@ Start at 11:10 -- 10 minutes.
 
 Start at 11:20 -- 5 minutes.
 
-* Status and next step?
 * [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
-* [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
+* Comparisoin: [Jon's suggested table](https://github.com/w3c/aria-practices/pull/1279#issuecomment-596641576)
+ vs [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
 
 ### Guidance Section - aria-level 
 
