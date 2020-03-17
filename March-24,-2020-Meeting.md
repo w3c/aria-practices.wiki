@@ -1,31 +1,45 @@
 ## Agenda for March 24, 2020
 
+* [[Release Plan|APG-1.2-Release-1-Plan]]
+
 ### Setup and review agenda
 
-Start at 11:00 -- 7 minutes.
-
-How are people doing in this strange new world?
+Start at 11:00 -- 4 minutes.
 
 ### Future meeting agendas
 
-Start at 11:08 -- 2 minutes.
+Start at 11:08 -- 1 minutes.
 
 * Next meeting: March 24
 * Any topic requests for future agendas?
 
-### APG 1.2 Release 1 Plan
+### Tabbed carousel
 
-Start at 11:10 -- 20 minutes.
+Start at 11:05 -- 10 minutes.
 
-* [[Release Plan|APG-1.2-Release-1-Plan]]
-* Status of tabbed carousel (Sarah): [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
-* Status of combobox date picker (Jon): [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
-* Select olny combobox example (https://github.com/w3c/aria-practices/issues/1026)
+*[PR 1120](https://github.com/w3c/aria-practices/pull/1120) - Sarha
+
+### Comobobox Date picker
+
+Start at 11:15 -- 5 minutes.
+
+* [PR 1017](https://github.com/w3c/aria-practices/pull/1017) - Jon
+ 
+### Select only combobox example
+
+Start at 11:20 -- 10 minutes.
+
+*[Issue 1026] (https://github.com/w3c/aria-practices/issues/1026)
+
+### Combobox project
+
+Start at 11:30 -- 5 minutes.
+
 * Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
 ### Guidance Section - aria-level 
 
-Start at 11:25 -- 10 minutes.
+Start at 11:35 -- 10 minutes.
 
 * Status and next step?
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
@@ -33,7 +47,7 @@ Start at 11:25 -- 10 minutes.
 
 ### Guidance Section - Widget States 
 
-Start at 11:30 -- 20 minutes.
+Start at 11:45 -- 15 minutes.
 
 * Review content for selected, checked, pressed, expanded, disabled, readonly
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
