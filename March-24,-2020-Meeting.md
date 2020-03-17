@@ -31,7 +31,7 @@ Start at 11:20 -- 10 minutes.
 
 * [Issue 1026] (https://github.com/w3c/aria-practices/issues/1026)
 
-### Combobox project
+### Combobox project review
 
 Start at 11:30 -- 5 minutes.
 
