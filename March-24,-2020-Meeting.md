@@ -20,9 +20,8 @@ Start at 11:10 -- 10 minutes.
 * [[Release Plan|APG-1.2-Release-1-Plan]]
 * Status of tabbed carousel (Sarah): [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
 * Status of combobox date picker (Jon): [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
-* Select olny combobox
-[PR 1344: Listboxes with Rearrangeable Options: Add keyboard commands for multiple selection](https://github.com/w3c/aria-practices/pull/1344)
-* Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395) - [In progress](https://github.com/w3c/aria-practices/projects/7#column-1413592)
+* Select olny combobox example (https://github.com/w3c/aria-practices/issues/1026)
+* Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
 ### Guidance Section - range related properties
 
