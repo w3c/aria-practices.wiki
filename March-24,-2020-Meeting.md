@@ -1,6 +1,6 @@
 ## Agenda for March 24, 2020
 
-* [[Release Plan|APG-1.2-Release-1-Plan]]
+## [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 ### Setup and review agenda
 
@@ -17,19 +17,19 @@ Start at 11:08 -- 1 minutes.
 
 Start at 11:05 -- 10 minutes.
 
-*[PR 1120](https://github.com/w3c/aria-practices/pull/1120) - Sarha
+* [PR 1120](https://github.com/w3c/aria-practices/pull/1120) - Sarah
 
-### Comobobox Date picker
+### Comobobox date picker
 
 Start at 11:15 -- 5 minutes.
 
 * [PR 1017](https://github.com/w3c/aria-practices/pull/1017) - Jon
  
-### Select only combobox example
+### Select-only combobox example
 
 Start at 11:20 -- 10 minutes.
 
-*[Issue 1026] (https://github.com/w3c/aria-practices/issues/1026)
+* [Issue 1026] (https://github.com/w3c/aria-practices/issues/1026)
 
 ### Combobox project
 
