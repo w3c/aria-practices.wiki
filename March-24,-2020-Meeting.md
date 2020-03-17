@@ -15,7 +15,7 @@ Start at 11:08 -- 2 minutes.
 
 ### APG 1.2 Release 1 Plan
 
-Start at 11:10 -- 10 minutes.
+Start at 11:10 -- 20 minutes.
 
 * [[Release Plan|APG-1.2-Release-1-Plan]]
 * Status of tabbed carousel (Sarah): [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
@@ -23,17 +23,9 @@ Start at 11:10 -- 10 minutes.
 * Select olny combobox example (https://github.com/w3c/aria-practices/issues/1026)
 * Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
 
-### Guidance Section - range related properties
-
-Start at 11:20 -- 5 minutes.
-
-* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
-* Comparison: [Jon's suggested table](https://github.com/w3c/aria-practices/pull/1279#issuecomment-596641576)
-* vs [preview range related properties section](https://raw.githack.com/w3c/aria-practices/zcorpan/range-related-properties-2/aria-practices.html#range_related_properties)
-
 ### Guidance Section - aria-level 
 
-Start at 11:25 -- 5 minutes.
+Start at 11:25 -- 10 minutes.
 
 * Status and next step?
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
