@@ -2,11 +2,13 @@
 
 ### Setup and review agenda
 
-Start at 11:00 -- 3 minutes.
+Start at 11:00 -- 7 minutes.
+
+How are people doing in this strange new world?
 
 ### Future meeting agendas
 
-Start at 11:03 -- 2 minutes.
+Start at 11:08 -- 2 minutes.
 
 * Next meeting: March 24
 * Any topic requests for future agendas?
@@ -18,6 +20,7 @@ Start at 11:10 -- 10 minutes.
 * [[Release Plan|APG-1.2-Release-1-Plan]]
 * Status of tabbed carousel (Sarah): [PR 1120](https://github.com/w3c/aria-practices/pull/1120)
 * Status of combobox date picker (Jon): [PR 1017](https://github.com/w3c/aria-practices/pull/1017)
+* [PR 1344: Listboxes with Rearrangeable Options: Add keyboard commands for multiple selection](https://github.com/w3c/aria-practices/pull/1344)
 * Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395) - [In progress](https://github.com/w3c/aria-practices/projects/7#column-1413592)
 
 ### Guidance Section - range related properties
