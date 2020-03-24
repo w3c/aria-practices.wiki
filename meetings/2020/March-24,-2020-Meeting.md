@@ -6,7 +6,7 @@ Start at 11:00 -- 4 minutes.
 
 ### Future meeting agendas
 
-Start at 11:08 -- 1 minutes.
+Start at 11:04 -- 1 minute
 
 * Next meeting: March 31
 * Any topic requests for future agendas?
