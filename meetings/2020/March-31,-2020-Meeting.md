@@ -18,11 +18,6 @@ Start at 11:05 -- 10 minutes.
 
 * [PR 1120](https://github.com/w3c/aria-practices/pull/1120) - Sarah
 
-### Combobox date picker
-
-Start at 11:15 -- 5 minutes.
-
-* [PR 1017](https://github.com/w3c/aria-practices/pull/1017) - Jon
  
 ### Select-only combobox example
 
