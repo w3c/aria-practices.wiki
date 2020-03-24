@@ -27,13 +27,13 @@ Start at 11:20 -- 10 minutes.
 
 ### Editor menubar updates
 
-Start at 11:30 -- 5 minutes.
+Start at 11:30 -- 10 minutes.
 
 [PR 1356 - update menubar editor js](https://github.com/w3c/aria-practices/pull/1356)
 
 ### Guidance Section - aria-level 
 
-Start at 11:35 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 * Status and next step?
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
@@ -41,7 +41,7 @@ Start at 11:35 -- 10 minutes.
 
 ### Guidance Section - Widget States 
 
-Start at 11:45 -- 15 minutes.
+Start at 11:50 -- 10 minutes.
 
 * Review content for selected, checked, pressed, expanded, disabled, readonly
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
