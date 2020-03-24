@@ -30,11 +30,11 @@ Start at 11:20 -- 10 minutes.
 
 * [Issue 1026] (https://github.com/w3c/aria-practices/issues/1026)
 
-### Combobox project review
+### Editor menubar updates
 
 Start at 11:30 -- 5 minutes.
 
-* Status of [Combobox project](https://github.com/w3c/aria-practices/projects/7#card-28909395)
+[PR 1356 - update menubar editor js](https://github.com/w3c/aria-practices/pull/1356)
 
 ### Guidance Section - aria-level 
 
