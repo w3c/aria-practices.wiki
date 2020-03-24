@@ -29,8 +29,9 @@ Start at 11:20 -- 10 minutes.
 
 Start at 11:30 -- 10 minutes.
 
-[PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
-[PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
+* [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
+* [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
+
 ### Guidance Section - aria-level 
 
 Start at 11:40 -- 10 minutes.
