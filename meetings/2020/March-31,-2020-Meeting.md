@@ -2,11 +2,11 @@
 
 ### Setup and review agenda
 
-Start at 11:00 -- 4 minutes.
+Start at 11:00 -- 1 minutes.
 
 ### Future meeting agendas
 
-Start at 11:04 -- 1 minute
+Start at 11:01 -- 4 minute
 
 * Next meeting: April 7
 * Any topic requests for future agendas?
