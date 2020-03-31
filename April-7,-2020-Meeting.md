@@ -32,12 +32,15 @@ Start at 11:30 -- 5 minutes.
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
-### KeyboardEvent.keyCode Deprecated -- 10 minutes.
+### KeyboardEvent.keyCode Deprecated
+
+Start at 11:35 -- 10 minutes.
+
 * [Issue 1350] (https://github.com/w3c/aria-practices/issues/1350)
 
 ### Guidance Section - Widget States 
 
-Start at 11:50 -- 10 minutes.
+Start at 11:45 -- 10 minutes.
 
 * Review content for selected, checked, pressed, expanded, disabled, readonly
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
