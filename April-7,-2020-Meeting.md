@@ -36,7 +36,7 @@ Start at 11:25 -- 5 minutes.
 
 Start at 11:30 -- 10 minutes.
 
-* [Issue 1350] (https://github.com/w3c/aria-practices/issues/1350)
+* [Issue 1350](https://github.com/w3c/aria-practices/issues/1350)
 
 ### Guidance Section - Widget States 
 
