@@ -2,11 +2,11 @@
 
 ### Setup and review agenda
 
-Start at 11:00 -- 1 minutes.
+Start at 11:00 -- 4 minutes.
 
 ### Future meeting agendas
 
-Start at 11:01 -- 4 minute
+Start at 11:04 -- 1 minute
 
 * Next meeting: April 7
 * Any topic requests for future agendas?
@@ -23,7 +23,7 @@ Start at 11:05 -- 10 minutes.
 
 Start at 11:20 -- 10 minutes.
 
-* [Issue 1026] (https://github.com/w3c/aria-practices/issues/1026)
+* [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
 ### menubar updates
 
@@ -32,9 +32,15 @@ Start at 11:30 -- 10 minutes.
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
+### Guidance section - range related properties
+
+Start at 11:40 - 2 minutes
+
+Takers for to-do list in latest comment in [PR 1279](https://github.com/w3c/aria-practices/pull/1279)?
+
 ### Guidance Section - aria-level 
 
-Start at 11:40 -- 10 minutes.
+Start at 11:42 -- 8 minutes.
 
 * Status and next step?
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
