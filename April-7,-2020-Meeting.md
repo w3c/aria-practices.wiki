@@ -8,7 +8,7 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: April 7
+* Next meeting: April 14
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
@@ -21,26 +21,26 @@ Start at 11:05 -- 10 minutes.
  
 ### Select-only combobox example
 
-Start at 11:20 -- 10 minutes.
+Start at 11:15 -- 10 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
 ### menubar updates
 
-Start at 11:30 -- 5 minutes.
+Start at 11:25 -- 5 minutes.
 
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
 ### KeyboardEvent.keyCode Deprecated
 
-Start at 11:35 -- 10 minutes.
+Start at 11:30 -- 10 minutes.
 
 * [Issue 1350] (https://github.com/w3c/aria-practices/issues/1350)
 
 ### Guidance Section - Widget States 
 
-Start at 11:45 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 * Review content for selected, checked, pressed, expanded, disabled, readonly
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
