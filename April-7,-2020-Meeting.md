@@ -1,4 +1,4 @@
-## Agenda for March 31, 2020
+## Agenda for April 7, 2020
 
 ### Setup and review agenda
 
@@ -32,7 +32,8 @@ Start at 11:30 -- 5 minutes.
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
-### Issue 1350 -- 10 min
+### KeyboardEvent.keyCode Deprecated -- 10 minutes.
+* [Issue 1350] (https://github.com/w3c/aria-practices/issues/1350)
 
 ### Guidance Section - Widget States 
 
