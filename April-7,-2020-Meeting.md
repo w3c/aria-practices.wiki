@@ -32,7 +32,7 @@ Start at 11:25 -- 5 minutes.
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
-### KeyboardEvent.keyCode Deprecated
+### keyCode Deprecation
 
 Start at 11:30 -- 10 minutes.
 
