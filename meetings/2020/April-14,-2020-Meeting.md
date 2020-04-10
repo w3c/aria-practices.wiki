@@ -18,7 +18,6 @@ Start at 11:05 -- 5 minutes.
 
 * [PR 1120](https://github.com/w3c/aria-practices/pull/1120) - Sarah
 
- 
 ### Select-only combobox example
 
 Start at 11:10 -- 10 minutes.
