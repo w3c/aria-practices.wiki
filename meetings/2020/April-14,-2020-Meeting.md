@@ -1,4 +1,4 @@
-## Agenda Draft for April 14, 2020
+## Agenda for April 14, 2020
 
 ### Setup and review agenda
 
