@@ -23,26 +23,26 @@ Start at 11:05 -- 10 minutes.
 
 ### Tabbed carousel
 
-Start at 11:15 -- 5 minutes.
+Start at 11:15 -- 10 minutes.
 
 * [PR 1120](https://github.com/w3c/aria-practices/pull/1120) - Sarah
 
 ### Select-only combobox example
 
-Start at 11:20 -- 10 minutes.
+Start at 11:25 -- 10 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
 ### menubar updates
 
-Start at 11:30 -- 5 minutes.
+Start at 11:35 -- 5 minutes.
 
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
 ### keyCode Deprecation
 
-Start at 11:35 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 * [Issue 1350](https://github.com/w3c/aria-practices/issues/1350)
 
