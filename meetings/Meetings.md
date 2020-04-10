@@ -4,6 +4,7 @@
 
 * [[April 14, 2020 Agenda|April-14,-2020-Meeting]]
 * [[April 7, 2020 Agenda|April-7,-2020-Meeting]]
+* [April 7, 2020 Minutes](https://www.w3.org/2020/04/07-aria-apg-minutes.html)
 
 ### March 2020 Meetings
 
