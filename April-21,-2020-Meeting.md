@@ -20,32 +20,34 @@ Start at 11:05 -- 5 minutes.
 
 ### Combobox example
 
-Start at 11:05 -- 15 minutes.
+Start at 11:10 -- 15 minutes.
 
 * [Issue 1375](https://github.com/w3c/aria-practices/issues/1375)
 
 ### Select-only combobox example
 
-Start at 11:15 -- 5 minutes.
+Start at 11:25 -- 5 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
 ### Datepicker combobox
 
-Start at 11:20 -- 5 minutes.
+Start at 11:30 -- 5 minutes.
 
 * [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
 
 ### Guidance Section - Widget States
 
-Start at 11:25 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
 
-### menubar final check in
+### Menubar Final Check in
+
+Start at 11:50 -- 5 minutes.
 
 * Are all the reviews done? 
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
