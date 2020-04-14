@@ -30,7 +30,7 @@ Start at 11:15 -- 5 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
-### datepicker combobox
+### Datepicker combobox
 
 Start at 11:20 -- 5 minutes.
 
