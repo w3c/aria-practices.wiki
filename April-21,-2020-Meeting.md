@@ -38,7 +38,7 @@ Start at 11:30 -- 5 minutes.
 
 ### Guidance Section - Widget States
 
-Start at 11:40 -- 10 minutes.
+Start at 11:35 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
@@ -47,7 +47,7 @@ Start at 11:40 -- 10 minutes.
 
 ### Menubar Final Check in
 
-Start at 11:50 -- 5 minutes.
+Start at 11:45 -- 5 minutes.
 
 * Are all the reviews done? 
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
@@ -55,8 +55,8 @@ Start at 11:50 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/04/14-aria-apg-minutes.html)
-* [Prior Meeting (April 7) Minutes](https://www.w3.org/2020/04/07-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/04/21-aria-apg-minutes.html)
+* [Prior Meeting (April 14) Minutes](https://www.w3.org/2020/04/14-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
