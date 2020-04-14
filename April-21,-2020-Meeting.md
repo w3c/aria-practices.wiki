@@ -16,7 +16,7 @@ Start at 11:04 -- 1 minute
 
 Start at 11:05 -- 5 minutes.
 
-* [PR 1120](https://github.com/w3c/aria-practices/pull/1120):editorial change
+* [PR 1120](https://github.com/w3c/aria-practices/pull/1120): Checkbox and Editorial Change
 
 ### Combobox example
 
