@@ -8,7 +8,7 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: April 21
+* Next meeting: April 28
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
