@@ -42,7 +42,11 @@ Start at 11:30 -- 15 minutes.
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
 
+### Open pull request review
 
+Start at 11:45 -- 15 minutes.
+
+* [25 pull request](https://github.com/w3c/aria-practices/pulls)
 
 ## Meeting Resources
 
