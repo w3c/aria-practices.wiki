@@ -12,11 +12,20 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Tabbed carousel
+### Final Check in
 
-Start at 11:05 -- 5 minutes.
+Start at 11:05 -- 10 minutes.
 
+Tabbed carousel
 * [PR 1120](https://github.com/w3c/aria-practices/pull/1120): Checkbox and Editorial Change
+
+Menubar
+* [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
+* [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
+
+Datepicker combobox
+
+* [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
 
 ### Combobox example
 
@@ -30,12 +39,6 @@ Start at 11:25 -- 5 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
-### Datepicker combobox
-
-Start at 11:30 -- 5 minutes.
-
-* [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
-
 ### Guidance Section - Widget States
 
 Start at 11:35 -- 10 minutes.
@@ -45,13 +48,7 @@ Start at 11:35 -- 10 minutes.
 * [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
 
-### Menubar Final Check in
 
-Start at 11:45 -- 5 minutes.
-
-* Are all the reviews done? 
-* [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
-* [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
 ## Meeting Resources
 
