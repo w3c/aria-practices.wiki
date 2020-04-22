@@ -14,7 +14,7 @@ Start at 11:04 -- 1 minute
 
 ### Final Check in
 
-Start at 11:05 -- 10 minutes.
+Start at 11:05 -- 15 minutes.
 
 #### Tabbed carousel
 * [PR 1120](https://github.com/w3c/aria-practices/pull/1120): Checkbox and Editorial Change
@@ -27,21 +27,15 @@ Start at 11:05 -- 10 minutes.
 
 * [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
 
-### Combobox example
-
-Start at 11:10 -- 15 minutes.
-
-* [Issue 1375](https://github.com/w3c/aria-practices/issues/1375)
-
 ### Select-only combobox example
 
-Start at 11:25 -- 5 minutes.
+Start at 11:20 -- 10 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
 ### Guidance Section - Widget States
 
-Start at 11:35 -- 10 minutes.
+Start at 11:30 -- 15 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
