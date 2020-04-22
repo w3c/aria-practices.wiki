@@ -1,4 +1,4 @@
-## Agenda for April 21, 2020
+## Agenda for April 28, 2020
 
 ### Setup and review agenda
 
@@ -8,7 +8,7 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: April 28
+* Next meeting: May 5
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
@@ -55,8 +55,8 @@ Start at 11:45 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/04/21-aria-apg-minutes.html)
-* [Prior Meeting (April 14) Minutes](https://www.w3.org/2020/04/14-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/04/28-aria-apg-minutes.html)
+* [Prior Meeting (April 21) Minutes](https://www.w3.org/2020/04/21-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
