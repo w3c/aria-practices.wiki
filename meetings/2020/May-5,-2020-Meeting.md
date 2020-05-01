@@ -35,9 +35,15 @@ Start at 11:20 -- 10 minutes.
 
 * [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
 
+### Guidance Section - Range
+
+Start at 11:30 -- 5 minutes.
+
+* [Issue 1279](https://github.com/w3c/aria-practices/pull/1279)
+
 ### Guidance Section - Widget States
 
-Start at 11:30 -- 15 minutes.
+Start at 11:35 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
