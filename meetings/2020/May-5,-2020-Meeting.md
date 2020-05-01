@@ -41,7 +41,7 @@ Start at 11:30 -- 5 minutes.
 
 * [Issue 1279](https://github.com/w3c/aria-practices/pull/1279)
 * Code review criteria for aria default values
-* Table property change
+* Required valuemin and valuemax in the table
 
 ### Guidance Section - Widget States
 
