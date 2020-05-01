@@ -1,0 +1,61 @@
+## Agenda for May 5, 2020
+
+### Setup and review agenda
+
+Start at 11:00 -- 4 minutes.
+
+### Future meeting agendas
+
+Start at 11:04 -- 1 minute
+
+* Next meeting: May 12
+* Any topic requests for future agendas?
+* Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
+
+### Final Check in
+
+Start at 11:05 -- 15 minutes.
+
+#### Tabbed carousel
+* [PR 1120](https://github.com/w3c/aria-practices/pull/1120): Checkbox and Editorial Change
+
+#### Menubar
+* [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
+* [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
+
+#### Datepicker combobox
+
+* [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
+
+### Select-only combobox example
+
+Start at 11:20 -- 10 minutes.
+
+* [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
+
+### Guidance Section - Widget States
+
+Start at 11:30 -- 15 minutes.
+
+* Review content for selected and checked edit
+* Subtopic - aria-pressed
+* [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
+* [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
+
+### Open pull request review
+
+Start at 11:45 -- 15 minutes.
+
+* [25 pull request](https://github.com/w3c/aria-practices/pulls)
+
+## Meeting Resources
+
+* [Minutes for this meeting](https://www.w3.org/2020/05/05-aria-apg-minutes.html)
+* [Prior Meeting (April 28) Minutes](https://www.w3.org/2020/04/28-aria-apg-minutes.html)
+* [[All Meetings|Meetings]]
+* [All Git Issues](https://github.com/w3c/aria-practices/issues)
+* [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
+* [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
+* [Current Public Working Draft on w3.org/tr](http://www.w3.org/TR/wai-aria-practices-1.1/)
+* [Defects open in bugzilla](https://www.w3.org/Bugs/Public/buglist.cgi?component=Practices&list_id=45642&product=ARIA&resolution=---)
+
