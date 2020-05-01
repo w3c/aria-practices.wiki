@@ -16,16 +16,18 @@ Start at 11:04 -- 1 minute
 
 Start at 11:05 -- 15 minutes.
 
-#### Tabbed carousel
-* [PR 1120](https://github.com/w3c/aria-practices/pull/1120): Checkbox and Editorial Change
-
 #### Menubar
+
 * [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
 * [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
 
 #### Datepicker combobox
 
 * [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
+
+#### Update menu button datepicker dialog example
+
+* [PR 1362](https://github.com/w3c/aria-practices/issues/1362)
 
 ### Select-only combobox example
 
