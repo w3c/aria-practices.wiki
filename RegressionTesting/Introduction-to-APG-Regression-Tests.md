@@ -154,7 +154,11 @@ Reports:
 
 ### Things to work on
 
-* Some tests are flacky
+* Some tests are flaky
     * Loading webpages (handling with longer wait time when running on CI)
     * Occasional race conditions 
 * Firefox would occasionally crash on the CI when running concurrent tests. Geckodriver devs had trouble debugging the issue as I couldn't get the crash logs.
+
+### Workarounds for known bugs
+
+* To send a space key press, use `sendKeys(Key.SPACE)` if the element is an `input` element, otherwise use `sendKeys(' ')`. ([Details](https://github.com/w3c/aria-practices/issues/1358#issuecomment-606966971))
