@@ -40,7 +40,7 @@ Start at 11:20 -- 10 minutes.
 Start at 11:30 -- 5 minutes.
 
 * [Issue 1279](https://github.com/w3c/aria-practices/pull/1279)
-* Code review criteria for aria default values
+* Code review criteria for aria default values- [Jon's feedback on code example](https://github.com/w3c/aria-practices/pull/1279#pullrequestreview-388561519)
 * Required valuemin and valuemax in the table
 
 ### Guidance Section - Widget States
