@@ -16,7 +16,7 @@ Start at 11:04 -- 1 minute
 
 Start at 11:05 -- 10 minutes.
 
-* [Issue 1026](https://github.com/w3c/aria-practices/issues/1026)
+* [PR 1396](https://github.com/w3c/aria-practices/pull/1396)
 
 ### Guidance Section - Range
 
