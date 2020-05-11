@@ -22,7 +22,7 @@ Start at 11:05 -- 10 minutes.
 
 Start at 11:15 -- 5 minutes.
 
-* [Issue 1279](https://github.com/w3c/aria-practices/pull/1279)
+* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
 * Code review criteria for aria default values- [Jon's feedback on code example](https://github.com/w3c/aria-practices/pull/1279#pullrequestreview-388561519)
 * Required valuemin and valuemax in the table
 
