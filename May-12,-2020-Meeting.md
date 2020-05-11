@@ -34,13 +34,13 @@ Start at 11:20 -- 5 minutes.
 
 #### Update menu button datepicker dialog example
 
-Start at 11:30 -- 5 minutes.
+Start at 11:25 -- 5 minutes.
 
 * [PR 1362](https://github.com/w3c/aria-practices/issues/1362)
 
 ### Final Check in
 
-Start at 11:35 -- 5 minutes.
+Start at 11:30 -- 5 minutes.
 
 #### Menubar
 
@@ -49,7 +49,7 @@ Start at 11:35 -- 5 minutes.
 
 ### Guidance Section - Widget States
 
-Start at 11:40 -- 10 minutes.
+Start at 11:35 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
@@ -58,7 +58,7 @@ Start at 11:40 -- 10 minutes.
 
 ### Open pull request review
 
-Start at 11:50 -- 5 minutes.
+Start at 11:45 -- 5 minutes.
 
 * [24 pull request](https://github.com/w3c/aria-practices/pulls)
 
