@@ -14,42 +14,34 @@ Start at 11:04 -- 1 minute
 
 ### Select-only combobox example
 
-Start at 11:05 -- 10 minutes.
+Start at 11:05 -- 15 minutes.
 
 * [PR 1396](https://github.com/w3c/aria-practices/pull/1396)
 
 ### Guidance Section - Range
 
-Start at 11:15 -- 5 minutes.
+Start at 11:20 -- 10 minutes.
 
 * [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
 * Code review criteria for aria default values- [Jon's feedback on code example](https://github.com/w3c/aria-practices/pull/1279#pullrequestreview-388561519)
 * Required valuemin and valuemax in the table
 
-#### Datepicker combobox
-
-Start at 11:20 -- 5 minutes.
-
-* [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
-
-#### Update menu button datepicker dialog example
-
-Start at 11:25 -- 5 minutes.
-
-* [PR 1362](https://github.com/w3c/aria-practices/issues/1362)
-
-### Final Check in
+### Datepicker combobox
 
 Start at 11:30 -- 5 minutes.
 
-#### Menubar
+* [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
 
-* [PR 1356 - update menubar editor js/high contrast](https://github.com/w3c/aria-practices/pull/1356)
-* [PR 1359 - update menubar navigation js/high contrast](https://github.com/w3c/aria-practices/pull/1359)
+### Update menu button datepicker dialog example
+
+Start at 11:35 -- 5 minutes.
+
+* [PR 1362](https://github.com/w3c/aria-practices/issues/1362)
+
 
 ### Guidance Section - Widget States
 
-Start at 11:35 -- 10 minutes.
+Start at 11:40 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
@@ -58,7 +50,7 @@ Start at 11:35 -- 10 minutes.
 
 ### Open pull request review
 
-Start at 11:45 -- 5 minutes.
+Start at 11:50 -- 10 minutes.
 
 * [24 pull request](https://github.com/w3c/aria-practices/pulls)
 
