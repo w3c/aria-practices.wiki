@@ -422,3 +422,28 @@ All utility functions count as one assert for `t.plan()` calculations. See the f
 
 * Assertion util functions should include only one call to `t.pass()` in order for the call to count as one assertion in the calculation of `t.plan()`.
 * Use the native node `assert` library for multiple assertions. All requirements under the section "Declarative test norms (ariaTest)" apply here as well.
+
+## Common mistakes
+
+### Omitting `await` when chaining promise-returning methods
+
+A common subtle mistake is to accidentally omit an `await` when using, e.g., `queryElements()` and `sendKeys()`. These methods return a promise, so each need `await`, or the next thing in the script will run before the `sendKeys()` promise has settled.
+
+This is wrong:
+
+```javascript
+(await t.context.queryElements(t, ex.textboxSelector))[0].sendKeys(Key.ARROW_DOWN);
+```
+
+This is correct:
+
+```javascript
+await (await t.context.queryElements(t, ex.textboxSelector))[0].sendKeys(Key.ARROW_DOWN);
+```
+
+or
+
+```javascript
+const textboxElement = (await t.context.queryElements(t, ex.textboxSelector))[0];
+await textboxElement.sendKeys(Key.ARROW_DOWN);
+```
