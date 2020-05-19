@@ -12,36 +12,39 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Select-only combobox example
+### ARIA default value 
 
 Start at 11:05 -- 15 minutes.
 
+* [Code example for aria default values](https://github.com/w3c/aria-practices/pull/1279#pullrequestreview-388561519)
+* [APG coding standards](https://github.com/w3c/aria-practices/wiki/Code-Guide)
+
+### Select-only combobox example
+
+Start at 11:20 -- 15 minutes.
+
 * [PR 1396](https://github.com/w3c/aria-practices/pull/1396)
 
-### Guidance Section - Range
+### Final check
 
-Start at 11:20 -- 10 minutes.
+Start at 11:35 -- 10 minutes.
 
-* [PR 1279](https://github.com/w3c/aria-practices/pull/1279)
-* Code review criteria for aria default values- [Jon's feedback on code example](https://github.com/w3c/aria-practices/pull/1279#pullrequestreview-388561519)
-* Required valuemin and valuemax in the table
-
-### Datepicker combobox
-
-Start at 11:30 -- 5 minutes.
+#### Combobox date picker
 
 * [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
 
-### Update menu button datepicker dialog example
-
-Start at 11:35 -- 5 minutes.
+#### Menu button datepicker
 
 * [PR 1362](https://github.com/w3c/aria-practices/issues/1362)
 
+#### Navigation menu bar
+
+* [Issue 1307](https://github.com/w3c/aria-practices/issues/1307)
+* [Preview](https://raw.githack.com/w3c/aria-practices/issue1357-navigation-menubar-js/examples/menubar/menubar-navigation.html)
 
 ### Guidance Section - Widget States
 
-Start at 11:40 -- 10 minutes.
+Start at 11:45 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
@@ -50,7 +53,7 @@ Start at 11:40 -- 10 minutes.
 
 ### Open pull request review
 
-Start at 11:50 -- 10 minutes.
+Start at 11:55 -- 5 minutes.
 
 * [24 pull request](https://github.com/w3c/aria-practices/pulls)
 
