@@ -16,7 +16,7 @@ Start at 11:04 -- 1 minute
 
 Start at 11:05 -- 15 minutes.
 
-* [Code example for aria default values](https://github.com/w3c/aria-practices/pull/1279#pullrequestreview-388561519)
+* [Code example for aria default values](https://github.com/w3c/aria-practices/pull/1279)
 * [APG coding standards](https://github.com/w3c/aria-practices/wiki/Code-Guide)
 
 ### Select-only combobox example
