@@ -55,7 +55,7 @@ Start at 11:45 -- 10 minutes.
 
 Start at 11:55 -- 5 minutes.
 
-* [24 pull request](https://github.com/w3c/aria-practices/pulls)
+* [26 pull request](https://github.com/w3c/aria-practices/pulls)
 
 ## Meeting Resources
 
