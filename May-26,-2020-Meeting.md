@@ -11,13 +11,17 @@ Start at 11:04 -- 1 minute
 * Next meeting: June 2
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
-
+ 
 ### ARIA default value 
 
-Start at 11:05 -- 15 minutes.
+Start at 11:05 -- 10 minutes.
 
 * [Code example for aria default values](https://github.com/w3c/aria-practices/pull/1279)
 * [APG coding standards](https://github.com/w3c/aria-practices/wiki/Code-Guide)
+
+### ARIA AT project update -- 5 minute
+
+https://github.com/w3c/aria-at
 
 ### Select-only combobox example
 
