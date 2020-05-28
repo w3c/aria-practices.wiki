@@ -28,7 +28,6 @@ Standards for developing contributiong HTML, CSS, and JavaScript to W3 WAI-ARIA 
 *   [Character encoding](#html-encoding)
 *   [CSS and JavaScript includes](#html-style-script)
 *   [Practicality over purity](#html-practicality)
-*   [Attribute order](#html-attribute-order)
 *   [Boolean attributes](#html-boolean-attributes)
 *   [Reducing markup](#html-reducing-markup)
 *   [JavaScript generated markup](#html-javascript)
