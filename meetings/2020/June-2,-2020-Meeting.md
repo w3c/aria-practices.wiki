@@ -44,7 +44,7 @@ Start at 11:30 -- 10 minutes.
 
 ### Open pull request review
 
-Start at 11:55 -- 5 minutes.
+Start at 11:40 -- 20 minutes.
 
 * [26 pull request](https://github.com/w3c/aria-practices/pulls)
 
