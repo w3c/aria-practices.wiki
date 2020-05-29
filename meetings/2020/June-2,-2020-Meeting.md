@@ -12,16 +12,13 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
  
-### Select-only combobox example
-
-Start at 11:20 -- 15 minutes.
-
-* [PR 1396](https://github.com/w3c/aria-practices/pull/1396)
-
 ### Final check
 
-Start at 11:35 -- 10 minutes.
+Start at 11:05 -- 15 minutes.
 
+#### Select-only combobox example
+
+* [PR 1396](https://github.com/w3c/aria-practices/pull/1396)
 #### Combobox date picker
 
 * [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
@@ -34,6 +31,7 @@ Start at 11:35 -- 10 minutes.
 
 * [Issue 1307](https://github.com/w3c/aria-practices/issues/1307)
 * [Preview](https://raw.githack.com/w3c/aria-practices/issue1357-navigation-menubar-js/examples/menubar/menubar-navigation.html)
+
 
 ### Guidance Section - Widget States
 
