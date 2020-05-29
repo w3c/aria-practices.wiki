@@ -32,6 +32,8 @@ Start at 11:05 -- 15 minutes.
 * [Issue 1307](https://github.com/w3c/aria-practices/issues/1307)
 * [Preview](https://raw.githack.com/w3c/aria-practices/issue1357-navigation-menubar-js/examples/menubar/menubar-navigation.html)
 
+### All Examples: Add browser and AT support notice
+* [PR](https://github.com/w3c/aria-practices/pull/1404)
 
 ### Guidance Section - Widget States
 
