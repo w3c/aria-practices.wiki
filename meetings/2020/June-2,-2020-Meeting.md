@@ -32,12 +32,15 @@ Start at 11:05 -- 15 minutes.
 * [Issue 1307](https://github.com/w3c/aria-practices/issues/1307)
 * [Preview](https://raw.githack.com/w3c/aria-practices/issue1357-navigation-menubar-js/examples/menubar/menubar-navigation.html)
 
-### All Examples: Add browser and AT support notice
+### Add browser and AT support notice
+Start at 11:20 -- 10 minutes.
+
 * [PR](https://github.com/w3c/aria-practices/pull/1404)
+* [Preview]()
 
-### Guidance Section - Widget States
+### Git workflow discussion
+Start at 11:30 -- 10 minutes.
 
-Start at 11:45 -- 10 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
@@ -52,8 +55,8 @@ Start at 11:55 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/05/26-aria-apg-minutes.html)
-* [Prior Meeting (May 12) Minutes](https://www.w3.org/2020/05/12-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/06/2-aria-apg-minutes.html)
+* [Prior Meeting (May 26) Minutes](https://www.w3.org/2020/05/26-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
