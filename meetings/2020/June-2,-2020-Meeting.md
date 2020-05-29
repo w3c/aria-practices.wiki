@@ -23,7 +23,7 @@ Start at 11:05 -- 15 minutes.
 
 * [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
 
-#### Menu button datepicker
+#### Menu button date picker
 
 * [PR 1362](https://github.com/w3c/aria-practices/issues/1362)
 
