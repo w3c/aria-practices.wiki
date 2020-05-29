@@ -12,12 +12,6 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
  
-### ARIA AT project update 
-
-Start at 11:15 -- 5 minute
-
-https://github.com/w3c/aria-at
-
 ### Select-only combobox example
 
 Start at 11:20 -- 15 minutes.
