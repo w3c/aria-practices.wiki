@@ -36,16 +36,11 @@ Start at 11:05 -- 15 minutes.
 Start at 11:20 -- 10 minutes.
 
 * [PR](https://github.com/w3c/aria-practices/pull/1404)
-* [Preview]()
+* [Preview](https://raw.githack.com/w3c/aria-practices/1228-support-notice/aria-practices.html)
 
 ### Git workflow discussion
 Start at 11:30 -- 10 minutes.
 
-
-* Review content for selected and checked edit
-* Subtopic - aria-pressed
-* [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
-* [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
 
 ### Open pull request review
 
