@@ -1,4 +1,4 @@
-## Agenda for June 2, 2020
+## Agenda Draft for June 2, 2020
 
 ### Setup and review agenda
 
