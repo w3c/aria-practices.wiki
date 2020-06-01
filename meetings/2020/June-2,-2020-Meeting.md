@@ -21,7 +21,7 @@ Start at 11:05 -- 15 minutes.
 * [PR 1396](https://github.com/w3c/aria-practices/pull/1396)
 #### Combobox date picker
 
-* [PR 1017](https://github.com/w3c/aria-practices/issues/1017)
+* [PR 1413](https://github.com/w3c/aria-practices/pull/1413) (replaces [PR 1017](https://github.com/w3c/aria-practices/issues/1017))
 
 #### Menu button date picker
 
