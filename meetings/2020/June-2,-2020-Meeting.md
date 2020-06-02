@@ -19,7 +19,8 @@ Duration -- 10 minutes.
 Duration -- 5 minutes.
 
 * [PR](https://github.com/w3c/aria-practices/pull/1404)
-* [Preview](https://raw.githack.com/w3c/aria-practices/1228-support-notice/examples/dialog-modal/dialog.html)
+* [Preview - Dialog](https://raw.githack.com/w3c/aria-practices/1228-support-notice/examples/dialog-modal/dialog.html)
+* [Preview - Grid](https://raw.githack.com/w3c/aria-practices/1228-support-notice/examples/grid/dataGrids.html)
  
 ### Final check 
 Duration -- 15 minutes.
