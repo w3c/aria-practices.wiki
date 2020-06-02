@@ -13,16 +13,20 @@ Start at 11:04 -- 1 minute
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 ### Update of ARIA - AT Project
-5min
+
+Start at 11:05 -- 5 minute
+
+[AT Project](https://aria-at.w3.org/)
+
 
 ### Place Holder discussion
 
-Start at 11:5 -- 10 minutes.
-add comment link from combobox date picker
+Start at 11:10 -- 10 minutes.
+[Comment from combobox date picker](https://github.com/w3c/aria-practices/pull/1413#issuecomment-636359008)
 
 ### Guidance Section - Widget States
 
-Start at 11:35 -- 15 minutes.
+Start at 11:20 -- 15 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
@@ -31,7 +35,7 @@ Start at 11:35 -- 15 minutes.
 
 ### Open pull request review
 
-Start at 11:40 -- 20 minutes.
+Start at 11:35 -- 20 minutes.
 
 * [26 pull request](https://github.com/w3c/aria-practices/pulls)
 
