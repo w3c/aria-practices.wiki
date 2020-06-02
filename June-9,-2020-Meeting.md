@@ -42,8 +42,8 @@ Start at 11:35 -- 20 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/06/2-aria-apg-minutes.html)
-* [Prior Meeting (May 26) Minutes](https://www.w3.org/2020/05/26-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/06/9-aria-apg-minutes.html)
+* [Prior Meeting (June 2) Minutes](https://www.w3.org/2020/06/2-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
