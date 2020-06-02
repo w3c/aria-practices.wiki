@@ -1,4 +1,4 @@
-## Agenda Draft for June 9, 2020
+## Agenda for June 9, 2020
 
 ### Setup and review agenda
 
