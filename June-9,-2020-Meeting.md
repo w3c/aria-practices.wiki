@@ -12,6 +12,9 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
+### Update of ARIA - AT Project
+5min
+
 ### Place Holder discussion
 
 Start at 11:5 -- 10 minutes.
@@ -19,7 +22,7 @@ add comment link from combobox date picker
 
 ### Guidance Section - Widget States
 
-Start at 11:35 -- 10 minutes.
+Start at 11:35 -- 15 minutes.
 
 * Review content for selected and checked edit
 * Subtopic - aria-pressed
