@@ -29,10 +29,8 @@ Start at 11:10 -- 10 minutes
 
 Start at 11:20 -- 15 minutes.
 
-* Review content for selected and checked edit
-* Subtopic - aria-pressed
-* [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
 * [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
+* [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
 
 ### Open pull request review
 
