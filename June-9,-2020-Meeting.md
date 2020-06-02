@@ -12,7 +12,7 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Update of ARIA - AT Project
+### ARIA - AT Project Update
 
 Start at 11:05 -- 5 minute
 
