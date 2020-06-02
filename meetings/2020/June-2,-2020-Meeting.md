@@ -11,10 +11,15 @@ Start at 11:04 -- 1 minute
 * Next meeting: June 9
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
- 
-### Final check
 
-Start at 11:05 -- 15 minutes.
+### Git workflow discussion -- 10 minutes.
+
+### Add browser and AT support notice -- 5 minutes.
+
+* [PR](https://github.com/w3c/aria-practices/pull/1404)
+* [Preview](https://raw.githack.com/w3c/aria-practices/1228-support-notice/aria-practices.html)
+ 
+### Final check -- 15 minutes.
 
 #### Select-only combobox example
 
@@ -31,16 +36,6 @@ Start at 11:05 -- 15 minutes.
 
 * [Issue 1307](https://github.com/w3c/aria-practices/issues/1307)
 * [Preview](https://raw.githack.com/w3c/aria-practices/issue1357-navigation-menubar-js/examples/menubar/menubar-navigation.html)
-
-### Add browser and AT support notice
-Start at 11:20 -- 10 minutes.
-
-* [PR](https://github.com/w3c/aria-practices/pull/1404)
-* [Preview](https://raw.githack.com/w3c/aria-practices/1228-support-notice/aria-practices.html)
-
-### Git workflow discussion
-Start at 11:30 -- 10 minutes.
-
 
 ### Open pull request review
 
