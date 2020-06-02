@@ -21,8 +21,9 @@ Start at 11:05 -- 5 minute
 
 ### Place Holder discussion
 
-Start at 11:10 -- 10 minutes.
-[Comment from combobox date picker](https://github.com/w3c/aria-practices/pull/1413#issuecomment-636359008)
+Start at 11:10 -- 10 minutes
+
+*[Comment from combobox date picker](https://github.com/w3c/aria-practices/pull/1413#issuecomment-636359008)
 
 ### Guidance Section - Widget States
 
