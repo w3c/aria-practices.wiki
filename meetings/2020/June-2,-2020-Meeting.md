@@ -12,14 +12,17 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Git workflow discussion -- 10 minutes.
+### Git workflow discussion 
+Duration -- 10 minutes.
 
-### Add browser and AT support notice -- 5 minutes.
+### Add browser and AT support notice 
+Duration -- 5 minutes.
 
 * [PR](https://github.com/w3c/aria-practices/pull/1404)
 * [Preview](https://raw.githack.com/w3c/aria-practices/1228-support-notice/aria-practices.html)
  
-### Final check -- 15 minutes.
+### Final check 
+Duration -- 15 minutes.
 
 #### Select-only combobox example
 
