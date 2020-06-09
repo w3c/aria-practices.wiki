@@ -14,12 +14,12 @@ Start at 11:04 -- 1 minute
 
 ### ARIA - AT Project Update
 
-Start at 11:05 -- 5 minute
+Start at 11:05 -- 5 minutes
 
 [AT Project](https://aria-at.w3.org/)
 
 
-### Place Holder discussion
+### Use of placeholder in inputs
 
 Start at 11:10 -- 10 minutes
 
@@ -36,7 +36,7 @@ Start at 11:20 -- 15 minutes.
 
 Start at 11:35 -- 20 minutes.
 
-* [26 pull request](https://github.com/w3c/aria-practices/pulls)
+* [Open pull requests sorted by updated date descending](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen++sort%3Aupdated-desc)
 
 ## Meeting Resources
 
