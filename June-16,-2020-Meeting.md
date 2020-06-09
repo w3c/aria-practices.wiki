@@ -12,25 +12,10 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Open pull request review
-
-Start at  -- 20 minutes.
+### Review Open pull request 
+45 min
 
 * [Open pull requests sorted by updated date descending](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen++sort%3Aupdated-desc)
-
-
-### 
-Start at 11:10 -- 10 minutes
-
-
-
-### Guidance Section - Widget States
-
-Start at 11:20 -- 15 minutes.
-
-* [PR 1277](https://github.com/w3c/aria-practices/pull/1277)
-* [Preview section](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1277.html#communicating_widget_states)
-
 
 ## Meeting Resources
 
