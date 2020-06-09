@@ -1,9 +1,12 @@
 ## 2020 Meetings
 
-### May 2020 Meetings
+### June 2020 Meetings
 
 * [[June 9, 2020 Agenda|June-9,-2020-Meeting]]
 * [[June 2, 2020 Agenda|June-2,-2020-Meeting]]
+
+### May 2020 Meetings
+
 * [[May 26, 2020 Agenda|May-26,-2020-Meeting]]
 * May 19, 2020 - No Meeting
 * [[May 12, 2020 Agenda|May-12,-2020-Meeting]]
