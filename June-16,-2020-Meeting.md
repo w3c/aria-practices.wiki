@@ -14,14 +14,14 @@ Start at 11:04 -- 1 minute
 
 ### APG Working Group "Get better" Plan
 
-Start at 11:05 -- 5 minute
+Start at 11:05 -- 10 minute
 
-* suggestion for APG meeting break
-* What APG working group members can do for APG during the meeting break
+* Suggestion for APG meeting break
+* What APG working group members can do for APG during the meeting break (one min for each member)
 
 ### Review Open pull request 
 
-Start at 11:10 -- 40 minute
+Start at 11:15 -- 45 minute
 
 * [Open pull requests sorted by updated date descending](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen++sort%3Aupdated-desc)
 
