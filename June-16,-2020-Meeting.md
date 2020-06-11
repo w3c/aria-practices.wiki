@@ -17,7 +17,7 @@ Start at 11:04 -- 1 minute
 Start at 11:05 -- 10 minute
 
 * Suggestion for APG meeting break
-* What APG working group members can do for APG during the meeting break (one min for each member)
+* What APG working group members can do during the meeting break (one min for each member)
 
 ### Review Open pull request 
 
