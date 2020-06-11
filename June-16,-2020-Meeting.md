@@ -8,12 +8,20 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: June 23
+* Next meeting: Not Available
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
+### APG Working Group "Get better" Plan
+
+Start at 11:05 -- 5 minute
+
+* APG meeting break
+* What we can do for APG during the meeting break
+
 ### Review Open pull request 
-45 min
+
+Start at 11:10 -- 40 minute
 
 * [Open pull requests sorted by updated date descending](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen++sort%3Aupdated-desc)
 
