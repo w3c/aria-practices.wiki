@@ -2,6 +2,8 @@
 
 ### June 2020 Meetings
 
+* [[July 21, 2020 Agenda]]
+* [[July 7, 2020 Agenda]]
 * [[June 16, 2020 Agenda|June-16,-2020-Meeting]]
 * [[June 9, 2020 Agenda|June-9,-2020-Meeting]]
 * [[June 2, 2020 Agenda|June-2,-2020-Meeting]]
