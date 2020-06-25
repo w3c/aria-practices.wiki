@@ -10,6 +10,7 @@
 * [[June 16, 2020 Agenda|June-16,-2020-Meeting]]
 * [[June 9, 2020 Agenda|June-9,-2020-Meeting]]
 * [[June 2, 2020 Agenda|June-2,-2020-Meeting]]
+* [June 2, 2020 Minutes](https://www.w3.org/2020/06/02-aria-apg-minutes.html)
 
 ### May 2020 Meetings
 
