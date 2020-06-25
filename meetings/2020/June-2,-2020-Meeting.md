@@ -1,4 +1,4 @@
-## Agenda Draft for June 2, 2020
+## Agenda for June 2, 2020
 
 ### Setup and review agenda
 
@@ -49,7 +49,7 @@ Start at 11:40 -- 20 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/06/2-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/06/02-aria-apg-minutes.html)
 * [Prior Meeting (May 26) Minutes](https://www.w3.org/2020/05/26-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
