@@ -8,16 +8,21 @@
 ### June 2020 Meetings
 
 * [[June 16, 2020 Agenda|June-16,-2020-Meeting]]
+* [June 16, 2020 Minutes](https://www.w3.org/2020/06/16-aria-apg-minutes.html)
 * [[June 9, 2020 Agenda|June-9,-2020-Meeting]]
+* [June 9, 2020 Minutes](https://www.w3.org/2020/06/09-aria-apg-minutes.html)
 * [[June 2, 2020 Agenda|June-2,-2020-Meeting]]
 * [June 2, 2020 Minutes](https://www.w3.org/2020/06/02-aria-apg-minutes.html)
 
 ### May 2020 Meetings
 
 * [[May 26, 2020 Agenda|May-26,-2020-Meeting]]
+* [May 26, 2020 Minutes](https://www.w3.org/2020/05/26-aria-apg-minutes.html)
 * May 19, 2020 - No Meeting
 * [[May 12, 2020 Agenda|May-12,-2020-Meeting]]
+* [May 12, 2020 Minutes](https://www.w3.org/2020/05/12-aria-apg-minutes.html)
 * [[May 5, 2020 Agenda|May-5,-2020-Meeting]]
+* [May 5, 2020 Minutes](https://www.w3.org/2020/05/05-aria-apg-minutes.html)
 
 ### April 2020 Meetings
 
