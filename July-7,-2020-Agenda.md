@@ -16,7 +16,7 @@ Start at 11:04 -- 1 minute
 
 Start at 11:05 -- 10 minute
 
-* [PR 1413] (https://github.com/w3c/aria-practices/pull/1413)
+* [PR 1413](https://github.com/w3c/aria-practices/pull/1413)
 
 
 
