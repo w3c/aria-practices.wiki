@@ -12,19 +12,13 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### APG Working Group "Get better" Plan
+### Finalizing Combobox Date Picker
 
 Start at 11:05 -- 10 minute
 
-* Suggestion for APG meeting break
-* What APG working group members can do during the meeting break (One min for each member)
+* [PR 1413] (https://github.com/w3c/aria-practices/pull/1413)
 
-### Collaboration with other groups
 
-Start at 11:15 - 10 minutes
-
-* Exploring joint task force with WAI Education  and Outreach Working Group centered around [Support Materials Redesign  - w3c/wai-wcag-supporting-documents-redesign Wiki](https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Requirements-Analysis#scope)
-* [Aria practice collaboration with Open UI · Issue #1422 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1422)
 
 ### Review Open pull request 
 
