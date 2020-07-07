@@ -18,10 +18,11 @@ Start at 11:05 -- 15 minutes
 
 ### aria - level 
 Start at 11:20 -- 10 minutes
-
+[PR 1109](https://github.com/w3c/aria-practices/pull/1109)
 
 ### Mobile Comparability for Date Picker 
 Start at 11:30 -- 10 minutes
+[Date Picker Example](https://raw.githack.com/w3c/aria-practices/issue34-add-combobox-datepicker/examples/combobox/combobox-datepicker.html)
 
 #### Modal or non modal
 #### Touch event
