@@ -1,4 +1,4 @@
-## Agenda Draft for July 7, 2020
+## Agenda for July 7, 2020
 
 ### Setup and review agenda
 
@@ -8,7 +8,7 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: July 14, 2020
+* Next meeting: July 21, 2020
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
@@ -29,7 +29,7 @@ Start at 11:25 -- 35 minutes
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2020/07/07-aria-apg-minutes.html)
-* [Prior Meeting (June 16) Minutes](https://www.w3.org/2020/16/-aria-apg-minutes.html)
+* [Prior Meeting (June 16) Minutes](https://www.w3.org/2020/06/16-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
