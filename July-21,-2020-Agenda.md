@@ -21,16 +21,9 @@ Start at 11:05 -- 10 minutes
 Start at 11:05 -- 10 minutes
 
 
-### Mobile Comparable Date Picker 
+### Mobile Comparability for Date Picker 
 Start at 11:20 -- 5 minutes
 
-
-### Range properties guidance section
-
-Start at 11:25 -- 10 minutes
-
-* [PR 1279 - Guidelines for range related properties](https://github.com/w3c/aria-practices/pull/1279)
-* All issues addressed; awaiting final approval from reviewers who requested changes.
 
 ### Prioritize other open pull request 
 
