@@ -14,11 +14,13 @@ Start at 11:04 -- 1 minute
 
 ### Finalizing Editor Menu Bar
 Start at 11:05 -- 15 minutes
-[PR 1356](https://github.com/w3c/aria-practices/pull/1356)
+
+* [PR 1356](https://github.com/w3c/aria-practices/pull/1356)
 
 ### aria - level 
 Start at 11:20 -- 10 minutes
-[PR 1109](https://github.com/w3c/aria-practices/pull/1109)
+
+* [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
 
 ### Mobile Comparability for Date Picker 
 Start at 11:30 -- 10 minutes
