@@ -8,33 +8,33 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: July 21, 2020
+* Next meeting: August 8, 2020
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 ### Finalizing Editor Menu Bar
-Start at 11:05 -- 10 minutes
-
-[PR ](https://github.com/w3c/aria-practices/pull/1413)
+Start at 11:05 -- 15 minutes
+[PR 1356](https://github.com/w3c/aria-practices/pull/1356)
 
 ### aria - level 
-Start at 11:05 -- 10 minutes
+Start at 11:20 -- 10 minutes
 
 
 ### Mobile Comparability for Date Picker 
-Start at 11:20 -- 5 minutes
+Start at 11:30 -- 10 minutes
 
+#### Modal or non modal
+#### Touch event
 
 ### Prioritize other open pull request 
-
-Start at 11:35 -- 25 minutes
+Start at 11:40 -- 20 minutes
 
 * [Open pull requests sorted by updated date descending](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen++sort%3Aupdated-desc)
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/07/07-aria-apg-minutes.html)
-* [Prior Meeting (June 16) Minutes](https://www.w3.org/2020/06/16-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/07/21-aria-apg-minutes.html)
+* [Prior Meeting (July 7) Minutes](https://www.w3.org/2020/07/07-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
