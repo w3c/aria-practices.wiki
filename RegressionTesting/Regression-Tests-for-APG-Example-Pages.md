@@ -8,7 +8,9 @@ The regression tests test the attributes and keyboard interactions as they are d
 - "Keyboard Support"
 - "Role, Property, State, and Tabindex Attributes"
 
-Each row of these tables corresponds to a regression test. The table rows contain the attribute `data-test-id`, the value of which is referenced in the name of the corresponding regression test. If a test fails, it indicates a bug in the implementation of the example widget according to the description in these tables. Be sure to check, however, that the documentation does not contain any mistakes or bugs as well!
+Each row of these tables corresponds to one or more regression test. The table rows contain the attribute `data-test-id`, the value of which is referenced in the name of the corresponding regression test. If a test fails, it indicates a bug in the implementation of the example widget according to the description in these tables. Be sure to check, however, that the documentation does not contain any mistakes or bugs as well!
+
+Additionally behavior that is not included in these tables (for example, how the widget interacts with clicks) can and should be tested as well. See the section called "additional regression tests".
 
 # Understanding regression test results
 
