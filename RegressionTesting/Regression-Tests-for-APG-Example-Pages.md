@@ -372,7 +372,7 @@ const textboxElement = (await t.context.queryElements(t, ex.textboxSelector))[0]
 await textboxElement.sendKeys(Key.ARROW_DOWN);
 ```
 
-## Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables
+## Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables)
 
 If you want to write a test for regression test for features of the widget that are not described in the example page, you can use the "fake" data-test-id: `test-additional-behavior`. For example, if you want to test the interactions a moused user will perform with the widget, such as a click, you might write the following test.
 
