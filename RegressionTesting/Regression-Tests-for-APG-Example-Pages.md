@@ -372,6 +372,24 @@ const textboxElement = (await t.context.queryElements(t, ex.textboxSelector))[0]
 await textboxElement.sendKeys(Key.ARROW_DOWN);
 ```
 
+## Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables
+
+If you want to write a test for regression test for features of the widget that are not described in the example page, you can use the "fake" data-test-id: `test-additional-behavior`. For example, if you want to test the interactions a moused user will perform with the widget, such as a click, you might write the following test.
+
+```
+ariaTest('click opens and closes listbox', exampleFile, 'test-additional-behavior', async (t) => {
+  const combobox = await t.context.session.findElement(By.css(ex.comboSelector));
+  const listbox = await t.context.session.findElement(By.css(ex.listboxSelector));
+
+  await combobox.click();
+  t.true(await listbox.isDisplayed(), 'listbox should be present after click');
+
+  await combobox.click();
+  t.false(await listbox.isDisplayed(), 'second click should close listbox');
+  t.is(await combobox.getAttribute('aria-expanded'), 'false', 'aria-expanded should be set to false after second click');
+});
+```
+
 # Test coverage report
 
 To run the test coverage report:
