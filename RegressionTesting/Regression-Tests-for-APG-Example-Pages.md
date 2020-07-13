@@ -12,6 +12,36 @@ Each row of these tables corresponds to one or more regression test. The table r
 
 Additionally behavior that is not included in these tables (for example, how the widget interacts with clicks) can and should be tested as well. See the section called "additional regression tests".
 
+# Running Regression Tests Locally
+
+## Environment Set Up
+1. Download Firefox (for compatibility with selenium webdriver, use version 55 or later)
+2. Clone the APG git repository
+3. In the root directory, run: `npm install`
+
+## Running tests
+
+To run all tests, run:
+
+    $ npm run regression
+
+To run a sub set of tests, you can match on keywords in the test files:
+
+    $ npm run regression -- --match "*treeview-1a*"
+
+NOTE: In this example any test file with the string "treeview-1a" will be run.  If you want to run a specific test file, make sure you have a unique text string in that file to match on, that is not in the other test files.  For example, using role names like "button" or "grid" will match multiple test files.
+
+By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests (delays can be added by editing the asynchonous test function bodies with `await new Promise((resolve) => setTimeout(resolve, 1000))` at appropriate points in code execution). If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI environment variable.
+
+To run in firefox headless mode:
+
+    $ CI=1 npm run regression 
+
+To run using [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option:
+
+    $ npm run regression -- --tap
+
+
 # Understanding regression test results
 
 ## Test names
@@ -82,113 +112,6 @@ Example output:
   Test was expected to fail, but succeeded, you should stop marking the test as failing
 ```
 
-# Running Regression Tests Locally
-
-## Environment Set Up
-1. Download Firefox (for compatibility with selenium webdriver, use version 55 or later)
-2. Clone the APG git repository
-3. In the root directory, run: `npm install`
-
-## Running tests
-
-To run all tests, run:
-
-    $ npm run regression
-
-To run a sub set of tests, you can match on keywords in the test files:
-
-    $ npm run regression -- --match "*treeview-1a*"
-
-NOTE: In this example any test file with the string "treeview-1a" will be run.  If you want to run a specific test file, make sure you have a unique text string in that file to match on, that is not in the other test files.  For example, using role names like "button" or "grid" will match multiple test files.
-
-By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests (delays can be added by editing the asynchonous test function bodies with `await new Promise((resolve) => setTimeout(resolve, 1000))` at appropriate points in code execution). If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI environment variable.
-
-To run in firefox headless mode:
-
-    $ CI=1 npm run regression 
-
-To run using [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option:
-
-    $ npm run regression -- --tap
-
-# Test coverage report
-
-To run the test coverage report:
-
-    $ npm run regression-report
-
-The test coverage report will report three things:
-
-1. **Examples without regression tests:** Any example pages which have no associated test file until the `test/tests/` directory.
-2. **Examples missing regression tests:** Any example pages which have an associated test file but some tests are missing (there is not a test for every `data-test-id` found on the example page). The missing `data-test-ids` will be listed. Only missing tests in this category produce a non-zero exit code and a failure in the CI.
-3. **Examples documentation table rows without data-test-ids:** Any example pages that have rows in the "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table WITHOUT a `data-test-id` attribute.
-
-The output of the report:
-
-```
-Examples without regression tests:
-
-dialog-modal/alertdialog.html
-radio/radio-1/radio-1.html
-
-
-Examples missing regression tests:
-
-feed/feed.html:
-    key-control-end
-    key-control-home
-
-
-Examples documentation table rows without data-test-ids:
-
-dialog-modal/alertdialog.html
-    "Keyboard Support" table(s):
-       Tab
-       Shift + Tab
-       Escape
-       Command + S
-       Control + S
-    "Attributes" table(s):
-       alertdialog
-       aria-labelledby=IDREF
-       aria-describedby=IDREF
-       aria-modal=true
-       alert
-
-SUMMARTY:
-
-  41 example pages found.
-  2 example pages have no regression tests.
-  1 example pages are missing approximately 2 out of approximately 572 tests.
-
-ERROR:
-
-  Please write missing tests for this report to pass.
-```
-
-## Configuration of Regression Report
-
-### Example pages: ignoring table rows with `data-test-id="test-not-required"`
-
-If there is a table row in a "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table that should NOT have a corresponding test, then use the `test-not-required` data test id. For example, this attribute is used in the [alert example](https://w3c.github.io/aria-practices/examples/alert/alert.html) because the attribute `aria-live="assertive"` is implicit on an element with `role="alert"`. Because it is implicit, it is not testable.
-
-### Example pages: ignoring files or folders
-
-The report script looks for `.html` files in the example directory in order to find the example pages. If a `.html` file in the example directory is not an example page, then you can ignore that file by adding the file path after `example` directory to the following file:
-
-- `test/util/report_files/ignore_html_files`
-
-If you would prefer to ignore a whole directory (such as the `landmarks` directory), you can add the path to the directory after the `example` directory to the following file:
-
-- `test/util/report_files/ignore_test_directories`
-
-### Example pages: finding the documentation tables
-
-The "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables are discovered by looking for the `def` class or `attributes` class on a `table` element. These classes are currently only used for these documentation tables, if this changes, the report will produce erroneous results.
-
-### Test existence
-
-As the test names are compiled during runtime, the test name are gathered by running `npm run regresison` with the environment variable `REGRESSION_COVERAGE_REPORT` set. In this scenario, all tests files will run without starting geckodriver or firefox and all tests will fail immediately instead of running the `body` argument of `avaTest`.
 
 # Writing Tests
 
@@ -238,7 +161,6 @@ t.is(
   'After sending 1 arrow right key to the red slider, the value of the red slider should be 1'
 );
 ```
-
 
 ## ariaTest
 
@@ -449,3 +371,82 @@ or
 const textboxElement = (await t.context.queryElements(t, ex.textboxSelector))[0];
 await textboxElement.sendKeys(Key.ARROW_DOWN);
 ```
+
+# Test coverage report
+
+To run the test coverage report:
+
+    $ npm run regression-report
+
+The test coverage report will report three things:
+
+1. **Examples without regression tests:** Any example pages which have no associated test file until the `test/tests/` directory.
+2. **Examples missing regression tests:** Any example pages which have an associated test file but some tests are missing (there is not a test for every `data-test-id` found on the example page). The missing `data-test-ids` will be listed. Only missing tests in this category produce a non-zero exit code and a failure in the CI.
+3. **Examples documentation table rows without data-test-ids:** Any example pages that have rows in the "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table WITHOUT a `data-test-id` attribute.
+
+The output of the report:
+
+```
+Examples without regression tests:
+
+dialog-modal/alertdialog.html
+radio/radio-1/radio-1.html
+
+
+Examples missing regression tests:
+
+feed/feed.html:
+    key-control-end
+    key-control-home
+
+
+Examples documentation table rows without data-test-ids:
+
+dialog-modal/alertdialog.html
+    "Keyboard Support" table(s):
+       Tab
+       Shift + Tab
+       Escape
+       Command + S
+       Control + S
+    "Attributes" table(s):
+       alertdialog
+       aria-labelledby=IDREF
+       aria-describedby=IDREF
+       aria-modal=true
+       alert
+
+SUMMARTY:
+
+  41 example pages found.
+  2 example pages have no regression tests.
+  1 example pages are missing approximately 2 out of approximately 572 tests.
+
+ERROR:
+
+  Please write missing tests for this report to pass.
+```
+
+## Configuration of Regression Report
+
+### Example pages: ignoring table rows with `data-test-id="test-not-required"`
+
+If there is a table row in a "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table that should NOT have a corresponding test, then use the `test-not-required` data test id. For example, this attribute is used in the [alert example](https://w3c.github.io/aria-practices/examples/alert/alert.html) because the attribute `aria-live="assertive"` is implicit on an element with `role="alert"`. Because it is implicit, it is not testable.
+
+### Example pages: ignoring files or folders
+
+The report script looks for `.html` files in the example directory in order to find the example pages. If a `.html` file in the example directory is not an example page, then you can ignore that file by adding the file path after `example` directory to the following file:
+
+- `test/util/report_files/ignore_html_files`
+
+If you would prefer to ignore a whole directory (such as the `landmarks` directory), you can add the path to the directory after the `example` directory to the following file:
+
+- `test/util/report_files/ignore_test_directories`
+
+### Example pages: finding the documentation tables
+
+The "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables are discovered by looking for the `def` class or `attributes` class on a `table` element. These classes are currently only used for these documentation tables, if this changes, the report will produce erroneous results.
+
+### Test existence
+
+As the test names are compiled during runtime, the test name are gathered by running `npm run regresison` with the environment variable `REGRESSION_COVERAGE_REPORT` set. In this scenario, all tests files will run without starting geckodriver or firefox and all tests will fail immediately instead of running the `body` argument of `avaTest`.
