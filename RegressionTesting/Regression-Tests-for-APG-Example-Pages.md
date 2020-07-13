@@ -10,7 +10,7 @@ The regression tests test the attributes and keyboard interactions as they are d
 
 Each row of these tables corresponds to one or more regression test. The table rows contain the attribute `data-test-id`, the value of which is referenced in the name of the corresponding regression test. If a test fails, it indicates a bug in the implementation of the example widget according to the description in these tables. Be sure to check, however, that the documentation does not contain any mistakes or bugs as well!
 
-Additionally behavior that is not included in these tables (for example, how the widget interacts with clicks) can and should be tested as well. See the section called "additional regression tests".
+Additionally behavior that is not included in these tables (for example, how the widget interacts with clicks) can and should be tested as well. See the section called ["Writing Additional Tests"](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#writing-additional-tests-tests-for-behavior-not-covered-in-the-keyboard-or-attributes-tables).
 
 # Running Regression Tests Locally
 
