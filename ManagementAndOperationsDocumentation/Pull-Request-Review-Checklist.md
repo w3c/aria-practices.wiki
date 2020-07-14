@@ -16,5 +16,5 @@ APG editors can use the below markdown to generate a review progress tracker. To
 * [ ] [Functional review](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#functional_review) by reviewer_id
 * [ ] [Visual design review](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#design_review) by reviewer_id
 * [ ] [Accessibility review](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#accessibility_review) by reviewer_id
-* [ ] [Code review](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code_review) by reviewer_id (NOTE: there is an updated requirement in the [code review process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review))
+* [ ] [Code review](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code_review) by reviewer_id (NOTE: there is a new requirement in the [code review process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review))
 * [ ] [Test review](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#test_review) by reviewer_id
