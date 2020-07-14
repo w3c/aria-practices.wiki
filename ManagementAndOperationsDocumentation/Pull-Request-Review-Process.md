@@ -35,7 +35,7 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 ## Code review
 
 1. Review clarity of JavaScript and CSS source based on expectations defined in the [[APG Code Guide|Code-Guide]].
-2. If this change is a wide sweeping change that will require contributors to update their branches (for example, the introduction of [`use strict;`](https://github.com/w3c/aria-practices/pull/1416) or a change in an frequently used regression test utility function), then this PR should contain in its description step by step instructions for contributors to quickly update their local PRs after the new change is merged into master. Code reviewers should make sure these instructions are there and review these instructions for clarity.
+2. NEW REQUIREMENT: If this change is a wide sweeping change that will require contributors to update their branches (for example, the introduction of [`use strict;`](https://github.com/w3c/aria-practices/pull/1416) or a change in an frequently used regression test utility function), then this PR should contain in its description step by step instructions for contributors to quickly update their local PRs after the new change is merged into master. Code reviewers should make sure these instructions are there and review these instructions for clarity.
 
 <a id="test_review"></a>
 ## Test review
