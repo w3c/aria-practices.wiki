@@ -17,23 +17,24 @@ Start at 11:05 -- 15 minutes
 
 * [PR 1356](https://github.com/w3c/aria-practices/pull/1356)
 
-### aria - level 
-Start at 11:20 -- 10 minutes
-
-* [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
-
 ### Mobile Comparability for Date Picker 
-Start at 11:30 -- 10 minutes
+Start at 11:20 -- 10 minutes
 
 *[Date Picker Example](https://raw.githack.com/w3c/aria-practices/issue34-add-combobox-datepicker/examples/combobox/combobox-datepicker.html)
 
 #### Modal or non modal
 #### Touch event
 
-### Prioritize other open pull request 
-Start at 11:40 -- 20 minutes
+### Code review for APG examples
+Start at 11:30 -- 20 minutes
 
-* [Open pull requests sorted by updated date descending](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen++sort%3Aupdated-desc)
+### Guidelines for aria-level attribute 
+Start at 11:50 -- 10 minutes
+
+* [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
+
+* [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
+* [Code reivew process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
 ## Meeting Resources
 
