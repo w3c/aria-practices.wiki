@@ -24,7 +24,7 @@ Start at 11:20 -- 10 minutes
 
 * Topic: Modal or non modal/Touch event
 
-### APG example code review process and check list
+### APG example code review process and checklist
 Start at 11:30 -- 20 minutes
 
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
