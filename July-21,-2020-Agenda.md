@@ -17,24 +17,23 @@ Start at 11:05 -- 15 minutes
 
 * [PR 1356](https://github.com/w3c/aria-practices/pull/1356)
 
-### Mobile Comparability for Date Picker 
+### Mobile comparability for Date Picker 
 Start at 11:20 -- 10 minutes
 
-*[Date Picker Example](https://raw.githack.com/w3c/aria-practices/issue34-add-combobox-datepicker/examples/combobox/combobox-datepicker.html)
+* [Date Picker Example](https://raw.githack.com/w3c/aria-practices/issue34-add-combobox-datepicker/examples/combobox/combobox-datepicker.html)
 
-#### Modal or non modal
-#### Touch event
+#### Modal or non modal/Touch event
 
-### Code review for APG examples
+### APG example code review process and check list
 Start at 11:30 -- 20 minutes
+
+* [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
+* [Code reivew process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
 ### Guidelines for aria-level attribute 
 Start at 11:50 -- 10 minutes
 
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
-
-* [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
-* [Code reivew process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
 ## Meeting Resources
 
