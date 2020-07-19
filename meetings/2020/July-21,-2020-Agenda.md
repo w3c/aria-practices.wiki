@@ -15,13 +15,13 @@ Start at 11:04 -- 1 minute
 ### Finalizing Date Picker Dialog
 Start at 11:05 -- 5 minutes
 
-* [PR 1356](https://github.com/w3c/aria-practices/pull/1356)
+[Pull Request #1362: Date Picker Dialog Example: Improve high contrast support and refactor javascript by jongund](https://github.com/w3c/aria-practices/pull/1362)
 
-### Mobile compatibility  of  Date Picker 
+### Mobile compatibility  of  Date Pickers
 
 Start at 11:10 -- 10 minutes
 
-* [Date Picker Example](https://raw.githack.com/w3c/aria-practices/issue34-add-combobox-datepicker/examples/combobox/combobox-datepicker.html)
+* [Date Picker Combobox Example | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/combobox/combobox-datepicker.html)
 * Topic: Modal or non modal/Touch event
 
 
@@ -31,14 +31,32 @@ Start at 11:20 - 10 minutes
 
 [Issue 1442: Question] aria-rowcount and aria-rowindex vs. aria-setsize and aria-posinset for treegrid](https://github.com/w3c/aria-practices/issues/1442)
 
-### APG example code review process and checklist
-Start at 11:30 -- 20 minutes
+### Recruiting and onboarding more  people qualified to do code review
 
+Start at 11:30 -- 15 minutes
+
+Goal: Build team of engineers who initially contribute primarily by reviewing code.
+* Create faster feedback loops for people contributing code.
+* Easy path to contribution: light-weight commitment that does not require accessibility expertise.
+* Increases awareness and working knowledge of accessibility.
+* Could lead to more code contributors.
+
+Plan:
+1. Update code guide
+2. Agree on onboarding process
+3. Recruit more people
+4. Onboard recruits
+5. Manage reviews
+
+* Finishing our code guide:
+  * Current version: [Code Guide · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/Code-Guide)
+  * Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
-* [Code reivew process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
+* [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
 ### Guidelines for aria-level attribute 
-Start at 11:50 -- 10 minutes
+
+Start at 11:45 -- 10 minutes
 
 * [PR 1109](https://github.com/w3c/aria-practices/pull/1109)
 
