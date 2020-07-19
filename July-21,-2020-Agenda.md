@@ -12,17 +12,24 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Finalizing Editor Menu Bar
-Start at 11:05 -- 15 minutes
+### Finalizing Date Picker Dialog
+Start at 11:05 -- 5 minutes
 
 * [PR 1356](https://github.com/w3c/aria-practices/pull/1356)
 
-### Mobile comparability for Date Picker 
-Start at 11:20 -- 10 minutes
+### Mobile compatibility  of  Date Picker 
+
+Start at 11:10 -- 10 minutes
 
 * [Date Picker Example](https://raw.githack.com/w3c/aria-practices/issue34-add-combobox-datepicker/examples/combobox/combobox-datepicker.html)
-
 * Topic: Modal or non modal/Touch event
+
+
+### Issue 1442: Question about rowcount in treegrids
+
+Start at 11:20 - 10 minutes
+
+[Issue 1442: Question] aria-rowcount and aria-rowindex vs. aria-setsize and aria-posinset for treegrid](https://github.com/w3c/aria-practices/issues/1442)
 
 ### APG example code review process and checklist
 Start at 11:30 -- 20 minutes
