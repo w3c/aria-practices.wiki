@@ -30,6 +30,12 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 
 * Review for compliance with applicable WCAG requirements.
 * Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
+* Test in Windows High Contrast Mode (WHCM):
+  - Turn on WHCM in Windows Settings - Ease of Access - High Contrast.
+  - Open the example in Edge and Firefox (note that Firefox must be started after WHCM is on).
+  - Test in both High Contast Black and High Contrast White.
+  - Make sure everything has suitable contrast and important icons do not disappear.
+  - Trick: the quickest way to turn off WHCM on Windows 10 is to tell Cortana to "Turn off High Contrast Mode".
 
 <a id="code_review"></a>
 ## Code review
