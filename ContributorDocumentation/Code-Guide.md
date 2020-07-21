@@ -690,7 +690,6 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 ### Basic Pattern 
 
 The following is a basic proptotype pattern used in many of the ARIA APG examples.
-
 </div>
 
 <div class="col">
