@@ -695,6 +695,7 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 <figure class="highlight">
 
+```
 /*
 *   This content is licensed according to the W3C Software License at
 *   https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document
@@ -783,7 +784,7 @@ window.addEventListener('load', function () {
     widget.init();
   }
 });
-
+```
 
 </figure>
 
