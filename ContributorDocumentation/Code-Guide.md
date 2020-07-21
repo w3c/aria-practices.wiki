@@ -689,6 +689,8 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 ### Basic Pattern 
 
+The following is a basic proptotype pattern used in many of the ARIA APG examples.
+
 </div>
 
 <div class="col">
@@ -702,7 +704,7 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 *
 *   File:   widget-xyz.js
 *
-*   Desc:   Creates a widget 
+*   Desc:   Creates a widget XYZ
 */
 
 'use strict';
@@ -746,14 +748,6 @@ WidgetXYZ.prototype.handleKeydown = function (event) {
       .....
         flag = true;
       break;
-
-    case 'Up':
-    case 'ArrowUp':
-      .....
-      flag = true;
-      break;
-
-      .......
 
     default:
       break;
