@@ -690,6 +690,8 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 ### Basic Pattern 
 
 The following is a basic proptotype pattern used in many of the ARIA APG examples.
+A class name similar to he widget name is used to identify the root node of the widget for initialization.
+
 </div>
 
 <div class="col">
