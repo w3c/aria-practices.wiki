@@ -36,13 +36,6 @@ Goal: Build team of engineers who initially contribute primarily by reviewing co
 * Increases awareness and working knowledge of accessibility.
 * Could lead to more code contributors.
 
-Plan:
-1. Update code guide
-2. Agree on onboarding process
-3. Recruit more people
-4. Onboard recruits
-5. Manage reviews
-
 Finishing our code guide:
   * Current version: [Code Guide · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/Code-Guide)
   * Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
