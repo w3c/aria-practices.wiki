@@ -18,10 +18,10 @@ Start at 11:04 -- 1 minute
 Start at 11:10 -- 15 minutes
 
 
-##APG 1.2 Release 2 (Target July 2020)
-* Github milestone for APG 1.2 R2 issues
+## APG 1.2 Release 2 (Target July 2020)
+* [Github milestone for APG 1.2 R2 issues](https://github.com/w3c/aria-practices/milestone/11)
 
-##APG 1.2 Release 1
+## APG 1.2 Release 1
 
 * [Plan summary and priorities](https://github.com/w3c/aria-practices/wiki/APG-1.2-Release-1-Plan)
 * [GitHub milestone listing all issues for APG 1.2 Release 1](https://github.com/w3c/aria-practices/milestone/2)
