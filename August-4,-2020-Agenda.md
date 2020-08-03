@@ -26,7 +26,7 @@ Start at 11:10 -- 15 minutes
 * [Plan summary and priorities](https://github.com/w3c/aria-practices/wiki/APG-1.2-Release-1-Plan)
 * [GitHub milestone listing all issues for APG 1.2 Release 1](https://github.com/w3c/aria-practices/milestone/2)
 
-### Update on the code review project
+### APG examples code review update
 
 Start at 11:25 - 10 minutes
 
