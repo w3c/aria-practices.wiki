@@ -17,13 +17,19 @@ Start at 11:04 -- 1 minute
 
 Start at 11:10 -- 15 minutes
 
+[Possible milestone timeline](https://github.com/w3c/aria-practices/milestones?direction=asc&sort=due_date&state=open)
 
-APG 1.2 Release 1 could be in September:
-* [Plan summary and priorities](https://github.com/w3c/aria-practices/wiki/APG-1.2-Release-1-Plan)
-* [GitHub milestone listing all issues for APG 1.2 Release 1](https://github.com/w3c/aria-practices/milestone/2)
 
-APG 1.2 Release 2 perhaps in January 2021?
-* [Github milestone for APG 1.2 R2 issues](https://github.com/w3c/aria-practices/milestone/11)
+* APG 1.3 working draft in August
+* APG 1.2 Release 1 TBD based on ARIA timeline
+  * [Plan summary and priorities](https://github.com/w3c/aria-practices/wiki/APG-1.2-Release-1-Plan)
+  * [GitHub milestone listing all issues for APG 1.2 Release 1](https://github.com/w3c/aria-practices/milestone/2)
+
+
+Potential revision:
+* Add navigation system guidance pattern to address:
+  * [Issue 89 to Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
+  * [Issue 353](https://github.com/w3c/aria-practices/issues/353)
 
 ### APG examples code review update
 
