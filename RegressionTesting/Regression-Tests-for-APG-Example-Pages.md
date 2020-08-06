@@ -139,6 +139,25 @@ Example output:
   Test was expected to fail, but succeeded, you should stop marking the test as failing
 ```
 
+If you prefer TAP output, you can pass the CLI argument `-t`:
+-```
+-TAP version 13
+-# slider/slider-1.html [data-test-id="slider-role"]: role="slider" on div element
+-ok 1 - slider/slider-1.html [data-test-id="slider-role"]: role="slider" on div element
+-# slider/slider-1.html [data-test-id="tabindex"]: "tabindex" set to "0" on sliders
+-ok 2 - slider/slider-1.html [data-test-id="tabindex"]: "tabindex" set to "0" on sliders
+-# slider/slider-1.html [data-test-id="aria-valuemax"]: "aria-valuemax" set to "255" on sliders
+-...
+-# slider/slider-1.html [data-test-id="key-right-arrow"]: Right arrow increases slider value by 1
+-ok 7 - slider/slider-1.html [data-test-id="key-right-arrow"]: Right arrow increases slider value by 1
+-...
+-1..14
+-# tests 14
+-# pass 14
+-# fail 0
+-```
+
+
 
 # Writing Tests
 
