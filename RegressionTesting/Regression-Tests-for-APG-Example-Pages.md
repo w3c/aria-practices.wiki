@@ -179,7 +179,7 @@ ariaTest(
 
     t.plan(1);                                       // https://github.com/avajs/ava#assertion-planning
 
-    const sliders = await t.context.session.findElements(By.css(ex.sliderSelector));
+    const sliders = await t.context.session.queryElements(By.css(ex.sliderSelector));
 
     // Send 1 key to red slider
     const redSlider = sliders[0];
