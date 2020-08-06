@@ -54,11 +54,9 @@ For example, the test name for the test of the `space` key behavior for the [che
 
 `checkbox-1 › checkbox/checkbox-1/checkbox-1.html [data-test-id="key-space"]: key SPACE selects or unselects checkbox`
 
-The `data-test-id` attribute tells you what is being tested on the example page. In this case, it is the SPACE key, so look for the description of the SPACE key in the [Keyboard Support table](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#kbd_label).
-
 ### data-test-id
 
-The `data-test-id` attribute is used to calculate test coverage and provide documentation for the test. Each regression test of the widget is mapped to a row in the following tables with the `data-test-id` attribute:
+The `data-test-id` attribute that you can see in the test name is used to calculate test coverage and provide documentation for the test. Each regression test of the widget is mapped to a row in the following table by the `data-test-id` attribute on the `tr` element.
 * [Keyboard Support](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#kbd_label)
 * [Role, Property, State, and Tabindex Attributes](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#rps_label)
 
