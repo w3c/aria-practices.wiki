@@ -59,11 +59,11 @@ The `data-test-id` attribute tells you what is being tested on the example page.
 ### data-test-id
 
 The `data-test-id` attribute is used to calculate test coverage and provide documentation for the test. Each regression test of the widget is mapped to a row in the following tables with the `data-test-id` attribute:
-    * [Keyboard Support](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#kbd_label)
-    * [Role, Property, State, and Tabindex Attributes](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#rps_label)
+* [Keyboard Support](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#kbd_label)
+* [Role, Property, State, and Tabindex Attributes](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#rps_label)
 
 Some notes about `data-test-id` usage:
-    * `data-test-id` naming convention is not strict.
+  * `data-test-id` naming convention is not strict.
         * Attribute table: `<element or role type>-<attribute>-<attribute-value>`.
         * Keyboard table: `<table header>-<key>`.
     * Two rows can use the same `data-test-id` if it makes sense to test both rows in a single test.
