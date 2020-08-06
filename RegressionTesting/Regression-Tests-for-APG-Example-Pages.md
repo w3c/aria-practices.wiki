@@ -1,3 +1,4 @@
+Table of Contents
 - [What do the APG Regression Tests Test?](#what-do-the-apg-regression-tests-test-)
 - [Running Regression Tests Locally](#running-regression-tests-locally)
   * [Environment Set Up](#environment-set-up)
@@ -11,11 +12,6 @@
   * [Ava](#ava)
   * [ariaTest](#ariatest)
   * [SeleniumJS](#seleniumjs)
-  * [Selenium API](#selenium-api)
-    + [[WebDriver Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)](#-webdriver-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-webdriverhtml-)
-    + [[WebElement Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)](#-webelement-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-webelementhtml-)
-    + [[Key Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_Key.html)](#-key-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-keyhtml-)
-    + [[By Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_By.html)](#-by-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-byhtml-)
   * [Test files](#test-files)
     + [Writing declarative tests](#writing-declarative-tests)
     + [Is your test failing from a bug in the example?](#is-your-test-failing-from-a-bug-in-the-example-)
@@ -33,7 +29,6 @@
     + [Example pages: ignoring files or folders](#example-pages--ignoring-files-or-folders)
     + [Example pages: finding the documentation tables](#example-pages--finding-the-documentation-tables)
     + [Test existence](#test-existence)
-
 
 # What do the APG Regression Tests Test?
 
