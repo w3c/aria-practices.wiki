@@ -50,11 +50,25 @@ All test names all have the format:
 
 `<test file name> › <example file location> [data-test-id="<string>"]: <test description>`
 
-For example, the test name for the test of the `space` key behavior for the [checkbox/checkbox-1/checkbox-1.html example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) looks like:
+For example, the test name for the test of the `space` key behavior for the [checkbox/checkbox-1/checkbox-1.html example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) looks like this:
 
 `checkbox-1 › checkbox/checkbox-1/checkbox-1.html [data-test-id="key-space"]: key SPACE selects or unselects checkbox`
 
-To read more about what this test is testing, look for the "space" row in the "Keyboard Support" table in [the example page](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html).
+### `data-test-id`
+
+The `data-test-id` attribute is used on the APG example page to help with test coverage and to provide documentation for the test. Each regression test of the widget is mapped to a row in the following tables with the `data-test-id` attribute:
+    * [Keyboard Support](https://w3c.github.io/aria-practices/examples/slider/slider-1.html#kbd_label)
+    * [Role, Property, State, and Tabindex Attributes](https://w3c.github.io/aria-practices/examples/slider/slider-1.html#rps_label)
+
+Some notes about `data-test-id` usage:
+    * `data-test-id` naming convention is not strict.
+        * Attribute table: `<element or role type>-<attribute>-<attribute-value>`.
+        * Keyboard table: `<table header>-<key>`.
+    * Two rows can use the same `data-test-id` if it makes sense to test both rows in a single test.
+        * Example: the `tabindex='0'` and `tabindex='-1'` rows in the radio [group example](https://w3c.github.io/aria-practices/examples/radio/radio-1/radio-1.html) both have `data-test-id="radio-tabindex"`.
+    * One row might have multiple tests.
+         * The "Space Enter" row in [Menubar Keyboard Support table](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html#kbd1_label) and the "Space Enter" in the [Submenu Keyooard Support table](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html#kbd1_label) both have two tests each, one for each key.
+    * If the regression test does not a test of keyboard support or the structure of the html (for example, it might be a test of support for a mouse user), then the `data-test-id` for the test is `test-additional-behavior`.
 
 ## Test results
 
