@@ -1,3 +1,7 @@
+Hello! If you want to run regression tests locally, read the "About" section below to understand what the regression tests test, and then read the section appropriately labeled ["Running Regression Tests Locally"](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#running-regression-tests-locally)
+
+# About the APG Regression Tests
+
 The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
 
 The example implementations can be found under the "Example" heading for each design pattern or widget. For example, in the [Checkbox](https://w3c.github.io/aria-practices/#checkbox) design pattern description under the "example" heading, there are links to two example implementations of the Checkbox pattern:
@@ -53,22 +57,6 @@ All test names all have the format:
 For example, the test name for the test of the `space` key behavior for the [checkbox/checkbox-1/checkbox-1.html example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) looks like this:
 
 `checkbox-1 › checkbox/checkbox-1/checkbox-1.html [data-test-id="key-space"]: key SPACE selects or unselects checkbox`
-
-### data-test-id
-
-The `data-test-id` attribute that you can see in the test name is used to calculate test coverage and provide documentation for the test. Each regression test of the widget is mapped to a row in the following table by the `data-test-id` attribute on the `tr` element.
-* [Keyboard Support](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#kbd_label)
-* [Role, Property, State, and Tabindex Attributes](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html#rps_label)
-
-Some notes about `data-test-id` usage:
-  * `data-test-id` naming convention is not strict.
-        * Attribute table: `<element or role type>-<attribute>-<attribute-value>`.
-        * Keyboard table: `<table header>-<key>`.
-    * Two rows can use the same `data-test-id` if it makes sense to test both rows in a single test.
-        * Example: the `tabindex='0'` and `tabindex='-1'` rows in the radio [group example](https://w3c.github.io/aria-practices/examples/radio/radio-1/radio-1.html) both have `data-test-id="radio-tabindex"`.
-    * One row might have multiple tests.
-         * The "Space Enter" row in [Menubar Keyboard Support table](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html#kbd1_label) and the "Space Enter" in the [Submenu Keyooard Support table](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html#kbd1_label) both have two tests each, one for each key.
-    * If the regression test does not a test of keyboard support or the structure of the html (for example, it might be a test of support for a mouse user), then the `data-test-id` for the test is `test-additional-behavior`.
 
 ## Test results
 
@@ -208,7 +196,9 @@ The path to the example page after `example/`. `ariaTest` will build the locatio
 
 In the example page, each `tr` element in the "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables should have `data-test-id` corresponding to this `testId` value. The test will error if the `data-test-id` cannot be found. The rows with that `data-test-id` contains the documentation for the test contained in the `ariaTest` function.
 
-There can be one or more `ariaTest` function calls that refer to a single `data-test-id` in a single file. 
+There can be one or more `ariaTest` function calls that refer to a single `data-test-id` in a single file. The same `data-test-id` can also be found on multiple rows in the "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" tables.
+
+If you are testing some behavior that is not describe in the tables of the example page (such as mouse support), use `[data-test-id="test-additional-behavior"]`. If you are writing tests for an example page and a row in the table cannot be tested, then set the `data-test-id` attribute to `test-not-required`. 
 
 **body**
 
