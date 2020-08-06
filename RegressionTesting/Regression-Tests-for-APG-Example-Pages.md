@@ -217,6 +217,11 @@ The body function MUST accept one argument: `t`. `t` is the Ava execution object
 ## SeleniumJS
 
 * We use [SeleniumJS](https://www.npmjs.com/package/selenium-webdriver) to interact with and query the state of the web browser. 
+* Used to:
+    * Load URL, refresh page
+    * Send key presses and clicks
+    * Query the state of the webpage
+    * Send code to execute in the browser
 * Selenium talks with Firefox.
     * We use firefox because it has a headless option we can specify when running in the browser.
 
