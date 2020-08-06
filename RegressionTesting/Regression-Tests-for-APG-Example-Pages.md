@@ -129,6 +129,11 @@ Example output:
 
 # Writing Tests
 
+* All tests are located under:
+    * [test/tests](https://github.com/w3c/aria-practices/tree/master/test/tests)
+* All helper functions are located under:
+    * [test/utils](https://github.com/w3c/aria-practices/tree/master/test/utils)
+
 ## Framework
 
 The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
