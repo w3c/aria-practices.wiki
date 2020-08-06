@@ -9,7 +9,7 @@
 * Contributing
     * [[APG Editorial Style Guidelines|APG-Editorial-Style-Guidelines]]  
     * [[Code Guide|Code-Guide]]  
-    * [[Introduction to Regression Test|Regression-Tests-for-APG-Example-Pages]]
+    * [[How to Write Regression Tests|Regression-Tests-for-APG-Example-Pages]]
     * [[Submitting Pull Requests|Submitting-Pull-Requests]]  
     * [[Git Remote Configuration|Git-Remote-Configuration]]  
 * [[Meetings|Meetings]]
