@@ -1,13 +1,8 @@
 Table of Contents
 - [What do the APG Regression Tests Test?](#what-do-the-apg-regression-tests-test-)
 - [Running Regression Tests Locally](#running-regression-tests-locally)
-  * [Environment Set Up](#environment-set-up)
-  * [Running tests](#running-tests)
 - [Understanding regression test results](#understanding-regression-test-results)
-  * [Test names](#test-names)
-  * [Test results](#test-results)
 - [Writing Tests](#writing-tests)
-  * [Framework](#framework)
   * [Example test](#example-test)
   * [Ava](#ava)
   * [ariaTest](#ariatest)
@@ -151,8 +146,6 @@ Example output:
     * [test/tests](https://github.com/w3c/aria-practices/tree/master/test/tests)
 * All helper functions are located under:
     * [test/utils](https://github.com/w3c/aria-practices/tree/master/test/utils)
-
-## Framework
 
 The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
 
