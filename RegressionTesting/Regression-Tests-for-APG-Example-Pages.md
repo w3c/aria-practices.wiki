@@ -1,4 +1,41 @@
-# What to the APG Regression Tests Test?
+- [What do the APG Regression Tests Test?](#what-do-the-apg-regression-tests-test-)
+- [Running Regression Tests Locally](#running-regression-tests-locally)
+  * [Environment Set Up](#environment-set-up)
+  * [Running tests](#running-tests)
+- [Understanding regression test results](#understanding-regression-test-results)
+  * [Test names](#test-names)
+  * [Test results](#test-results)
+- [Writing Tests](#writing-tests)
+  * [Framework](#framework)
+  * [Example test](#example-test)
+  * [Ava](#ava)
+  * [ariaTest](#ariatest)
+  * [SeleniumJS](#seleniumjs)
+  * [Selenium API](#selenium-api)
+    + [[WebDriver Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)](#-webdriver-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-webdriverhtml-)
+    + [[WebElement Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)](#-webelement-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-webelementhtml-)
+    + [[Key Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_Key.html)](#-key-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-keyhtml-)
+    + [[By Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_By.html)](#-by-object--https---seleniumhqgithubio-selenium-docs-api-javascript-module-selenium-webdriver-index-exports-byhtml-)
+  * [Test files](#test-files)
+    + [Writing declarative tests](#writing-declarative-tests)
+    + [Is your test failing from a bug in the example?](#is-your-test-failing-from-a-bug-in-the-example-)
+    + [Test page global constants](#test-page-global-constants)
+    + [Imports](#imports)
+    + [test/util/ assertions](#test-util--assertions)
+    + [Writing test/util/ assertions](#writing-test-util--assertions)
+  * [Common mistakes](#common-mistakes)
+    + [Space key](#space-key)
+    + [Omitting `await` when chaining promise-returning methods](#omitting--await--when-chaining-promise-returning-methods)
+  * [Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables)](#writing-additional-tests--tests-for-behavior-not-covered-in-the--keyboard--or--attributes--tables-)
+- [Test coverage report](#test-coverage-report)
+  * [Configuration of Regression Report](#configuration-of-regression-report)
+    + [Example pages: ignoring table rows with `data-test-id="test-not-required"`](#example-pages--ignoring-table-rows-with--data-test-id--test-not-required--)
+    + [Example pages: ignoring files or folders](#example-pages--ignoring-files-or-folders)
+    + [Example pages: finding the documentation tables](#example-pages--finding-the-documentation-tables)
+    + [Test existence](#test-existence)
+
+
+# What do the APG Regression Tests Test?
 
 The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
 
