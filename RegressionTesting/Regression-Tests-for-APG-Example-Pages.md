@@ -269,6 +269,13 @@ t.context.session.getUrl();
 t.context.session.findElement(...);
 ```
 
+In this test suite, we also provide two functions that wrap the Selenium API for querying elements. They provide the same functionality except they throw when the query returns no element(s). The intention is to keep false positives for occurring when testing a set of elements in a loop. If you want to query to confirm nothing exists, use the SeleniumJS `findElement`.
+
+```javascript
+t.context.session.queryElements(...);  // Wrapper for SeleniumJS findElements
+t.context.session.queryElement(...);   // Wrapper for SeleniumJS findElement
+```
+
 Selenium can also be used to send scripts to execute within the browser.
 ```javascript
 let attributeExists = await t.context.session.executeScript(
