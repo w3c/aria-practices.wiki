@@ -1,6 +1,4 @@
-Hello! If you want to run regression tests locally, read the "About" section below to understand what the regression tests test, and then read the section appropriately labeled ["Running Regression Tests Locally"](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages#running-regression-tests-locally)
-
-# About the APG Regression Tests
+# What to the APG Regression Tests Test?
 
 The APG Regression Tests test the example implementations of the WAI-ARIA Authoring Practice Guides design patterns and widgets found in this repository. They are not generalizable tests of the APG design patterns or widgets because they each test one out of many possible implementations of the design pattern or widget.
 
