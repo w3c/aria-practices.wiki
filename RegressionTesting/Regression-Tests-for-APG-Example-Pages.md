@@ -373,6 +373,10 @@ All utility functions count as one assert for `t.plan()` calculations. See the f
 
 ## Common mistakes
 
+### Space key
+
+To send a space key press, use `sendKeys(Key.SPACE)` if the element is an `input` element, otherwise use `sendKeys(' ')`. ([Details](https://github.com/w3c/aria-practices/issues/1358#issuecomment-606966971))
+
 ### Omitting `await` when chaining promise-returning methods
 
 A common subtle mistake is to accidentally omit an `await` when using, e.g., `queryElements()` and `sendKeys()`. These methods return a promise, so each need `await`, or the next thing in the script will run before the `sendKeys()` promise has settled.
