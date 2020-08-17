@@ -24,15 +24,14 @@ Finishing our code guide:
 
 ### Site navigation systems (menus) plan
 
-15 minutes
-
+Start at 11:15 - 15 minutes
 
 Discuss plans to resolve:
 * [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
 
 ### Review open pull requests 
 
-Start at 11:15 -- 20 minutes
+Start at 11:30 -- 20 minutes
 
 * [APG open pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+)
 
