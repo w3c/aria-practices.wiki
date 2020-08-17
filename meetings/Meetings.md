@@ -2,6 +2,7 @@
 
 ### August 2020 Meetings
 
+* [[August 18, 2020 Agenda]]
 * [[August 4, 2020 Agenda]]
 
 ### July 2020 Meetings
