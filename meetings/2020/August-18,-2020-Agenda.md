@@ -1,4 +1,4 @@
-## Agenda Draft for August 18, 2020
+## Agenda for August 18, 2020
 
 ### Setup and review agenda
 
@@ -8,7 +8,7 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: Setempber 1, 2020
+* Next meeting: September 1, 2020
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
@@ -31,7 +31,7 @@ Start at 11:15 -- 20 minutes
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2020/08/18-aria-apg-minutes.html)
-* [Prior Meeting (August 4) Minutes](https://www.w3.org/2020/07/21-aria-apg-minutes.html)
+* [Prior Meeting (August 4) Minutes](https://www.w3.org/2020/08/04-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
