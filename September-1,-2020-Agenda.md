@@ -15,7 +15,7 @@ Start at 11:04 -- 1 minute
 
 ### APG examples code review update
 
-Start at 11:05 - 10 minutes
+Start at 11:05 - 5 minutes
 
 Finishing our code guide:
 * Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
@@ -24,7 +24,7 @@ Finishing our code guide:
 
 ### Site navigation systems (menus) plan
 
-Start at 11:15 - 15 minutes
+Start at 11:10 - 20 minutes
 
 Discuss plans to resolve:
 * [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
