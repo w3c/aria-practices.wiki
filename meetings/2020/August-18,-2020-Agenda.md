@@ -1,4 +1,4 @@
-## Agenda for September 1, 2020
+## Agenda for August 18, 2020
 
 ### Setup and review agenda
 
