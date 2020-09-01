@@ -48,6 +48,7 @@ Note: After Valerie completes a re-review of changes based on her review, the pr
 Proposed top priorities for review process this week:
 1. [Update menubutton examples: High Contrast Support and APG Coding Practices by jongund · Pull Request #1401](https://github.com/w3c/aria-practices/pull/1401)
 2. [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
+3. [Infrastructure: Add support for opening examples in CodePen by spectranaut · Pull Request #1110](https://github.com/w3c/aria-practices/pull/1110)
 
 [APG open pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+)
 
