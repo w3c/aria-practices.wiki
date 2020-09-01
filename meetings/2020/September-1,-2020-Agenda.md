@@ -35,8 +35,21 @@ Start at 11:10 - 5 minutes
 
 Start at 11:15 - 20 minutes
 
-Discuss plans to resolve:
-* [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
+Discuss plan to resolve [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
+
+Proposal:
+Plan to resolve this issue:
+
+1. Revise nav tree example to represent mythical university, emulating behavior of disclosure nav pattern.
+1. Remove or modify navigation menu button example: If we keep, should it be a single button that shows the top-level of the nav?
+1. Merge initial version of navigation systems pattern.
+1. Modify introduction of examples included in navigation systems pattern, including appropriate cautionary notes where appropriate:
+   1. Modify introduction of disclosure example to link to site navigation pattern.
+   1. Modify introduction of menubar navigation example to caution against inappropriate use and link to navigation system pattern.
+   1. Modify introduction of tree view navigation example to caution against inappropriate use and link to navigation system pattern.
+1. Modify menubar navigation example to replicate behavior of disclosure example:
+    1. Eliminate loading of separate pages
+   1. Implement aria-current
 
 ### Review open pull requests 
 
