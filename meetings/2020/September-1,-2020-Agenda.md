@@ -42,7 +42,14 @@ Discuss plans to resolve:
 
 Start at 11:35 -- 20 minutes
 
-* [APG open pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+)
+Note: After Valerie completes a re-review of changes based on her review, the process will be complete for:
+[carousel Example with buttons for slide control: Improve High Contrast Support and implementation of APG Programming Practices by jongund · Pull Request #1387](https://github.com/w3c/aria-practices/pull/1387)
+
+Proposed top priorities for review process this week:
+1. [Update menubutton examples: High Contrast Support and APG Coding Practices by jongund · Pull Request #1401](https://github.com/w3c/aria-practices/pull/1401)
+2. [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
+
+[APG open pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+)
 
 ## Meeting Resources
 
