@@ -8,7 +8,7 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Next meeting: September 1, 2020
+* Next meeting: September 15, 2020
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
@@ -22,23 +22,32 @@ Finishing our code guide:
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
 * [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
+### Color contrast of selected date in Date Picker grids
+
+Start at 11:10 - 5 minutes
+
+* [Draft Pull Request #1479: Date Picker Calendar Grids: Fix color contrast for selected date by carmacleod](https://github.com/w3c/aria-practices/pull/1479)
+* Do we know how we want to resolve this issue?
+* Jon raised a related HCM issue. Do we know how we want to resolve that? Same pr?
+
+
 ### Site navigation systems (menus) plan
 
-Start at 11:10 - 20 minutes
+Start at 11:15 - 20 minutes
 
 Discuss plans to resolve:
 * [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
 
 ### Review open pull requests 
 
-Start at 11:30 -- 20 minutes
+Start at 11:35 -- 20 minutes
 
 * [APG open pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+)
 
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2020/09/01-aria-apg-minutes.html)
-* [Prior Meeting (August 18) Minutes](https://www.w3.org/2020/08/04-aria-apg-minutes.html)
+* [Prior Meeting (August 18) Minutes](https://www.w3.org/2020/08/18-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
