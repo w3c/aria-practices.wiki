@@ -50,6 +50,9 @@ Plan to resolve this issue:
 1. Modify menubar navigation example to replicate behavior of disclosure example:
     1. Eliminate loading of separate pages
    1. Implement aria-current
+1. Consider additional examples and issues to address:
+   1. Is there other guidance that should be included in or linked to from the navigation systems pattern?
+   1. Should we build more examples, e.g., tabbed navigation, megamenu?
 
 ### Review open pull requests 
 
