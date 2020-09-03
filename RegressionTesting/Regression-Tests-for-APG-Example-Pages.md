@@ -439,6 +439,11 @@ const textboxElement = (await t.context.queryElements(t, ex.textboxSelector))[0]
 await textboxElement.sendKeys(Key.ARROW_DOWN);
 ```
 
+### Use sendKeys instead of clicking widget to change state during test
+
+Sometimes mousing over part of a widget can change the state of the widget in a way that is hard to predict or understand in an automated test. Therefore, it's recommended to not use "click" to open menus or perform other state changes during a test (unless you are explicitly testing mouse behavior). Instead, send keys to the widget according the the keyboard support table to get the widget into the correct state to test (such as opening a submenu in order to test interactions with the menuitems in the submenu).
+
+
 ## Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables)
 
 If you want to write a test for regression test for features of the widget that are not described in the example page, you can use the "fake" data-test-id: `test-additional-behavior`. For example, if you want to test the interactions a moused user will perform with the widget, such as a click, you might write the following test.
