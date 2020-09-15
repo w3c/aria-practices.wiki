@@ -28,7 +28,7 @@ Finishing our code guide:
 Start at 11:10 - 15 minutes
 
 Discuss next step in plan to resolve [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
-* Revise nav tree example to represent mythical university, emulating behavior of disclosure nav pattern.
+* [Revise Navigation Tree Example to match Disclosure Navigation Example · Issue #1526 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1526)
 
 ### Infrastructure changes
 
