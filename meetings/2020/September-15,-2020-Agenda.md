@@ -30,9 +30,17 @@ Start at 11:10 - 15 minutes
 Discuss next step in plan to resolve [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
 * Revise nav tree example to represent mythical university, emulating behavior of disclosure nav pattern.
 
+### Infrastructure changes
+
+Start at 11:25 - 10 minutes
+
+* [How to add the Open In Codepen button to an example page · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page)
+* May want to include codepen changes in in-flight PRs to existing examples. If so, move appropriate card in the [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
+* Multiple PRs open to move to GitHub actions
+
 ### Review open pull requests 
 
-Start at 11:25 -- 25 minutes
+Start at 11:35 -- 25 minutes
 
 Proposed top priorities for review process this week:
 1. [Update menubutton examples: High Contrast Support and APG Coding Practices by jongund · Pull Request #1401](https://github.com/w3c/aria-practices/pull/1401)
