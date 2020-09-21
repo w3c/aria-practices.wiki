@@ -6,10 +6,11 @@
 !Covers Attributes
 |-
 !Labeling and Describing
-|WIP by Bocoup
-* [https://github.com/w3c/aria-practices/issues/74 Issue 74]
-* [https://github.com/w3c/aria-practices/issues/70 Issue 70]
-* [https://github.com/w3c/aria-practices/pull/994 PR 994]
+|
+* [https://github.com/w3c/aria-practices/issues/651 Issue 651 on aria-roledescription]
+* Done: [https://github.com/w3c/aria-practices/issues/74 Issue 74]
+* Done: [https://github.com/w3c/aria-practices/issues/70 Issue 70]
+* Done: [https://github.com/w3c/aria-practices/pull/994 PR 994]
 |
 * aria-label
 * aria-labelledby
