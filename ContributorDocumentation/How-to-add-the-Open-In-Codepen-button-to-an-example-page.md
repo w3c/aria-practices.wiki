@@ -20,5 +20,10 @@ The `js/example.js` API is documented in the [source code](https://github.com/w3
    - Third argument: ID of header element under which the "Open in Codepen" button belongs (usually `h2` or `h3` with the word 'Example').
    - Fourth argument: ID of element you added in step two
 
+## How to test your changes locally
 
+In order to test the post request to codepen, you will have to start any local webserver serve the example page. If you have python, you can run pythons simple http server like this:
+   - In a terminal, run `python -m SimpleHTTPServer` in the `aria-practices` directory.
+   - In your browser, navigate to your example: `http://localhost:8000/example/index.html`
 
+Make sure that the example works in codepen! You might have to do some slight css editing to make it look good. Make sure whatever changes you make work in both the example page and in codepen.
