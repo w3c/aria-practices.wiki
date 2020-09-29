@@ -8,6 +8,7 @@ Completed Priorities:
 1. Guidance for range related properties
 
 WIP:
+1. [Revise Navigation Tree Example to match Disclosure Navigation Example · Issue #1526 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1526)
 1. Guidance for aria-level
 1. [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)   
 1. [other editorial issues](https://github.com/w3c/aria-practices/issues?q=is%3Aopen+is%3Aissue+label%3Aeditorial+milestone%3A%221.2+Release+1%22)
