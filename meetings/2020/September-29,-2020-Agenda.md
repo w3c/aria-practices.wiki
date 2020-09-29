@@ -40,9 +40,18 @@ Updating  our code guide:
 
 Start at 11:25 - 10 minutes
 
-* Multiple PRs open to move to GitHub actions
-* Make spelling a failing check - [Infrastructure: Convert spellcheck to GitHub Action by nschonni · Pull Request #1520 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1520)
-* CSS comments  about [Add codepen button to examples - part 1! by spectranaut · Pull Request #1532 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1532#issuecomment-700719169)
+Completed so far:
+* Support for Codepen button
+* Using GitHub Action for regression test, ESLint, Stylelint, and deploy
+* Regression coverage report now showing in a PR comment
+* Fixed Dependabot
+
+WIP:
+* Make spelling a failing check? [Infrastructure: Convert spellcheck to GitHub Action by nschonni · Pull Request #1520 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1520)
+* Need review - [Codepen button should show only when resources loaded by spectranaut · Pull Request #1533 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1533)
+* CSS feedback from Jon - [Add codepen button to examples - part 1! by spectranaut · Pull Request #1532 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1532#issuecomment-700719169)
+* CI for examples/index.html syncing, swwitch HTML linting to GitHub Actions
+FYI:
 * [How to add the Open In Codepen button to an example page · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page)
 * May want to include codepen changes in in-flight PRs to existing examples. If so, move appropriate card in the [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
 
