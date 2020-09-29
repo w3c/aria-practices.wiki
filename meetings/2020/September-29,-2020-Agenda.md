@@ -40,9 +40,10 @@ Updating  our code guide:
 
 Start at 11:25 - 10 minutes
 
+* Multiple PRs open to move to GitHub actions
+* Make spelling a failing check - [Infrastructure: Convert spellcheck to GitHub Action by nschonni · Pull Request #1520 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1520)
 * [How to add the Open In Codepen button to an example page · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page)
 * May want to include codepen changes in in-flight PRs to existing examples. If so, move appropriate card in the [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
-* Multiple PRs open to move to GitHub actions
 
 ### Review open pull requests 
 
