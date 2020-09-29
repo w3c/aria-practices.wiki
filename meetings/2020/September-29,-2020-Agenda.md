@@ -55,9 +55,16 @@ FYI:
 * [How to add the Open In Codepen button to an example page · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page)
 * May want to include codepen changes in in-flight PRs to existing examples. If so, move appropriate card in the [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
 
+
+### Keyboard nav among sections
+
+Start at 11:35 - 15 minutes
+
+[Develop example of window splitter design pattern · Issue #130 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/130#issuecomment-700278041)
+
 ### Review open pull requests 
 
-Start at 11:35 -- 25 minutes
+Start at 11:50 -- 10 minutes
 
 Proposed top priorities for review process this week:
 1. [Update menubutton examples: High Contrast Support and APG Coding Practices by jongund · Pull Request #1401](https://github.com/w3c/aria-practices/pull/1401)
