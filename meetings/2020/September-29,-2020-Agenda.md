@@ -1,4 +1,4 @@
-## Draft Agenda for September 29, 2020
+## Agenda for September 29, 2020
 
 ### Setup and review agenda
 
@@ -13,26 +13,26 @@ Start at 11:04 -- 1 minute
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 
-### APG examples code review update
+### Update on APG examples code review documentation
 
 Start at 11:05 - 5 minutes
 
-Finishing our code guide:
+Updating  our code guide:
 * Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
 * [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
 
-### Site navigation systems (menus) plan
+### Status of 1.2 release 1
 
-Start at 11:10 - 15 minutes
+Start at 11:10 - 10 minutes
 
-Discuss next step in plan to resolve [Issue 89: Draft site navigation guidance section that addresses choosing among structures, disclosures, menus, grids, toolbars, trees, etc.](https://github.com/w3c/aria-practices/issues/89)
-* [Revise Navigation Tree Example to match Disclosure Navigation Example · Issue #1526 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1526)
+* [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-### Infrastructure changes
 
-Start at 11:25 - 10 minutes
+### Update on infrastructure changes
+
+Start at 11:20 - 10 minutes
 
 * [How to add the Open In Codepen button to an example page · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page)
 * May want to include codepen changes in in-flight PRs to existing examples. If so, move appropriate card in the [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
@@ -50,8 +50,8 @@ Proposed top priorities for review process this week:
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2020/09/15-aria-apg-minutes.html)
-* [Prior Meeting (September 1) Minutes](https://www.w3.org/2020/09/01-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2020/09/29-aria-apg-minutes.html)
+* [Prior Meeting (September 15) Minutes](https://www.w3.org/2020/09/15-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
