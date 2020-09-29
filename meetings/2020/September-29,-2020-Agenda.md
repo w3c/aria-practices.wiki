@@ -12,16 +12,13 @@ Start at 11:04 -- 1 minute
 * Any topic requests for future agendas?
 * Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-
-### Update on APG examples code review documentation
+### TPAC meeting on APG Redesign
 
 Start at 11:05 - 5 minutes
 
-Updating  our code guide:
-* Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
-* [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
-* [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
-
+* Thursday Oct 15, 8:00 AM Pacific for 1 hour 45 minutes.
+* ARIA WG and Education and Outreach WG
+* [WAI/ARIA APG Redesign/ - W3C Wiki](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign)
 
 ### Status of 1.2 release 1
 
@@ -29,10 +26,19 @@ Start at 11:10 - 10 minutes
 
 * [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
+### Update on APG examples code review documentation
+
+Start at 11:20 - 5 minutes
+
+Updating  our code guide:
+* Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
+* [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
+* [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
+
 
 ### Update on infrastructure changes
 
-Start at 11:20 - 10 minutes
+Start at 11:25 - 10 minutes
 
 * [How to add the Open In Codepen button to an example page · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page)
 * May want to include codepen changes in in-flight PRs to existing examples. If so, move appropriate card in the [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
