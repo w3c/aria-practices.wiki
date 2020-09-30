@@ -1,5 +1,9 @@
 ## 2020 Meetings
 
+### October 2020 Meetings
+
+* [[October-13,-2020-Agenda]]
+
 ### September 2020 Meetings
 
 * [[September 29, 2020 Agenda]]
