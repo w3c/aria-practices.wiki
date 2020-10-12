@@ -35,6 +35,10 @@ Updating  our code guide:
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
 * [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
+Related pull requests needing review from Jon and Sarah:
+* Note: these will impact open PRs. However, errors should be able to be fixed automatically.
+* [Infrastructure: Add Prettier Stylelint config by nschonni · Pull Request #1554 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1554)
+* [Infrastructure: Add Prettier ESLint config by nschonni · Pull Request #1553 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1553)
 
 ### Update on infrastructure changes
 
@@ -42,14 +46,13 @@ Start at 11:20 - 5 minutes
 
 Completed so far:
 * Support for Codepen button
-* Using GitHub Action for regression test, ESLint, Stylelint, and deploy
+* Using GitHub Action for regression test, ESLint, Stylelint, cspell, and deploy
 * Regression coverage report now showing in a PR comment
 * Fixed Dependabot
 
 WIP:
-* Make spelling a failing check? [Infrastructure: Convert spellcheck to GitHub Action by nschonni · Pull Request #1520 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1520)
+* Valerie addressed Jon's feedback about CSS  loading - [Add codepen button to examples - part 1! by spectranaut · Pull Request #1532 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1532#issuecomment-700719169)
 * Need review - [Codepen button should show only when resources loaded by spectranaut · Pull Request #1533 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1533)
-* CSS feedback from Jon - [Add codepen button to examples - part 1! by spectranaut · Pull Request #1532 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1532#issuecomment-700719169)
 * CI for examples/index.html syncing, swwitch HTML linting to GitHub Actions
 
 FYI:
