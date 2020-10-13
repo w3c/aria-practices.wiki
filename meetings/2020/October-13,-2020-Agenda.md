@@ -32,7 +32,7 @@ Quick summary of what we have remaining:
 * Three items are still work in progress:
    * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
    * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
-   ** Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
+   * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 
 ### Update on APG examples code review documentation
 
@@ -50,7 +50,7 @@ Related pull requests needing review from Jon and Sarah:
 
 ### Update on infrastructure changes
 
-Start at 11:20 - 7 minutes
+Start at 11:18 - 7 minutes
 
 Completed so far:
 * Support for Codepen button implemented in template; implementing support on example pages is WIP.
@@ -88,19 +88,21 @@ Start at 11:35 -- 10 minutes
 
 [Listbox Example with Grouped Options: Apply aria-hidden to option group label by WilcoFiers · Pull Request #1528 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1528#pullrequestreview-499600875)
 
+Discussion:
 * PR proposes using aria-hidden to hide the content that is referenced by aria-labelledby  to generate the option group label
-* Objective is to avoid rendering labeling content in the option list, reducing screen reader verbosity
+* Objective of PR is to avoid rendering labeling content in the option list, reducing screen reader verbosity
 * We have lots of patterns that use aria-labelledby
 * Same idea came up when writing accessible naming section
 * We have not previously supported using aria-hidden to do this
-* Using aria-hidden to hide visible text is a risky practice, and it    is problematic for sighted assistive tech users
-* Consensus?
+* Rationale: Using aria-hidden to hide visible text is a risky practice, and it    is problematic for sighted assistive tech users
+* Should we close this PR without merging with    this rationale?
 
 ### Navigation tree view revisions
 
 Start at 11:45 - 10 minutes
 
-[Update tree nav by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
+* Preview proposed new [Navigation Treeview Example Using Computed Properties](https://raw.githack.com/w3c/aria-practices/update-tree-nav/examples/treeview/treeview-navigation.html#home)
+* PR: [Update tree nav by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 
 ### Open open pull requests requiring review!
 
