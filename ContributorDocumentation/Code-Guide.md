@@ -687,263 +687,217 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 <div class="col">
 
-### Basic Pattern 
+### General Code Style & Syntax
 
-The following is a basic proptotype pattern used in many of the ARIA APG examples.
-A class name similar to he widget name is used to identify the root node of the widget for initialization.
+Please refer to the [AirBnB Javascript Style Guide](https://github.com/airbnb/javascript) for all basic javascript syntax and code style rules.
 
-</div>
+### Function Naming
 
-<div class="col">
+1. Functions that **return booleans** should be prefixed with `is`, `has`, `are` or similar keywords distinguish the return value, (e.g: `isVisible`, `areEqual`, `hasEncryption`).
+  ```js
+  function isVisible(element) {
+    return element.classList.contains('open');
+  }
 
-<figure class="highlight">
+  function areEqual(a, b) {
+    // function logic
+    return a === b;
+  }
 
-```
+  function hasEncryption() {
+    // function logic
+    return encryption === true;
+  }
+  ```
+1. Functions that **return HTML snippets** should be prefixed with `render`, for example:
+  ```js
+  function renderButton(label) {
+    return `<button type="button">${label}</button>`;
+  }
+  ```
+1. Functions that are intended to be **event handlers** should be prefixed with `on`, e.g. `onKeyDown`. If the event handler is specifically for one element within a complex widget, include the element name as well: `onButtonClick`.
+  ```js
+  mainEl.addEventListener('click', onClick);
+  buttonEl.addEventListener('click', onButtonClick);
+  listboxEl.addEventListener('keydown', onListboxKeyDown);
+  ```
+1. Functions that **mutate state** should be prefixed with `update`, or a verb that describes the state change. The full function name should be in the format of "verb + name of state" For example, `openListbox` or `updateFilterString`.
+  ```js
+  function openListbox() {
+    this.listbox.open = true;
+  }
+
+  function updateFilterString(value) {
+    this.filterString = value;
+  }
+
+  function updateActiveOption(index) {
+    this.activeOption = index;
+  }
+  ```
+1. Be specific when naming functions so that whenever possible, the function name is descriptive on its own without needing additional comments to clarify. Prefixing function names with verbs is a good practice.
+	```diff
+	- function buttonLabel(label) {
+	-	...
+	- }
+	+ function applyButtonLabel(label) {
+	+	...
+	+ }
+	```
+
+### Function Design
+
+Ideally functions should be single-purpose, short, and avoid side effects. The goal is to write functions that are easy to read, test, and refactor.
+
+1. **Pure functions and side effects**: whenever possible, computation and logic should be handled in [pure functions](https://scotch.io/tutorials/wielding-pure-functions-in-javascript-and-function-composition), or functions that do not depend on or mutate external state. Functions that do modify external state should follow an `update*` naming convention as described in the "Function Naming" section.
+  
+  For example, combobox logic to filter options as a user types could be split out as follows:
+  ```diff
+	- function onInput(event) {
+	-	  // logic here to get an array of filtered options based on event.target.value and this.options
+  -	  const filteredOptions = result;
+  -
+  -   // logic here to update internal state and the DOM, e.g.:
+  -   this.options = filteredOptions;
+  -   this.listboxEl.innerHTML = '';
+  -   filteredOptions.forEach((option) => {
+  -     // etc
+  -     this.listboxEl.appendChild(newOptionEl);
+  -   });
+  - }
+	+ function onInput(event) {
+	+	  const filteredOptions = this.filterOptions(event.target.value, this.options);
+  +   this.updateOptions(filteredOptions);
+	+ }
+  +
+  + function filterOptions(filterString, optionArray) {
+	+	  // logic here to do actual filtering
+  +   // this is the "pure" function
+  +   return result;
+	+ }
+  +
+  + function updateOptions(optionArray) {
+	+	  this.options = filteredOptions;
+  +   // optionally split this logic into a renderListbox() function
+  +   // this makes sense to split out if there are any other actions that would result in updating the listbox HTML without also updating this.options
+  +   this.listboxEl.innerHTML = '';
+  +   filteredOptions.forEach((option) => {
+  +     // etc
+  +     this.listboxEl.appendChild(newOptionEl);
+  +   });
+	+ }
+	```
+1. **Single-purpose functions**: avoid double-barrelled functions, for example `setFocusAndDoStuff()`. Calling `setFocus()` and `doStuff()` makes the logic for each step easier to read and understand. Ideally this also makes them easier to name and potentially refactor.
+  ```diff
+  - function onOptionClick(event) {
+	-	  this.closeListboxAndUpdateValue(event.target.innerText);
+  - }
+  -
+  - function closeListboxAndUpdateValue(newValue) {
+	-	  // logic here to update listbox state
+  -   // ...
+  -
+  -   // logic here to update the listbox value
+  -   buttonEl.innerText = newValue;
+  - }
+	+ function onOptionClick(event) {
+	+	  this.closeListbox();
+  +   this.updateValue(event.target.innerText);
+	+ }
+  +
+  + function closeListbox(event) {
+	+	  // logic here to update listbox state
+  +   // ...
+	+ }
+  +
+  + function updateValue(event) {
+	+	  // logic here to update the listbox value
+  +   buttonEl.innerText = newValue;
+	+ }
+  ```
+1. Avoid nested conditionals and ternaries
+  ```diff
+  - function getResult() {
+  -   let result;
+  -   if (A) {
+  -     result = resultA();
+  -	  } else {
+  -     if (B) {
+  -       result = resultB();
+  -     } else {
+  -       if (C) {
+  -         result = resultC();
+  -       } else {
+  -         result = resultD();
+  -       }
+  -     }
+  -   }
+  -   return result;
+  - }
+  -
+  + function getResult() {
+  +   if (A) return resultA();
+  +   if (B) return resultB();
+  +   if (C) return resultC();
+  +   return resultD();
+  + }
+  ```
+
+### Widget Structure
+
+When writing the javascript for a new widget, there are certain guidelines for code organization and structure to maintain consistency with other APG widgets.
+
+1. Widgets should be defined as classes, with one class per widget.
+1. Internal variables and functions should be in the following order within the widget class, and sorted alphabetically:
+  1. Constructor function
+    1. Properties
+    1. State variables
+  1. All other functions
+1. Widgets should not be written to expose any of their internal state variables or functions. Communication should be done through emmitting events and handling property updates.
+1. Here is a basic skeleton for creating a new widget class:
+```js
 /*
 *   This content is licensed according to the W3C Software License at
 *   https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document
-*
-*   File:   widget-xyz.js
-*
-*   Desc:   Creates a widget XYZ
 */
 
 'use strict';
 
-var WidgetXYZ = function (domNode) {
+class Cat {
+  constructor(el, name) {
+    // properties
+    this.el = el;
+    this.name = name;
 
-  this.domNode = domNode;
-
-  ......
-};
-
-WidgetXYZ.prototype.init = function() {
-
-  ............
-
-};
-
-WidgetXYZ.prototype.method = function (param) {
-
-  ..................
-
-};
-
-
-// Menu event handlers
-
-WidgetXYZ.prototype.handleKeydown = function (event) {
-  var tgt = event.currentTarget,
-    key = event.key,
-    flag = false;
-
-  switch (key) {
-    case ' ':
-    case 'Enter':
-      .....
-      flag = true;
-     break;
-
-    case 'Esc':
-    case 'Escape':
-      .....
-        flag = true;
-      break;
-
-    default:
-      break;
+    // states
+    this.isPurring = false;
+    this.isSleeping = false;
   }
 
-  if (flag) {
-    event.stopPropagation();
-    event.preventDefault();
+  onPet(event) {
+    // etc
   }
-};
 
-WidgetXYZ.prototype.handleClick = function (event) {
-  var tgt = event.currentTarget;
-
-  ..........
-
-  event.stopPropagation();
-  event.preventDefault();
-};
-
-
-// Initialize WidgetXYZ
-
-window.addEventListener('load', function () {
-  var widgets = document.querySelectorAll('.widget-xyz');
-  for(var i=0; i < widgets.length; i++) {
-    var widget = new WidgetXYZ(widgets[i]);
-    widget.init();
+  renderCat() {
+    // create DOM
+    // attach event handlers
+    // etc.
   }
-});
+
+  updatePurring(purring) {
+    this.isPurring = true;
+  }
+
+  // etc.
+}
 ```
 
-</figure>
+### Comments
 
-</div>
-
-</div>
-
-
-
-### Syntax
-
-*   Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
-*   Do not rely on semi-colon insertion. They may be optional in many places, but your code is more error prone without it.
-*   Add one space between function keyword and opening parentheses – this helps to distinguish between a function call (which have no space) and a function declaration / expression.
-*   Add commas to the end of the line in lists and object literals, not at the beginning.
-
-</div>
-
-<div class="col">
-
-<figure class="highlight">
-
-    /* Good example */
-    function () {
-      var foo,
-          bar,
-          baz = {
-            one: 1,
-            two: 2
-          };
-    }
-
-    /* Bad example */
-    function (){
-      var foo
-        , bar
-        , baz =
-          { one: 1
-          , two: 2
-        }
-    }
-
-</figure>
-
-</div>
-
-</div>
-
-<div class="section" id="javascript-brace">
-
-<div class="col">
-
-### Brace style
-
-Use K&R 1TBS variant positioning of braces, except for not using a cuddled else (similar to Stroustrup style)
-
-*   Place opening brace is on the same line as the function or control statement.
-*   Include one space before the opening brace of blocks for legibility.
-*   Place closing braces of blocks on a new line.
-
-</div>
-
-<div class="col">
-
-<figure class="highlight">
-
-    /* Good example */
-    function () {
-    }
-
-    if (foo) {
-      bar();
-    }
-    else {
-      baz();
-    }
-
-    while (foo) {
-      bar()
-    }
-
-    /* Bad example */
-    function ()
-    {
-    }
-
-    function (){
-    }
-
-    if (foo) bar();
-
-    if (foo) {
-      bar();
-    } else {
-      baz();
-    }
-
-    while (foo)
-      bar();
-
-</figure>
-
-</div>
-
-</div>
-
-<div class="section" id="javascript-variables">
-
-<div class="col">
-
-### Variables
-
-*   Variables must be defined, but not neccesarily assigned at the top of the function.
-*   Either combined or separate var statements are acceptable
-
-</div>
-
-<div class="col">
-
-<figure class="highlight">
-
-    /* Good example */
-    function () {
-      var foo = 'foo',
-          bar 'bar',
-          baz;
-      var quz;
-    }
-
-    /* Bad example */
-    function () {
-      var foo = 'foo';
-
-      if (foo === 'foo') {
-        var bar = 'bar';
-      }
-      else {
-        var bar = 'baz';
-      }
-    }
-
-</figure>
-
-</div>
-
-</div>
-
-<div class="section" id="css-editor-prefs">
-
-<div class="col">
-
-### Editor preferences
-
-Set your editor to the following settings to avoid common code inconsistencies and dirty diffs:
-
-*   Use soft-tabs set to two spaces.
-*   Trim trailing white space on save.
-*   Set encoding to UTF-8.
-*   Add new line at end of files.
-
-Consider documenting and applying these preferences to your project's `.editorconfig` file. For an example, see [the one in Bootstrap](https://github.com/twbs/bootstrap/blob/master/.editorconfig). Learn more [about EditorConfig](http://editorconfig.org).
-
-</div>
-
+1. Refer to the [AirBnB comment styles](https://github.com/airbnb/javascript#comments) for comment formatting.
+1. Avoid adding comments that just duplicate information in a function name or variable name.
+1. Comments should not explain "what" something is doing, but rather the "why".
+1. JSDoc comments are not needed
 </div>
 
 <footer class="footer">
