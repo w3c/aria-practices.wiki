@@ -1,4 +1,21 @@
-This page is an overview of the infrastructure used to maintain the health of this repository. 
+This page is an overview of the infrastructure used to maintain the health of this repository. If you are a new contributor, you mostly need to know the following:
+
+1. We have a JavaScript, CSS and HTML linters and a spellcheck that we use to gain consistence in coding style across the repository. These linters are run in multiple places:
+    1. **Continuous Integration** These linters are run as part of our continuous integration in a github action.
+    2. **Local Development** These linters can be run locally as you work with the following commands (see package.json if these change):
+         1. `npm run lint       # Runs all linters`
+         2. `npm run lint:css   # Runs the CSS linter`
+         3. `npm run lint:js    # Runs the JS linter`
+         4. `npm run lint:html  # Runs the HTML linter`
+         5. `npm run lint:spelling # Runs spell check`
+         6. `npm run lint:fix   # Runs JS and CSS linter to fix any automatically fixable mistakes 
+    3. **Commit hooks** The CSS and JS linters are also run with "--fix" as part of a "pre-commit" hook. The fix flag will fix anything that can be automatically fixed. The fixes will be automatically fixed and the changes added to your commit, so you might see different spacing or formatting in your commit than you added.
+
+2. We have regression tests for the example widgets on the "example" pages. These regression tests only when you make a change to a file in the `examples/` or `tests/` directory. They are run the following places:
+     1. **Continuous Integration** These regression tests are run as part of the continuous integration in a github action. Note: there is an occasional failure in the regression tests from "webdriver". If you see a "webdriver" related error, the tests should just be re-triggered by an admin.
+     2. **Local development** You can run the regression tests locally with the following command:
+          1. `npm run regression`
+
 
 # Commit hooks
 
