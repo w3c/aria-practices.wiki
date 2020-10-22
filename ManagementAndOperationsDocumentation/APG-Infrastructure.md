@@ -1,12 +1,18 @@
 This page is an overview of the infrastructure used to maintain the health of this repository. 
 
+# Commit hooks
+
+**TODO: Outline the use of git hooks**
+
 # Github Apps
 
-## Greenkeeper
-The Greenkeeper app is enable on this repository to update npm dependencies. You can read about how it works in the [initial PR enabling Greenkeeper](https://github.com/w3c/aria-practices/pull/1103). In summary: if a npm dependency has a new release, then Greenkeeper will open a PR with the bump version number in [package.json](https://github.com/w3c/aria-practices/blob/master/package.json). This will trigger all tests to run. It's possible the version bump of a dependency will introduce a breaking change which will have to be investigated and fixed manually.
+## Dependabot
+The dependabot app is enable on this repository to update npm dependencies. 
 
 ## Travis
 Travis is used for continuous testing on this repository. Travis jobs are configured in [.travis.yaml](https://github.com/w3c/aria-practices/blob/master/.travis.yml).
+
+**TO DO: We are moving from Travis to using github checks.**
 
 ## Preview Bot
 [Preview bot](https://github.com/tobie/pr-preview) will produce a link to the new specification and a diff between the new and old specification on PRs that edit the spec. It then edits the PR description to add these links.
