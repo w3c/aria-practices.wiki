@@ -16,6 +16,9 @@ This page is an overview of the infrastructure used to maintain the health of th
      2. **Local development** You can run the regression tests locally with the following command:
           1. `npm run regression`
 
+3. We have a PR previewer that will run when you are editing the specification page OR and example page. The PR previewer will host your PR and add a link that looks like "Preview | Diff" to your PR's description. You can edit this link to point to the part of the aria practices document that you edited in your PR.
+
+TODO: Add links to the appropriate sections ^
 
 # Commit hooks
 
