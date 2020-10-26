@@ -16,17 +16,17 @@ Start at 11:04 -- 1 minute
 Start at 11:05 - 5 minutes
 
 Quick summary of what we have remaining to finish in November:
-* 5 items have work in progress:
-   * Menu button improvements: Review in progress
-   * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
-   * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
-   * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
-   * Matt: Change log section of appendix and supporting wiki page
+* Menu button improvements: Review in progress
+* Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
+* Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
+* Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
+* Matt: Change log section of appendix and supporting wiki page
 
 Other changes that might be included:
 * Slider improvements
 
-   For reference:
+For reference:
+* [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
 * [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 ### Wrap up Menu Button Improvements
