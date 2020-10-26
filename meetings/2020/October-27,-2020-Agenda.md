@@ -1,4 +1,4 @@
-## Agenda Draft for October 27, 2020
+## Agenda for October 27, 2020
 
 ### Setup and review agenda
 
@@ -11,9 +11,9 @@ Start at 11:04 -- 1 minute
 * Next meeting: November 10, 2020
 * Any topic requests for future agendas?
 
-### Status of 1.2 release 1
+### Overall Status of 1.2 release 1
 
-Start at 11:08 - 3 minutes
+Start at 11:05 - 3 minutes
 
 Quick summary of what we have remaining:
 * [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
@@ -22,22 +22,42 @@ Quick summary of what we have remaining:
    * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
    * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
    * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
+   
+### Wrap up Menu Button Improvements
+
+Start at 11:55 -- 5 minutes
+
+* [Update menubutton examples: High Contrast Support and APG Coding Practices by jongund · Pull Request #1401](https://github.com/w3c/aria-practices/pull/1401)
+         * Rewording of HCM focus indicator documentation (see comment from Matt)
+
+### Slider Example Improvements
+
+[Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
 
 ### Navigation tree view revisions
 
-Start at 11:45 - 10 minutes
+Start at 11:08 - 12 minutes
 
 * Preview proposed new [Navigation Treeview Example Using Computed Properties](https://raw.githack.com/w3c/aria-practices/update-tree-nav/examples/treeview/treeview-navigation.html#home)
 * PR: [Update tree nav by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 
 ### Wrapping up  APG examples code review documentation
 
-Start at 11:11 - 7 minutes
+Start at 11:11 - 5 minutes
 
 Updating  our code guide:
 * Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
 * [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
+
+### Planning Next priorities
+
+* ARIA 1.3 support
+* Navigation systems
+* Coverage
+* Code quality
+* Mobile support
+* Redesign project
 
 ### APG Redesign Project Update
 
@@ -46,17 +66,6 @@ Start at 11:05 - 3 minutes
 * Overview: [WAI/ARIA APG Redesign/ - W3C Wiki](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign)
 * October 15 meeting summary
 
-### Open open pull requests requiring review!
-
-Start at 11:55 -- 5 minutes
-
-1. [Update menubutton examples: High Contrast Support and APG Coding Practices by jongund · Pull Request #1401](https://github.com/w3c/aria-practices/pull/1401)
-   * Done but need:
-   * Approving review from Mark about button border changes in HCM
-   * Rewording of HCM focus indicator documentation (see comment from Matt)
-2. [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
-
-[APG open pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+)
 
 ## Meeting Resources
 
