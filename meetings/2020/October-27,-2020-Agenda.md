@@ -10,14 +10,6 @@ Start at 11:04 -- 1 minute
 
 * Next meeting: November 10, 2020
 * Any topic requests for future agendas?
-* Priorities: [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
-
-### APG Redesign Project Update
-
-Start at 11:05 - 3 minutes
-
-* Overview: [WAI/ARIA APG Redesign/ - W3C Wiki](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign)
-* October 15 meeting summary
 
 ### Status of 1.2 release 1
 
@@ -31,7 +23,14 @@ Quick summary of what we have remaining:
    * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
    * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 
-### Update on APG examples code review documentation
+### Navigation tree view revisions
+
+Start at 11:45 - 10 minutes
+
+* Preview proposed new [Navigation Treeview Example Using Computed Properties](https://raw.githack.com/w3c/aria-practices/update-tree-nav/examples/treeview/treeview-navigation.html#home)
+* PR: [Update tree nav by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
+
+### Wrapping up  APG examples code review documentation
 
 Start at 11:11 - 7 minutes
 
@@ -40,27 +39,12 @@ Updating  our code guide:
 * [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
 * [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
 
-Related pull requests needing review from Jon and Sarah:
-* Note: these will impact open PRs. However, errors should be able to be fixed automatically.
-* [Infrastructure: Add Prettier Stylelint config by nschonni · Pull Request #1554 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1554)
-* [Infrastructure: Add Prettier ESLint config by nschonni · Pull Request #1553 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1553)
+### APG Redesign Project Update
 
-### Update on infrastructure changes
+Start at 11:05 - 3 minutes
 
-Start at 11:18 - 7 minutes
-
-
-WIP:
-* **Need review!** [Codepen button should show only when resources loaded by spectranaut · Pull Request #1533 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1533)
-* CI for examples/index.html syncing; not yet sure about approach
-
-   
-### Navigation tree view revisions
-
-Start at 11:45 - 10 minutes
-
-* Preview proposed new [Navigation Treeview Example Using Computed Properties](https://raw.githack.com/w3c/aria-practices/update-tree-nav/examples/treeview/treeview-navigation.html#home)
-* PR: [Update tree nav by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
+* Overview: [WAI/ARIA APG Redesign/ - W3C Wiki](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign)
+* October 15 meeting summary
 
 ### Open open pull requests requiring review!
 
