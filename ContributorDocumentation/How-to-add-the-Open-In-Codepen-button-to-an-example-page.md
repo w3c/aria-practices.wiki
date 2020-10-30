@@ -14,7 +14,7 @@ The `js/example.js` API is documented in the [source code](https://github.com/w3
    - If the page has only one example, wrap the `h2` header with text "Example" in a div with class `example-header`
    - If the page has more than one example, wrap the `h3` that head the beginning of each separate example widget in a div with class `example-header`.
 
-2. Add an id to an element that contains a  list of links to all the relevant JS and CSS files for each example. This is usually a `ul` element under the `Javascript and CSS Source Code` section.
+2. Add an id to an element that contains a list of links to all the relevant JS and CSS files for each example. This is usually a `ul` element under the `Javascript and CSS Source Code` section. If the page has only one example, use `id="css_js_files"` for consistency.
 
 3. For each example, there should be a script tag with a `sourceCode.add` function call with two positional arguments. Add a third and fourth positional argument:
    - Third argument: ID of header element under which the "Open in Codepen" button belongs (usually `h2` or `h3` with the word 'Example').
