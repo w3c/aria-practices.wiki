@@ -58,7 +58,9 @@ To run a sub set of tests, you can match on keywords in the test files:
 
     $ npm run regression -- --match "*treeview-1a*"
 
-NOTE: In this example any test file with the string "treeview-1a" will be run.  If you want to run a specific test file, make sure you have a unique text string in that file to match on, that is not in the other test files.  For example, using role names like "button" or "grid" will match multiple test files.
+NOTE: In this example any test file with the string "treeview-1a" will be run.  For example, using role names like "button" or "grid" will match multiple test files. If you want to run a single file you can specify the file specificially like this:
+
+    $ npm run regression -- test/tests/treeview_treeview-2a.js
 
 By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests (delays can be added by editing the asynchonous test function bodies with `await new Promise((resolve) => setTimeout(resolve, 1000))` at appropriate points in code execution). If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI environment variable.
 
