@@ -12,6 +12,7 @@
     * [[How to Write Regression Tests|Regression-Tests-for-APG-Example-Pages]]
     * [[Submitting Pull Requests|Submitting-Pull-Requests]]  
     * [[Git Remote Configuration|Git-Remote-Configuration]]  
+    * [[APG Repository Infrastructure|APG-Infrastructure]]
 * [[Meetings|Meetings]]
 * [[Management and Operations Documentation|Management-and-Operations-Documentation]]
 * [[Publication Change Logs|Authoring-Practices-Change-Logs]]
