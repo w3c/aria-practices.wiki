@@ -1,4 +1,4 @@
-## Agenda  for November 17, 2020
+## Agenda Draft for November 17, 2020
 
 ### Setup and review agenda
 
