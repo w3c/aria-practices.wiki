@@ -4,7 +4,7 @@
 
 # APG Coding standards
 
-Standards for developing contributiong HTML, CSS, and JavaScript to W3 WAI-ARIA APG.
+Standards for developing contributing HTML, CSS, and JavaScript to W3 WAI-ARIA APG.
 
 </div>
 
@@ -53,9 +53,11 @@ Standards for developing contributiong HTML, CSS, and JavaScript to W3 WAI-ARIA 
 
 #### [JavaScript](#javascript)
 
-*   [JavaScript syntax](#javascript-syntax)
-*   [Brace style](#javascript-brace)
-*   [Variables](#javascript-variables)
+*   [JavaScript style & syntax](#javascript-syntax)
+*   [Function Naming](#javascript-naming)
+*   [Function Design](#javascript-design)
+*   [Widget Structure](#javascript-structure)
+*   [Comments](#javascript-comments)
 
 </div>
 
@@ -691,157 +693,177 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 
 Please refer to the [AirBnB Javascript Style Guide](https://github.com/airbnb/javascript) for all basic javascript syntax and code style rules.
 
+</div>
+</div>
+
+<div class="section" id="javascript-naming">
+<div class="col">
+
 ### Function Naming
 
 1. Functions that **return booleans** should be prefixed with `is`, `has`, `are` or similar keywords distinguish the return value, (e.g: `isVisible`, `areEqual`, `hasEncryption`).
-  ```js
-  function isVisible(element) {
-    return element.classList.contains('open');
-  }
 
-  function areEqual(a, b) {
-    // function logic
-    return a === b;
-  }
+      ```js
+      function isVisible(element) {
+        return element.classList.contains('open');
+      }
 
-  function hasEncryption() {
-    // function logic
-    return encryption === true;
-  }
-  ```
+      function areEqual(a, b) {
+        // function logic
+        return a === b;
+      }
+
+      function hasEncryption() {
+        // function logic
+        return encryption === true;
+      }
+      ```
+  
 1. Functions that **return HTML snippets** should be prefixed with `render`, for example:
-  ```js
-  function renderButton(label) {
-    return `<button type="button">${label}</button>`;
-  }
-  ```
+
+      ```js
+      function renderButton(label) {
+        return `<button type="button">${label}</button>`;
+      }
+      ```
+  
 1. Functions that are intended to be **event handlers** should be prefixed with `on`, e.g. `onKeyDown`. If the event handler is specifically for one element within a complex widget, include the element name as well: `onButtonClick`.
-  ```js
-  mainEl.addEventListener('click', onClick);
-  buttonEl.addEventListener('click', onButtonClick);
-  listboxEl.addEventListener('keydown', onListboxKeyDown);
-  ```
+
+      ```js
+      mainEl.addEventListener('click', onClick);
+      buttonEl.addEventListener('click', onButtonClick);
+      listboxEl.addEventListener('keydown', onListboxKeyDown);
+      ```
+
 1. Functions that **mutate state** should be prefixed with `update`, or a verb that describes the state change. The full function name should be in the format of "verb + name of state" For example, `openListbox` or `updateFilterString`.
-  ```js
-  function openListbox() {
-    this.listbox.open = true;
-  }
 
-  function updateFilterString(value) {
-    this.filterString = value;
-  }
+      ```js
+      function openListbox() {
+        this.listbox.open = true;
+      }
 
-  function updateActiveOption(index) {
-    this.activeOption = index;
-  }
-  ```
+      function updateFilterString(value) {
+        this.filterString = value;
+      }
+
+      function updateActiveOption(index) {
+        this.activeOption = index;
+      }
+      ```
+
 1. Be specific when naming functions so that whenever possible, the function name is descriptive on its own without needing additional comments to clarify. Prefixing function names with verbs is a good practice.
-	```diff
-	- function buttonLabel(label) {
-	-	...
-	- }
-	+ function applyButtonLabel(label) {
-	+	...
-	+ }
-	```
+
+      ```diff
+      - function buttonLabel(label) {
+      -	...
+      - }
+      + function applyButtonLabel(label) {
+      +	...
+      + }
+      ```
 
 ### Function Design
 
 Ideally functions should be single-purpose, short, and avoid side effects. The goal is to write functions that are easy to read, test, and refactor.
 
 1. **Pure functions and side effects**: whenever possible, computation and logic should be handled in [pure functions](https://scotch.io/tutorials/wielding-pure-functions-in-javascript-and-function-composition), or functions that do not depend on or mutate external state. Functions that do modify external state should follow an `update*` naming convention as described in the "Function Naming" section.
-  
+    
   For example, combobox logic to filter options as a user types could be split out as follows:
-  ```diff
-	- function onInput(event) {
-	-	  // logic here to get an array of filtered options based on event.target.value and this.options
-  -	  const filteredOptions = result;
-  -
-  -   // logic here to update internal state and the DOM, e.g.:
-  -   this.options = filteredOptions;
-  -   this.listboxEl.innerHTML = '';
-  -   filteredOptions.forEach((option) => {
-  -     // etc
-  -     this.listboxEl.appendChild(newOptionEl);
-  -   });
-  - }
-	+ function onInput(event) {
-	+	  const filteredOptions = this.filterOptions(event.target.value, this.options);
-  +   this.updateOptions(filteredOptions);
-	+ }
-  +
-  + function filterOptions(filterString, optionArray) {
-	+	  // logic here to do actual filtering
-  +   // this is the "pure" function
-  +   return result;
-	+ }
-  +
-  + function updateOptions(optionArray) {
-	+	  this.options = filteredOptions;
-  +   // optionally split this logic into a renderListbox() function
-  +   // this makes sense to split out if there are any other actions that would result in updating the listbox HTML without also updating this.options
-  +   this.listboxEl.innerHTML = '';
-  +   filteredOptions.forEach((option) => {
-  +     // etc
-  +     this.listboxEl.appendChild(newOptionEl);
-  +   });
-	+ }
-	```
+
+      ```diff
+      - function onInput(event) {
+      -	  // logic here to get an array of filtered options based on event.target.value and this.options
+      -	  const filteredOptions = result;
+      -
+      -   // logic here to update internal state and the DOM, e.g.:
+      -   this.options = filteredOptions;
+      -   this.listboxEl.innerHTML = '';
+      -   filteredOptions.forEach((option) => {
+      -     // etc
+      -     this.listboxEl.appendChild(newOptionEl);
+      -   });
+      - }
+      + function onInput(event) {
+      +	  const filteredOptions = this.filterOptions(event.target.value, this.options);
+      +   this.updateOptions(filteredOptions);
+      + }
+      +
+      + function filterOptions(filterString, optionArray) {
+      +	  // logic here to do actual filtering
+      +   // this is the "pure" function
+      +   return result;
+      + }
+      +
+      + function updateOptions(optionArray) {
+      +	  this.options = filteredOptions;
+      +   // optionally split this logic into a renderListbox() function
+      +   // this makes sense to split out if there are any other actions that would result in updating the listbox HTML without also updating this.options
+      +   this.listboxEl.innerHTML = '';
+      +   filteredOptions.forEach((option) => {
+      +     // etc
+      +     this.listboxEl.appendChild(newOptionEl);
+      +   });
+      + }
+      ```
+    
 1. **Single-purpose functions**: avoid double-barrelled functions, for example `setFocusAndDoStuff()`. Calling `setFocus()` and `doStuff()` makes the logic for each step easier to read and understand. Ideally this also makes them easier to name and potentially refactor.
-  ```diff
-  - function onOptionClick(event) {
-	-	  this.closeListboxAndUpdateValue(event.target.innerText);
-  - }
-  -
-  - function closeListboxAndUpdateValue(newValue) {
-	-	  // logic here to update listbox state
-  -   // ...
-  -
-  -   // logic here to update the listbox value
-  -   buttonEl.innerText = newValue;
-  - }
-	+ function onOptionClick(event) {
-	+	  this.closeListbox();
-  +   this.updateValue(event.target.innerText);
-	+ }
-  +
-  + function closeListbox(event) {
-	+	  // logic here to update listbox state
-  +   // ...
-	+ }
-  +
-  + function updateValue(event) {
-	+	  // logic here to update the listbox value
-  +   buttonEl.innerText = newValue;
-	+ }
-  ```
+
+      ```diff
+      - function onOptionClick(event) {
+      -	  this.closeListboxAndUpdateValue(event.target.innerText);
+      - }
+      -
+      - function closeListboxAndUpdateValue(newValue) {
+      -	  // logic here to update listbox state
+      -   // ...
+      -
+      -   // logic here to update the listbox value
+      -   buttonEl.innerText = newValue;
+      - }
+      + function onOptionClick(event) {
+      +	  this.closeListbox();
+      +   this.updateValue(event.target.innerText);
+      + }
+      +
+      + function closeListbox(event) {
+      +	  // logic here to update listbox state
+      +   // ...
+      + }
+      +
+      + function updateValue(event) {
+      +	  // logic here to update the listbox value
+      +   buttonEl.innerText = newValue;
+      + }
+      ```
+
 1. Avoid nested conditionals and ternaries
-  ```diff
-  - function getResult() {
-  -   let result;
-  -   if (A) {
-  -     result = resultA();
-  -	  } else {
-  -     if (B) {
-  -       result = resultB();
-  -     } else {
-  -       if (C) {
-  -         result = resultC();
-  -       } else {
-  -         result = resultD();
-  -       }
-  -     }
-  -   }
-  -   return result;
-  - }
-  -
-  + function getResult() {
-  +   if (A) return resultA();
-  +   if (B) return resultB();
-  +   if (C) return resultC();
-  +   return resultD();
-  + }
-  ```
+
+      ```diff
+      - function getResult() {
+      -   let result;
+      -   if (A) {
+      -     result = resultA();
+      -	  } else {
+      -     if (B) {
+      -       result = resultB();
+      -     } else {
+      -       if (C) {
+      -         result = resultC();
+      -       } else {
+      -         result = resultD();
+      -       }
+      -     }
+      -   }
+      -   return result;
+      - }
+      -
+      + function getResult() {
+      +   if (A) return resultA();
+      +   if (B) return resultB();
+      +   if (C) return resultC();
+      +   return resultD();
+      + }
+      ```
 
 ### Widget Structure
 
@@ -849,48 +871,49 @@ When writing the javascript for a new widget, there are certain guidelines for c
 
 1. Widgets should be defined as classes, with one class per widget.
 1. Internal variables and functions should be in the following order within the widget class, and sorted alphabetically:
-  1. Constructor function
-    1. Properties
-    1. State variables
-  1. All other functions
+    1. Constructor function
+        1. Properties
+        1. State variables
+    1. All other functions
 1. Widgets should not be written to expose any of their internal state variables or functions. Communication should be done through emmitting events and handling property updates.
 1. Here is a basic skeleton for creating a new widget class:
-```js
-/*
-*   This content is licensed according to the W3C Software License at
-*   https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document
-*/
 
-'use strict';
+      ```js
+      /*
+      *   This content is licensed according to the W3C Software License at
+      *   https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document
+      */
 
-class Cat {
-  constructor(el, name) {
-    // properties
-    this.el = el;
-    this.name = name;
+      'use strict';
 
-    // states
-    this.isPurring = false;
-    this.isSleeping = false;
-  }
+      class Cat {
+        constructor(el, name) {
+          // properties
+          this.el = el;
+          this.name = name;
 
-  onPet(event) {
-    // etc
-  }
+          // states
+          this.isPurring = false;
+          this.isSleeping = false;
+        }
 
-  renderCat() {
-    // create DOM
-    // attach event handlers
-    // etc.
-  }
+        onPet(event) {
+          // etc
+        }
 
-  updatePurring(purring) {
-    this.isPurring = true;
-  }
+        renderCat() {
+          // create DOM
+          // attach event handlers
+          // etc.
+        }
 
-  // etc.
-}
-```
+        updatePurring(purring) {
+          this.isPurring = true;
+        }
+
+        // etc.
+      }
+      ```
 
 ### Comments
 
