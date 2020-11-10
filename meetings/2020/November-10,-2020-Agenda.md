@@ -18,8 +18,8 @@ Start at 11:04 -- 4 minutes
 Start at 11:08 - 12 minutes
 
 Summary of what we have remaining to finish in November:
-* Menu button improvements: Review complete; conflicts to resolve; minor editorial corrections.
 * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
+* Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
 * Matt: Change log section of appendix and supporting wiki page
