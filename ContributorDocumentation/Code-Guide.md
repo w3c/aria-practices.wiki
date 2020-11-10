@@ -53,11 +53,11 @@ Standards for developing contributing HTML, CSS, and JavaScript to W3 WAI-ARIA A
 
 #### [JavaScript](#javascript)
 
-*   [JavaScript style & syntax](#javascript-syntax)
-*   [Function Naming](#javascript-naming)
-*   [Function Design](#javascript-design)
-*   [Widget Structure](#javascript-structure)
-*   [Comments](#javascript-comments)
+*   [JavaScript style & syntax](#general-code-style--syntax)
+*   [Function Naming](#function-naming)
+*   [Function Design](#function-design)
+*   [Widget Structure](#widget-structure)
+*   [Comments](#comments-1)
 
 </div>
 
@@ -766,9 +766,7 @@ Please refer to the [AirBnB Javascript Style Guide](https://github.com/airbnb/ja
 
 Ideally functions should be single-purpose, short, and avoid side effects. The goal is to write functions that are easy to read, test, and refactor.
 
-1. **Pure functions and side effects**: whenever possible, computation and logic should be handled in [pure functions](https://scotch.io/tutorials/wielding-pure-functions-in-javascript-and-function-composition), or functions that do not depend on or mutate external state. Functions that do modify external state should follow an `update*` naming convention as described in the "Function Naming" section.
-    
-  For example, combobox logic to filter options as a user types could be split out as follows:
+1. **Pure functions and side effects**: whenever possible, computation and logic should be handled in [pure functions](https://scotch.io/tutorials/wielding-pure-functions-in-javascript-and-function-composition), or functions that do not depend on or mutate external state. Functions that do modify external state should follow an `update*` naming convention as described in the "Function Naming" section. For example, combobox logic to filter options as a user types could be split out as follows:
 
       ```diff
       - function onInput(event) {
