@@ -17,7 +17,7 @@ Start at 11:04 -- 4 minutes
 
 Start at 11:08 - 12 minutes
 
-Hurray! We've closed [19 pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed++closed%3A2020-10-26..2020-11-11+) since the October 27 meeting, inclding:
+Hurray! We've closed [19 pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed++closed%3A2020-10-26..2020-11-11+) since the October 27 meeting, including:
 * Jon's menu button improvements
 * First 2 batches of codepen buttons on example pages
 * Add title to codepen pages
