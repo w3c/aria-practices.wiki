@@ -1,28 +1,20 @@
-## Agenda Draft for November 17, 2020
+## Agenda  for November 17, 2020
 
 ### Setup and review agenda
 
 Start at 11:00 -- 4 minutes.
 
-### November-December meeting days
+### Next meeting dates
 
-Start at 11:04 -- 4 minutes
+Start at 11:04 -- 1 minute
 
-* If we stay on same bi-weekly cadence, we would:
-   * Skip Nov 24, meet Dec 8, skip Dec 22, meet Jan 5.
-   * Propose we switch weeks to:
-   * Meet Dec 1, meet Dec 15, skip Dec 29, meet Jan 12.   
+* Next meeting: December 1
+* Subsequent meetings: December 15 and Jan 12.
+* No meeting December 29
 
 ### Overall Status of 1.2 release 1
 
-Start at 11:08 - 12 minutes
-
-Hurray! We've closed [19 pull requests](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed++closed%3A2020-10-26..2020-11-11+) since the October 27 meeting, including:
-* Jon's menu button improvements
-* First 2 batches of codepen buttons on example pages
-* Add title to codepen pages
-* A color contrast fix on a grid example  
-* More test additions and improvements
+Start at 11:05 - 10 minutes
 
 Summary of what we have remaining to finish in November:
 * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
@@ -43,30 +35,9 @@ For reference:
 * [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 
-### Wrapping up  APG examples code review documentation
-
-Start at 11:20 - 5 minutes
-
-Updating  our code guide:
-* Work to draft new version in [Issue #1180: Draft guidance on code readability](https://github.com/w3c/aria-practices/issues/1180)
-* [Code review checklist](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Checklist#review-checklist)
-* [Code review  process](https://github.com/w3c/aria-practices/wiki/Pull-Request-Review-Process#code-review)
-
-
-### APG Redesign Project Update and Next Steps
-
-Start at 11:25 - 15 minutes
-
-* Overview: [WAI/ARIA APG Redesign/ - W3C Wiki](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign)
-* October 15 meeting summary
-* Task force: Investigating  options; rescope existing or form new.
-* Step 1: figure out infra for publishing to WAI site.
-* Step 2: Define absolute minimum design and content changes  needed before transitioning to WAI site.
-* Develop transition plan.
-
 ### Planning Next priorities
 
-Start at 11:40 -- 20 minutes
+Start at 11:15 -- 20 minutes
 
 * ARIA 1.3 support
 * Redesign project
