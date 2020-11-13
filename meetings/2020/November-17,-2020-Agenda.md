@@ -12,9 +12,28 @@ Start at 11:04 -- 1 minute
 * Subsequent meetings: December 15 and Jan 12.
 * No meeting December 29
 
-### Overall Status of 1.2 release 1
 
-Start at 11:05 - 20 minutes
+### Planning Next priorities
+
+Start at 11:05 -- 15 minutes
+
+* ARIA 1.3 support
+* Redesign project
+* Navigation systems
+* Coverage
+* Code quality
+* Mobile support
+
+### Measuring success
+
+Start at 11:20 -- 10 minutes
+
+* Discussion of how to better measure task force progress and impact
+* Why measure, what to measure, etc.
+
+### Wrapping up  1.2 release 1
+
+Start at 11:30 - 30 minutes
 
 Review actions to complete 1.2 in November:
 * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
@@ -36,23 +55,6 @@ For reference:
 * [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 
-### Planning Next priorities
-
-Start at 11:25 -- 20 minutes
-
-* ARIA 1.3 support
-* Redesign project
-* Navigation systems
-* Coverage
-* Code quality
-* Mobile support
-
-### Measuring success
-
-Start at 11:45 -- 15 minutes
-
-* Discussion of how to better measure task force progress and impact
-* Why measure, what to measure, etc.
 
 ## Meeting Resources
 
