@@ -14,9 +14,9 @@ Start at 11:04 -- 1 minute
 
 ### Overall Status of 1.2 release 1
 
-Start at 11:05 - 10 minutes
+Start at 11:05 - 20 minutes
 
-Summary of what we have remaining to finish in November:
+Review actions to complete 1.2 in November:
 * Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
@@ -29,6 +29,7 @@ Other changes that might be included:
 * Maybe simple review? [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
 * Jon: [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
 * Jon: [Update menubar navigation example by jongund · Pull Request #1587 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1587)
+* Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
 
 For reference:
 * [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
@@ -37,7 +38,7 @@ For reference:
 
 ### Planning Next priorities
 
-Start at 11:15 -- 20 minutes
+Start at 11:25 -- 20 minutes
 
 * ARIA 1.3 support
 * Redesign project
@@ -46,6 +47,12 @@ Start at 11:15 -- 20 minutes
 * Code quality
 * Mobile support
 
+### Measuring success
+
+Start at 11:45 -- 15 minutes
+
+* Discussion of how to better measure task force progress and impact
+* Why measure, what to measure, etc.
 
 ## Meeting Resources
 
