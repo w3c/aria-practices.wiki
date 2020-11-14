@@ -36,7 +36,7 @@ Start at 11:20 -- 10 minutes
 Start at 11:30 - 30 minutes
 
 Review actions to complete 1.2 in November:
-* Jon: [Issue 1526 to revise Navigation Tree Example to match Disclosure Navigation Example](https://github.com/w3c/aria-practices/issues/1526)
+* Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
