@@ -8,7 +8,7 @@ This page is an overview of the infrastructure used to maintain the health of th
          3. `npm run lint:js`
          4. `npm run lint:html`
          5. `npm run lint:spelling`
-         6. `npm run lint:fix   # Runs JS and CSS linter to fix any automatically fixable mistakes`
+         6. `npm run fix   # Runs JS and CSS linter to fix any automatically fixable mistakes`
     3. **Commit hooks** The CSS and JS linters are also run with "--fix" as part of a "pre-commit" hook. The fix flag will fix anything that can be automatically fixed. The fixes will be automatically fixed and the changes added to your commit, so you might see different spacing or formatting in your commit than you added.
 
 2. We have [regression tests](https://github.com/w3c/aria-practices/wiki/Regression-Tests-for-APG-Example-Pages) for the example widgets on the "example" pages. These regression tests should be run only when you make a change to a file in the `examples/` or `tests/` directory. They are run the following places:
