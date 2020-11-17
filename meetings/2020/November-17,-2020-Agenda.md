@@ -54,6 +54,11 @@ For reference:
 * [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
 * [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
+### Issues to discuss if time permits
+
+* [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
+* [iOS VoiceOver issue in Editable Combobox With List Autocomplete Example · Issue #1619 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1619)
+* [Question : in carousel pattern, use of aria-disabled · Issue #1618 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1618)
 
 
 ## Meeting Resources
