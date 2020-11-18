@@ -14,7 +14,7 @@ Table of Contents
     + [Imports](#imports)
     + [test/util/ assertions](#test-util--assertions)
     + [Writing test/util/ assertions](#writing-test-util--assertions)
-  * [Common mistakes](#common-mistakes)
+  * [Common mistakes](#common-good-code-patterns-and-common-mistakes)
     + [Space key](#space-key)
     + [Omitting `await` when chaining promise-returning methods](#omitting--await--when-chaining-promise-returning-methods)
   * [Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables)](#writing-additional-tests--tests-for-behavior-not-covered-in-the--keyboard--or--attributes--tables-)
@@ -412,7 +412,32 @@ All utility functions count as one assert for `t.plan()` calculations. See the f
 * Assertion util functions should include only one call to `t.pass()` in order for the call to count as one assertion in the calculation of `t.plan()`.
 * Use the native node `assert` library for multiple assertions. All requirements under the section "Declarative test norms (ariaTest)" apply here as well.
 
-## Common mistakes
+## Common good code patterns and common mistakes
+
+### How to write a test that should follow a link
+
+Frequently, APG examples will have links, and we want to test that the appropriate keyboard press (such as 'space' or 'enter') successfully triggers the link.
+
+We should NOT write tests that follow external links. We would like to be able to run the tests without an internet connection, or with a very unreliable one. Originally, tests that include following links result in flaky failures in the CI. They have all been rewritten to follow the following pattern:
+
+```
+const replaceExternalLink = require('../util/replaceExternalLink'); 
+
+// Update url to remove external reference for dependable testing
+const newUrl = t.context.url + '#test-url-change';
+
+// The last positional argument, "index", is necessary if your css selector returns a list, for example, a list of navigational menuitems
+await replaceExternalLink(t, newUrl, ex.menuitemSelector, index);
+
+await openMenu(t);
+await item.sendKeys(Key.ENTER);
+
+t.is(
+  await t.context.session.getCurrentUrl(),
+  newUrl,
+  'Key ENTER on menuitem at index ' + index + 'should active the link'
+);
+```
 
 ### Space key
 
@@ -450,7 +475,7 @@ Sometimes mousing over part of a widget can change the state of the widget in a 
 
 If you want to write a test for regression test for features of the widget that are not described in the example page, you can use the "fake" data-test-id: `test-additional-behavior`. For example, if you want to test the interactions a moused user will perform with the widget, such as a click, you might write the following test.
 
-```
+```javascript
 ariaTest('click opens and closes listbox', exampleFile, 'test-additional-behavior', async (t) => {
   const combobox = await t.context.session.findElement(By.css(ex.comboSelector));
   const listbox = await t.context.session.findElement(By.css(ex.listboxSelector));
