@@ -9,8 +9,7 @@ Start at 11:00 -- 4 minutes.
 Start at 11:04 -- 1 minute
 
 * Next meeting: December 15. (No meeting December 29)
-* Subsequent meetings: Jan 12.
-
+* Subsequent meeting: Jan 12.
 
 ### Wrapping up  1.2 release 1
 
@@ -45,7 +44,7 @@ For reference:
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2020/12/01-aria-apg-minutes.html)
-* [Prior Meeting (November 10) Minutes](https://www.w3.org/2020/11/17-aria-apg-minutes.html)
+* [Prior Meeting (November 17) Minutes](https://www.w3.org/2020/11/17-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
