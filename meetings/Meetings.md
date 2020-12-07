@@ -2,6 +2,7 @@
 
 ### December 2020 Meetings
 
+* [[December 15, 2020 Agenda]]
 * [[December 1, 2020 Agenda]]
 
 ### November 2020 Meetings
