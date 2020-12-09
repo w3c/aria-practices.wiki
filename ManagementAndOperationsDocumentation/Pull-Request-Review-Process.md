@@ -34,8 +34,7 @@ Review the visual presentation  to assess whether look and feel is similar to ty
   - Turn on WHCM in Windows Settings - Ease of Access - High Contrast.
   - Open the example in Edge and Firefox (note that Firefox must be started after WHCM is on).
   - Test in _both_ **High Contast Black** and **High Contrast White** themes.
-  - Make sure everything has suitable contrast and important icons do not disappear.
-  - Trick: the quickest way to turn off WHCM on Windows 10 is to tell Cortana to "Turn off High Contrast Mode".
+  - Make sure everything has suitable contrast and ensure that icons have at least 1:3 contrast ratio against background in both themes.
 
 <a id="code_review"></a>
 ## Code review
