@@ -1,4 +1,4 @@
-## Agenda Draft for December 15, 2020
+## Agenda for December 15, 2020
 
 ### Setup and review agenda
 
@@ -8,13 +8,13 @@ Start at 11:00 -- 4 minutes.
 
 Start at 11:04 -- 1 minute
 
-* Subsequent meeting: Jan 12.
+Next meeting: Jan 12.
 
 ### Wrapping up  1.2 release 1
 
 Start at 11:05 - 30 minutes
 
-Review actions to complete 1.2 in November:
+Review actions to complete 1.2:
 * Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
@@ -22,9 +22,7 @@ Review actions to complete 1.2 in November:
 * Matt: Change log section of appendix and supporting wiki page
 
 Other changes that might be included:
-* Help please: [Examples with SVG images that will not load in Codepen by spectranaut · Pull Request #1534 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1534)
-* Simple review: [Add dot to css selector to make text slider labels bold by carmacleod · Pull Request #1593 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1593)
-* Maybe simple review? [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
+* [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
 * Jon: [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
 * Jon: [Update menubar navigation example by jongund · Pull Request #1587 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1587)
 * Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
