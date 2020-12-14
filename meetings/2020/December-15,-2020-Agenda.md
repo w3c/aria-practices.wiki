@@ -10,17 +10,16 @@ Start at 11:04 -- 1 minute
 
 Next meeting: Jan 12.
 
-### Adding a "Skip To" menu button to the top of the APG 
+### Adding a "Skip To" menu button to APG example pages 
 
-Start at 11:05 - 5 minutes
+Start at 11:05 - 10 minutes
 
-* The skipto.js script dynamically generates a list of links to important landmarks and headings within each example page, and provide a menu button menu to navigate to the structure.
+* [Skip to pull request #1635](https://github.com/w3c/aria-practices/pull/1635):The skipto.js script dynamically generates a list of links to important landmarks and headings within each example page, and provide a menu button menu to navigate to the structure.
 
-[Skip to pull request #1635](https://github.com/w3c/aria-practices/pull/1635)
 
 ### Wrapping up  1.2 release 1
 
-Start at 11:10 - 30 minutes
+Start at 11:15 - 30 minutes
 
 Review actions to complete 1.2:
 * Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
