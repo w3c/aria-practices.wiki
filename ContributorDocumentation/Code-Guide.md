@@ -51,13 +51,14 @@ Standards for developing contributing HTML, CSS, and JavaScript to W3 WAI-ARIA A
 
 <div class="col">
 
-#### [JavaScript](#javascript)
+#### [JavaScript](#javascript-1)
 
 *   [JavaScript style & syntax](#general-code-style--syntax)
 *   [Function Naming](#function-naming)
 *   [Function Design](#function-design)
 *   [Widget Structure](#widget-structure)
 *   [Comments](#comments-1)
+*   [Opening example in Codepen](#codepen)
 
 </div>
 
