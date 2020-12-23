@@ -78,7 +78,7 @@ To run using [TAP format](https://testanything.org/) for test results instead of
 
 ## Test names
 
-All test names all have the format:
+All test names have the format:
 
 `<test file name> › <example file location> [data-test-id="<string>"]: <test description>`
 
@@ -88,11 +88,11 @@ For example, the test name for the test of the `space` key behavior for the [che
 
 ## Test results
 
-The test result are reported using the Ava default test format (see "Running tests" below to switch to TAP output). 
+The test results are reported using the Ava default test format (see "Running tests" below to switch to TAP output). 
 
 When a **test passes**, the test name is prepended with a `✔` character.
 
-When a **test fails**, it is prepended with a `✖` character. The error messages is appended to the end of the test name, and a detailed report of all failures is listed at the end of the file after all of the tests run.
+When a **test fails**, it is prepended with a `✖` character. The error message is appended to the end of the test name, and a detailed report of all failures is listed at the end of the file after all of the tests run.
 
 When a **test is expected to fail**, the test name is still prepended with a `✔` character but the color of the name is red (when color output is possible). After all tests are run, a summary of "expected to fail" tests are listed before the details about unexpected failures (in this example, only `feed/feed.html [data-test-id="key-control-home"]: key home moves focus out of feed` expected to fail and failed). If a test passes when it is expected to fail, the output is as if it is a failed test with the error message: "Test was expected to fail, but succeeded, you should stop marking the test as failing."
 
@@ -169,7 +169,7 @@ If you prefer TAP output, you can pass the CLI argument `-t`:
 * All helper functions are located under:
     * [test/utils](https://github.com/w3c/aria-practices/tree/master/test/utils)
 
-The test use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
+The tests use the [Ava API](https://github.com/avajs/ava) for assertions. The tests use [Selenium WebDriverJS API](https://seleniumhq.github.io/selenium/docs/api/javascript/index.html) to run tests in the browsers. Geckodriver is the technology that receives and acts upon instructions from Selenium.
 
 ## Example test
 
@@ -205,7 +205,7 @@ ariaTest(
     * Navigate to the the example page
     * Verify the referenced data-test-id exists in the example page 
 * Start each test body with a `t.plan()`
-* Access [assertion API](https://github.com/avajs/ava#assertions) through `t`: the Ava execution object. 
+* Access the [assertion API](https://github.com/avajs/ava#assertions) through `t`: the Ava execution object. 
 ```javascript
 t.is(
   await redSlider.getAttribute('aria-valuenow'),
@@ -222,7 +222,7 @@ The ariaTest API:
  const ariaTest = function (desc, page, testId, body)
 
  Declare a test for a behavior documented on and demonstrated by an
- aria-practices examples page.
+ aria-practices example page.
 
  @param {String} desc - short description of the test
  @param {String} page - path to the example file
@@ -239,11 +239,11 @@ The path to the example page after `example/`. `ariaTest` will build the locatio
 
 **testId**
 
-In the example page, each `tr` element in the "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables should have `data-test-id` corresponding to this `testId` value. The test will error if the `data-test-id` cannot be found. The rows with that `data-test-id` contains the documentation for the test contained in the `ariaTest` function.
+In the example page, each `tr` element in the "Keyboard Support" and "Role, Property, State, and Tabindex Attributes" tables should have a `data-test-id` corresponding to this `testId` value. The test will error if the `data-test-id` cannot be found. The rows with that `data-test-id` contains the documentation for the test contained in the `ariaTest` function.
 
 There can be one or more `ariaTest` function calls that refer to a single `data-test-id` in a single file. The same `data-test-id` can also be found on multiple rows in the "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" tables.
 
-If you are testing some behavior that is not describe in the tables of the example page (such as mouse support), use `[data-test-id="test-additional-behavior"]`. If you are writing tests for an example page and a row in the table cannot be tested, then set the `data-test-id` attribute to `test-not-required`. 
+If you are testing some behavior that is not described in the tables of the example page (such as mouse support), use `[data-test-id="test-additional-behavior"]`. If you are writing tests for an example page and a row in the table cannot be tested, then set the `data-test-id` attribute to `test-not-required`. 
 
 **body**
 
@@ -264,7 +264,7 @@ The body function MUST accept one argument: `t`. `t` is the Ava execution object
 
 ### [WebDriver Object](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)
 
-Our test framework starts a single session for each example widget and a series of tests are then run. The session is a WebDriver object and can be reach in the individual tests via the Ava execution object: `t.context.session`. You use the WebDriver object to interact with the browser in various ways. 
+Our test framework starts a single session for each example widget and a series of tests are then run. The session is a WebDriver object and can be reached in the individual tests via the Ava execution object: `t.context.session`. You use the WebDriver object to interact with the browser in various ways. 
 
 ```javascript
 t.context.session.get(t.context.url);
@@ -272,7 +272,7 @@ t.context.session.getUrl();
 t.context.session.findElement(...);
 ```
 
-In this test suite, we also provide two functions that wrap the Selenium API for querying elements. They provide the same functionality except they throw when the query returns no element(s). The intention is to keep false positives for occurring when testing a set of elements in a loop. If you want to query to confirm nothing exists, use the SeleniumJS `findElement`.
+In this test suite, we also provide two functions that wrap the Selenium API for querying elements. They provide the same functionality except they throw when the query returns no element(s). The intention is to keep false positives from occurring when testing a set of elements in a loop. If you want to query to confirm nothing exists, use the SeleniumJS `findElement`.
 
 ```javascript
 t.context.session.queryElements(...);  // Wrapper for SeleniumJS findElements
@@ -341,13 +341,13 @@ const example = await t.context.session.findElement(By.id('ex1'))
 
 ## Test files
 
-Each test file under `test/tests/` corresponds to a single example page. Each test file contains multiple tests wrapped in an `ariaTest` calls. The `body` argument of the ariaTest is a declarative test of a behavior described in the example.
+Each test file under `test/tests/` corresponds to a single example page. Each test file contains multiple tests wrapped in an `ariaTest` call. The `body` argument of the `ariaTest` is a declarative test of a behavior described in the example.
 
 ### Writing declarative tests
 
 * All `ariaTest` test bodies should begin with `t.plan(n)` where `n` is the number of assertions in the tests. Although tedious to count when writing the test, this "plan" will help prevent false positives in your tests and help you to be confident that every assertion you wrote was executed and passes. Read about [Ava assertion planning here](https://github.com/avajs/ava#assertion-planning).
 * Test should be well commented. The order of interactions with the browser should be clear while reading the test in case a test fails and a contributor needs to reproduce the error.
-* All Ava assertions should included clear error messages that can double as documentation of the test.
+* All Ava assertions should include clear error messages that can double as documentation of the test.
 * All tests are asynchronous. You might need to use the selenium wait (`t.context.session.wait`) wrapper to wait on a dom change before making an assertion, as an assertion may be made faster than the dom will update. Read more about [asynchronous browser testing here](https://bocoup.com/blog/a-day-at-the-races).
 
 ### Is your test failing from a bug in the example?
@@ -356,7 +356,7 @@ Let's say you are writing tests for the [aria 1.0 combobox with auto-complete ex
 
 What do you do? You don't want to check in a failing test -- if you do, you'd cause the CI to fail for every subsequent pull request on the repo. So instead..
 
-1. Report the bug. For an example, see [this reporting](https://github.com/w3c/aria-practices/issues/821) of the bug describe above.
+1. Report the bug. For an example, see [this reporting](https://github.com/w3c/aria-practices/issues/821) of the bug described above.
 
 2. Use [Ava's expected failing](https://github.com/avajs/ava#failing-tests) functionality. Call `ariaTest.failing` instead of `ariaTest`, and make sure to leave a comment with the issue describing the bug. The test will be run on each subsequent run of Ava, but if it fails as expected the result will be ignored. If the test suddenly passes, this will be reported as a failure with the message: _Test was expected to fail, but succeeded, you should stop marking the test as failing._
 ```
@@ -419,7 +419,7 @@ All utility functions count as one assert for `t.plan()` calculations. See the f
 
 Frequently, APG examples will have links, and we want to test that the appropriate keyboard press (such as 'space' or 'enter') successfully triggers the link.
 
-We should NOT write tests that follow external links. We would like to be able to run the tests without an internet connection, or with a very unreliable one. Originally, tests that include following links result in flaky failures in the CI. They have all been rewritten to follow the following pattern:
+We should NOT write tests that follow external links. We would like to be able to run the tests without an internet connection, or with a very unreliable one. Originally, tests that included following links resulted in flaky failures in the CI. They have all been rewritten to follow the following pattern:
 
 ```
 const replaceExternalLink = require('../util/replaceExternalLink'); 
@@ -474,7 +474,7 @@ Sometimes mousing over part of a widget can change the state of the widget in a 
 
 ## Writing additional tests (tests for behavior not covered in the "keyboard" or "attributes" tables)
 
-If you want to write a test for regression test for features of the widget that are not described in the example page, you can use the "fake" data-test-id: `test-additional-behavior`. For example, if you want to test the interactions a moused user will perform with the widget, such as a click, you might write the following test.
+If you want to write a test or regression test for features of the widget that are not described in the example page, you can use the "fake" data-test-id: `test-additional-behavior`. For example, if you want to test the interactions a mouse user will perform with the widget, such as a click, you might write the following test.
 
 ```javascript
 ariaTest('click opens and closes listbox', exampleFile, 'test-additional-behavior', async (t) => {
@@ -498,8 +498,8 @@ To run the test coverage report:
 
 The test coverage report will report three things:
 
-1. **Examples without regression tests:** Any example pages which have no associated test file until the `test/tests/` directory.
-2. **Examples missing regression tests:** Any example pages which have an associated test file but some tests are missing (there is not a test for every `data-test-id` found on the example page). The missing `data-test-ids` will be listed. Only missing tests in this category produce a non-zero exit code and a failure in the CI.
+1. **Examples without regression tests:** Any example pages that have no associated test file in the `test/tests/` directory.
+2. **Examples missing regression tests:** Any example pages that have an associated test file but some tests are missing (there is not a test for every `data-test-id` found on the example page). The missing `data-test-ids` will be listed. Only missing tests in this category produce a non-zero exit code and a failure in the CI.
 3. **Examples documentation table rows without data-test-ids:** Any example pages that have rows in the "Keyboard Support" or "Role, Property, State, and Tabindex Attributes" table WITHOUT a `data-test-id` attribute.
 
 The output of the report:
@@ -534,7 +534,7 @@ dialog-modal/alertdialog.html
        aria-modal=true
        alert
 
-SUMMARTY:
+SUMMARY:
 
   41 example pages found.
   2 example pages have no regression tests.
