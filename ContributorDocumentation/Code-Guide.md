@@ -922,6 +922,10 @@ When writing the javascript for a new widget, there are certain guidelines for c
 1. JSDoc comments are not needed
 </div>
 
+### CodePen
+
+We are constraint slightly in the code design of our examples because we would like all examples to be opened in a CodePen. You can read more about how we add the "Open in CodePen" button on the [CodePen wikipage](https://github.com/w3c/aria-practices/wiki/How-to-add-the-Open-In-Codepen-button-to-an-example-page).
+
 <footer class="footer">
 
 <3
