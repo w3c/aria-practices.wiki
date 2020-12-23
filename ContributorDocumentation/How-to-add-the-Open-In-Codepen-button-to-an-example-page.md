@@ -27,3 +27,33 @@ In order to test the post request to codepen, you will have to start any local w
    - In your browser, navigate to your example: `http://localhost:8000/example/index.html`
 
 Make sure that the example works in codepen! You might have to do some slight css editing to make it look good. Make sure whatever changes you make work in both the example page and in codepen.
+
+## Does your example not work in CodePen?
+
+The CodePen environment is a little different than the web page environment that contain the CodePen. Sometimes, when you follow the instructions to add the CodePen button, you will see some missing images or the JavaScript might simply not run. Here are some changes you might need to make.
+
+### JavaScript should only expect HTML for the example
+
+If your code expects any HTML to exist outside the div that wraps the example (usually a div with `id="ex1"`), then the JavaScript will error in the CodePen environment. If the code errors, you can see that error in CodePen.
+
+### Relative paths from the HTML work, but not from the CSS
+
+When we send the code, CSS, and HTML to CodePen, the directory structure of the example is lost. To keep examples from breaking that use relative paths for images or links in the HTML, we supply a [base URL](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base).
+
+However, the base URL does not work for relative paths defined in a `url()` within the CSS. If you want to use a image URL in CSS, you can use an inline SVG. For example, instead of:
+
+```
+-  content: url("../images/right-arrow-brown.png");
+```
+
+Use:
+
+```
++  content: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='utf-8'%3F%3E%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpolygon points='1 1, 1 11, 8 6' fill=' %23034575' stroke= '%23034575' /%3E%3C/svg%3E%0A");
+```
+
+You can use this website to URL encode SVGs: [Url Encoder](https://yoksel.github.io/url-encoder/)
+
+### Icons from Font Awesome
+
+If you use an Icon from Font Awesome, it will work in CodePen, because we load the Font Awesome stylesheet for all examples we open in CodePen, read about it in [Font Awesome's documentation](https://fontawesome.com/how-to-use/customizing-wordpress/snippets/setup-cdn-webfont#load-all-styles).
