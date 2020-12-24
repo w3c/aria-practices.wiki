@@ -442,7 +442,7 @@ t.is(
 
 ### Space key
 
-To send a space key press, use `sendKeys(Key.SPACE)` if the element is an `input` element, otherwise use `sendKeys(' ')`. ([Details](https://github.com/w3c/aria-practices/issues/1358#issuecomment-606966971))
+To send a space key press, use `sendKeys(Key.SPACE)` if the element is an `input` or `button` element, otherwise use `sendKeys(' ')`. ([Details](https://github.com/w3c/aria-practices/issues/1358#issuecomment-606966971))
 
 ### Omitting `await` when chaining promise-returning methods
 
