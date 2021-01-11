@@ -14,8 +14,15 @@ Next meeting: Jan 26.
 
 ### Wrapping up  1.2 release 1
 
-Start at 11:05 - 5 minutes
+Start at 11:05 - 25 minutes
 
+Other changes that might be included:
+* [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
+* Jon: [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
+* Jon: [Update menubar navigation example by jongund · Pull Request #1587 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1587)
+* Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
+
+Start at 11:30 - 10 minutes
 Final Check - Review actions to complete 1.2
 * Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
@@ -24,18 +31,9 @@ Final Check - Review actions to complete 1.2
 * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
 * * Codepen implementation is needed for 15 examples, 2 is trivial(button styling issues). 3 examples were added to completed section.
 
-
-Start at 11:10 - 25 minutes
-
-Other changes that might be included:
-* [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
-* Jon: [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
-* Jon: [Update menubar navigation example by jongund · Pull Request #1587 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1587)
-* Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
-
 ### Issues to discuss
 
-Start at 11:35 - 15 minutes
+Start at 11:40 - 15 minutes
 
 * [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
 * [iOS VoiceOver issue in Editable Combobox With List Autocomplete Example · Issue #1619 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1619)
