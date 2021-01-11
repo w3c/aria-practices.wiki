@@ -22,6 +22,8 @@ Final Check - Review actions to complete 1.2
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 * Matt: Change log section of appendix and supporting wiki page
 * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
+* * Codepen implementation is needed for 15 examples, 2 is trivial(button styling issues). 3 examples were added to completed section.
+
 
 Start at 11:10 - 25 minutes
 
