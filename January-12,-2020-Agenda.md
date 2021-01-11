@@ -4,6 +4,8 @@
 
 Start at 11:00 -- 4 minutes.
 
+Any new agenda? 
+
 ### Next meeting dates
 
 Start at 11:04 -- 1 minute
@@ -12,14 +14,16 @@ Next meeting: Jan 26.
 
 ### Wrapping up  1.2 release 1
 
-Start at 11:05 - 30 minutes
+Start at 11:05 - 5 minutes
 
 Final Check - Review actions to complete 1.2
 * Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
-* Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
 * Matt: Change log section of appendix and supporting wiki page
+* Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
+
+Start at 11:10 - 25 minutes
 
 Other changes that might be included:
 * [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
@@ -29,9 +33,18 @@ Other changes that might be included:
 
 ### Issues to discuss
 
+Start at 11:35 - 15 minutes
+
 * [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
 * [iOS VoiceOver issue in Editable Combobox With List Autocomplete Example · Issue #1619 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1619)
 * [Question : in carousel pattern, use of aria-disabled · Issue #1618 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1618)
+
+### EOW and ARIA APG
+
+Start at 11:50 - 5 minutes
+
+* Progress and Timeline
+* Any action items?
 
 For reference:
 * [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
