@@ -1,4 +1,4 @@
-## Agenda for January 15, 2020
+## Agenda Draft for January 15, 2020
 
 ### Setup and review agenda
 
