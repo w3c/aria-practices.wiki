@@ -14,7 +14,7 @@ Next meeting: Jan 26.
 
 Start at 11:05 - 30 minutes
 
-Review actions to complete 1.2:
+Final Check - Review actions to complete 1.2
 * Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
