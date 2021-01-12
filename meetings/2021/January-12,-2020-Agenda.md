@@ -8,32 +8,30 @@ Any new agenda?
 
 ### Next meeting dates
 
-Start at 11:04 -- 1 minute
+Start at 11:04 -- 3 minutes
 
-Next meeting: Jan 26.
+* Next meeting: Jan 26.
+* Intend to return to weekly cadence in February
+* Discuss approach to meeting planning on Jan 26
 
 ### Wrapping up  1.2 release 1
 
-Start at 11:05 - 25 minutes
+Start at 11:07 - as long as needed :)
 
-Other changes that might be included:
-* [Position date picker dialog below help text by danieldafoe · Pull Request #1584 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1584)
+ * Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [Color Picker Slider Example: Improve high contrast support, Conformance with APG coding practices, and mobile support by jongund · Pull Request #1472](https://github.com/w3c/aria-practices/pull/1472)
-* Jon: [Update menubar navigation example by jongund · Pull Request #1587 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1587)
-* Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
-
-Start at 11:30 - 10 minutes
-Final Check - Review actions to complete 1.2
-* Jon: [Navigation Treeview Example: Convert to single page example with functionality equivalent to disclosure navigation example by jongund · Pull Request #1558 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1558)
 * Jon: [updated indexes to include high contrast support information by jongund · Pull Request #1607](https://github.com/w3c/aria-practices/pull/1607)
+* Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
 * Matt: [Guidelines for aria-level attribute](https://github.com/w3c/aria-practices/pull/1109)
 * Matt: Change log section of appendix and supporting wiki page
 * Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
 * * Codepen implementation is needed for 15 examples, 2 is trivial(button styling issues). 3 examples were added to completed section.
 
-### Issues to discuss
+For reference:
+* [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
+* [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
-Start at 11:40 - 15 minutes
+### Other Issues if time permits
 
 * [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
 * [iOS VoiceOver issue in Editable Combobox With List Autocomplete Example · Issue #1619 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1619)
@@ -41,14 +39,9 @@ Start at 11:40 - 15 minutes
 
 ### EOW and ARIA APG
 
-Start at 11:50 - 5 minutes
 
 * Progress and Timeline
 * Any action items?
-
-For reference:
-* [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
-* [[APG 1.2 Release 1 Plan |APG-1.2-Release-1-Plan]]
 
 ## Meeting Resources
 
