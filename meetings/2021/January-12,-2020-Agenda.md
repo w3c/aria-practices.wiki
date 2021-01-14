@@ -46,7 +46,7 @@ For reference:
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2021/01/12-aria-apg-minutes.html)
-* [Prior Meeting (January 4) Minutes](https://www.w3.org/2020/12/15-aria-apg-minutes.html)
+* [Prior Meeting (December 15) Minutes](https://www.w3.org/2020/12/15-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
