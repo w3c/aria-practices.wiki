@@ -2,6 +2,7 @@
 
 ### January 2021 Meetings
 
+* [[January 26, 2020 Agenda]]
 * [[January 12, 2020 Agenda]]
 
 ## 2020 Meetings
