@@ -21,8 +21,7 @@ Start at 11:10 -- 20 minutes
 
 * Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
 * Matt: Change log section of appendix and supporting wiki page
-* Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31)
-* * Codepen implementation is needed for 15 examples, 2 is trivial(button styling issues). 3 examples were added to completed section.
+* Val: [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31) - Codepen implementation is needed for 15 examples, 2 is trivial(button styling issues). 3 examples were added to completed section.
 
 For reference:
 * [1.2 publication branch](https://raw.githack.com/w3c/aria-practices/apg-1.2/aria-practices.html)
