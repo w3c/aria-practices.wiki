@@ -1,11 +1,11 @@
 ## Update Slider Examples
 * []()
-* []()
+* [Preview slider thermostat example](https://raw.githack.com/w3c/aria-practices/update-slider-2/examples/slider/slider-thermostat.html)
 * []()
 
 ## Updated Slider Pull Requests and Discussion
-* []
-* []
+* [Color Viewer Slider Example with Mobile Support](https://github.com/w3c/aria-practices/pull/1721)
+* [Updated thermostat slider example](https://github.com/w3c/aria-practices/pull/1706)
 * []
 
 ## Slider Update Issues
