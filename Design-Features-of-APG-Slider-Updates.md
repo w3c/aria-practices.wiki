@@ -1,9 +1,11 @@
 ## Update Slider Examples
-* []()
+* [Color Viewer Slider](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-mobile/examples/slider/slider-color-viewer-mobile.html)
+* [Color Viewer Slider with mobile support example](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-mobile/examples/slider/slider-color-viewer-mobile.html)
 * [Preview slider thermostat example](https://raw.githack.com/w3c/aria-practices/update-slider-2/examples/slider/slider-thermostat.html)
 * []()
 
 ## Updated Slider Pull Requests and Discussion
+* [Color Viewer Slider Example](https://github.com/w3c/aria-practices/pull/1472)
 * [Color Viewer Slider Example with Mobile Support](https://github.com/w3c/aria-practices/pull/1721)
 * [Updated thermostat slider example](https://github.com/w3c/aria-practices/pull/1706)
 * []
