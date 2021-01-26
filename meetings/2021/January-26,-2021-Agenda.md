@@ -19,11 +19,17 @@ Discuss agenda planning strategy:
 * When to make time to discuss how to work better, improve task force health, etc.
 * How to better balance between detailed discussions of design and code vs prioritization and coordination of work
 
+Discuss priorities:
+* Quality of current content vs new content
+* PR burndown
+* Issue burndown
+* Redesign and aria-at data integration
 
+Ways of increasing velocity:
+* Growing  membership (possibly through community group)
+* Improving how we work
+* Contracted contributors (Bocoup)
 
-
-* Renewing the contract with Bocoup
-* APG Goals for 2021
 
 ### PR burndown
 
