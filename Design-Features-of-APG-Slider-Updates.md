@@ -11,7 +11,7 @@
 ## Slider Update Issues
 * Mobile support
     * Special warning labels
-    * Include additional controls the do have mobile support
+    * Include additional controls the do have mobile support to change value of ARIA slider
 * High contrast mode
     * Use of inline SVG images
     * Use of currentColor property
