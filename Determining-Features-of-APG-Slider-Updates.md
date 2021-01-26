@@ -20,6 +20,9 @@
     * Use of currentColor property
         * Rects and circles
         * Text
+* SVG Issues
+  * Place ARIA information on SVG elements or HTML elements
+  * Using aria-hidden on SVG elements
 * Default slider rendering
   * Use of borders for rail and thumbs
   * Size and shape of thumbs
