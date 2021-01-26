@@ -35,6 +35,7 @@ Ways of increasing velocity:
 
 Start at 11:25 -- 20 minutes
 
+* [Editable Combobox With List Autocomplete: Remove "onBlur" events. by spectranaut · Pull Request #1699 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1699)
 * Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
 * Jon: Updated slider examples and mobile support([PR 1721](https://github.com/w3c/aria-practices/pull/1721))
 * Matt: Change log section of appendix and supporting wiki page
