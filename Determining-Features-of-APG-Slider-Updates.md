@@ -11,7 +11,7 @@
 * [Updated thermostat slider example](https://github.com/w3c/aria-practices/pull/1706)
 * [updated multi-thumb slider with and without support mobile devices](https://github.com/w3c/aria-practices/pull/1704)
 
-## Slider Update Issues
+## Slider Update Design Issues
 * Mobile support
     * Special warning labels
     * Include additional controls the do have mobile support to change value of ARIA slider
