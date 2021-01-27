@@ -12,24 +12,27 @@
 * [updated multi-thumb slider with and without support mobile devices](https://github.com/w3c/aria-practices/pull/1704)
 
 ## Slider Update Design Issues
-* Mobile support
-    * Special warning labels
-    * Include additional controls (e.g. buttons or text input) to change value of ARIA slider in mobile apps
-    * HTML example using "hidden" range control (e.g. current best practice)
-* High contrast mode
-    * Use of inline SVG images
-    * Use of currentColor property
-        * Rects and circles
-        * Text
-* SVG Issues
-  * Place ARIA information on SVG elements or HTML elements
-  * Using aria-hidden on SVG elements
-* Default slider rendering
-  * Use of borders for rail
-  * Thumb solid color 
-  * Size and shape of thumbs
-* Focus styling
-  * Focus border around thumb
-  * Focus border around entire slider
 
+### Mobile support
+* Special warning labels
+* Include additional controls (e.g. buttons or text input) to change value of ARIA slider in mobile apps
+* HTML example using "hidden" range control (e.g. current best practice)
 
+### High contrast mode
+* Use of inline SVG images
+* Use of currentColor property
+* Rects and circles
+* Text
+
+### SVG Issues
+* Place ARIA information on SVG elements or HTML elements
+* Using aria-hidden on SVG elements
+
+### Default slider rendering
+* Use of borders for rail
+* Thumb solid color 
+* Size and shape of thumbs
+
+### Focus styling
+* Focus border around thumb
+* Focus border around entire slider
