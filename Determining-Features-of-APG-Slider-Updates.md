@@ -42,7 +42,7 @@
 * Focus border around thumb
 * Focus border around entire slider
 
-### Pointer Events
+### Use Pointer Events
 * [Pointer Events Specification](https://www.w3.org/TR/pointerevents2/)
 * Support sighted touch interaction
 * Based on mouse events (extension)
