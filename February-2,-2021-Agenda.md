@@ -30,7 +30,7 @@ Ways of increasing velocity:
 * Improving how we work
 * Contracted contributors (Bocoup)
 
-### Slider example PR
+### Slider example meeting
 
 Start at 11:25 -- 15 minutes
 
