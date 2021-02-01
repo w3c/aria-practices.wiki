@@ -13,7 +13,7 @@
 
 ## Slider Update Design Issues
 
-### Mobile support
+### Touch support
 * Special warning labels
 * Include additional controls (e.g. buttons or text input) to change value of ARIA slider in mobile apps
 * HTML example using "hidden" range control (e.g. current best practice)
