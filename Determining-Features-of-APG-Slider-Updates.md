@@ -14,9 +14,10 @@
 ## Slider Update Design Issues
 
 ### Touch support
-* Special warning labels
-* Include additional controls (e.g. buttons or text input) to change value of ARIA slider in mobile apps
-* HTML example using "hidden" range control (e.g. current best practice)
+* Special warning labels in examples
+* Include touch issues in APG design pattern for slider and spin buttons
+* Remove slider examples that include additional controls (e.g. buttons or text input) to change value of ARIA slider in mobile apps
+* HTML example using range control with styling (e.g. current best practice)
 
 ### High contrast mode
 * Use of inline SVG images
