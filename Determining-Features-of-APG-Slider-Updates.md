@@ -43,6 +43,7 @@
 * Focus border around entire slider
 
 ### Pointer Events
+* [Pointer Events Specification](https://www.w3.org/TR/pointerevents2/)
 * Support sighted touch interaction
 * Based on mouse events (extension)
 * Changing the event names (change event name from 'mouse' to 'pointer' )
