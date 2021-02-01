@@ -26,7 +26,7 @@
 * Use of inline SVG images
 * Use of currentColor property
 * Rects and circles
-* Text
+* Text value is next to the thumb
 
 ### SVG Issues
 * Place ARIA information on SVG elements or HTML elements
