@@ -46,6 +46,7 @@
 * Support sighted touch interaction
 * Based on mouse events (extension)
 * Changing the event names (change event name from 'mouse' to 'pointer' )
-* Need to tell browser 'touchaction' in CSS to ignore pointer events
+* Need to tell browser `touch-action` in CSS to ignore pointer events
 * [Example using pointer events](https://codepen.io/patrickhlauke/pen/MMgBjZ)
+* [Implementation information](https://caniuse.com/pointer-events)
 
