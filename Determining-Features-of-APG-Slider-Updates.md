@@ -29,8 +29,9 @@
 * Text value is next to the thumb
 
 ### SVG Issues
-* Place ARIA information on SVG elements or HTML elements
-* Using aria-hidden on SVG elements
+* Leave ARIA on SVG elements 
+* Using aria-hidden on remaining SVG elements
+* Test with voice over macOS, iPadOS and iOS
 
 ### Default slider rendering
 * Use of borders for rail
