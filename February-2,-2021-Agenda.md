@@ -34,7 +34,7 @@ Ways of increasing velocity:
 
 Start at 11:25 -- 15 minutes
 
-* Slider example [meeting note] (https://github.com/w3c/aria-practices/wiki/Determining-Features-of-APG-Slider-Updates)by Jon Gunderson
+* Slider example [meeting note](https://github.com/w3c/aria-practices/wiki/Determining-Features-of-APG-Slider-Updates)by Jon Gunderson
 * Slider update design issue and suggestions
  
 
