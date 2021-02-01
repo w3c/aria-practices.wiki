@@ -32,11 +32,13 @@ Ways of increasing velocity:
 
 ### Slider example PR
 
-Jon:[PR 1721](https://github.com/w3c/aria-practices/pull/1721))
+Start at 11:25 -- 15 minutes
+
+Jon:[PR 1721](https://github.com/w3c/aria-practices/pull/1721)
 
 ### PR burndown
 
-Start at 11:25 -- 20 minutes
+Start at 11:40 -- 20 minutes
 
 * [Editable Combobox With List Autocomplete: Remove "onBlur" events. by spectranaut · Pull Request #1699 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1699)
 * Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
