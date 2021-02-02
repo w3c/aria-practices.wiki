@@ -7,12 +7,9 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Any quick announcements?
 
-### Meeting frequency, roadmap,  and agenda planning
+### Roadmap and meeting agenda planning
 
 Start at 11:05 -- 20 minutes
-
-* Propose return to weekly meetings
-* Next meeting would be Feb 9.
 
 Discuss agenda planning strategy:
 * How to ensure meetings help move most important work forward
@@ -34,9 +31,8 @@ Ways of increasing velocity:
 
 Start at 11:25 -- 15 minutes
 
-* Slider example [meeting note](https://github.com/w3c/aria-practices/wiki/Determining-Features-of-APG-Slider-Updates) by Jon Gunderson
-* Slider update design issue and suggestions
- 
+* [Meeting notes: Determining Features of APG Slider Updates · w3c/aria-practices Wiki](https://github.com/w3c/aria-practices/wiki/Determining-Features-of-APG-Slider-Updates)
+* Summarize and discuss conclusions
 
 ### PR burndown 
 
@@ -57,7 +53,7 @@ For reference:
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2021/02/02-aria-apg-minutes.html)
-* [Prior Meeting (January 12) Minutes](https://www.w3.org/2021/01/26-aria-apg-minutes.html)
+* [Prior Meeting (January 26) Minutes](https://www.w3.org/2021/01/26-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
