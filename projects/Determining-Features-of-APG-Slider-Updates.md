@@ -1,3 +1,12 @@
+## Participants
+* Carolyn MacLeod, IBM
+* Patrick Lauke, Pacellio Group
+* Jon Gunderson, U. of Illinois
+
+## Date and Time
+* Monday, 1 February 2021
+* 10:00am Central Time (USA)
+
 ## Update Slider Examples
 * [Color Viewer Slider](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-mobile/examples/slider/slider-color-viewer-mobile.html)
 * [Color Viewer Slider with mobile support example](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-mobile/examples/slider/slider-color-viewer-mobile.html)
