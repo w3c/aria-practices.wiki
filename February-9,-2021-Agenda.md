@@ -22,7 +22,7 @@ Start at 11:10 -- 30 minutes.
 
 * [Menu bar navigation example PR 1741](https://github.com/w3c/aria-practices/pull/1741) - quick question on one of comments
 * [Disclosure navigation #1614](https://github.com/w3c/aria-practices/pull/1614):Sarah
-* Slider RP review:Jon
+* Slider PR review:Jon
 > * [Slider thermostat update from focus group meeting results PR #1755](https://github.com/w3c/aria-practices/pull/1755) 
 > * [Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746) 
 > * [Updated multithumb slider to use SVG and support mobile devices #1704](https://github.com/w3c/aria-practices/pull/1704) 
