@@ -25,7 +25,7 @@ Start at 11:10 -- 30 minutes.
 * Slider PR review:Jon
 > * [Slider thermostat update from focus group meeting results PR #1755](https://github.com/w3c/aria-practices/pull/1755) 
 > * [Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746) 
-> * [Updated multithumb slider to use SVG and support mobile devices #1704](https://github.com/w3c/aria-practices/pull/1704) 
+> * [Updated multithumb slider based on slider focus group meeting #1758](https://github.com/w3c/aria-practices/pull/1758) 
 * Codepen project - priorities on navigation trees and slider
 
 For reference:
