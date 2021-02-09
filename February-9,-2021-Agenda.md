@@ -13,16 +13,10 @@ Start at 11:00 -- 5 minutes.
 * Date: Feb 16, 2021
 * Time: 11AM-12:30PM Pacific time/1pm-2:30 Central time
 
-### Slider example
-
-* 
-
 
 ### PR burndown 
 
-(This list will be updated.) 
-
-* [Editable Combobox With List Autocomplete: Remove "onBlur" events. by spectranaut · Pull Request #1699 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1699)
+* Jon: Slider 
 * Sarah: [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614)
 * Matt: Change log section of appendix and supporting wiki page
 * [Codepen Button Implementation Project](https://github.com/w3c/aria-practices/projects/31) - Codepen implementation is needed for 15 examples, 2 is trivial(button styling issues). 3 examples were added to completed section.
