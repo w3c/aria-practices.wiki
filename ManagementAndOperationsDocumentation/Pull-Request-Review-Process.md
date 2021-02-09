@@ -30,14 +30,15 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 
 * Review for compliance with applicable WCAG requirements.
 * Test with Assistive Technologies
-  - Windows JAWS/NVDA in several browsers (Chrome, Firefox, Edge)
+  - Windows JAWS/NVDA/Narrator in several browsers (Chrome, Firefox, Edge)
   - Mac VO in several browsers (Safari, Chrome, Firefox)
-  - iOS with VO (in Safari, Chrome), Android with TalkBack (in Chrome)
-* Test in Windows High Contrast Mode (WHCM):
-  - Turn on WHCM in Windows Settings - Ease of Access - High Contrast.
-  - Open the example in Edge and Firefox (note that Firefox must be started after WHCM is on).
+  - iOS VO (Safari, Chrome), Android TalkBack (Chrome)
+* Test in Windows High Contrast Mode (HCM):
+  - Turn on HCM in Windows Settings - Ease of Access - High Contrast.
+  - Open the example in Edge and Firefox (note that Firefox must be started after HCM is on).
   - Test in _both_ **High Contast Black** and **High Contrast White** themes.
   - Make sure everything has suitable contrast and ensure that icons have at least 1:3 contrast ratio against background in both themes.
+  - You can use [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) to test contrast.
 * Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
 <a id="code_review"></a>
 ## Code review
