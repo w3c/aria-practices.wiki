@@ -38,7 +38,7 @@ Review the visual presentation  to assess whether look and feel is similar to ty
   - Open the example in Edge and Firefox (note that Firefox must be started after WHCM is on).
   - Test in _both_ **High Contast Black** and **High Contrast White** themes.
   - Make sure everything has suitable contrast and ensure that icons have at least 1:3 contrast ratio against background in both themes.
-Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
+* Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
 <a id="code_review"></a>
 ## Code review
 
