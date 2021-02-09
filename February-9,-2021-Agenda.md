@@ -13,6 +13,12 @@ Start at 11:00 -- 5 minutes.
 * Date: Feb 16, 2021
 * Time: 11AM-13:30PM Pacific time
 
+### Slider example meeting
+
+* Meeting notes: Determining Features of APG Slider Updates · w3c/aria-practices Wiki
+* Summarize and discuss conclusions
+
+
 ### PR burndown 
 
 (This list will be updated.) 
