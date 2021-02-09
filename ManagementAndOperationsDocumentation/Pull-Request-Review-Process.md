@@ -33,13 +33,14 @@ Review the visual presentation  to assess whether look and feel is similar to ty
   - Windows JAWS/NVDA/Narrator in several browsers (Chrome, Firefox, Edge)
   - Mac VO in several browsers (Safari, Chrome, Firefox)
   - iOS VO (Safari, Chrome), Android TalkBack (Chrome)
+  - Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
 * Test in Windows High Contrast Mode (HCM):
   - Turn on HCM in Windows Settings - Ease of Access - High Contrast.
   - Open the example in Edge and Firefox (note that Firefox must be started after HCM is on).
   - Test in _both_ **High Contast Black** and **High Contrast White** themes.
   - Make sure everything is visible and has suitable contrast in both themes. Pay particular attention to [Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html), i.e. check that UI components and their states (e.g. focus/hover), as well as any graphical objects, have enough contrast with any adjacent colors.
   - You can use [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) to test contrast.
-* Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
+
 <a id="code_review"></a>
 ## Code review
 
