@@ -11,12 +11,11 @@ Start at 11:00 -- 5 minutes.
 
 * ARIA-APG redesign project kick off meeting
 * Date: Feb 16, 2021
-* Time: 11AM-13:30PM Pacific time
+* Time: 11AM-12:30PM Pacific time/1pm-2:30 Central time
 
-### Slider example meeting
+### Slider example
 
-* Meeting notes: Determining Features of APG Slider Updates · w3c/aria-practices Wiki
-* Summarize and discuss conclusions
+* 
 
 
 ### PR burndown 
