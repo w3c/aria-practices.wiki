@@ -30,8 +30,8 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 
 * Review for compliance with applicable WCAG requirements.
 * Test with Assistive Technologies
-  - Windows JAWS/NVDA in several browsers (Chrome, FF, Edge)
-  - Mac VO in several browsers (Safari, Chrome, FF)
+  - Windows JAWS/NVDA in several browsers (Chrome, Firefox, Edge)
+  - Mac VO in several browsers (Safari, Chrome, Firefox)
   - iOS with VO (in Safari, Chrome), Android with TalkBack (in Chrome)
 * Test in Windows High Contrast Mode (WHCM):
   - Turn on WHCM in Windows Settings - Ease of Access - High Contrast.
