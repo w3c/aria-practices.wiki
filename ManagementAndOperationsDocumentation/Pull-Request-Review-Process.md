@@ -32,7 +32,7 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 * Test with Assistive Technologies
   - Windows JAWS/NVDA in several browsers (Chrome, FF, Edge)
   - Mac VO in several browsers (Safari, Chrome, FF)
-  - iOS with VO, Android with TalkBack
+  - iOS with VO (in Safari, Chrome), Android with TalkBack (in Chrome)
   - Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
 * Test in Windows High Contrast Mode (WHCM):
   - Turn on WHCM in Windows Settings - Ease of Access - High Contrast.
