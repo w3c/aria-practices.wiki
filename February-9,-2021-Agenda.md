@@ -21,11 +21,11 @@ Start at 11:05 -- 5 minutes.
 Start at 11:10 -- 30 minutes.
 
 * [Menu bar navigation example PR 1741](https://github.com/w3c/aria-practices/pull/1741) - quick question on one of comments
-* [Add example of disclosure navigation with top-level links by smhigley · Pull Request #1614 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1614:Sarah
+* [Disclosure navigation #1614](https://github.com/w3c/aria-practices/pull/1614:Sarah
 * Slider RP review:Jon
-** [Slider thermostat update from focus group meeting results PR #1755](https://github.com/w3c/aria-practices/pull/1755) 
-** [Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746) 
-** [Updated multithumb slider to use SVG and support mobile devices #1704](https://github.com/w3c/aria-practices/pull/1704) 
+> * [Slider thermostat update from focus group meeting results PR #1755](https://github.com/w3c/aria-practices/pull/1755) 
+> * [Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746) 
+> * [Updated multithumb slider to use SVG and support mobile devices #1704](https://github.com/w3c/aria-practices/pull/1704) 
 * Codepen project - priorities on navigation trees and slider
 
 For reference:
