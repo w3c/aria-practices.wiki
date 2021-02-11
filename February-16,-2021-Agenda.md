@@ -1,1 +1,1 @@
-## Agenda for APG Design Project
+## Agenda for APG Redesign Project
