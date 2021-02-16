@@ -40,6 +40,7 @@ Review the visual presentation  to assess whether look and feel is similar to ty
   - Test in _both_ **High Contast Black** and **High Contrast White** themes.
   - Make sure everything is visible and has suitable contrast in both themes. Pay particular attention to [Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html), i.e. check that UI components and their states (e.g. focus/hover), as well as any graphical objects, have enough contrast with any adjacent colors.
   - You can use [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) to test contrast.
+  - In case it's helpful, this [article on Windows HCM](https://adrianroselli.com/2021/02/whcm-and-system-colors.html) explores the current state of the feature
 
 <a id="code_review"></a>
 ## Code review
