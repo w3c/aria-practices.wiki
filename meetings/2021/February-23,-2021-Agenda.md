@@ -12,15 +12,17 @@ Start at 11:00 -- 5 minutes.
 
 Start at 11:05 -- 20 minutes.
 
-Focus is on merging  disclosure navigation and color viewer slider.
-
-#### Disclosure navigation menu with top-level links
-
-* [Pull request for Disclosure navigation #1614](https://github.com/w3c/aria-practices/pull/1614)
+Focus is on completing reviews  of color viewer slider and disclosure navigation menu.
 
 #### Color viewer slider
 
-* [Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746)
+* [Preview of Color Viewer Slider Example | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-update/examples/slider/slider-color-viewer.html)
+* [Pull request for Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746)
+
+#### Disclosure navigation menu with top-level links
+
+* [Preview of Example Disclosure Navigation Menu with Top-Level Links | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/disclosure-nav2/examples/disclosure/disclosure-navigation-hybrid.html)
+* [Pull request for Disclosure navigation #1614](https://github.com/w3c/aria-practices/pull/1614)
 
 ### Issues
 
