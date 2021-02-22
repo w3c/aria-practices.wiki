@@ -24,12 +24,26 @@ Focus is on completing reviews  of color viewer slider and disclosure navigation
 * [Preview of Example Disclosure Navigation Menu with Top-Level Links | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/disclosure-nav2/examples/disclosure/disclosure-navigation-hybrid.html)
 * [Pull request for Disclosure navigation #1614](https://github.com/w3c/aria-practices/pull/1614)
 
-### Issues
 
-Start at 11:25 -- 30 minutes
+### Plan file directory  treeview updates for aria-at
+
+Start at 11:25 -- 15 minutes
+
+Prioritize next steps in [Tree and Treegrid Pattern and Examples Development Project](https://github.com/w3c/aria-practices/projects/17)
+
+Issues to discuss:
+* Consider removal of [File Directory Treeview Example Using Computed Properties | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/treeview/treeview-1/treeview-1a.html)
+* Update declared properties version to better illustrate need for declaring setsize and posinset
+* [Tree View examples do not use aria-selected · Issue #666 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/666)
+* [Treeview images need to be hidden from screen readers · Issue #1768 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1768)
+
+### Modal dialog questions
+
+Start at 11:40 - 10 minutes
 
 * [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
-* [Question : in carousel pattern, use of aria-disabled · Issue #1618 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1618)
+* [Modal dialog: consider allowing Tab/Shift+Tab to escape to browser chrome · Issue #1772 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1772)
+
 
 ## Meeting Resources
 
