@@ -15,7 +15,7 @@ Start at 11:00 -- 5 minutes.
 * [Rename the master branch · Issue #1421 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1421)
 
 
-### Sslider PRs
+### Slider PRs
 
 Plan:
 1. Complete reviews and merge color viewer slider. Status: ready to merge?
