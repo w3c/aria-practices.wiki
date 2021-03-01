@@ -9,7 +9,7 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: March 9
 
 
-#### Color viewer slider
+### Color viewer slider
 
 * [Preview of Color Viewer Slider Example | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-update/examples/slider/slider-color-viewer.html)
 * [Pull request for Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746)
