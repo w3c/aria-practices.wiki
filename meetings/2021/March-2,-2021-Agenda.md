@@ -23,7 +23,7 @@ Plan:
 3. Review and merge multi-thumb slider.
 4. Review and merge range-based thermostat slider.
 
-* [Preview of Color Viewer Slider Example | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/slider-color-viewer-update/examples/slider/slider-color-viewer.html)
+* [Preview of Color Viewer Slider Example | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/main/examples/slider/slider-color-viewer.html)
 * [Pull request for Slider color viewer update from focus group meeting results #1746](https://github.com/w3c/aria-practices/pull/1746)
 * [Slider thermostat update from focus group meeting results by jongund · Pull Request #1755 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1755)
 
