@@ -6,17 +6,15 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: March 9
+* Next meeting: March 16
 
 ### Slider PRs
 
 Plan:
 
-1. Review and merge thermostat slider. 
-2. Review and merge multi-thumb slider.
-3. Review and merge range-based thermostat slider.
+1. Review and merge [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) [PR 1755](https://github.com/w3c/aria-practices/pull/1755)
+2. Review and merge [Multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html) [PR 1758](https://github.com/w3c/aria-practices/pull/1758)
 
-* [Slider thermostat update from focus group meeting results by jongund · Pull Request #1755 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1755)
 
 ### Plan file directory  treeview updates for aria-at
 
