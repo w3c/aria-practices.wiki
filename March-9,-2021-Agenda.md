@@ -12,8 +12,8 @@ Start at 11:00 -- 5 minutes.
 
 Plan:
 
-1. Review and merge [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) [PR 1755](https://github.com/w3c/aria-practices/pull/1755)
-2. Review and merge [Multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html) [PR 1758](https://github.com/w3c/aria-practices/pull/1758)
+1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review and merge [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) 
+2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review and merge [Multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html) 
 
 
 ### Plan file directory  treeview updates for aria-at
