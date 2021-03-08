@@ -15,6 +15,10 @@ Plan:
 1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review and merge [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) 
 2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review and merge [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html) 
 
+### Modal dialog questions
+
+* [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
+* [Modal dialog: consider allowing Tab/Shift+Tab to escape to browser chrome · Issue #1772 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1772)
 
 ### Plan file directory  treeview updates for aria-at
 
@@ -25,12 +29,6 @@ Issues to discuss:
 * Update declared properties version to better illustrate need for declaring setsize and posinset
 * [Tree View examples do not use aria-selected · Issue #666 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/666)
 * [Treeview images need to be hidden from screen readers · Issue #1768 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1768)
-
-### Modal dialog questions
-
-* [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
-* [Modal dialog: consider allowing Tab/Shift+Tab to escape to browser chrome · Issue #1772 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1772)
-
 
 ## Meeting Resources
 
