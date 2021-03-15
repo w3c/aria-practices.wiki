@@ -23,8 +23,8 @@ Start at 11:00 -- 5 minutes.
 * Updated the referencing links and descriptions to this and similar examples
 3. Other Slider issues
 * [Issue 1437](https://github.com/w3c/aria-practices/issues/1437)
-* [issue 1393](https://github.com/w3c/aria-practices/issues/1393)
-* [Issue 1800](https://github.com/w3c/aria-practices/issues/1800)-Merged:consistent warning message update 
+* [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - Closed
+* [Issue 1800](https://github.com/w3c/aria-practices/issues/1800)- Merged at PR #1803 :consistent warning message update 
 
 ### Modal dialog questions
 
