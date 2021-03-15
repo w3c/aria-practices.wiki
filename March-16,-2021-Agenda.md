@@ -21,6 +21,8 @@ Start at 11:00 -- 5 minutes.
 * Updated the label to include USD for hotel
 * Updated accessibility documentation
 * Updated the referencing links and descriptions to this and similar examples
+3. Other Slider issues
+* [Issue 1437](https://github.com/w3c/aria-practices/issues/1437)
 
 ### Modal dialog questions
 
