@@ -10,7 +10,6 @@ Start at 11:00 -- 5 minutes.
 
 ### Slider PRs
 
-Plan:
 
 1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review the chage [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) 
 * Removed button roles and associated properties
