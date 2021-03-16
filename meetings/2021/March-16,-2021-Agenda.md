@@ -18,16 +18,16 @@ Start at 11:00 -- 5 minutes.
 
 
 1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review the chage [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) 
-* Removed button roles and associated properties
-* Updated documentation to remove button references and description.
-* Updated links to example page and example description to include only temperature and fan speed.
+   * Removed button roles and associated properties
+   * Updated documentation to remove button references and description.
+   * Updated links to example page and example description to include only temperature and fan speed.
 2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review the change [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html) 
-* Removed flight price range
-* Removed the use of aria-valuenow
-* Updated the label to include USD for hotel
-* Updated accessibility documentation
-* Updated the referencing links and descriptions to this and similar examples
-3. Other Slider related github issues if time limited
+   * Removed flight price range
+   * Removed the use of aria-valuetext
+   * Updated the label to include USD for hotel
+   * Updated accessibility documentation
+   * Updated the referencing links and descriptions to this and similar examples
+3. Other Slider related github issues (if time permits)
 * [Issue 1437](https://github.com/w3c/aria-practices/issues/1437) - ARIA Practices advice for left/right keys (e.g. horizontal slider) does not take into account right-to-left (RTL) languages like Arabic and Hebrew
 * [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - non relevant and Closed:uses alt
 * [Issue 1800](https://github.com/w3c/aria-practices/issues/1800) - Merged at PR #1803:consistent warning message update 
@@ -44,13 +44,14 @@ Issues to discuss:
 * [Treeview images need to be hidden from screen readers · Issue #1768 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1768)
 
 ### Use of aria-disabled in carousel pattern
-* [Issue #1618](https://github.com/w3c/aria-practices/issues/1618)
+
+[Issue #1618](https://github.com/w3c/aria-practices/issues/1618)
 
 
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2021/03/16-aria-apg-minutes.html)
-* [Prior Meeting (March 9) Minutes](https://www.w3.org/2021/03/02-aria-apg-minutes.html)
+* [Prior Meeting (March 9) Minutes](https://www.w3.org/2021/03/09-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
