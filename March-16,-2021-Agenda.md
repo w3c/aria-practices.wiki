@@ -11,7 +11,7 @@ Start at 11:00 -- 5 minutes.
 ### APG github issue clean up for the transition - APG redesign project
 
 * New "site redesign" label
-* sorting out "feedback" label and other labels to APG redesign project requirments
+* sorting out "feedback" label and other labels into APG redesign project requirments
 
 
 ### Slider PRs
