@@ -8,6 +8,12 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: March 23
 
+### APG github issue clean up for the transition - APG redesign project
+
+* New "site redesign" label
+* sorting out "feedback" label and other labels to APG redesign project requirments
+
+
 ### Slider PRs
 
 
@@ -21,7 +27,7 @@ Start at 11:00 -- 5 minutes.
 * Updated the label to include USD for hotel
 * Updated accessibility documentation
 * Updated the referencing links and descriptions to this and similar examples
-3. Other Slider related github issues
+3. Other Slider related github issues if time limited
 * [Issue 1437](https://github.com/w3c/aria-practices/issues/1437) - ARIA Practices advice for left/right keys (e.g. horizontal slider) does not take into account right-to-left (RTL) languages like Arabic and Hebrew
 * [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - non relevant and Closed:uses alt
 * [Issue 1800](https://github.com/w3c/aria-practices/issues/1800) - Merged at PR #1803:consistent warning message update 
@@ -39,6 +45,7 @@ Issues to discuss:
 
 ### Use of aria-disabled in carousel pattern
 * [Issue #1618](https://github.com/w3c/aria-practices/issues/1618)
+
 
 ## Meeting Resources
 
