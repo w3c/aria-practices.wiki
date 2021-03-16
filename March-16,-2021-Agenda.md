@@ -25,7 +25,7 @@ Start at 11:00 -- 5 minutes.
 * [Issue 1437](https://github.com/w3c/aria-practices/issues/1437)
 * [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - Closed
 * [Issue 1800](https://github.com/w3c/aria-practices/issues/1800)- Merged at PR #1803 :consistent warning message update 
-* [Issue 1799](https://github.com/w3c/aria-practices/issues/1799) - can be closed. 
+* [Issue 1799](https://github.com/w3c/aria-practices/issues/1799) - need a work plan to check other examples.
 
 ### Modal dialog questions
 
