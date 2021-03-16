@@ -27,11 +27,6 @@ Start at 11:00 -- 5 minutes.
 * [Issue 1800](https://github.com/w3c/aria-practices/issues/1800)- Merged at PR #1803 :consistent warning message update 
 * [Issue 1799](https://github.com/w3c/aria-practices/issues/1799) - need a work plan to check other examples.
 
-### Modal dialog questions
-
-* [Question: Modal Dialog - Mouse click overlay close · Issue #1615 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1615)
-* [Modal dialog: consider allowing Tab/Shift+Tab to escape to browser chrome · Issue #1772 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1772)
-
 ### Plan file directory  treeview updates for aria-at
 
 Prioritize next steps in [Tree and Treegrid Pattern and Examples Development Project](https://github.com/w3c/aria-practices/projects/17)
@@ -41,6 +36,9 @@ Issues to discuss:
 * Update declared properties version to better illustrate need for declaring setsize and posinset
 * [Tree View examples do not use aria-selected · Issue #666 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/666)
 * [Treeview images need to be hidden from screen readers · Issue #1768 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1768)
+
+### use of aria-disabled in carousel pattern,
+* [Issue #1618](https://github.com/w3c/aria-practices/issues/1618)
 
 ## Meeting Resources
 
