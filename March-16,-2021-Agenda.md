@@ -24,7 +24,7 @@ Start at 11:00 -- 5 minutes.
 3. Other Slider issues
 * [Issue 1437](https://github.com/w3c/aria-practices/issues/1437) - ARIA Practices advice for left/right keys (e.g. horizontal slider) does not take into account right-to-left (RTL) languages like Arabic and Hebrew
 * [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - non relevant and Closed:uses alt
-* [Issue 1800](https://github.com/w3c/aria-practices/issues/1800)- Merged at PR #1803:consistent warning message update 
+* [Issue 1800](https://github.com/w3c/aria-practices/issues/1800) - Merged at PR #1803:consistent warning message update 
 * [Issue 1799](https://github.com/w3c/aria-practices/issues/1799) - need a work plan to check other examples.
 
 ### Plan file directory  treeview updates for aria-at (Continued)
