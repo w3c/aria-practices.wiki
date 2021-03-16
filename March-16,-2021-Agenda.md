@@ -37,7 +37,7 @@ Issues to discuss:
 * [Tree View examples do not use aria-selected · Issue #666 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/666)
 * [Treeview images need to be hidden from screen readers · Issue #1768 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1768)
 
-### use of aria-disabled in carousel pattern,
+### Use of aria-disabled in carousel pattern
 * [Issue #1618](https://github.com/w3c/aria-practices/issues/1618)
 
 ## Meeting Resources
