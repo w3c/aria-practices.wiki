@@ -22,7 +22,7 @@ Start at 11:00 -- 5 minutes.
 * Updated accessibility documentation
 * Updated the referencing links and descriptions to this and similar examples
 3. Other Slider issues
-* [Issue 1437](https://github.com/w3c/aria-practices/issues/1437)
+* [Issue 1437](https://github.com/w3c/aria-practices/issues/1437) - ARIA Practices advice for left/right keys (e.g. horizontal slider) does not take into account right-to-left (RTL) languages like Arabic and Hebrew
 * [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - Closed
 * [Issue 1800](https://github.com/w3c/aria-practices/issues/1800)- Merged at PR #1803 :consistent warning message update 
 * [Issue 1799](https://github.com/w3c/aria-practices/issues/1799) - need a work plan to check other examples.
