@@ -11,13 +11,8 @@ Start at 11:00 -- 5 minutes.
 ### Slider PRs
 
 
-1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review  updated [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html). Changes made since last meeting: 
-2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review updated [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html). Changes since last meeting: 
-   * Removed flight price range
-   * Removed the use of aria-valuetext
-   * Updated the label to include USD for hotel
-   * Updated accessibility documentation
-   * Updated the referencing links and descriptions to this and similar examples
+1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review  updated [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html) Changes made since last meeting: 
+2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review updated [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html)
 3. Other Slider related github issues (if time permits):
    * [Issue 1437](https://github.com/w3c/aria-practices/issues/1437) - ARIA Practices advice for left/right keys (e.g. horizontal slider) does not take into account right-to-left (RTL) languages like Arabic and Hebrew
    * [issue 1393](https://github.com/w3c/aria-practices/issues/1393) - non relevant and Closed:uses alt
