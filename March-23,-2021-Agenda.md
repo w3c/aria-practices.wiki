@@ -12,9 +12,6 @@ Start at 11:00 -- 5 minutes.
 
 
 1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review  updated [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html). Changes made since last meeting: 
-   * Removed button roles and associated properties
-   * Updated documentation to remove button references and description.
-   * Updated links to example page and example description to include only temperature and fan speed.
 2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review updated [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html). Changes since last meeting: 
    * Removed flight price range
    * Removed the use of aria-valuetext
