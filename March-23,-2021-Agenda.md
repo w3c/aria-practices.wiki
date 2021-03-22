@@ -16,6 +16,9 @@ Start at 11:00 -- 5 minutes.
 ### Revisit accordion behaviors on demo page
 * [Issue 181](https://github.com/w3c/aria-practices/issues/181)
 
+### Removing the collapsible list box example
+* [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
+
 ### ARIA 1.3 First Working Draft prep
 * Add aria-rowindextext and aria-colindextext - [Issue 1075](https://github.com/w3c/aria-practices/issues/1075)
 * aria-brailleroledescription - [Issue 1825](https://github.com/w3c/aria-practices/issues/1825)
