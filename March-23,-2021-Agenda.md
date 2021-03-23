@@ -14,7 +14,7 @@ Start at 11:00 -- 5 minutes.
 2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review updated [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html)
 
 ### Revisit accordion behaviors on demo page
-* [Issue 181](https://github.com/w3c/aria-practices/issues/181)
+* [Issue 181](https://github.com/w3c/aria-practices/issues/1819)
 
 ### Removing the collapsible list box example
 * [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
