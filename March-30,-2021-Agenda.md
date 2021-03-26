@@ -1,6 +1,3 @@
-:toc: macro
-:toc-title:
-:toclevels: 3
 
 ## Agenda for March 30, 2021
 
