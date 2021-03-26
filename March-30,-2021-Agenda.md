@@ -13,12 +13,12 @@ Start at 11:00 -- 5 minutes.
 * [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
 
 ### ARIA 1.3 First Working Draft prep
-## ARIA Annotation
+#### ARIA Annotation
 
 * aria-description, aria-description property[Issue 1822](https://github.com/w3c/aria-practices/issues/1822)
 
-** Add discussion of aria-description to support https://w3c.github.io/aria/#aria-description
-** Likely fits in https://w3c.github.io/aria-practices/#describing_techniques
+> Add discussion of aria-description to support https://w3c.github.io/aria/#aria-description
+> Likely fits in https://w3c.github.io/aria-practices/#describing_techniques
 
 * comment role[Issue 1823](https://github.com/w3c/aria-practices/issues/1823)
 
@@ -31,7 +31,7 @@ Start at 11:00 -- 5 minutes.
 
 * Update aria-details[Issue](https://github.com/w3c/aria-practices/issues/70)
 
-## Add guidance to ARIA Braille properties
+#### Add guidance to ARIA Braille properties
 * [Issue 1825](https://github.com/w3c/aria-practices/issues/1825)
 ** [braille-label](https://w3c.github.io/aria/#aria-braillelabel)
 ** [aria-brailleroledescription](https://w3c.github.io/aria/#aria-brailleroledescription) 
