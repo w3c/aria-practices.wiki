@@ -22,6 +22,7 @@ Start at 11:00 -- 5 minutes.
 ### ARIA 1.3 First Working Draft prep
 
 * aria-brailleroledescription - [Issue 1825](https://github.com/w3c/aria-practices/issues/1825)
+* Add aria-rowindextext and aria-colindextext - [Issue 1075](https://github.com/w3c/aria-practices/issues/1075)
 
 ## Meeting Resources
 
