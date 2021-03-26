@@ -15,7 +15,7 @@ Start at 11:00 -- 5 minutes.
 ### ARIA 1.3 First Working Draft prep
 #### ARIA Annotation
 
-1. aria-description, aria-description property [Issue 1822](https://github.com/w3c/aria-practices/issues/1822)
+1. 'aria-description', aria-description property [Issue 1822](https://github.com/w3c/aria-practices/issues/1822)
 
 > Add discussion of aria-description to support https://w3c.github.io/aria/#aria-description
 > Likely fits in https://w3c.github.io/aria-practices/#describing_techniques
