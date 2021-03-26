@@ -6,7 +6,14 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: March 30
+* Next meeting: April 6,2021
+
+
+### ARIA 1.3 First Working Draft prep
+* aria details
+* comment role
+* aria-brailleroledescription - [Issue 1825](https://github.com/w3c/aria/wiki/non-parity-1.3-features)
+Authoring Practices: https://github.com/w3c/aria-practices/issues/1825
 
 ### Slider PRs
 
@@ -18,10 +25,6 @@ Start at 11:00 -- 5 minutes.
 
 ### Removing the collapsible list box example
 * [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
-
-### ARIA 1.3 First Working Draft prep
-* Add aria-rowindextext and aria-colindextext - [Issue 1075](https://github.com/w3c/aria-practices/issues/1075)
-* aria-brailleroledescription - [Issue 1825](https://github.com/w3c/aria-practices/issues/1825)
 
 ## Meeting Resources
 
