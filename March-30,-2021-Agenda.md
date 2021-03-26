@@ -1,3 +1,7 @@
+:toc: macro
+:toc-title:
+:toclevels: 3
+
 ## Agenda for March 30, 2021
 
 ### Setup and review agenda
@@ -8,29 +12,40 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: April 6,2021
 
-
-### ARIA 1.3 First Working Draft prep
-* aria details
-* comment role
-* aria-brailleroledescription - [Issue 1825](https://github.com/w3c/aria/wiki/non-parity-1.3-features)
-Authoring Practices: https://github.com/w3c/aria-practices/issues/1825
-
-### Slider PRs
-
-1. [PR 1755](https://github.com/w3c/aria-practices/pull/1755) - Review  updated [thermostat slider example](https://raw.githack.com/w3c/aria-practices/slider-thermostat-update/examples/slider/slider-thermostat.html)
-2. [PR 1758](https://github.com/w3c/aria-practices/pull/1758) - Review updated [multi-thumb slider example](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html)
-
-### Revisit accordion behaviors on demo page
-* [Issue 1819](https://github.com/w3c/aria-practices/issues/1819)
-
 ### Removing the collapsible list box example
 * [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
+
+### ARIA 1.3 First Working Draft prep
+## ARIA Annotation
+
+* aria-description, aria-description property[Issue 1822](https://github.com/w3c/aria-practices/issues/1822)
+
+** Add discussion of aria-description to support https://w3c.github.io/aria/#aria-description
+** Likely fits in https://w3c.github.io/aria-practices/#describing_techniques
+
+* comment role[Issue 1823](https://github.com/w3c/aria-practices/issues/1823)
+
+** To support https://w3c.github.io/aria/#comment 
+** Likely needs a little more discussion - can take content from https://github.com/aleventhal/aria-annotations
+
+* Suggestion role [Issue 1824](https://github.com/w3c/aria-practices/issues/1824)
+** to support https://w3c.github.io/aria/#suggestion
+** Take content from https://github.com/aleventhal/aria-annotations
+
+* Update aria-details[Issue](https://github.com/w3c/aria-practices/issues/70)
+
+## Add guidance to ARIA Braille properties
+* [Issue 1825](https://github.com/w3c/aria-practices/issues/1825)
+** [braille-label](https://w3c.github.io/aria/#aria-braillelabel)
+** [aria-brailleroledescription](https://w3c.github.io/aria/#aria-brailleroledescription) 
+
+
 
 ## Meeting Resources
 
 
-* [Minutes for this meeting](https://www.w3.org/2021/03/23-aria-apg-minutes.html)
-* [Prior Meeting (March 16) Minutes](https://www.w3.org/2021/03/16-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/03/30-aria-apg-minutes.html)
+* [Prior Meeting (March 16) Minutes](https://www.w3.org/2021/03/23-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
