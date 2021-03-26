@@ -33,8 +33,8 @@ Start at 11:00 -- 5 minutes.
 
 #### Add guidance to ARIA Braille properties
 * [Issue 1825](https://github.com/w3c/aria-practices/issues/1825)
-* Current ARIA spec place holder
-[braille-label](https://w3c.github.io/aria/#aria-braillelabel)
+* Current ARIA spec reference
+[braille-label](https://w3c.github.io/aria/#aria-braillelabel) and 
 [aria-brailleroledescription](https://w3c.github.io/aria/#aria-brailleroledescription) 
 
 
