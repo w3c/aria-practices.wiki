@@ -9,7 +9,9 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: April 6,2021
 
-### Address PR status - 10min
+### Address PR status 
+
+Start at 11:05-- 10 minutes.
 
 1.	Updates to existing example to restore accessibility features removed in previous (apparently unreviewed) merges and update the coding to use the new APG coding practices, including event.key instead of event.keyCode:
 Updated disclosure button for FAQ and Image Description examples 
@@ -34,9 +36,13 @@ Jump to main content, headings and more for the ARIA examples
 
 
 ### Removing the collapsible list box example
+
+Start at 11:15 -- 10 minutes.
 * [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
 
 ### ARIA 1.3 First Working Draft prep
+
+Start at 11:25 -- 35 minutes.
 #### ARIA Annotation
 
 1. `aria-description` property [Issue 1822](https://github.com/w3c/aria-practices/issues/1822)
