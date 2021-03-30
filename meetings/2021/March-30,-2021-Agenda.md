@@ -1,4 +1,3 @@
-
 ## Agenda for March 30, 2021
 
 ### Setup and review agenda
@@ -13,26 +12,18 @@ Start at 11:00 -- 5 minutes.
 
 Start at 11:05-- 10 minutes.
 
-1.	Updates to existing example to restore accessibility features removed in previous (apparently unreviewed) merges and update the coding to use the new APG coding practices, including event.key instead of event.keyCode:
-Updated disclosure button for FAQ and Image Description examples 
-#1814 opened 19 days ago by jongund 
-Updated checkbox example to restore visual keyboard focus styling feature 
-#1802 opened 25 days ago by jongund 
-Updated mixed checkbox example to restore visual keyboard focus styling feature 
-#1801 opened 25 days ago by jongund 
+ Fixes to examples:
+* [Updated disclosure button for FAQ and Image Description examples by jongund · Pull Request #1814 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1814)
+* [Updated checkbox example to restore visual keyboard focus styling feature by jongund · Pull Request #1802 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1802)
+* [Updated mixed checkbox example to restore visual keyboard focus styling feature by jongund · Pull Request #1801 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1801)
  
-2.	Fixes and updates to the index files:
-fixed bug with indexing aria-label property 
-#1709 opened on Dec 29, 2020 by jongund • Changes requested 
-updated indexes to include high contrast support information 
-#1607 opened on Nov 9, 2020 by jongund • Approved 
-These seem to be pretty simple to merge, they have been reviewed and don’t know why they have not been merged.
-NOTE: 1607 will be broken if 1709 is merged, so let’s figure out what we are doing here and get these done.
+Fixes and updates to index files:
+* [updated indexes to include high contrast support information by jongund · Pull Request #1607 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1607)
+* [fixed bug with indexing aria-label property by jongund · Pull Request #1709 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1709)
+* NOTE: 1607 will be broken if 1709 is merged
  
- 
-3.	It seemed there was agreement on merging the “JumpTo” feature to implement and highlight keyboard navigation in the APG examples:
-Jump to main content, headings and more for the ARIA examples 
-#1635 opened on Nov 23, 2020 by jongund 
+“JumpTo” feature to implement and highlight keyboard navigation in the APG examples:
+[Jump to main content, headings and more for the ARIA examples by jongund · Pull Request #1635 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1635)
 
 
 ### Removing the collapsible list box example
