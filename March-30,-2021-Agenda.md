@@ -9,6 +9,30 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: April 6,2021
 
+### Address PR status - 10min
+
+1.	Updates to existing example to restore accessibility features removed in previous (apparently unreviewed) merges and update the coding to use the new APG coding practices, including event.key instead of event.keyCode:
+Updated disclosure button for FAQ and Image Description examples 
+#1814 opened 19 days ago by jongund 
+Updated checkbox example to restore visual keyboard focus styling feature 
+#1802 opened 25 days ago by jongund 
+Updated mixed checkbox example to restore visual keyboard focus styling feature 
+#1801 opened 25 days ago by jongund 
+ 
+2.	Fixes and updates to the index files:
+fixed bug with indexing aria-label property 
+#1709 opened on Dec 29, 2020 by jongund • Changes requested 
+updated indexes to include high contrast support information 
+#1607 opened on Nov 9, 2020 by jongund • Approved 
+These seem to be pretty simple to merge, they have been reviewed and don’t know why they have not been merged.
+NOTE: 1607 will be broken if 1709 is merged, so let’s figure out what we are doing here and get these done.
+ 
+ 
+3.	It seemed there was agreement on merging the “JumpTo” feature to implement and highlight keyboard navigation in the APG examples:
+Jump to main content, headings and more for the ARIA examples 
+#1635 opened on Nov 23, 2020 by jongund 
+
+
 ### Removing the collapsible list box example
 * [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
 
