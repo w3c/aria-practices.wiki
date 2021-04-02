@@ -6,9 +6,9 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: April 13,2021
+* Next meeting: April 20,2021
 
-### Address PR status 
+### Address PR status update
 
 Start at 11:05-- 10 minutes.
 
@@ -25,11 +25,9 @@ Fixes and updates to index files:
 “JumpTo” feature to implement and highlight keyboard navigation in the APG examples:
 [Jump to main content, headings and more for the ARIA examples by jongund · Pull Request #1635 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1635)
 
+### Slider 
 
-### Removing the collapsible list box example
-
-Start at 11:15 -- 10 minutes.
-* [Comment](https://github.com/w3c/aria-practices/issues/657#issuecomment-564873306)
+[PR 1755](https://github.com/w3c/aria-practices/pull/1755)
 
 ### ARIA 1.3 First Working Draft prep
 
