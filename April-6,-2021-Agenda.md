@@ -11,14 +11,13 @@ Start at 11:00 -- 5 minutes.
 
 ### Address PR status update
 
-Start at 11:05-- 10 minutes.
 
- Fixes to examples:
+#### Fixes to examples:
 * [Updated disclosure button for FAQ and Image Description examples by jongund · Pull Request #1814 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1814)
 * [Updated checkbox example to restore visual keyboard focus styling feature by jongund · Pull Request #1802 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1802)
 * [Updated mixed checkbox example to restore visual keyboard focus styling feature by jongund · Pull Request #1801 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1801)
  
-Fixes and updates to index files:
+#### Fixes and updates to index files:
 * [updated indexes to include high contrast support information by jongund · Pull Request #1607 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1607)
 * [fixed bug with indexing aria-label property by jongund · Pull Request #1709 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1709)
 * NOTE: 1607 will be broken if 1709 is merged
