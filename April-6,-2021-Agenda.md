@@ -28,12 +28,15 @@ Fixes and updates to index files:
 
 ### Slider 
 
-[PR 1755](https://github.com/w3c/aria-practices/pull/1755) with James Scholes
+* [PR 1755](https://github.com/w3c/aria-practices/pull/1755) with James Scholes
 
 ### Accordion Example Update
 
-* [PR 1830](https://github.com/w3c/aria-practices/issues/1817) and [Preview link](https://raw.githack.com/w3c/aria-practices/accordion-defaults/examples/accordion/accordion.html)
-* Changes
+#### Reference
+- [PR 1830](https://github.com/w3c/aria-practices/issues/1817)
+- [Preview link](https://raw.githack.com/w3c/aria-practices/accordion-defaults/examples/accordion/accordion.html)
+
+#### Changes
 
 - Removed arrow key and force-one-open functionality
 - Updated tests to reflect behavior change
@@ -41,7 +44,7 @@ Fixes and updates to index files:
 - Removed arrow key/home/end rows in example page keyboard table
 - Removed aria-disabled row in example page attributes table
 
-* Discussion points 
+#### Discussion points 
 - [PR 1830](https://github.com/w3c/aria-practices/pull/1830)
 - [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
 
