@@ -6,6 +6,7 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
+* No meeting on April 13, 2021
 * Next meeting: April 20,2021
 
 ### Address PR status update
@@ -27,35 +28,23 @@ Fixes and updates to index files:
 
 ### Slider 
 
-[PR 1755](https://github.com/w3c/aria-practices/pull/1755)
+[PR 1755](https://github.com/w3c/aria-practices/pull/1755) with James Scholes
 
-### ARIA 1.3 First Working Draft prep
+### Accordion Example Update
 
-Start at 11:25 -- 35 minutes.
+* [PR 1830](https://github.com/w3c/aria-practices/issues/1817) and [Preview link](https://raw.githack.com/w3c/aria-practices/accordion-defaults/examples/accordion/accordion.html)
+* Changes
 
-#### ARIA Annotation
+- Removed arrow key and force-one-open functionality
+- Updated tests to reflect behavior change
+- Removed section that talked about focus styling for "enhanced keyboard interaction"
+- Removed arrow key/home/end rows in example page keyboard table
+- Removed aria-disabled row in example page attributes table
 
-`comment` role [Issue 1823](https://github.com/w3c/aria-practices/issues/1823)
+* Discussion points 
+- [PR 1830](https://github.com/w3c/aria-practices/pull/1830)
+- [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
 
-> To support https://w3c.github.io/aria/#comment 
-> Likely needs a little more discussion - can take content from https://github.com/aleventhal/aria-annotations
-
-`Suggestion` role [Issue 1824](https://github.com/w3c/aria-practices/issues/1824)
-> To support https://w3c.github.io/aria/#suggestion
-> Take content from https://github.com/aleventhal/aria-annotations
-
-Update `aria-details` [Issue](https://github.com/w3c/aria-practices/issues/70)
-
-`aria-description` property [Issue 1822](https://github.com/w3c/aria-practices/issues/1822)
-
-> to support https://w3c.github.io/aria/#aria-description
-> Likely fits in https://w3c.github.io/aria-practices/#describing_techniques
-
-#### Guidance for ARIA Braille properties
-
-[Issue 1825](https://github.com/w3c/aria-practices/issues/1825):
-* ARIA spec for [braille-label](https://w3c.github.io/aria/#aria-braillelabel)
-* ARIA spec for [aria-brailleroledescription](https://w3c.github.io/aria/#aria-brailleroledescription) 
 
 ## Meeting Resources
 
