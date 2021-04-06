@@ -22,6 +22,7 @@ Start at 11:00 -- 5 minutes.
 * [fixed bug with indexing aria-label property by jongund · Pull Request #1709 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1709)
 * NOTE: 1607 will be broken if 1709 is merged
  
+#### “JumpTo” feature 
 “JumpTo” feature to implement and highlight keyboard navigation in the APG examples:
 [Jump to main content, headings and more for the ARIA examples by jongund · Pull Request #1635 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1635)
 
