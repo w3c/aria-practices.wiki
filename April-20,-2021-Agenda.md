@@ -12,7 +12,7 @@ Start at 11:00 -- 5 minutes.
 
 [Updated slider examples using aria-valuetext based on 6 April 2021 meeting](https://github.com/w3c/aria-practices/pull/1857)
 
-#### “JumpTo” feature 
+### “JumpTo” feature 
 
 [Pull request 1860](https://github.com/w3c/aria-practices/pull/1860)
  adds the “Jump To Content” menu button to all examples through the “app.js” file included in every example.
