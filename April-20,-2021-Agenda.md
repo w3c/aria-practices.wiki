@@ -17,8 +17,8 @@ Start at 11:00 -- 5 minutes.
 * [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
 * [ARIA Example coding practice data table](https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html#example_coding)
 * Changes
-> * - High contrast support for SVG graphics in Chrome browser
-> * - Other APG coding practice features
+> * High contrast support for SVG graphics in Chrome browser
+> * Other APG coding practice features
 
 ### Slider 
 
