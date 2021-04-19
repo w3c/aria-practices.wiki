@@ -8,22 +8,23 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: April 27, 2021
 
-### ARIA APG redesign project update
+### ARIA APG Redesign Project Quick Update
 
 * [Preview link] (https://wai-aria-practices.netlify.app/aria-practices/)
 * [Project documentation repo](https://github.com/bocoup/wai-aria-practices)
 
-### APG Index page and Coverage report
-[PR 1859] (https://github.com/w3c/aria-practices/pull/1859)
-[ARIA Example coding practice data table] (https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html#example_coding)
-- High contrast support for SVG graphics in Chrome browser
-- Other APG coding practice features
+### APG Index Page and Coverage Report
+* [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
+* [ARIA Example coding practice data table](https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html#example_coding)
+* Changes
+> * - High contrast support for SVG graphics in Chrome browser
+> * - Other APG coding practice features
 
 ### Slider 
 
 [Updated slider examples using aria-valuetext based on 6 April 2021 meeting](https://github.com/w3c/aria-practices/pull/1857)
 
-### “JumpTo” feature 
+### “JumpTo” Feature 
 
 [Pull request 1860](https://github.com/w3c/aria-practices/pull/1860)
  adds the “Jump To Content” menu button to all examples through the “app.js” file included in every example.
