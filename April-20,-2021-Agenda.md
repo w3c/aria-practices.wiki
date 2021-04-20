@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 ### ARIA APG Redesign Project Quick Update
 
-* [Preview link] (https://wai-aria-practices.netlify.app/aria-practices/)
+* [New APG site](https://wai-aria-practices.netlify.app/aria-practices/)
 * [Project documentation repo](https://github.com/bocoup/wai-aria-practices)
 
 ### APG Index Page and Coverage Report
