@@ -32,7 +32,7 @@ Start at 11:00 -- 5 minutes.
 ### Accordion Example Update
 
 #### Reference
-- [PR 1830](https://github.com/w3c/aria-practices/issues/1817)
+- [PR 1830](https://github.com/w3c/aria-practices/issues/1830)
 - [Preview link](https://raw.githack.com/w3c/aria-practices/accordion-defaults/examples/accordion/accordion.html)
 
 #### Changes
