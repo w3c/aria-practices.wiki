@@ -22,23 +22,23 @@ Start at 11:00 -- 5 minutes.
 ### Slider Example Update
 
 #### Temperature Slider 
-Temperature Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-temperature/examples/slider/slider-temperature.html)
-Temperature Slider [Pull Request #1864](https://github.com/w3c/aria-practices/pull/1864)
+* [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-temperature/examples/slider/slider-temperature.html)
+* [Pull Request #1864](https://github.com/w3c/aria-practices/pull/1864)
  
  
 #### Media Seek Slider
-Media Seek Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-seek/examples/slider/slider-seek.html)
-Media Seek Slider [Pull Request #1863](https://github.com/w3c/aria-practices/pull/1863)
+* [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-seek/examples/slider/slider-seek.html)
+* [Pull Request #1863](https://github.com/w3c/aria-practices/pull/1863)
  
  
 #### Multi-Thumb Slider
-Multi-Thumb Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html)
-Multi-Thumb Slider [Pull Request #1758](https://github.com/w3c/aria-practices/pull/1758)
+* [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html)
+* [Pull Request #1758](https://github.com/w3c/aria-practices/pull/1758)
  
  
 #### Draft Rating Slider (new)
-Rating Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
-Rating Slider [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
+* [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
+* [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
 
 ## Meeting Resources
 
