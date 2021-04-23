@@ -13,19 +13,32 @@ Start at 11:00 -- 5 minutes.
 * [New APG site](https://wai-aria-practices.netlify.app/aria-practices/)
 * [Project documentation repo](https://github.com/bocoup/wai-aria-practices)
 
-### Accordion Example Update
+### Accordion Example Voting Update
 
-#### Pull Request
-- [PR 1833](https://github.com/w3c/aria-practices/issues/1833)
-- [PR 1834](https://github.com/w3c/aria-practices/issues/1834)
 #### Accordion Examples
 - [Option 1](https://raw.githack.com/w3c/aria-practices/accordion-defaults/examples/accordion/accordion.html)
 - [Option 2](https://raw.githack.com/w3c/aria-practices/accordion-step-example/examples/accordion/accordion-group.html)
 
 ### Slider Example Update
 
-[PR 1857](https://github.com/w3c/aria-practices/pull/1857)
-
+#### Temperature Slider 
+Temperature Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-temperature/examples/slider/slider-temperature.html)
+Temperature Slider [Pull Request #1864](https://github.com/w3c/aria-practices/pull/1864)
+ 
+ 
+#### Media Seek Slider
+Media Seek Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-seek/examples/slider/slider-seek.html)
+Media Seek Slider [Pull Request #1863](https://github.com/w3c/aria-practices/pull/1863)
+ 
+ 
+#### Multi-Thumb Slider
+Multi-Thumb Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-multithumb-update/examples/slider/slider-multithumb.html)
+Multi-Thumb Slider [Pull Request #1758](https://github.com/w3c/aria-practices/pull/1758)
+ 
+ 
+#### Draft Rating Slider (new)
+Rating Slider [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
+Rating Slider [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
 
 ## Meeting Resources
 
