@@ -16,10 +16,11 @@ Start at 11:00 -- 5 minutes.
 ### Accordion Example Voting Update
 
 #### Accordion Examples
-- [Option 1]
+###[Option 1]
 * https://raw.githack.com/w3c/aria-practices/accordion-step-example/examples/accordion/accordion.html)
 * https://raw.githack.com/w3c/aria-practices/accordion-step-example/examples/accordion/accordion-group.html
-- [Option 2](https://raw.githack.com/w3c/aria-practices/accordion-checkbox/examples/accordion/accordion.html)
+###[Option 2]
+* https://raw.githack.com/w3c/aria-practices/accordion-checkbox/examples/accordion/accordion.html)
 
 ### Slider Example Update
 
