@@ -40,8 +40,12 @@ Start at 11:00 -- 5 minutes.
 * [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
 * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
 
-## Meeting Resources
+### ARIA APG example index and coverage report
+#### [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
+#### [Preview of example index](https://raw.githack.com/w3c/aria-practices/update-example-index/examples/index.html) 
+#### [Preview of coverage report](https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html)
 
+## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2021/04/27-aria-apg-minutes.html)
 * [Prior Meeting (March 30) Minutes](https://www.w3.org/2021/04/20-aria-apg-minutes.html)
