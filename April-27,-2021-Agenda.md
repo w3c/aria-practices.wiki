@@ -41,9 +41,9 @@ Start at 11:00 -- 5 minutes.
 * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
 
 ### ARIA APG example index and coverage report
-#### [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
-#### [Preview of example index](https://raw.githack.com/w3c/aria-practices/update-example-index/examples/index.html) 
-#### [Preview of coverage report](https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html)
+* [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
+* [Preview of example index](https://raw.githack.com/w3c/aria-practices/update-example-index/examples/index.html) 
+* [Preview of coverage report](https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html)
 
 ## Meeting Resources
 
