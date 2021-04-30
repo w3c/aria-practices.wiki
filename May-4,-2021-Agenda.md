@@ -8,20 +8,26 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: May 11, 2021
 
-### Accordion Example Voting Update
-
-#### Accordion Examples
-### [Option 1]
-* https://raw.githack.com/w3c/aria-practices/accordion-step-example/examples/accordion/accordion.html)
-* https://raw.githack.com/w3c/aria-practices/accordion-step-example/examples/accordion/accordion-group.html
-### [Option 2]
-* https://raw.githack.com/w3c/aria-practices/accordion-checkbox/examples/accordion/accordion.html)
+### APG Redesign Project update
+* project planning and timeline 
+* Project redesign research by Seth and Issac from Boucoup
 
 ### Slider Example Update
 
-#### Draft Rating Slider (new)
+#### Slider code review by Jess
+#### Draft Rating Slider(new)
 * [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
 * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
+* WCAG requirement (touch target) 
+
+### Add "Open in Codepen" button to example that use Font Awesome for Icons
+* [PR #1685](https://github.com/w3c/aria-practices/pull/1685)
+
+### Add deprecation warning to Collapsible Listbox example #1852
+* [PR #1852](https://github.com/w3c/aria-practices/pull/1852)
+### Radio button coding update
+* [PR #1878](https://github.com/w3c/aria-practices/pull/1878)
+
 
 ### ARIA APG example index and coverage report
 * [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
