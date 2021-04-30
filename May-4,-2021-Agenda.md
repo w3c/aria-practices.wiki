@@ -8,14 +8,14 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: May 11, 2021
 
-### APG Redesign Project update
-* project planning and timeline 
-* Project redesign research by Seth and Issac from Boucoup
+### APG Redesign Project update by Seth and Issac from Boucoup
+* Project planning and timeline 
+* Project redesign research
 
 ### Slider Example Update
 
-#### Slider code review by Jess
-#### Draft Rating Slider(new)
+#### Complete review for 3 Sliders including code review by Jess
+#### Rating slider discussion(new)
 * [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
 * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
 * WCAG requirement (touch target) 
@@ -36,8 +36,8 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2021/04/27-aria-apg-minutes.html)
-* [Prior Meeting (March 30) Minutes](https://www.w3.org/2021/04/20-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/05/04-aria-apg-minutes.html)
+* [Prior Meeting (March 30) Minutes](https://www.w3.org/2021/04/27-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
