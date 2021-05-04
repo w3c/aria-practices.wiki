@@ -37,7 +37,7 @@ Current text:
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2021/05/11-aria-apg-minutes.html)
-* [Prior Meeting (April 27) Minutes](https://www.w3.org/2021/05/04-aria-apg-minutes.html)
+* [Prior Meeting (May 4) Minutes](https://www.w3.org/2021/05/04-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
