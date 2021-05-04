@@ -26,9 +26,10 @@ Start at 11:00 -- 5 minutes.
 
 ## Add deprecation warning to Collapsible Listbox example #1852
 
+* [Preview updated Collapsible Dropdown Listbox Example | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/remove-listbox/examples/listbox/listbox-collapsible.html)
 * [PR #1852](https://github.com/w3c/aria-practices/pull/1852)
 
-### Proposed disclosure pattern edit
+### Proposed revision to disclosure pattern intro
 
 [Disclosure: Distinguish the widget from the control by jonathantneal · Pull Request #1880 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1880#pullrequestreview-648305246)
 
