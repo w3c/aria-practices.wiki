@@ -14,6 +14,7 @@ Start at 11:00 -- 5 minutes.
 * [Project documentation repo](https://github.com/bocoup/wai-aria-practices)
 
 ### APG Index Page and Coverage Report
+
 * [PR 1859](https://github.com/w3c/aria-practices/pull/1859)
 * [ARIA Example coding practice data table](https://raw.githack.com/w3c/aria-practices/update-example-index/coverage/index.html#example_coding)
 * Changes
@@ -26,8 +27,8 @@ Start at 11:00 -- 5 minutes.
 
 ### “JumpTo” Feature 
 
-[Pull request 1860](https://github.com/w3c/aria-practices/pull/1860)
- adds the “Jump To Content” menu button to all examples through the “app.js” file included in every example.
+* [Pull request 1860](https://github.com/w3c/aria-practices/pull/1860)
+ * Adds the “Jump To Content” menu button to all examples through the “app.js” file included in every example.
 
 ### Accordion Example Update
 
@@ -50,9 +51,8 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-
 * [Minutes for this meeting](https://www.w3.org/2021/04/20-aria-apg-minutes.html)
-* [Prior Meeting (March 30) Minutes](https://www.w3.org/2021/04/6-aria-apg-minutes.html)
+* [Prior Meeting (April 6) Minutes](https://www.w3.org/2021/04/06-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
