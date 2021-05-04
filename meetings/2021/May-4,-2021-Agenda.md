@@ -15,7 +15,10 @@ Start at 11:00 -- 5 minutes.
 
 ### Slider Example Update
 
-* Review check-in for temperature, media seek, and multi-thumb sliders
+* Review check-in for temperature, media seek, and multi-thumb sliders:
+   * [Temperature Selector Slider Example by jongund · Pull Request #1864 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1864)
+   * [Media Seek Slider example by jongund · Pull Request #1863 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1863)
+   * [Updated multithumb slider based on slider focus group meeting by jongund · Pull Request #1758 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1758)
 * Rating slider discussion(new)
    * [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
    * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
