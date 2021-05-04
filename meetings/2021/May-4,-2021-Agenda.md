@@ -24,7 +24,7 @@ Start at 11:00 -- 5 minutes.
    * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
    * WCAG requirement (touch target) 
 
-## Add deprecation warning to Collapsible Listbox example #1852
+### Add deprecation warning to Collapsible Listbox example #1852
 
 * [Preview updated Collapsible Dropdown Listbox Example | WAI-ARIA Authoring Practices 1.2](https://raw.githack.com/w3c/aria-practices/remove-listbox/examples/listbox/listbox-collapsible.html)
 * [PR #1852](https://github.com/w3c/aria-practices/pull/1852)
