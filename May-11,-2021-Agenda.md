@@ -8,10 +8,6 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: May 11, 2021
 
-### APG Redesign Project update from Seth and Isaac from Bocoup
-
-* Project planning and timeline 
-* Project redesign research
 
 ### Slider Example Update
 
