@@ -43,7 +43,9 @@ Current text:
 
 ### Codepen project
 
-project https://github.com/w3c/aria-practices/projects/31
+[Project](https://github.com/w3c/aria-practices/projects/31)
+
+Question from PR 1876 : What are the accessibility implications of using Unicode symbols in CSS generated content? Is it good, acceptable, or bad?
 
 #1876
 #1651
