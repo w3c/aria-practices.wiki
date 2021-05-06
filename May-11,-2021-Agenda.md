@@ -17,6 +17,18 @@ Start at 11:00 -- 5 minutes.
    * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
 
 
+
+
+### Radio button coding update
+
+* [PR #1878](https://github.com/w3c/aria-practices/pull/1878)
+
+### Switch 
+
+https://github.com/w3c/aria-practices/pull/1891
+https://github.com/w3c/aria-practices/pull/1892
+https://github.com/w3c/aria-practices/pull/1893
+
 ### Proposed revision to disclosure pattern intro
 
 [Disclosure: Distinguish the widget from the control by jonathantneal · Pull Request #1880 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1880#pullrequestreview-648305246)
@@ -28,10 +40,6 @@ Proposal:
 Current text:
 
 >A disclosure is a button that controls visibility of a section of content.
-
-### Radio button coding update
-
-* [PR #1878](https://github.com/w3c/aria-practices/pull/1878)
 
 
 ## Meeting Resources
