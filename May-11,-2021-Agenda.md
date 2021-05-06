@@ -41,6 +41,12 @@ Current text:
 
 >A disclosure is a button that controls visibility of a section of content.
 
+### Codepen project
+
+project https://github.com/w3c/aria-practices/projects/31
+
+#1876
+#1651
 
 ## Meeting Resources
 
