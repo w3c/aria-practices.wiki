@@ -25,9 +25,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Switch 
 
-https://github.com/w3c/aria-practices/pull/1891
-https://github.com/w3c/aria-practices/pull/1892
-https://github.com/w3c/aria-practices/pull/1893
+* [PR 1891](https://github.com/w3c/aria-practices/pull/1891)
+* [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
+* [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
 
 ### Proposed revision to disclosure pattern intro
 
@@ -47,8 +47,9 @@ Current text:
 
 Question from PR 1876 : What are the accessibility implications of using Unicode symbols in CSS generated content? Is it good, acceptable, or bad?
 
-#1876
-#1651
+* [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
+* [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
+
 
 ## Meeting Resources
 
