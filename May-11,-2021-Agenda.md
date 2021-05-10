@@ -1,6 +1,6 @@
 ## Agenda for May 11, 2021
 
-### Setup and review agenda
+### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 
@@ -19,7 +19,7 @@ Start at 11:00 -- 5 minutes.
 
 
 
-### Radio button coding update
+### Radio Button Coding Update
 
 * [PR #1878](https://github.com/w3c/aria-practices/pull/1878)
 
@@ -29,7 +29,7 @@ Start at 11:00 -- 5 minutes.
 * [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
 * [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
 
-### Proposed revision to disclosure pattern intro
+### Proposed Revision to Disclosure Pattern Intro
 
 [Disclosure: Distinguish the widget from the control by jonathantneal · Pull Request #1880 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1880#pullrequestreview-648305246)
 
@@ -41,7 +41,7 @@ Current text:
 
 >A disclosure is a button that controls visibility of a section of content.
 
-### Codepen project
+### Codepen project update
 
 [Project](https://github.com/w3c/aria-practices/projects/31)
 
