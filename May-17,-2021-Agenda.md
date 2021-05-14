@@ -1,4 +1,4 @@
-## Agenda for May 17, 2021
+## Agenda for May 18, 2021
 
 ### Setup and Review Agenda
 
@@ -34,8 +34,8 @@ Resolution for using Unicode symbols in CSS generated content?
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2021/05/17-aria-apg-minutes.html)
-* [Prior Meeting (May 4) Minutes](https://www.w3.org/2021/05/11-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/05/18-aria-apg-minutes.html)
+* [Prior Meeting (May 11) Minutes](https://www.w3.org/2021/05/11-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
