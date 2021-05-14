@@ -6,20 +6,13 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: May 11, 2021
+* Next meeting: May 24, 2021
 
+### Update on Merging Slider Examples
 
-### Slider Example Update
-
-* Rating slider discussion - testing
-
-   * [Preview Link](https://raw.githack.com/w3c/aria-practices/slider-rating/examples/slider/slider-rating.html)
-   * [Pull Request #1867](https://github.com/w3c/aria-practices/pull/1867)
-
-
-### Radio Button Coding Update
-
-* [PR #1878](https://github.com/w3c/aria-practices/pull/1878)
+   * [Temperature #1864](https://github.com/w3c/aria-practices/pull/1864)
+   * [Seek Slider #1863](https://github.com/w3c/aria-practices/pull/1863)
+   * [Rating #1867](https://github.com/w3c/aria-practices/pull/1867)
 
 ### Switch 
 
@@ -27,27 +20,17 @@ Start at 11:00 -- 5 minutes.
 * [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
 * [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
 
-### Proposed Revision to Disclosure Pattern Intro
-
-[Disclosure: Distinguish the widget from the control by jonathantneal · Pull Request #1880 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1880#pullrequestreview-648305246)
-
-Proposal:
-
->A disclosure is a widget used to disclose additional information or controls. Typically, a disclosure button controls the visibility of a section of content.
-
-Current text:
-
->A disclosure is a button that controls visibility of a section of content.
-
 ### Codepen project update
 
-[Project](https://github.com/w3c/aria-practices/projects/31)
-
-Question from PR 1876 : What are the accessibility implications of using Unicode symbols in CSS generated content? Is it good, acceptable, or bad?
-
+Resolution for using Unicode symbols in CSS generated content? 
+* [Project](https://github.com/w3c/aria-practices/projects/31)
 * [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
 * [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
 
+### Tooltip and Hover
+
+* Hover interference
+* Tool tip issue
 
 ## Meeting Resources
 
