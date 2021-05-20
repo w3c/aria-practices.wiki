@@ -20,7 +20,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Check Switch Example Review Status
 
-* [PR 1891](https://github.com/w3c/aria-practices/pull/1891)
+* [PR 1891](https://github.com/w3c/aria-practices/pull/1891) - Done
 * [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
 * [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
 
