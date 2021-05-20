@@ -6,10 +6,20 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: June 1, 2021
+* Next meeting: June 8, 2021(No meeting on June 1)
 
 ### Update on Merging Slider Examples
 
+### Jumpto Content Implementation
+
+* [PR 1860](https://github.com/w3c/aria-practices/pull/1860)
+
+### Unicod Symbols in CSS Generated Content
+
+Resolution for using Unicode symbols in CSS generated content? 
+
+* [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
+* [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
 
 ### Switch 
 
@@ -17,12 +27,6 @@ Start at 11:00 -- 5 minutes.
 * [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
 * [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
 
-### Codepen project update
-
-Resolution for using Unicode symbols in CSS generated content? 
-* [Project](https://github.com/w3c/aria-practices/projects/31)
-* [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
-* [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
 
 ### Tooltip and Hover
 
