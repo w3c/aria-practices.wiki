@@ -26,7 +26,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Discuss Tooltip Example Assignment
 
-* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html), discuss next steps. 
+* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
 
 
 ### Unicod Symbols in CSS Generated Content
