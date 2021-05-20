@@ -6,7 +6,7 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: June 8, 2021(No meeting on June 1)
+* Next meeting: June 8, 2021 (No meeting on June 1, 2021)
 
 ### Update on Merging Slider Examples
 * Discussion place holder for merging any slider example
