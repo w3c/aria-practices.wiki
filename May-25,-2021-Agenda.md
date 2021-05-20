@@ -10,6 +10,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Update on Merging Slider Examples
 
+### Report on Redesign Project Stakeholder interview
+
+
 ### Jumpto Content Implementation
 
 * [PR 1860](https://github.com/w3c/aria-practices/pull/1860)
@@ -27,8 +30,7 @@ Resolution for using Unicode symbols in CSS generated content?
 * [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
 * [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
 
-
-### Tooltip and Hover
+### Tooltip Assignment 
 
 * Hover interference
 * Tool tip issue
