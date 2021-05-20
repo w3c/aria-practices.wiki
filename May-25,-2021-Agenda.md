@@ -9,13 +9,25 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: June 8, 2021(No meeting on June 1)
 
 ### Update on Merging Slider Examples
+* Discussion place holder for merging any slider example
 
-### Report on Redesign Project Stakeholder interview
+### Report on Redesign Project Stakeholder Interview
+* Isaac Durazo, Bocoup will share stakeholder interview report.  
 
-
-### Jumpto Content Implementation
+### Review Jumpto Content Implementation
 
 * [PR 1860](https://github.com/w3c/aria-practices/pull/1860)
+
+### Check Switch Example Review Status
+
+* [PR 1891](https://github.com/w3c/aria-practices/pull/1891)
+* [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
+* [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
+
+### Discuss Tooltip Example Assignment
+
+* Based on the [discussion last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html), discuss next steps. 
+
 
 ### Unicod Symbols in CSS Generated Content
 
@@ -23,17 +35,6 @@ Resolution for using Unicode symbols in CSS generated content?
 
 * [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
 * [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
-
-### Switch 
-
-* [PR 1891](https://github.com/w3c/aria-practices/pull/1891)
-* [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
-* [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
-
-### Tooltip Assignment 
-
-* Hover interference
-* Tool tip issue
 
 ## Meeting Resources
 
