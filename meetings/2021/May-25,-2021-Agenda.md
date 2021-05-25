@@ -40,8 +40,7 @@ Start at 11:00 -- 5 minutes.
 
 * Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
 
-
-### Unicod Symbols in CSS Generated Content
+### Unicode Symbols in CSS Generated Content
 
 Resolution for using Unicode symbols in CSS generated content? 
 
