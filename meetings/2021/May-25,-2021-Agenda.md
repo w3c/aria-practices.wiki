@@ -8,12 +8,23 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 8, 2021 (No meeting on June 1, 2021)
 
-### Update on Merging Slider Examples
-* Discussion place holder for merging any slider example
-
 ### Report on Redesign Project Stakeholder Interview
+
 * Isaac Durazo, Bocoup will share stakeholder interview report.  
 
+### Update on Merging Slider Examples
+
+* Ratings and temperature sliders are merged.
+* [Slider: Media Seek Slider example by jongund · Pull Request #1863 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1863)
+   * Completed reviews: Editorial, AX on Windows, code, test
+   * Pending reviews: Functional, visual design, AX on Mac, AX on Android
+* [Slider: Updated multithumb slider based on slider focus group meeting by jongund · Pull Request #1758 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1758)
+   * Reviews complete except Missing approval from Siri
+   * Re-requested code/test due to changes
+   * CSS lint errors need to be fixed
+* [Slider: Range thermostat example using aria-valuetext and aria-orientation by jongund · Pull Request #1757 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1757)
+   * Discuss mimicking one of the other sliders instead of the HTML version being different
+   
 ### Review Jumpto Content Implementation
 
 * [PR 1860](https://github.com/w3c/aria-practices/pull/1860)
