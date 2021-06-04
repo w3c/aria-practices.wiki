@@ -8,6 +8,11 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 15, 2021
 
+### Jump to PR
+
+### HTML Range Slider Example
+
+
 ### Check Switch Example Review Status
 
 * [PR 1891](https://github.com/w3c/aria-practices/pull/1891) - Done
