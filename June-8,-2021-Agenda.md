@@ -10,19 +10,12 @@ Start at 11:00 -- 5 minutes.
 
 ### Jump to PR
 
+* Access key does not work for voice over(Use JS instead of access key)
+* Reviewer assignment
+
 ### HTML Range Slider Example
 
-
-### Check Switch Example Review Status
-
-* [PR 1891](https://github.com/w3c/aria-practices/pull/1891) - Done
-* [PR 1892](https://github.com/w3c/aria-practices/pull/1892)
-* [PR 1893](https://github.com/w3c/aria-practices/pull/1893)
-* [PR 1895](https://github.com/w3c/aria-practices/pull/1895)
-
-### Discuss Tooltip Example Assignment
-
-* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
+Html temperature slider PR(#1757)
 
 ### Unicode Symbols in CSS Generated Content
 
@@ -30,6 +23,11 @@ Resolution for using Unicode symbols in CSS generated content?
 
 * [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
 * [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
+
+### Discuss Tooltip Example Assignment
+
+* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
+
 
 ## Meeting Resources
 
