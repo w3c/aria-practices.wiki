@@ -8,10 +8,10 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 15, 2021
 
-### Jump to PR
+### "Jump to" Widget PR
 
 * Access key does not work for voice over(Use JS instead of access key?) - [Matt's comment](https://github.com/w3c/aria-practices/pull/1923#pullrequestreview-673670353)
-* Reviewer assignment
+* Status of Review
 
 ### HTML Range Slider Example
 
