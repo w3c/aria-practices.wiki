@@ -15,7 +15,7 @@ Start at 11:00 -- 5 minutes.
 
 ### HTML Range Slider Example
 
-HTML Temperature Slider PR(#1757)
+HTML Temperature Slider PR[#1757](https://github.com/w3c/aria-practices/pull/1757)
 
 ### Unicode Symbols in CSS Generated Content
 
