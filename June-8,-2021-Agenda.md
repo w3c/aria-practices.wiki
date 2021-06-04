@@ -10,12 +10,12 @@ Start at 11:00 -- 5 minutes.
 
 ### Jump to PR
 
-* Access key does not work for voice over(Use JS instead of access key)
+* Access key does not work for voice over(Use JS instead of access key?) - [Matt's comment](https://github.com/w3c/aria-practices/pull/1923#pullrequestreview-673670353)
 * Reviewer assignment
 
 ### HTML Range Slider Example
 
-Html temperature slider PR(#1757)
+HTML Temperature Slider PR(#1757)
 
 ### Unicode Symbols in CSS Generated Content
 
