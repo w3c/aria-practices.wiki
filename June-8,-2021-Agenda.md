@@ -10,6 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 ### "Jump to" Widget PR
 
+* [PR 1923](https://github.com/w3c/aria-practices/pull/1923) 
 * Access key does not work for voice over(Use JS instead of access key?) - [Matt's comment](https://github.com/w3c/aria-practices/pull/1923#pullrequestreview-673670353)
 * Status of Review
 
