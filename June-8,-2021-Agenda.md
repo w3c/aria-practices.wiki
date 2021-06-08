@@ -8,6 +8,8 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 15, 2021
 
+### APG Redesign Project Update
+
 ### "Jump to" Widget PR
 
 * [PR 1923](https://github.com/w3c/aria-practices/pull/1923) 
