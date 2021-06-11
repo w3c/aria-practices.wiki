@@ -1,4 +1,4 @@
-## Agenda for June 8, 2021
+## Agenda for June 15, 2021
 
 ### Setup and Review Agenda
 
@@ -6,7 +6,7 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: June 15, 2021
+* Next meeting: June 22, 2021
 
 ### APG Redesign Project Update
 
