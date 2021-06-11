@@ -8,6 +8,13 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 22, 2021
 
+### Unicode Symbols in CSS Generated Content
+
+Resolution for using Unicode symbols in CSS generated content? 
+
+* [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
+* [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
+
 ### Review on Accordion Widget
 
 * [PR 1380](https://github.com/w3c/aria-practices/pull/1830)
@@ -18,24 +25,10 @@ Start at 11:00 -- 5 minutes.
 
 * Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
 
-### "Jump to" Widget PR
-
-* [PR 1923](https://github.com/w3c/aria-practices/pull/1923) 
-* Access key does not work for voice over(Use JS instead of access key?) - [Matt's comment](https://github.com/w3c/aria-practices/pull/1923#pullrequestreview-673670353)
-* Status of Review
 
 ### HTML Range Slider Example
 
 HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
-
-### Unicode Symbols in CSS Generated Content
-
-Resolution for using Unicode symbols in CSS generated content? 
-
-* [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
-* [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
-
-
 
 
 ## Meeting Resources
