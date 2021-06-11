@@ -11,9 +11,7 @@ Start at 11:00 -- 5 minutes.
 ### Review on Accordion Widget
 
 * [PR 1380](https://github.com/w3c/aria-practices/pull/1830)
-
 * [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
-
 * [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
 
 ### Discuss Tooltip Example Assignment
