@@ -8,7 +8,17 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 22, 2021
 
-### APG Redesign Project Update
+### Review on Accordion Widget
+
+[PR 1380](https://github.com/w3c/aria-practices/pull/1830)
+
+[PR 1834](https://github.com/w3c/aria-practices/pull/1834)
+
+[PR 1852](https://github.com/w3c/aria-practices/pull/1852)
+
+### Discuss Tooltip Example Assignment
+
+* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
 
 ### "Jump to" Widget PR
 
@@ -27,9 +37,7 @@ Resolution for using Unicode symbols in CSS generated content?
 * [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
 * [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
 
-### Discuss Tooltip Example Assignment
 
-* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
 
 
 ## Meeting Resources
