@@ -14,8 +14,13 @@ Start at 11:00 -- 5 minutes.
 * [APG redesign issue 1](https://github.com/w3c/apg-redesign/issues/1)
 
 ### SkipTo add on
-* [PR 1923](https://github.com/w3c/aria-practices/pull/1923) 
+* [PR 1923 comment](https://github.com/w3c/aria-practices/pull/1923#issuecomment-858886350) 
+* Summary of changes: Updated the example to use a scripted shortcut key:
 
+> * For Windows and Linux: Alt+0
+> * macOS: Command+0
+> * The appropriate keyboard short cut is now part of the button label.
+> * Mobile devices currently do not have the scripted shortcut, or do want them to?
 
 ### Unicode Symbols in CSS Generated Content
 
