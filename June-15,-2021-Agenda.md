@@ -11,7 +11,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Feedback on APG Redesign Wireframes 
 
-[APG redesign issue 1](https://github.com/w3c/apg-redesign/issues/1)
+* [APG redesign issue 1](https://github.com/w3c/apg-redesign/issues/1)
 
 ### SkipTo add on
 * [PR 1923](https://github.com/w3c/aria-practices/pull/1923) 
