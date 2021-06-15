@@ -8,6 +8,15 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 22, 2021
 
+
+### Feedback on APG Redesign Wireframes 
+
+[APG redesign issue 1](https://github.com/w3c/apg-redesign/issues/1)
+
+### SkipTo add on
+* [PR 1923](https://github.com/w3c/aria-practices/pull/1923) 
+
+
 ### Unicode Symbols in CSS Generated Content
 
 Resolution for using Unicode symbols in CSS generated content? 
