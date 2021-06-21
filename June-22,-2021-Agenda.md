@@ -9,37 +9,12 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: June 29, 2021
 
 
-### Feedback on APG Redesign Wireframes 
-
-* [APG redesign issue 1](https://github.com/w3c/apg-redesign/issues/1)
-
-### SkipTo add on
-* [PR 1923 comment](https://github.com/w3c/aria-practices/pull/1923#issuecomment-858886350) 
-* Update Summary: 
-
-> * Updated the example to use a scripted shortcut key:
-** For Windows and Linux: Alt+0
-** macOS: Command+0
-> * The appropriate keyboard short cut is now part of the button label.
-> * Mobile devices currently do not have the scripted shortcut, or do want them to?
-> * Need more investigation for why it shows for keyboard activation and not for mouse click to a menu item 
-
-### Unicode Symbols in CSS Generated Content
-
-Resolution for using Unicode symbols in CSS generated content? 
-
-* [PR 1876](https://github.com/w3c/aria-practices/pull/1876)
-* [PR 1651](https://github.com/w3c/aria-practices/pull/1651)
-
 ### Review on Accordion Widget
 
 * [PR 1380](https://github.com/w3c/aria-practices/pull/1830)
 * [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
 * [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
 
-### Discuss Tooltip Example Assignment
-
-* Based on the [conversation last week](https://www.w3.org/2021/05/18-aria-apg-minutes.html#t05), discuss next steps. 
 
 
 ### HTML Range Slider Example
