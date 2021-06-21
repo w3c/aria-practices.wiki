@@ -25,7 +25,7 @@ HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/17
 
 ### Tree - Aria selected  
 * [Issue 1680](https://github.com/w3c/aria-practices/issues/1680)
-* [PR 1869](https://github.com/w3c/aria-practices/pull/1870)
+* [PR 1869](https://github.com/w3c/aria-practices/pull/1869)
 
 ### Tooltip design draft 
 * [Issue 128](https://github.com/w3c/aria-practices/issues/128)
