@@ -23,11 +23,11 @@ HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/17
 * [PR 1870](https://github.com/w3c/aria-practices/pull/1870)
 * Discussion point: Keep both rating example or keep only one and remove the other one?
 
-### Tree - Aria selected  
+### Tree Example - Set `aria-selected` to active tree view item
 * [Issue 1680](https://github.com/w3c/aria-practices/issues/1680)
 * [PR 1869](https://github.com/w3c/aria-practices/pull/1869)
 
-### Tooltip design draft 
+### Tooltip Design Draft 
 * [Issue 128](https://github.com/w3c/aria-practices/issues/128)
 * [Tooltip Summary](https://github.com/w3c/aria-practices/issues/128#issuecomment-862808159) 
 
