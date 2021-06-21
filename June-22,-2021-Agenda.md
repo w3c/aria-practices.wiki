@@ -20,16 +20,16 @@ HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/17
 
 ### Rating slider 
 
-https://github.com/w3c/aria-practices/pull/1870
-Keep both and keep one and remove the other one?
+* [PR 1870](https://github.com/w3c/aria-practices/pull/1870)
+* Discussion point: Keep both rating example or keep only one and remove the other one?
 
 ### Tree - Aria selected  
-https://github.com/w3c/aria-practices/issues/1680
-PR 1869
+* [Issue 1680](https://github.com/w3c/aria-practices/issues/1680)
+* [PR 1869](https://github.com/w3c/aria-practices/pull/1870)
 
-
-### Tool tip design draft 
-https://github.com/w3c/aria-practices/issues/128
+### Tooltip design draft 
+* [Issue 128](https://github.com/w3c/aria-practices/issues/128)
+* [Tooltip Summary](https://github.com/w3c/aria-practices/issues/128#issuecomment-862808159) 
 
 ## Meeting Resources
 
