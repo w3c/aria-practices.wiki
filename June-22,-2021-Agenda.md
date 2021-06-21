@@ -15,7 +15,10 @@ Start at 11:00 -- 5 minutes.
 * [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
 * [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
 
+### Rating slider 
 
+https://github.com/w3c/aria-practices/pull/1870
+Keep both and keep one and remove the other one?
 
 ### HTML Range Slider Example
 
