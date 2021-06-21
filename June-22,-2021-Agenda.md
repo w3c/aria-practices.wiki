@@ -8,6 +8,9 @@ Start at 11:00 -- 5 minutes.
 * Any quick announcements?
 * Next meeting: June 29, 2021
 
+### HTML Range Slider Example
+
+HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
 
 ### Review on Accordion Widget
 
@@ -20,10 +23,13 @@ Start at 11:00 -- 5 minutes.
 https://github.com/w3c/aria-practices/pull/1870
 Keep both and keep one and remove the other one?
 
-### HTML Range Slider Example
+### Tree - Aria selected  
+https://github.com/w3c/aria-practices/issues/1680
+PR 1869
 
-HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
 
+### Tool tip design draft 
+https://github.com/w3c/aria-practices/issues/128
 
 ## Meeting Resources
 
