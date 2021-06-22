@@ -21,7 +21,7 @@ HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/17
 ### Rating Radios
 
 * [PR 1870](https://github.com/w3c/aria-practices/pull/1870)
-* Discussion point: Keep both rating example or keep only one and remove the other one?
+* Discussion point: Keep both radio group examples?
 
 ### Tree Example - Set `aria-selected` to active tree view item
 * [Issue 1680](https://github.com/w3c/aria-practices/issues/1680)
