@@ -6,8 +6,7 @@ Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
 * Any quick announcements?
-* Next meeting: July 12, 2021
-
+* Next meeting: July 13, 2021?
 ### HTML Range Slider Example
 
 HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
