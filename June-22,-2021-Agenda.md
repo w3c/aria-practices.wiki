@@ -18,7 +18,7 @@ HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/17
 * [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
 * [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
 
-### Rating slider 
+### Rating Radios
 
 * [PR 1870](https://github.com/w3c/aria-practices/pull/1870)
 * Discussion point: Keep both rating example or keep only one and remove the other one?
