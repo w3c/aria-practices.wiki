@@ -12,7 +12,13 @@ Start at 11:00 -- 5 minutes.
 
 HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
 
-### Review on Accordion Widget
+
+### Jump-to shortcut key
+
+* [Jump To Content: Add menu button to examples to implement WCAG bypass blocks requirement by jongund · Pull Request #1923 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1923#issuecomment-861760938)
+* Question about scripting alt+0 and i18n?
+
+### Review of Accordion Widget
 
 * [PR 1380](https://github.com/w3c/aria-practices/pull/1830)
 * [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
