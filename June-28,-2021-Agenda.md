@@ -5,7 +5,7 @@
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Any quick announcements?
+* Reminder for [Summer Meeting Schedule Survey](https://forms.gle/hbaYjv2ArQiNHx6y6)
 * Next meeting: July 13, 2021
 
 ### HTML Range Slider Example
