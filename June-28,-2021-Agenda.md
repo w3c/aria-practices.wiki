@@ -39,7 +39,6 @@ HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/17
 * [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
 * [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
 
-### Coverage Report Update/Expedited review
 
 * Timeline
 * [Coverage Report](https://raw.githack.com/w3c/aria-practices/main/coverage/index.html)
