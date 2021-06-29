@@ -12,24 +12,27 @@ Start at 11:00 -- 5 minutes.
 
 HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
 
-### Review of Accordion Widget
-
-* [PR 1380](https://github.com/w3c/aria-practices/pull/1830)
-* [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
-* [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
-
 ### Rating Radios
 
 * [PR 1870](https://github.com/w3c/aria-practices/pull/1870)
 * Discussion point: Keep both radio group examples?
 
 ### Tree Example - Set `aria-selected` to active tree view item
+
 * [Issue 1680](https://github.com/w3c/aria-practices/issues/1680)
 * [PR 1869](https://github.com/w3c/aria-practices/pull/1869)
 
 ### Tooltip Design Draft 
+
 * [Issue 128](https://github.com/w3c/aria-practices/issues/128)
 * [Tooltip Summary](https://github.com/w3c/aria-practices/issues/128#issuecomment-862808159) 
+
+### Review of Accordion Widget
+
+* [PR 1380](https://github.com/w3c/aria-practices/pull/1830)
+* [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
+* [PR 1852](https://github.com/w3c/aria-practices/pull/1852)
+
 
 ## Meeting Resources
 
