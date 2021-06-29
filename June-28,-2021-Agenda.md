@@ -8,14 +8,18 @@ Start at 11:00 -- 5 minutes.
 * Reminder for [Summer Meeting Schedule Survey](https://forms.gle/hbaYjv2ArQiNHx6y6)
 * Next meeting: July 13, 2021
 
-### Coverage Report Update
 
-* Timeline
-* [Coverage Report](https://raw.githack.com/w3c/aria-practices/main/coverage/index.html )
 
 ### HTML Range Slider Example
 
 HTML Temperature Slider PR [#1757](https://github.com/w3c/aria-practices/pull/1757)
+
+### Coverage Report Update/Expedited review
+
+* Timeline
+* [Coverage Report](https://raw.githack.com/w3c/aria-practices/main/coverage/index.html )
+
+
 
 ### Rating Radios
 
