@@ -1,4 +1,6 @@
 ## 2021 Meetings
+### July 2021 Meetings
+* [[July 13, 2021 Agenda]]
 
 ### June 2021 Meetings
 * [[June 28, 2021 Agenda]]
