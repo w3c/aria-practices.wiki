@@ -23,8 +23,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Expedited Review Process
 
-* [Coverage Report](https://raw.githack.com/w3c/aria-practices/main/coverage/index.html)
-* Coverage report update schedule and its location
+
 
 ### Tooltip Design Subgroup
 
