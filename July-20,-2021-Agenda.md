@@ -1,11 +1,11 @@
-## Agenda for July 13, 2021
+## Agenda for July 20, 2021
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Next meeting: July 20, 2021
+* Next meeting: July 27, 2021
 
 ### Review of Accordion Widget
 
