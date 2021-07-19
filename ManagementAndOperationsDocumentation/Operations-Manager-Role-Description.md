@@ -2,7 +2,7 @@
 
 ## Background and description
 
-The APG Task Force relies on a significant amount of infrastructure and process to sustain and improve the quality of APG content. This includes, but is not limited to, a long list of Node packages from NPM, GitHub actions, and a regression test framework.
+The APG Task Force relies on a significant amount of [[infrastructure and process|APG-Infrastructure]] to sustain and improve the quality of APG content. This includes, but is not limited to, a long list of Node packages from NPM, GitHub actions, and a regression test framework.
 
 The purpose of the Operations Manager (Ops-Mgr) role within the APG Task Force is to:
 * Enable editors and other task force members to focus on content production by keeping the infrastructure that facilitates content quality control and publication running smoothly, up-to-date, and secure.
@@ -19,7 +19,7 @@ To support efficient operations with good quality control, the task force ideall
 1. Keep Node packages current:
     * Review Node package update pull requests to determine whether an update would disrupt task force operations.
     * If a Node package update is advisable but would be disruptive, develop an update plan that minimizes impact, present the plan during a task force meeting, and execute per task force guidance.
-    * Merge Node package updates in a timely manner; at least once per week during periods of normal operations.
+    * Following the [[Protected Branch Pull Request Management and Merge Process]], Merge Node package updates in a timely manner; at least once per week during periods of normal operations.
 2. Maintain build process:
     * Ensure automated content checks, regression tests, and file generation run via scripts and GitHub actions are running correctly and efficiently, implementing changes as dictated by the environment and improvements as requested by the task force. Suggest improvements for task force consideration.
     * Ensure automated checks and regression test are complete and accurate.
