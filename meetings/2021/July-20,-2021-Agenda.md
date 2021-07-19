@@ -10,6 +10,7 @@ Start at 11:00 -- 5 minutes.
 ### Let's review together!
 
 * [PR 1870: Radio Group:Rating Example](https://github.com/w3c/aria-practices/pull/1870)[Preview Rating Radio Group Example](https://raw.githack.com/w3c/aria-practices/radio-rating/examples/radio/radio-rating.html)
+* [PR 1878: Radio Group:coding update](https://github.com/w3c/aria-practices/pull/1878)[Preview Radio group using active decendant](https://raw.githack.com/w3c/aria-practices/radio-coding-update/examples/radio/radio-activedescendant.html)
 * [PR 1895: Switch Role using input](https://github.com/w3c/aria-practices/pull/1895)- [Preview Switch using input](https://raw.githack.com/w3c/aria-practices/switch-checkbox/examples/switch/switch-checkbox.html)
 * [PR 1893: Switch Role using button and inline SVG](https://github.com/w3c/aria-practices/pull/1893) - [Preview Switch using button](https://raw.githack.com/w3c/aria-practices/switch-button/examples/switch/switch-button.html)
 * [PR 1892: Switch Role using Div element](https://github.com/w3c/aria-practices/pull/1892) - [Preview Switch using Div](https://raw.githack.com/w3c/aria-practices/switch/examples/switch/switch.html)
