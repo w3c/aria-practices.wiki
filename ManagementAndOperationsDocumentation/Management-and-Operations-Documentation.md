@@ -6,3 +6,4 @@ The resources listed below document how the Authoring Practices Task Force opera
 * [[Pull request review process|Pull-Request-Review-Process]]
 * [[Protected Branch Pull Request Management and Merge Process|Protected-Branch-Pull-Request-Management-and-Merge-Process]]
 * [[Infrastructure documentation|APG-Infrastructure]]
+* [[Operations-Manager-Role-Description]]
