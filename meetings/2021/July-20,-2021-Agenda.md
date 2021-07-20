@@ -16,9 +16,6 @@ Start at 11:00 -- 5 minutes.
 * [PR 1892: Switch Role using Div element](https://github.com/w3c/aria-practices/pull/1892) - [Preview Switch using Div](https://raw.githack.com/w3c/aria-practices/switch/examples/switch/switch.html)
 * [PR 1757: Add temperature slider based on HTML range input](https://github.com/w3c/aria-practices/pull/1757) - [Preview Temperature Slider based on HTML range input](https://raw.githack.com/w3c/aria-practices/range-thermostat/examples/slider/range-temperature.html)
 
-### APG Redesign Project
-
-tentative
 
 ## Meeting Resources
 
