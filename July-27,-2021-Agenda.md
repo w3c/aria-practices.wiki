@@ -9,7 +9,9 @@ Start at 11:00 -- 5 minutes.
 
 ### W3C Diversity Fund Application
 
-*
+* Application deadline - August 15
+* [Application form](https://www.w3.org/2002/09/wbs/1/InclusionFund2021/)
+* [Announcement](https://www.w3.org/blog/news/archives/9161)
 
 ### Operations Manager Role
 
