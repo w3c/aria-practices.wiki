@@ -7,6 +7,14 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: August 3, 2021
 
+### W3C Diversity Fund Application
+
+*
+
+### Operations Manager Role
+
+* [Role Description](https://github.com/w3c/aria-practices/wiki/Operations-Manager-Role-Description)
+
 ### Let's review together!
 
 * [PR 1870: Radio Group:Rating Example](https://github.com/w3c/aria-practices/pull/1870)[Preview Rating Radio Group Example](https://raw.githack.com/w3c/aria-practices/radio-rating/examples/radio/radio-rating.html)
