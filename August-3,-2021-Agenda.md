@@ -7,6 +7,10 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: August 10, 2021
 
+### ARIA APG Working Draft Publication Schedule
+* Pending items
+* Timeline Estimate
+
 ### ARIA APG Redesign Project Update
 
 * [APG Redesign Repo](https://github.com/w3c/apg-redesign)
