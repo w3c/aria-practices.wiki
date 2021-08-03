@@ -5,7 +5,7 @@
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Next meeting: August 17, 2021
+* Next meeting: August 24, 2021?
 
 
 ### ARIA APG Redesign Project Update
