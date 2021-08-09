@@ -11,6 +11,16 @@ Start at 11:00 -- 5 minutes.
 ### ARIA APG Redesign Project Update
 
 * [APG Redesign Repo](https://github.com/w3c/apg-redesign)
+* [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
+* Questions
+1. What’s your overall impression of this new Information Architecture?
+1. What do you like about the new Information Architecture and why?
+1. Do you consider this redesign will improve the User Experience? Why or why not?
+1. What would you like to see changed and why?
+1. In what way does this redesign live up to your expectations?
+1. In what way has this redesign not met your expectations?
+1. Are there any other comments you have about the design? 
+  
 
 ### Let's review together!
 
