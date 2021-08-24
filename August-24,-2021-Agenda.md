@@ -14,9 +14,6 @@ Start at 11:00 -- 5 minutes.
 
 ### Update on Merged Issues (Matt King)
 
-* [PR 1757: Add temperature slider based on HTML range input](https://github.com/w3c/aria-practices/pull/1757) - [Preview Temperature Slider based on HTML range input](https://raw.githack.com/w3c/aria-practices/range-thermostat/examples/slider/range-temperature.html)
-* [PR1802: Checkbox - Updated checkbox example to restore visual keyboard focus styling feature](https://github.com/w3c/aria-practices/pull/1802) - [Preview Checkbox Example](https://raw.githack.com/w3c/aria-practices/update-checkbox/examples/checkbox/checkbox.html)
-
 
 ## Meeting Resources
 
