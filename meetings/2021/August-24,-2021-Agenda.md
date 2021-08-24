@@ -10,6 +10,8 @@ Start at 11:00 -- 5 minutes.
 
 ### APG redesgin project update (Rich Noah)
 
+### Tooltip design meeting Update (Sarah Higley)
+
 ### Switch pattern
 
 [Preview of proposed pattern](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1891.html#switch)
@@ -18,7 +20,7 @@ Start at 11:00 -- 5 minutes.
 
 [Open pull requests by date modified](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen++NOT+%22Infrastructure%3A+%22)
 
-### Tooltip design meeting Update (Sarah Higley)
+
 
 ## Meeting Resources
 
