@@ -10,7 +10,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Tooltip design meeting Update (Sarah Higley)
 
+### Switch pattern
 
+[Preview of proposed pattern](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1891.html#switch)
 
 ### Update on Merged Issues (Matt King)
 
@@ -18,7 +20,7 @@ Start at 11:00 -- 5 minutes.
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2021/08/24-aria-apg-minutes.html)
-* [Prior Meeting (August 10) Minutes](https://www.w3.org/2021/08/03-aria-apg-minutes.html)
+* [Prior Meeting (August 10) Minutes](https://www.w3.org/2021/08/10-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
