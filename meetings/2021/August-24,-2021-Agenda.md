@@ -8,8 +8,8 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: August 31, 2021?
 
 
+### APG redesgin project update (Rich Noah)
 ### Tooltip design meeting Update (Sarah Higley)
-
 ### Switch pattern
 
 [Preview of proposed pattern](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1891.html#switch)
