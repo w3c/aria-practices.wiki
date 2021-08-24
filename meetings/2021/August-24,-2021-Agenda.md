@@ -14,8 +14,9 @@ Start at 11:00 -- 5 minutes.
 
 [Preview of proposed pattern](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1891.html#switch)
 
-### Update on Merged Issues (Matt King)
+### Update on Merged and Open PRs
 
+[Open pull requests by date modified](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen++NOT+%22Infrastructure%3A+%22)
 
 ## Meeting Resources
 
