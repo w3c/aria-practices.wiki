@@ -3,21 +3,24 @@
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
-
 * Any requests for change to agenda?
 * Next meeting: September 7 or 14, 2021?
 
 ### Next meeting date
 
-### APG redesgin project update (Richand Issac)
+Discuss whether to meet the day after US labor day holiday (September 7).
+
+### APG redesign project update (Rich and Isaac)
+
 * Usability testing questions
 * Target group for usability testing 
-* [Issue 1](https://github.com/w3c/apg-redesign/issues/1)
+* [Redesign Issue 1](https://github.com/w3c/apg-redesign/issues/1)
 
 ### Second Tooltip design meeting Update (Sarah Higley)
+
 * [discussion note](https://github.com/w3c/aria-practices/issues/128)
 
-### Switch pattern (continued on checkbox example)
+### Switch pattern
 
 * [Preview of proposed pattern](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1891.html#switch)
 
