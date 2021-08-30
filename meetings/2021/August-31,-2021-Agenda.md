@@ -12,7 +12,7 @@ Discuss whether to meet the day after US labor day holiday (September 7).
 
 ### APG redesign project update (Rich and Isaac)
 
-* Usability testing questions
+* [Usability testing scope](https://github.com/w3c/apg-redesign/issues/1#issuecomment-907494793)
 * Target group for usability testing 
 * [Redesign Issue 1](https://github.com/w3c/apg-redesign/issues/1)
 
