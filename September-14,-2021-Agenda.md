@@ -10,14 +10,14 @@ Start at 11:00 -- 5 minutes.
 ### APG Redesign Project Usability Testing Scope and Study Plan
 
 * [Usability Testing Scope](https://github.com/w3c/apg-redesign/issues/1#issuecomment-907494793) 
-** Implement "Jump To" functionality
-** Correct skipped heading levels
-** Update Pattern Card link area - only heading will be clickable
-** Design and add side navigation to subpages of Fundamentals
-** Fix broken link to each pattern example
-** Correct color contrast issues
-** Correct issues due to CSS modifications
-** Correct H1 in Examples
+* ** Implement "Jump To" functionality
+* ** Correct skipped heading levels
+* ** Update Pattern Card link area - only heading will be clickable
+* ** Design and add side navigation to subpages of Fundamentals
+* ** Fix broken link to each pattern example
+* ** Correct color contrast issues
+* ** Correct issues due to CSS modifications
+* ** Correct H1 in Examples
 * [Usability Study Plan](https://github.com/w3c/apg-redesign/issues/2)
 
 
