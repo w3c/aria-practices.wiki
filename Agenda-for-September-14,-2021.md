@@ -7,25 +7,25 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: September 21, 2021
 
 
-### APG redesign project update (Rich and Isaac)
+### APG Redesign Project Usability Testing Scope
 
-* [Usability testing scope](https://github.com/w3c/apg-redesign/issues/1#issuecomment-907494793)
-* Target group for usability testing 
-* [Redesign Issue 1](https://github.com/w3c/apg-redesign/issues/1)
-
+* Implement "Jump To" functionality
+* Correct skipped heading levels
+* Update Pattern Card link area - only heading will be clickable
+* Design and add side navigation to subpages of Fundamentals
+* Fix broken link to each pattern example
+* Correct color contrast issues
+* Correct issues due to CSS modifications
+* Correct H1 in Examples
 
 ### Merged and Open PRs
 
-* [Radio Group: Update coding of current examples to use APG coding practices by jongund · Pull Request #1878 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1878)
 * [Open pull requests by date modified](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen++NOT+%22Infrastructure%3A+%22)
 
-### Second Tooltip design meeting Update (Sarah Higley)
+### Tooltip design Update (Sarah Higley)
 
 * [discussion note](https://github.com/w3c/aria-practices/issues/128)
 
-### Switch pattern
-
-* [Preview of proposed pattern](https://pr-preview.s3.amazonaws.com/w3c/aria-practices/pull/1891.html#switch)
 
 ## Meeting Resources
 
