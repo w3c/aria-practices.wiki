@@ -25,6 +25,7 @@ Start at 11:00 -- 5 minutes.
 ### Merged and Open PRs
 
 * [Open pull requests by date modified](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen++NOT+%22Infrastructure%3A+%22)
+* [Switch PR 1891](https://github.com/w3c/aria-practices/pull/1891)
 
 
 ## Meeting Resources
