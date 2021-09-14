@@ -15,11 +15,10 @@ Start at 11:00 -- 5 minutes.
 
 #### [Usability Study Plan](https://github.com/w3c/apg-redesign/issues/2)
 
-### Merged and Open PRs
+### Merged and Open PRs(20min)
 
 * Accordion
 * Tooltip
-
 
 
 ## Meeting Resources
