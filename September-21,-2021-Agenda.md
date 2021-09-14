@@ -7,15 +7,15 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: September 21, 2021
 
 ### Quick update on PR (5min)
-* Example/index problem fix
-* Turning off JS lint warning
-* Review of Switch examples
+* [Example/index problem fix](https://github.com/w3c/aria-practices/issues/2040)
+* [Turning off JsDocs warning](https://github.com/w3c/aria-practices/issues/2039)
+* Review of Switch examples status: checkbox(PR1895), button(#1893), div element(#1892)
 
 ### APG Redesign Project Usability Testing Result Discussion(30min)
 
 #### [Usability Study Plan](https://github.com/w3c/apg-redesign/issues/2)
 
-### Merged and Open PRs(20min)
+### Merged and Open PRs(15min)
 
 * Accordion
 * Tooltip
