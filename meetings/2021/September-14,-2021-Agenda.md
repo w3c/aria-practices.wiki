@@ -4,22 +4,22 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: September 21, 2021?
-
+* Next meeting: September 21, 2021
 
 ### APG Redesign Project Usability Testing Scope and Study Plan
 
 #### [Usability Testing Scope](https://github.com/w3c/apg-redesign/issues/1#issuecomment-907494793) 
- * Implement "Jump To" functionality
- * Correct skipped heading levels
- * Update Pattern Card link area - only heading will be clickable
- * Design and add side navigation to subpages of Fundamentals
- * Fix broken link to each pattern example
- * Correct color contrast issues
- * Correct issues due to CSS modifications
- * Correct H1 in Examples
-#### [Usability Study Plan](https://github.com/w3c/apg-redesign/issues/2)
 
+* Implement "Jump To" functionality
+* Correct skipped heading levels
+* Update Pattern Card link area - only heading will be clickable
+* Design and add side navigation to subpages of Fundamentals
+* Fix broken link to each pattern example
+* Correct color contrast issues
+* Correct issues due to CSS modifications
+* Correct H1 in Examples
+
+#### [Usability Study Plan](https://github.com/w3c/apg-redesign/issues/2)
 
 
 ### Merged and Open PRs
@@ -27,11 +27,10 @@ Start at 11:00 -- 5 minutes.
 * [Open pull requests by date modified](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen++NOT+%22Infrastructure%3A+%22)
 
 
-
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2021/08/31-aria-apg-minutes.html)
-* [Prior Meeting (August 24) Minutes](https://www.w3.org/2021/08/24-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/09/14-aria-apg-minutes.html)
+* [Prior Meeting (August 31) Minutes](https://www.w3.org/2021/08/31-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
