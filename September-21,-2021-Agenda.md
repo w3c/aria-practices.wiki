@@ -7,7 +7,7 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: September 21, 2021
 
 ### Quick update on PR (5min)
-* [Example/index problem fix](https://github.com/w3c/aria-practices/issues/2040)
+* [Check on failing on push - example/index.html problem fix](https://github.com/w3c/aria-practices/issues/2040)
 * [Turning off JsDocs warning](https://github.com/w3c/aria-practices/issues/2039)
 * Review of Switch examples status: checkbox(PR1895), button(#1893), div element(#1892)
 
