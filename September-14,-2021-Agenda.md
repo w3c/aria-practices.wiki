@@ -26,9 +26,6 @@ Start at 11:00 -- 5 minutes.
 
 * [Open pull requests by date modified](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen++NOT+%22Infrastructure%3A+%22)
 
-### Tooltip design
-
-* [discussion note](https://github.com/w3c/aria-practices/issues/128)
 
 
 ## Meeting Resources
