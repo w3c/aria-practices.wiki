@@ -13,6 +13,7 @@ Start at 11:00 -- 5 minutes.
 
 ### APG Redesign Project Usability Testing Result Discussion(30min)
 
+* [APG Redesign - Usability Study Report · Issue #4 · w3c/apg-redesign](https://github.com/w3c/apg-redesign/issues/4)
 * [Usability Study Plan](https://github.com/w3c/apg-redesign/issues/2)
 * [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 
