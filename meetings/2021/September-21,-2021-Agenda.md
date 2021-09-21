@@ -1,10 +1,10 @@
-## Agenda for September 28, 2021
+## Agenda for September 21, 2021
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: September 21, 2021
+* Next meeting: September 28, 2021
 
 ### Quick update on PR (5min)
 * [Check on failing on push - example/index.html problem fix](https://github.com/w3c/aria-practices/issues/2040)
@@ -24,8 +24,8 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2021/09/14-aria-apg-minutes.html)
-* [Prior Meeting (August 31) Minutes](https://www.w3.org/2021/08/31-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/09/21-aria-apg-minutes.html)
+* [Prior Meeting (September 14) Minutes](https://www.w3.org/2021/09/14-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
