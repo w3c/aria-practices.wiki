@@ -15,6 +15,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Accordion
 
+https://github.com/w3c/aria-practices/pull/1834
 
 ### Tooltip
 
