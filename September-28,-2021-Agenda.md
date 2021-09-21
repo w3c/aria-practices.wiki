@@ -20,6 +20,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Tooltip
 
+* [Draft Tooltip Design Pattern](https://github.com/w3c/aria-practices/issues/128)
+* [APG Tool tip open issues(20)](https://github.com/w3c/aria-practices/issues?q=is%3Aissue++tooltip+is%3Aopen)
 
 ## Meeting Resources
 
