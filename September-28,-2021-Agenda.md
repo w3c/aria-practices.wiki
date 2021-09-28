@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Reiteration of APG Redesign Usability Testing Feedback(20min)
 
-* [APG Redesign - Usability Study Report · Issue #4](https://github.com/w3c/apg-redesign/issues/4)
+* [APG Redesign - Usability Study Report · Issue #5](https://github.com/w3c/apg-redesign/issues/5)
 * [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 
 ### Accordion
