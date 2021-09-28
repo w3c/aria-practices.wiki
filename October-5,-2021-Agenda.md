@@ -6,22 +6,18 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: October 12, 2021
 
-### Update on PR & PR priority discussion(10min)
-
-### Reiteration of APG Redesign Usability Testing Feedback(20min)
-
-* [APG Redesign - Usability Study Report · Issue #5](https://github.com/w3c/apg-redesign/issues/5)
-* [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
-
-### Accordion
-
-* [PR 1834](https://github.com/w3c/aria-practices/pull/1834)
-* [PR 1830](https://github.com/w3c/aria-practices/pull/1830)
+### Update on PR & PR priority discussion
 
 ### Tooltip
 
 * [Draft Tooltip Design Pattern](https://github.com/w3c/aria-practices/issues/128)
-* [APG Tool tip open issues(20)](https://github.com/w3c/aria-practices/issues?q=is%3Aissue++tooltip+is%3Aopen)
+
+### Check-in for APG Redesign Project
+
+* [APG Redesign - Usability Study Report · Issue #5](https://github.com/w3c/apg-redesign/issues/5)
+* [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
+
+
 
 ## Meeting Resources
 
