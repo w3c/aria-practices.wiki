@@ -6,8 +6,6 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: October 12, 2021
 
-### Update on PR & PR priority discussion
-
 ### Tooltip
 
 * [Draft Tooltip Design Pattern](https://github.com/w3c/aria-practices/issues/128)
@@ -17,6 +15,7 @@ Start at 11:00 -- 5 minutes.
 * [APG Redesign - Usability Study Report · Issue #5](https://github.com/w3c/apg-redesign/issues/5)
 * [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 
+### PR discussion/working session
 
 
 ## Meeting Resources
