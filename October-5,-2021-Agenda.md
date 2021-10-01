@@ -17,6 +17,8 @@ Start at 11:00 -- 5 minutes.
 
 ### PR discussion/working session
 
+* [Sortable table example #2046](https://github.com/w3c/aria-practices/pull/2046)
+* [Radio Group: Rating Example #1870](https://github.com/w3c/aria-practices/pull/1870)
 
 ## Meeting Resources
 
