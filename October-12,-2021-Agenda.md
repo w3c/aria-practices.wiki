@@ -18,11 +18,11 @@ Start at 11:00 -- 5 minutes.
 ### PR discussion/working session
 
 * [Accordion Patterns and Examples Development Project](https://github.com/w3c/aria-practices/projects/8)
-* [Sortable table example #2046](https://github.com/w3c/aria-practices/pull/2046)
+* [Sortable Table Example #2046](https://github.com/w3c/aria-practices/pull/2046)
 * [Radio Group: Rating Example #1870](https://github.com/w3c/aria-practices/pull/1870)
-* [Add CodePen button to menubar-editor and avoid external SVG  agenda](https://github.com/w3c/aria-practices/pull/1876)
-* [Disclosure navigation Example: Add "Open in CodePen" button  agenda enhancement example of pattern implementation](https://github.com/w3c/aria-practices/pull/1651)
-* [APG Accordion doesn't take nesting into account by advising against role=region](https://github.com/w3c/aria-practices/issues/954)
+* [Add CodePen button to menubar-editor and avoid external SVG  agenda #1876](https://github.com/w3c/aria-practices/pull/1876)
+* [Disclosure navigation Example: Add "Open in CodePen" button  agenda enhancement example of pattern implementation #1651](https://github.com/w3c/aria-practices/pull/1651)
+* [APG Accordion doesn't take nesting into account by advising against role=region #954](https://github.com/w3c/aria-practices/issues/954)
 
 ## Meeting Resources
 
