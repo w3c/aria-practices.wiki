@@ -4,7 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: October 12, 2021
+* Next meeting: October 19, 2021
 
 ### Check-in for APG Redesign Project
 
@@ -26,8 +26,8 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2021/10/05-aria-apg-minutes.html)
-* [Prior Meeting (September 28) Minutes](https://www.w3.org/2021/09/28-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/10/12-aria-apg-minutes.html)
+* [Prior Meeting (October 5) Minutes](https://www.w3.org/2021/10/05-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
