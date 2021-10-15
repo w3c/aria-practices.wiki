@@ -19,6 +19,12 @@ Start at 11:00 -- 5 minutes.
 * [Radio Group: Rating Example #1870](https://github.com/w3c/aria-practices/pull/1870)
 * [Add CodePen button to menubar-editor and avoid external SVG  agenda #1876](https://github.com/w3c/aria-practices/pull/1876)
 * [Disclosure navigation Example: Add "Open in CodePen" button  agenda enhancement example of pattern implementation #1651](https://github.com/w3c/aria-practices/pull/1651)
+*1814
+*1802
+#2055 - do accessibility, functionality reveiw 
+#2056 - added scroll to feature to radio example using aria-activedescendant #2056
+
+
 * [APG Accordion doesn't take nesting into account by advising against role=region #954](https://github.com/w3c/aria-practices/issues/954)
 * [Accordion Patterns and Examples Development Project](https://github.com/w3c/aria-practices/projects/8)
 
