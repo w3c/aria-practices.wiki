@@ -6,15 +6,22 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: October 26, 2021
 
+### APG 1.2 Publication Preparation
+
+* Publication Target date - the Week of November 15
+* Wrap up changes by November 10
+* Current status - 48 issues in [1.2 Milestone](https://github.com/w3c/aria-practices/milestone/2). 16 PR in Review
+* [Top Priority](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+milestone%3A%221.2+Release+1%22) 
+* Actions
+
+
 ### Check-in for APG Redesign Project
 
 * [APG Redesign - Usability Study Report · Issue #5](https://github.com/w3c/apg-redesign/issues/5)
 * [Prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 
 
-
 ### PR discussion/working session
-
 
 
 * [Add CodePen button to menubar-editor and avoid external SVG  agenda #1876](https://github.com/w3c/aria-practices/pull/1876)
