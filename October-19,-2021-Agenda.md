@@ -26,7 +26,6 @@ Start at 11:00 -- 5 minutes.
 
 * [Add CodePen button to menubar-editor and avoid external SVG  agenda #1876](https://github.com/w3c/aria-practices/pull/1876)
 * [Disclosure navigation Example: Add "Open in CodePen" button  agenda enhancement example of pattern implementation #1651](https://github.com/w3c/aria-practices/pull/1651)
-* [Add CodePen button to menubar-editor and avoid external SVG #1876](https://github.com/w3c/aria-practices/pull/1876)
 * [Combobox example with scroll into view of item referenced by aria-activedescendant #2055](https://github.com/w3c/aria-practices/pull/2055)- accessibility and functionality reveiw by APG group
 * [Added scroll to feature to radio example using aria-activedescendant #2056](https://github.com/w3c/aria-practices/pull/2056)
 * [Disclosure Button: Update coding practices and accessibility documentation for FAQ and image description examples #1814](https://github.com/w3c/aria-practices/pull/1876)
