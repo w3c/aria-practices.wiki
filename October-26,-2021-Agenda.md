@@ -9,16 +9,21 @@ Start at 11:00 -- 5 minutes.
 
 ### PR discussion/working session
 
-
 * [Combobox example with scroll into view of item referenced by aria-activedescendant #2055](https://github.com/w3c/aria-practices/pull/2055)- accessibility and functionality reveiw by APG group
 * [Added scroll to feature to radio example using aria-activedescendant #2056](https://github.com/w3c/aria-practices/pull/2056)
 * [Disclosure Button: Update coding practices and accessibility documentation for FAQ and image description examples #1814](https://github.com/w3c/aria-practices/pull/1876)
 * [APG Accordion doesn't take nesting into account by advising against role=region #954](https://github.com/w3c/aria-practices/issues/954)
 * [Accordion Patterns and Examples Development Project](https://github.com/w3c/aria-practices/projects/8)
+* Landmark Role regions [PR 1002](https://github.com/w3c/aria-practices/pull/1002) and [PR 954](https://github.com/w3c/aria-practices/pull/954)(Bryan) 
+* [Alert Dialog Example: Is disappearing toaster alert WCAG compliant? - PR 756](https://github.com/w3c/aria-practices/pull/756)
+* [Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus - PR 811](https://github.com/w3c/aria-practices/pull/811)(Part of Tooltip discussion)
+* confirm the fix in #743 #669 #1126 (Jemma)
+* [PR 259](https://github.com/w3c/aria-practices/pull/259)
 
 ### Tooltip
 
 * [Draft Tooltip Design Pattern](https://github.com/w3c/aria-practices/issues/128)
+
 
 ## Meeting Resources
 
