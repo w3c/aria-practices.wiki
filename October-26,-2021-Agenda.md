@@ -17,8 +17,8 @@ Start at 11:00 -- 5 minutes.
 * Landmark Role regions [PR 1002](https://github.com/w3c/aria-practices/pull/1002) and [PR 954](https://github.com/w3c/aria-practices/pull/954)(Bryan) 
 * [Alert Dialog Example: Is disappearing toaster alert WCAG compliant? - PR 756](https://github.com/w3c/aria-practices/pull/756)
 * [Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus - PR 811](https://github.com/w3c/aria-practices/pull/811)(Part of Tooltip discussion)
-* confirm the fix in #743 #669 #1126 (Jemma)
-* [PR 259](https://github.com/w3c/aria-practices/pull/259)
+* Confirm the fix in #PR 743 #PR 669 #PR 1126 (Jemma)
+* [Draft guidance on aria-level](https://github.com/w3c/aria-practices/pull/259)
 
 ### Tooltip
 
