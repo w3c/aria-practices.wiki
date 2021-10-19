@@ -1,5 +1,9 @@
 ## 2021 Meetings
 
+### November 2021 Meetings
+* November 9, 2021 Agenda
+* November 2, 2021 Agenda
+
 ### October 2021 Meetings
 * [[October 26, 2021 Agenda]]
 * [[October 19, 2021 Agenda]]
