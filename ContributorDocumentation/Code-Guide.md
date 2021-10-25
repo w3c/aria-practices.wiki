@@ -128,6 +128,7 @@ The following priorities have been used to determine these standards:
     <!DOCTYPE html>
     <html>
       <head>
+        <meta charset="UTF-8">
         <title>Page title</title>
       </head>
       <body>
