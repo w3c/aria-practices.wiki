@@ -4,7 +4,7 @@
 
 # APG Coding standards
 
-Standards for developing contributing HTML, CSS, and JavaScript to W3 WAI-ARIA APG.
+Standards for developing contributing HTML, CSS, and JavaScript to W3C WAI-ARIA APG.
 
 </div>
 
@@ -23,7 +23,7 @@ Standards for developing contributing HTML, CSS, and JavaScript to W3 WAI-ARIA A
 #### [HTML](#html)
 
 *   [Syntax](#html-syntax)
-*   [HTML5 doctype](#html-doctype)
+*   [HTML doctype](#html-doctype)
 *   [Language attribute](#html-lang)
 *   [Character encoding](#html-encoding)
 *   [CSS and JavaScript includes](#html-style-script)
@@ -70,7 +70,7 @@ Standards for developing contributing HTML, CSS, and JavaScript to W3 WAI-ARIA A
 
 ## Introduction
 
-These standards are provided as a guide to contributing to W3 WAI-ARIA APG
+These standards are provided as a guide to contributing to W3C WAI-ARIA APG
 
 They are based on [Code Guide](http://codeguide.co/) by [@mdo](https://github.com/mdo/code-guide).
 
@@ -116,7 +116,7 @@ The following priorities have been used to determine these standards:
 *   Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
 *   Nested elements should be indented once (two spaces).
 *   Always use double quotes, never single quotes, on attributes.
-*   Don't include a trailing slash in self-closing elements—the [HTML5 spec](http://dev.w3.org/html5/spec-author-view/syntax.html#syntax-start-tag) says they're optional.
+*   Don't include a trailing slash in self-closing elements—the [HTML standard](https://html.spec.whatwg.org/multipage/syntax.html#syntax-start-tag) says they're optional.
 *   Don’t omit optional closing tags (e.g. `</li>` or `</body>`).
 
 </div>
@@ -146,7 +146,7 @@ The following priorities have been used to determine these standards:
 
 <div class="col">
 
-### HTML5 doctype
+### HTML doctype
 
 Enforce standards mode and more consistent rendering in every browser possible with this simple doctype at the beginning of every HTML page.
 
@@ -157,10 +157,6 @@ Enforce standards mode and more consistent rendering in every browser possible w
 <figure class="highlight">
 
     <!DOCTYPE html>
-    <html>
-      <head>
-      </head>
-    </html>
 
 </figure>
 
@@ -174,13 +170,13 @@ Enforce standards mode and more consistent rendering in every browser possible w
 
 ### Language attribute
 
-From the HTML5 spec:
+From the HTML standard:
 
-> Authors are encouraged to specify a lang attribute on the root html element, giving the document's language. This aids speech synthesis tools to determine what pronunciations to use, translation tools to determine what rules to use, and so forth.
+> Authors are encouraged to specify a `lang` attribute on the root `html` element, giving the document's language. This aids speech synthesis tools to determine what pronunciations to use, translation tools to determine what rules to use, and so forth.
 
-Read more about the `lang` attribute [in the spec](http://www.w3.org/html/wg/drafts/html/master/semantics.html#the-html-element).
+Read more about the `lang` attribute [in the spec](https://html.spec.whatwg.org/multipage/semantics.html#the-html-element).
 
-Head to Sitepoint for a [list of language codes](http://reference.sitepoint.com/html/lang-codes).
+Head to Sitepoint for a [list of language codes](https://www.sitepoint.com/iso-2-letter-language-codes/).
 
 </div>
 
@@ -228,13 +224,13 @@ Quickly and easily ensure proper rendering of your content by declaring an expli
 
 ### CSS and JavaScript includes
 
-Per HTML5 spec, typically there is no need to specify a `type` when including CSS and JavaScript files as `text/css` and `text/javascript` are their respective defaults.
+Per the HTML standard, there is no need to specify a `type` when including CSS and classic JavaScript files as `text/css` and `text/javascript` are their respective defaults.
 
-#### HTML5 spec links
+#### HTML standard links
 
-*   [Using link](http://www.w3.org/TR/2011/WD-html5-20110525/semantics.html#the-link-element)
-*   [Using style](http://www.w3.org/TR/2011/WD-html5-20110525/semantics.html#the-style-element)
-*   [Using script](http://www.w3.org/TR/2011/WD-html5-20110525/scripting-1.html#the-script-element)
+*   [Using `link`](https://html.spec.whatwg.org/multipage/semantics.html#the-link-element)
+*   [Using `style`](https://html.spec.whatwg.org/multipage/semantics.html#the-style-element)
+*   [Using `script`](https://html.spec.whatwg.org/multipage/scripting.html#the-script-element)
 
 </div>
 
@@ -277,13 +273,13 @@ Strive to maintain HTML standards and semantics, but not at the expense of pract
 
 ### Boolean attributes
 
-A boolean attribute is one that needs no declared value. XHTML required you to declare a value, but HTML5 has no such requirement.
+A boolean attribute is one that needs no declared value. XHTML required you to declare a value, but HTML has no such requirement.
 
-For further reading, consult the [WhatWG section on boolean attributes](http://www.whatwg.org/specs/web-apps/current-work/multipage/common-microsyntaxes.html#boolean-attributes):
+For further reading, consult the [WHATWG section on boolean attributes](https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#boolean-attributes):
 
 > The presence of a boolean attribute on an element represents the true value, and the absence of the attribute represents the false value.
 
-If you _must_ include the attribute's value, and **you don't need to**, follow this WhatWG guideline:
+If you _must_ include the attribute's value, and **you don't need to**, follow this WHATWG guideline:
 
 > If the attribute is present, its value must either be the empty string or [...] the attribute's canonical name, with no leading or trailing whitespace.
 
