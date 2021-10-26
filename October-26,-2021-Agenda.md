@@ -15,7 +15,7 @@ Start at 11:00 -- 5 minutes.
 * [Added scroll to feature to radio example using aria-activedescendant #2056](https://github.com/w3c/aria-practices/pull/2056)
 * [Added scroll to feature to the menu button example using aria-activedescendant #2057]
 * [Accordion Patterns and Examples Development Project](https://github.com/w3c/aria-practices/projects/8)
-* [Alert Dialog Example: Is disappearing toaster alert WCAG compliant? - PR 756](https://github.com/w3c/aria-practices/pull/756)
+* [Alert Dialog Example: Is disappearing toaster alert WCAG compliant? - PR 756](https://github.com/w3c/aria-practices/pull/756)]
 * [Possible conflict between role tooltip and WCAG 2.1 Success Criterion 1.4.13 Content on Hover or Focus - PR 811](https://github.com/w3c/aria-practices/pull/811)(Part of Tooltip discussion)
 * Confirm the fix in #PR 743 #PR 669 #PR 1126 (Jemma)
 * [Draft guidance on aria-level](https://github.com/w3c/aria-practices/pull/259)
