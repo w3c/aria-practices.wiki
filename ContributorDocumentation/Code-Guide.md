@@ -20,32 +20,32 @@ Standards for developing contributing HTML, CSS, and JavaScript to W3C WAI-ARIA 
 
 <div class="col">
 
-#### [HTML](#html)
+#### [HTML](#html-1)
 
-*   [Syntax](#html-syntax)
+*   [Syntax](#syntax)
 *   [HTML doctype](#html-doctype)
-*   [Language attribute](#html-lang)
-*   [Character encoding](#html-encoding)
-*   [CSS and JavaScript includes](#html-style-script)
-*   [Practicality over purity](#html-practicality)
-*   [Boolean attributes](#html-boolean-attributes)
-*   [Reducing markup](#html-reducing-markup)
-*   [JavaScript generated markup](#html-javascript)
+*   [Language attribute](#language-attribute)
+*   [Character encoding](#character-encoding)
+*   [CSS and JavaScript includes](#css-and-javascript-includes)
+*   [Practicality over purity](#practicality-over-purity)
+*   [Boolean attributes](#boolean-attributes)
+*   [Reducing markup](#reducing-markup)
+*   [JavaScript generated markup](#javascript-generated-markup)
 
 </div>
 
 <div class="col">
 
-#### [CSS](#css)
+#### [CSS](#css-1)
 
-*   [CSS syntax](#css-syntax)
-*   [Declaration order](#css-declaration-order)
-*   [Don't use @import](#css-import)
-*   [Media query placement](#css-media-queries)
-*   [Prefixed properties](#css-prefixed-properties)
-*   [Shorthand notation](#css-shorthand)
-*   [Comments](#css-comments)
-*   [Classes](#css-classes)
+*   [CSS syntax](#syntax-1)
+*   [Declaration order](#declaration-order)
+*   [Don't use @import](#dont-use-import)
+*   [Media query placement](#media-query-placement)
+*   [Prefixed properties](#prefixed-properties)
+*   [Shorthand notation](#shorthand-notation)
+*   [Comments](#comments)
+*   [Class names](#class-names)
 
 </div>
 
