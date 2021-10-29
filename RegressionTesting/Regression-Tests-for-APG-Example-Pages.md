@@ -63,11 +63,13 @@ NOTE: In this example any test file with the string "treeview-1a" will be run.  
 
     $ npm run regression -- test/tests/treeview_treeview-2a.js
 
-By default, Ava opens firefox browser windows to test. You can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests (delays can be added by editing the asynchonous test function bodies with `await new Promise((resolve) => setTimeout(resolve, 1000))` at appropriate points in code execution). If you prefer the test to run headless (this means the tests will not open a new browser windows for every example page), you can specify the CI environment variable.
+By default, Ava runs Firefox in headless mode to test (that is, no browser window is visible while running tests).
 
-To run in firefox headless mode:
+If you prefer the test to run non-headless (this means the tests will open a new browser window for every example page), you can specify the `DEBUG` environment variable. In this mode, you can watch the tests happen, and add waits to slow down the test to inspect what is happening while debugging your tests (delays can be added by editing the asynchonous test function bodies with `await new Promise((resolve) => setTimeout(resolve, 1000))` at appropriate points in code execution).
 
-    $ CI=1 npm run regression 
+To run in Firefox non-headless mode:
+
+    $ DEBUG=1 npm run regression 
 
 To run using [TAP format](https://testanything.org/) for test results instead of the default Ava testing format, specify the `--tap` option:
 
