@@ -6,15 +6,14 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: November 9, 2021
 
-### PR discussion/working session
+### 1.2 Milestone burndown
 
 * [Pull Request #1869: Set aria selected to active tree view item by kdoberst · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
-* [Combobox Examples: Make compatible with touch-based screen readers -1267](https://github.com/w3c/aria-practices/pull/1267)
-* [Alert Dialog Example: Is disappearing toaster alert WCAG compliant? - PR 756](https://github.com/w3c/aria-practices/pull/756)
-* [Bug in example menu-button/menu-button-actions-active-descendant.html: tabindex](https://github.com/w3c/aria-practices/issues/894)
+* [Issue #1267: Combobox Examples: Make compatible with touch-based screen readers · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1267)
+* [Issue #756: Alert Dialog Example: Is disappearing toaster alert WCAG compliant? · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/756)
+* [Issue #894: Bug in example menu-button/menu-button-actions-active-descendant.html: tabindex · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/894)
 * [Current open PR in milestone 1.2.](https://github.com/w3c/aria-practices/milestone/2)
 * Confirm the fix in #PR 743 #PR 669 #PR 1126 (Jemma)
-
 
 ## Meeting Resources
 
