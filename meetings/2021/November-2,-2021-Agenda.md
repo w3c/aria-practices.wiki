@@ -8,6 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### PR discussion/working session
 
+* [Pull Request #1869: Set aria selected to active tree view item by kdoberst · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
 * [Combobox Examples: Make compatible with touch-based screen readers -1267](https://github.com/w3c/aria-practices/pull/1267)
 * [Alert Dialog Example: Is disappearing toaster alert WCAG compliant? - PR 756](https://github.com/w3c/aria-practices/pull/756)
 * [Bug in example menu-button/menu-button-actions-active-descendant.html: tabindex](https://github.com/w3c/aria-practices/issues/894)
@@ -17,8 +18,8 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2021/11/2-aria-apg-minutes.html)
-* [Prior Meeting (October 12) Minutes](https://www.w3.org/2021/10/05-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2021/11/02-aria-apg-minutes.html)
+* [Prior Meeting (October 26) Minutes](https://www.w3.org/2021/10/26-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
