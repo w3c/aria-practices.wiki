@@ -14,7 +14,7 @@ Start at 11:00 -- 5 minutes.
 * [Issue #756: Alert Dialog Example: Is disappearing toaster alert WCAG compliant? · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/756)
 * [Issue #894: Bug in example menu-button/menu-button-actions-active-descendant.html: tabindex · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/894)
 * [1.2 Release 1 Milestone](https://github.com/w3c/aria-practices/milestone/2)
-* Confirm the fix in #PR 743 #PR 669 #PR 1126 (Jemma)
+
 
 ## Meeting Resources
 
