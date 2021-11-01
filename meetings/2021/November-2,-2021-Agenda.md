@@ -8,6 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### 1.2 Milestone burndown
 
+* [Pull Request #1814: Disclosure Button: Update coding practices and accessibility documentation for FAQ and image description examples by jongund · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1814#issuecomment-954708336)
 * [Pull Request #1869: Set aria selected to active tree view item by kdoberst · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
 * [Issue #1267: Combobox Examples: Make compatible with touch-based screen readers · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1267)
 * [Issue #756: Alert Dialog Example: Is disappearing toaster alert WCAG compliant? · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/756)
