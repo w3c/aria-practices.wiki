@@ -13,6 +13,7 @@ Start at 11:00 -- 5 minutes.
 * [Issue #1267: Combobox Examples: Make compatible with touch-based screen readers · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1267)
 * [Issue #756: Alert Dialog Example: Is disappearing toaster alert WCAG compliant? · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/756)
 * [Issue #894: Bug in example menu-button/menu-button-actions-active-descendant.html: tabindex · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/894)
+* [Add guidance section about Communicating Widget States #2071](https://github.com/w3c/aria-practices/pull/2071)
 * [1.2 Release 1 Milestone](https://github.com/w3c/aria-practices/milestone/2)
 
 
