@@ -201,7 +201,7 @@ Head to Sitepoint for a [list of language codes](https://www.sitepoint.com/iso-2
 
 ### Character encoding
 
-Quickly and easily ensure proper rendering of your content by declaring an explicit character encoding. When doing so, you may avoid using character entities in your HTML, provided their encoding matches that of the document (generally UTF-8).
+Use UTF-8, and use the short form `<meta charset="UTF-8">` as the first child in `head`.
 
 </div>
 
@@ -211,6 +211,7 @@ Quickly and easily ensure proper rendering of your content by declaring an expli
 
     <head>
       <meta charset="UTF-8">
+      ...
     </head>
 
 </figure>
