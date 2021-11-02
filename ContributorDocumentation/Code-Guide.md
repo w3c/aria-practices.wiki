@@ -372,7 +372,7 @@ Writing markup in a JavaScript file makes the content harder to find, harder to 
 *   Lowercase all hex values, e.g., `#fff`. Lowercase letters are much easier to discern when scanning a document as they tend to have more unique shapes.
 *   Use shorthand hex values where available, e.g., `#fff` instead of `#ffffff`.
 *   Quote attribute values in selectors, e.g., `input[type="text"]`. [They’re only optional in some cases](http://mathiasbynens.be/notes/unquoted-attribute-values#css), and it’s a good practice for consistency.
-*   Avoid specifying units for zero values, e.g., `margin: 0;` instead of `margin: 0px;`.
+*   Avoid specifying units for zero length values, e.g., `margin: 0;` instead of `margin: 0px;`. (Note that values that are not lengths still require a unit, e.g. `0deg`.)
 
 Questions on the terms used here? See the [syntax section of the Cascading Style Sheets article](http://en.wikipedia.org/wiki/Cascading_Style_Sheets#Syntax) on Wikipedia.
 
