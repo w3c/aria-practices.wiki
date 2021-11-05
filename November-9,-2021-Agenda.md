@@ -9,8 +9,9 @@ Start at 11:00 -- 5 minutes.
 ### 1.2 Milestone burndown with Priorities
 
 * [1.2 Release 1 Milestone](https://github.com/w3c/aria-practices/milestone/2)
-* [Pull Request #1869: Set aria selected to active tree view item by kdoberst](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
-* [Pull Request #1834: Two accordion examples, one basic and one of a group with only one open accordion](https://github.com/w3c/aria-practices/pull/1834)
+** [Pull Request #1869: Set aria selected to active tree view item](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
+** Accordion Example - PR 1834, PR 310, PR 1829, PR 1719
+
 
 ## Meeting Resources
 
