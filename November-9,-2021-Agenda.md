@@ -8,14 +8,14 @@ Start at 11:00 -- 5 minutes.
 
 ### 1.2 Milestone burndown
 
+* [1.2 Release 1 Milestone](https://github.com/w3c/aria-practices/milestone/2)
+
 * [Pull Request #1814: Disclosure Button: Update coding practices and accessibility documentation for FAQ and image description examples by jongund · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1814#issuecomment-954708336)
 * [Pull Request #1869: Set aria selected to active tree view item by kdoberst · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
 * [Issue #1267: Combobox Examples: Make compatible with touch-based screen readers · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1267)
 * [Issue #756: Alert Dialog Example: Is disappearing toaster alert WCAG compliant? · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/756)
 * [Issue #894: Bug in example menu-button/menu-button-actions-active-descendant.html: tabindex · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/894)
 * [Pull Request #2071: Add guidance section about Communicating Widget States](https://github.com/w3c/aria-practices/pull/2071)
-* [1.2 Release 1 Milestone](https://github.com/w3c/aria-practices/milestone/2)
-
 
 ## Meeting Resources
 
