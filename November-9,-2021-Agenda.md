@@ -6,7 +6,7 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: November 16, 2021
 
-### 1.2 Milestone burndown with Priorities
+### 1.2 Milestone with Priorities
 
 * [1.2 Release 1 Milestone](https://github.com/w3c/aria-practices/milestone/2)
 * [Pull Request #1869: Set aria selected to active tree view item](https://github.com/w3c/aria-practices/pull/1869#pullrequestreview-793173599)
