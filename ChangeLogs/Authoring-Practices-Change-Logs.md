@@ -15,3 +15,4 @@ The GitHub issues mentioned in the commits are links when accessed from the comm
 ## ARIA Authoring Practices 1.2 Change Logs
 
  * [[November 2019 Authoring Practices 1.2 Working Draft 3 Change Log|Change-Log-for-November-2019-APG-1.2-Working-Draft-3]]
+ * [[November 2021 Authoring Practices 1.2 Note Release 1 Change Log|Change-Log-for-November-2021-APG-1.2-Note-Release-1]]
