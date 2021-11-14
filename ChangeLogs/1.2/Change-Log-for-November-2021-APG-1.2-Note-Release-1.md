@@ -8,9 +8,6 @@ The following log includes all changes in the Git commit history since APG 1.1 R
 It is divided into two parts: content changes and infrastructure changes.
 Infrastructure changes roughly correspond to  work related to the maintenance of the repository and all the checking and testing packages used to help improve and maintain content quality.
 
-## APG 1.2 Content Change Log
-
-
 ## Part 1: APG 1.2 Content Change Log
 
 ### Initial Changes for v1.2 (pull #719)
