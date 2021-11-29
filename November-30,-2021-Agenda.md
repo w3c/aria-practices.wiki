@@ -9,7 +9,7 @@ Start at 11:00 -- 5 minutes.
 ### Meeting Agenda
 
 * [Review of Milestone](https://github.com/w3c/aria-practices/milestone/2)
-* Accordion open PR [#1834](https://github.com/w3c/aria-practices/pull/1834), [#310](https://github.com/w3c/aria-practices/pull/310), [#1829](https://github.com/w3c/aria-practices/pull/1829), #1719(https://github.com/w3c/aria-practices/pull/1719), #954(https://github.com/w3c/aria-practices/pull/954)
+* Accordion open PR [#1834](https://github.com/w3c/aria-practices/pull/1834), [#310](https://github.com/w3c/aria-practices/pull/310), [#1829](https://github.com/w3c/aria-practices/pull/1829), [#1719](https://github.com/w3c/aria-practices/pull/1719), [#954](https://github.com/w3c/aria-practices/pull/954)
 * Planning after APG Note 1.2 release
 
 
