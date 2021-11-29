@@ -8,7 +8,10 @@ Start at 11:00 -- 5 minutes.
 
 ### Meeting Agenda
 
+* [Review of Milestone](https://github.com/w3c/aria-practices/milestone/2)
+* Open PR - Accordion(#1834, #310, #1829, #1719 #954)
 * Planning after APG Note 1.2 release
+
 
 ## Meeting Resources
 
