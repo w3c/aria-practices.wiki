@@ -8,6 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Meeting Agenda
 
+* Planning after APG Note 1.2 release
 
 ## Meeting Resources
 
