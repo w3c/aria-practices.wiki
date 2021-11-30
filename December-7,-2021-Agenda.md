@@ -11,9 +11,9 @@ Start at 11:00 -- 5 minutes.
 * [New design prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 * [APG redesign repo](https://github.com/w3c/apg-redesign)
 
-** New APG Homepage Content Design
-** Content strategy and Content Planning
-** Repo Migration - technical discussion
+1. New APG Homepage Content Design
+1. Content strategy and Content Planning
+1. Repo Migration - technical discussion
 
 
 ## Meeting Resources
