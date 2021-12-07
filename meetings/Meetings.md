@@ -1,7 +1,7 @@
 ## 2021 Meetings
 
 ### December 2021 Meetings
-* December 14, 2021 Agenda
+* [[December 14, 2021 Agenda]]
 * [[December 7, 2021 Agenda]]
 
 ### November 2021 Meetings
