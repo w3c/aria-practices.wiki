@@ -4,7 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: January 11, 2022(?)
+* Next meeting: January 11, 2022
 
 ### APG Redesign Project
 
