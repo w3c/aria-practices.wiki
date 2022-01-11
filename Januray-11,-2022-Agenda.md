@@ -6,16 +6,20 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: January 18, 2022
 
-### APG Redesign Project
+### ARIA and APG
 
-1. Repo Migration
-* Major principles for new build process(resuable, sharable(in which scope?), sustainable..)
-* Technical Recommendation for New APG Site Build Process
+Start at 11:05 -- 10 minutes.
+* [ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/)- Candidate Recommendation (Feedback by Feb 4, 2022)
+* Any gap between ARIA and ARIA APG?       
 
-2. References
-* [New design prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
-* [APG redesign repo](https://github.com/w3c/apg-redesign)
-* [New APG - WAI resource template bridge repo](https://github.com/bocoup/wai-aria-practices)
+### ARIA APG 2022 and beyond
+
+Start at 11:15 -- 15 minutes.
+* Goals for 2022 -[New ARIA APG Site](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
+* Goals beyond 2022
+
+### Github issues
+
 
 ## Meeting Resources
 
