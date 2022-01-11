@@ -16,8 +16,8 @@ Start at 11:05 -- 10 minutes.
 
 Start at 11:15 -- 15 minutes.
 * Milestones for 2022 
-- [New ARIA APG Site](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
-- Coverage report update
+* [New ARIA APG Site](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
+* Coverage report update
 * Goals beyond 2022
 
 ### Github issues
