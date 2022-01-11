@@ -15,10 +15,14 @@ Start at 11:05 -- 10 minutes.
 ### ARIA APG 2022 and beyond
 
 Start at 11:15 -- 15 minutes.
-* Goals for 2022 -[New ARIA APG Site](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
+* Milestones for 2022 -[New ARIA APG Site](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 * Goals beyond 2022
 
 ### Github issues
+
+Start at 11:30 -- 30 minutes.
+* Listbox with Multiple Selection: "Recommended selection model" is uncommon #2193
+* Grid: Key "Space" to select a cell is missing #2195
 
 
 ## Meeting Resources
