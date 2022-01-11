@@ -21,6 +21,7 @@ Start at 11:15 -- 15 minutes.
 ### Github issues
 
 Start at 11:30 -- 30 minutes.
+* Updated tabs list examples #2194
 * Listbox with Multiple Selection: "Recommended selection model" is uncommon #2193
 * Grid: Key "Space" to select a cell is missing #2195
 * Is aria-expanded not supported by the searchbox role? #2192
