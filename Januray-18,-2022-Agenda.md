@@ -10,15 +10,25 @@ Start at 11:00 -- 5 minutes.
 
 Start at 11:05 -- 10 minutes.
 
-* APG issues after Dec 2021  
+* [New APG issues after Dec 1, 2021](https://github.com/search?q=is%3Aopen+is%3Aissue+created%3A%3E%3D2021-12-01+repo%3Aw3c%2Faria-practices&type=Issues)(13 issues)  
 * [APG Labels](https://github.com/w3c/aria-practices/labels)
 * [APG Milestones](https://github.com/w3c/aria-practices/wiki/Januray-18%2C-2022-Agenda)    
 
-### ARIA APG 1.3 
+### ARIA APG 1.3 Annotation 
 
 Start at 11:15 -- 20 minutes.
 
 * [ARIA Annotation Project](https://github.com/w3c/aria/projects/7)
+* Some notes on current AT support:
+- ChromeVox, Orca, JAWS and NVDA are all at various stages of development. 
+- The only ones that have implemented being able to navigate to and from aria-details are ChromeVox and Orca.
+- JAWS and NVDA are both still working on aria-details.
+- Neither Talkback nor VoiceOver have announced anything.
+
+* Useful Materials
+
+- [Codepen example by Aaron Leventhal](https://codepen.io/aleventhal/full/VxByVK)
+-[Screen reader UX Implementation Guide](https://docs.google.com/document/d/1DYrsHDk6Y9071A1fRg8g8NZ_DtGYraX5BcVY-taBzMQ/edit#heading=h.3ouywf2zdx7)
 
 ### Tab list PR #2194
 
