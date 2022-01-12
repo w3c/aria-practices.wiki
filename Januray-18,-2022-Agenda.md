@@ -32,7 +32,7 @@ Start at 11:35 -- 20 minutes.
 ## Meeting Resources
 
 * [Current Public Working Draft - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
-* [Minutes for this meeting](https://www.w3.org/2022/1/11-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2022/01/11-aria-apg-minutes.html)
 * [Prior Meeting Minutes](https://www.w3.org/2021/12/17-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
