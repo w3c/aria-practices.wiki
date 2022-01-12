@@ -18,7 +18,6 @@ Start at 11:05 -- 10 minutes.
 
 Start at 11:15 -- 20 minutes.
 
-#### [ARIA Annotation Project](https://github.com/w3c/aria/projects/7)
 #### [Annotation Explainer](https://github.com/aleventhal/aria-annotations)
 #### Resources
 * [Codepen examples by Aaron Leventhal](https://codepen.io/aleventhal/full/VxByVK)
