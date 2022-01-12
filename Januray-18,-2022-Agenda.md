@@ -27,8 +27,8 @@ Start at 11:15 -- 20 minutes.
 
 #### Resources
 
-- [Codepen example by Aaron Leventhal](https://codepen.io/aleventhal/full/VxByVK)
--[Screen reader UX Implementation Guide](https://docs.google.com/document/d/1DYrsHDk6Y9071A1fRg8g8NZ_DtGYraX5BcVY-taBzMQ/edit#heading=h.3ouywf2zdx7)
+* [Codepen example by Aaron Leventhal](https://codepen.io/aleventhal/full/VxByVK)
+* [Screen reader UX Implementation Guide](https://docs.google.com/document/d/1DYrsHDk6Y9071A1fRg8g8NZ_DtGYraX5BcVY-taBzMQ/edit#heading=h.3ouywf2zdx7)
 
 ### Tab list PR #2194
 
