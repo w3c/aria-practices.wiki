@@ -1,9 +1,8 @@
 ## 2022 Meetings
 
 ### Januray 2022 Meetings
-* [[Januray 11, 2022 Agenda]]
 * [[Januray 18, 2022 Agenda]]
-* Januray 25, 2022 Agenda
+* [[Januray 11, 2022 Agenda]]
 
 ## 2021 Meetings
 
