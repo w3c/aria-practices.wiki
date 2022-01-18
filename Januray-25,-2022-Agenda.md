@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 Start at 11:05 -- 20 minutes.
 
-* [New APG issues after Dec 1, 2021](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-12-01  
+* [New APG issues after Dec 1, 2021](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-12-01)  
 * [APG Labels](https://github.com/w3c/aria-practices/labels) 
 
 ### Tabs Examples 
@@ -27,12 +27,6 @@ Start at 11:25 -- 10 minutes.
 ### ARIA APG 1.3 Annotation 
 
 * [Annotation Project Board and Gitbub issues](https://github.com/w3c/aria-practices/projects/41)
-
-
-#### [Annotation Explainer](https://github.com/aleventhal/aria-annotations)
-#### Resources
-* [Codepen examples by Aaron Leventhal](https://codepen.io/aleventhal/full/VxByVK)
-* [Screen reader UX Implementation Guide](https://docs.google.com/document/d/1DYrsHDk6Y9071A1fRg8g8NZ_DtGYraX5BcVY-taBzMQ/edit#heading=h.3ouywf2zdx7)
 
 
 
