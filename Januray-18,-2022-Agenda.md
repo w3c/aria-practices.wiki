@@ -23,7 +23,7 @@ Start at 11:15 -- 20 minutes.
 * [Codepen examples by Aaron Leventhal](https://codepen.io/aleventhal/full/VxByVK)
 * [Screen reader UX Implementation Guide](https://docs.google.com/document/d/1DYrsHDk6Y9071A1fRg8g8NZ_DtGYraX5BcVY-taBzMQ/edit#heading=h.3ouywf2zdx7)
 
-### Tabs list examples 
+### Tabs Examples 
 * [Issue 2194](https://github.com/w3c/aria-practices/pull/2194)
 
 #### Some notes on current AT support:
