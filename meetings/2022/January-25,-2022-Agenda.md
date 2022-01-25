@@ -1,4 +1,4 @@
-## Agenda for January 25, 2021
+## Agenda for January 25, 2022
 
 ### Setup and Review Agenda
 
@@ -43,13 +43,12 @@ Start at 11:25 -- 10 minutes.
 
 ## Meeting Resources
 
-* [Current Public Working Draft - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
 * [Minutes for this meeting](https://www.w3.org/2022/01/25-aria-apg-minutes.html)
 * [Prior Meeting Minutes](https://www.w3.org/2021/01/18-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
-* [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
+* [Current Publication on TR  - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
 
 
 
