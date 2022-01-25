@@ -14,7 +14,7 @@ Start at 11:05 -- 20 minutes.
 
 ### Open PR
 
-*Tabs [PR 2194](https://github.com/w3c/aria-practices/pull/2194)
+* Tabs [PR 2194](https://github.com/w3c/aria-practices/pull/2194)
 
 ### Grid
 
