@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 Start at 11:05 -- 20 minutes.
 
-* [New APG issues after Dec 1, 2021](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-12-01)  
+* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-12-01)  
 * [APG Labels](https://github.com/w3c/aria-practices/labels) 
 
 
