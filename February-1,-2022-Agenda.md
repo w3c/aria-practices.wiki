@@ -4,7 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: Februray 8, 2022
+* Next meeting: February 8, 2022
 
 ### APG Issue Triage
 
