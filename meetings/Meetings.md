@@ -13,22 +13,26 @@
 ## 2021 Meetings
 
 ### December 2021 Meetings
+
 * [[December 14, 2021 Agenda]]
 * [[December 7, 2021 Agenda]]
 
 ### November 2021 Meetings
+
 * [[November 30, 2021 Agenda]]
 * [[November 16, 2021 Agenda]]
 * [[November 9, 2021 Agenda]]
 * [[November 2, 2021 Agenda]]
 
 ### October 2021 Meetings
+
 * [[October 26, 2021 Agenda]]
 * [[October 19, 2021 Agenda]]
 * [[October 12, 2021 Agenda]]
 * [[October 5, 2021 Agenda]]
 
 ### September 2021 Meetings
+
 * [[September 28, 2021 Agenda]]
 * [[September 21, 2021 Agenda]]
 * [[September 14, 2021 Agenda]]
@@ -41,27 +45,33 @@
 * [[August 3, 2021 Agenda]]
 
 ### July 2021 Meetings
+
 * [[July 27, 2021 Agenda]]
 * [[July 20, 2021 Agenda]]
 * [[July 13, 2021 Agenda]]
 
 ### June 2021 Meetings
+
 * [[June 29, 2021 Agenda]]
 * [[June 22, 2021 Agenda]]
 * [[June 15, 2021 Agenda]]
 * [[June 8, 2021 Agenda]]
 
 ### May 2021 Meetings
+
 * [[May 25, 2021 Agenda]]
 * [[May 18, 2021 Agenda]]
 * [[May 11, 2021 Agenda]]
 * [[May 4, 2021 Agenda]]
 
 ### April 2021 Meetings
+
 * [[April 27, 2021 Agenda]]
 * [[April 20, 2021 Agenda]]
 * [[April 6, 2021 Agenda]]
+
 ### March  2021 Meetings
+
 * [[March 30, 2021 Agenda]]
 * [[March 23, 2021 Agenda]]
 * [[March 16, 2021 Agenda]]
