@@ -14,7 +14,7 @@ Start at 11:05 -- 20 minutes.
 
 ### Open PR
 
-* [Tabs examples PR 2194](https://github.com/w3c/aria-practices/pull/2194)
+* [Tabs examples: Pull Request #2194](https://github.com/w3c/aria-practices/pull/2194)
 * [Code guide: swap deprecated getYear method in datepicker dialog example by guiseek · Pull Request #2179](https://github.com/w3c/aria-practices/pull/2179)
 
 ### Grid
