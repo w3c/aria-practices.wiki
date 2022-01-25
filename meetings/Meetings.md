@@ -1,6 +1,6 @@
 ## 2022 Meetings
 
-### Februar 2022 Meetings
+### February 2022 Meetings
 
 * [[February 1, 2022 Agenda]]
 
