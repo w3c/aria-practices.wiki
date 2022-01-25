@@ -17,7 +17,9 @@ Start at 11:05 -- 20 minutes.
 
 Start at 11:25 -- 10 minutes.
 
-* [Issue 2194](https://github.com/w3c/aria-practices/pull/2194)  
+* [Tab Example PR](https://github.com/w3c/aria-practices/pull/2194)
+* [Tabs with Automatic Activation](https://raw.githack.com/w3c/aria-practices/tablist-update/examples/tabs/tabs-automatic.html)
+* [Tabs with manual activation](https://raw.githack.com/w3c/aria-practices/tablist-update/examples/tabs/tabs-manual.html)
 
 ### Github issues from triage, Grid and Listbox
 
@@ -36,13 +38,7 @@ Start at 11:25 -- 10 minutes.
 - JAWS and NVDA are both still working on aria-details.
 - Neither Talkback nor VoiceOver have announced anything.
 
-### Tab list PR #2194
 
-Start at 11:35 -- 20 minutes.
-
-* [Tab Example PR](https://github.com/w3c/aria-practices/pull/2194)
-* [Tabs with Automatic Activation](https://raw.githack.com/w3c/aria-practices/tablist-update/examples/tabs/tabs-automatic.html)
-* [Tabs with manual activation](https://raw.githack.com/w3c/aria-practices/tablist-update/examples/tabs/tabs-manual.html)
 
 
 ## Meeting Resources
