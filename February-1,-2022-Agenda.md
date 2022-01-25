@@ -15,11 +15,11 @@ Start at 11:05 -- 20 minutes.
 
 ### Grid
 
-* Grid: Key "Space" to select a cell is missing #2195
+* Grid: Key "Space" to select a cell is missing [Issue 2195](https://github.com/w3c/aria-practices/issues/2195)
 
 ### Listbox
 
-* Listbox with Multiple Selection: "Recommended selection model" is uncommon #2193
+* Listbox with Multiple Selection: "Recommended selection model" is uncommon [Issue #2193](https://github.com/w3c/aria-practices/issues/2193)
 
 ### ARIA APG 1.3 Annotation 
 
