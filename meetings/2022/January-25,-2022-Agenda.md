@@ -49,6 +49,3 @@ Start at 11:25 -- 10 minutes.
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
 * [Current Publication on TR  - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
-
-
-

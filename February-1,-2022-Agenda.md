@@ -12,34 +12,29 @@ Start at 11:05 -- 20 minutes.
 
 * [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-12-01+no%3Alabel)  
 
-### Open PR
+### Open Pull Requests
 
 * [Tabs examples: Pull Request #2194](https://github.com/w3c/aria-practices/pull/2194)
 * [Code guide: swap deprecated getYear method in datepicker dialog example by guiseek · Pull Request #2179](https://github.com/w3c/aria-practices/pull/2179)
 
-### Grid
+### Grid Issue
 
 * Grid: Key "Space" to select a cell is missing [Issue 2195](https://github.com/w3c/aria-practices/issues/2195)
 
-### Listbox
+### Listbox Issue
 
 * Listbox with Multiple Selection: "Recommended selection model" is uncommon [Issue #2193](https://github.com/w3c/aria-practices/issues/2193)
 
-### ARIA APG 1.3 Annotation 
+### ARIA APG 1.3 Annotations
 
 * [Annotation Project Board and Gitbub issues](https://github.com/w3c/aria-practices/projects/41)
 
 
-
 ## Meeting Resources
 
-* [Current Public Working Draft - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
 * [Minutes for this meeting](https://www.w3.org/2022/02/01-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2021/01/25-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2022/01/25-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
-* [Raw.Githack view of master branch](https://raw.githack.com/w3c/aria-practices/master/aria-practices.html)
-
-
-
+* [Current Publication on TR  - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
