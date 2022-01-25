@@ -29,20 +29,13 @@ Start at 11:05 -- 20 minutes.
 
 * [Annotation Project Board and Gitbub issues](https://github.com/w3c/aria-practices/projects/41)
 
-#### Some notes on current AT support:
-- ChromeVox, Orca, JAWS and NVDA are all at various stages of development. 
-- The only ones that have implemented being able to navigate to and from aria-details are ChromeVox and Orca.
-- JAWS and NVDA are both still working on aria-details.
-- Neither Talkback nor VoiceOver have announced anything.
-
-
 
 
 ## Meeting Resources
 
 * [Current Public Working Draft - ARIA APG 1.2](https://www.w3.org/TR/wai-aria-practices-1.2/)
-* [Minutes for this meeting](https://www.w3.org/2022/01/25-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2021/01/18-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2022/02/01-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2021/01/25-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
 * [Editor's draft on github pages](http://w3c.github.io/aria-practices/)
