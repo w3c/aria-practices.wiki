@@ -15,15 +15,25 @@ Start at 11:05 -- 15 minutes.
 
 ### Open Pull Requests
 
+Start at 11:20 -- 15 minutes.
+
 * [Tabs examples: Pull Request #2194](https://github.com/w3c/aria-practices/pull/2194)
 * [Two accordion examples, one basic and one of a group with only one open accordion #1834](https://github.com/w3c/aria-practices/pull/1834)
 
 ### ARIA APG 1.3 Annotations
 
+Start at 11:35 -- 10 minutes.
+
 * [Annotation Project Board and Gitbub issues](https://github.com/w3c/aria-practices/projects/41)
 
-### [Focusability of disabled controls #2176](https://github.com/w3c/aria-practices/issues/2176)
-### [File Directory Treeview design updates #1817](https://github.com/w3c/aria-practices/issues/1817)
+### Focusability of disabled controls 
+Start at 11:45 -- 10 minutes.
+
+* [Issue 2176](https://github.com/w3c/aria-practices/issues/2176)
+
+### File Directory Treeview design updates 
+
+* [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
 
 ## Meeting Resources
