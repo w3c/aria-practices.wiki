@@ -15,15 +15,8 @@ Start at 11:05 -- 15 minutes.
 ### Open Pull Requests
 
 * [Tabs examples: Pull Request #2194](https://github.com/w3c/aria-practices/pull/2194)
+* [Two accordion examples, one basic and one of a group with only one open accordion #1834](https://github.com/w3c/aria-practices/pull/1834)
 
-
-### Grid Issue
-
-* Grid: Key "Space" to select a cell is missing [Issue 2195](https://github.com/w3c/aria-practices/issues/2195)
-
-### Listbox Issue
-
-* Listbox with Multiple Selection: "Recommended selection model" is uncommon [Issue #2193](https://github.com/w3c/aria-practices/issues/2193)
 
 ### ARIA APG 1.3 Annotations
 
