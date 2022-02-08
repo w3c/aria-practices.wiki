@@ -20,6 +20,10 @@ Start at 11:20 -- 10 minutes.
 * [Tabs examples: Pull Request #2194](https://github.com/w3c/aria-practices/pull/2194)
 * [Two accordion examples, one basic and one of a group with only one open accordion #1834](https://github.com/w3c/aria-practices/pull/1834)
 
+### APG Home Page Redesign
+
+Isaac to discuss plans for design of new home page.
+
 ### ARIA APG 1.3 Annotations
 
 Start at 11:30 -- 10 minutes.
