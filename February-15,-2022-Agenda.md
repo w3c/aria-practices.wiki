@@ -17,18 +17,11 @@ Start at 11:05 -- 15 minutes.
 
 Start at 11:20 -- 10 minutes.
 
-* [Tabs examples: Pull Request #2194](https://github.com/w3c/aria-practices/pull/2194)
-* [Two accordion examples, one basic and one of a group with only one open accordion #1834](https://github.com/w3c/aria-practices/pull/1834)
+* [15 Open PR ](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse+NOT+%22infrastructure%3A%22+in%3Atitle+sort%3Aupdated-desc)
 
-### APG Home Page Redesign
+### APG Home Page Redesign Schedule
 
-Isaac to discuss plans for design of new home page.
-
-### ARIA APG 1.3 Annotations
-
-Start at 11:30 -- 10 minutes.
-
-* [Annotation Project Board and Gitbub issues](https://github.com/w3c/aria-practices/projects/41)
+To share and discuss project time lines new APG site.  
 
 ### Focusability of disabled controls 
 Start at 11:40 -- 10 minutes.
