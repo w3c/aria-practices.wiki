@@ -26,7 +26,7 @@ To share and discuss tentative project timelines of new APG site.
 * March 1: redesign preview includes new home page content
 * March 15: Repo re-structured to be ready to publish updated to both redesign preview site and new pub location on WAI
 * March 15 to May 16: Refine/prep for launch (pretty good size to-do list to align on here)
-* May 16(Monday before Global Accessibility Awareness Day[GAAD](https://globalaccessibilityawarenessday.org/)): we publish, double check, ensure old URLs redirect, etc.
+* May 16(Monday before Global Accessibility Awareness Day - [GAAD](https://globalaccessibilityawarenessday.org/)): we publish, double check, ensure old URLs redirect, etc.
 * May 19(GAAD:) we announce, channels and forums TBD
 
 ### Focusability of disabled controls 
