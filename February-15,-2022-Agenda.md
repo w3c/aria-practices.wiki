@@ -19,7 +19,7 @@ Start at 11:20 -- 10 minutes.
 
 * [15 Open PR ](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse+NOT+%22infrastructure%3A%22+in%3Atitle+sort%3Aupdated-desc)
 
-### APG Home Page Redesign Schedule
+### APG Site Redesign
 
 To share and discuss tentative project timelines of new APG site.  
 
