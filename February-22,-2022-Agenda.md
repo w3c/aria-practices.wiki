@@ -24,6 +24,8 @@ Start at 11:20 -- 10 minutes.
 
 * Revised Design Presentation by Isaac
 * [Discussion note](https://www.w3.org/2022/02/08-aria-apg-minutes.html#t03) from the meeting on Feb 8,2022
+* [New design prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
+* [APG redesign repo](https://github.com/w3c/apg-redesign)
 
 
 ### File Directory Treeview design updates 
