@@ -11,7 +11,7 @@ Start at 11:00 -- 5 minutes.
 
 Start at 11:05 -- 15 minutes.
 
-* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-11-01+no%3Alabel+)  
+* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-10-15+no%3Alabel+)  
 
 ### Open Pull Requests
 
