@@ -17,16 +17,12 @@ Start at 11:05 -- 15 minutes.
 
 Start at 11:20 -- 10 minutes.
 
-* [15 Open PR ](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse+NOT+%22infrastructure%3A%22+in%3Atitle+sort%3Aupdated-desc)
+* [Tabs Example PR ](https://github.com/w3c/aria-practices/pull/2194)
+* [Accordion Example PR](https://github.com/w3c/aria-practices/pull/1834)
 
 ### APG Site Redesign
 
 
-
-### Focusability of disabled controls 
-Start at 11:40 -- 10 minutes.
-
-* [Issue 2176](https://github.com/w3c/aria-practices/issues/2176)
 
 ### File Directory Treeview design updates 
 
@@ -34,6 +30,10 @@ Start at 11:50 -- 10 minutes.
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
+
+### NEXT WEEK - Focusability of disabled controls 
+
+* [Issue 2176](https://github.com/w3c/aria-practices/issues/2176)
 
 ## Meeting Resources
 
