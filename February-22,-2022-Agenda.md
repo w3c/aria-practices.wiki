@@ -22,6 +22,8 @@ Start at 11:20 -- 10 minutes.
 
 ### APG Site Redesign
 
+* Revised Design Presentation by Isaac
+* [Discussion note](https://www.w3.org/2022/02/08-aria-apg-minutes.html#t03) from the meeting on Feb 8,2022
 
 
 ### File Directory Treeview design updates 
