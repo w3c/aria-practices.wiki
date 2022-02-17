@@ -24,7 +24,7 @@ Start at 11:20 -- 5 minutes.
 
 Start at 11:25 -- 30 minutes.
 
-* Revised Design Presentation by Isaac
+* Revised Design Mockup [Issue 8](https://github.com/w3c/apg-redesign/issues/8)
 * [Discussion note](https://www.w3.org/2022/02/08-aria-apg-minutes.html#t03) from the meeting on Feb 8,2022
 * [New design prototype](http://wai-aria-practices.s3-website-us-east-1.amazonaws.com/)
 * [APG redesign repo](https://github.com/w3c/apg-redesign)
