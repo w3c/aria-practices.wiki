@@ -15,12 +15,14 @@ Start at 11:05 -- 15 minutes.
 
 ### Open Pull Requests
 
-Start at 11:20 -- 10 minutes.
+Start at 11:20 -- 5 minutes.
 
 * [Tabs Example PR ](https://github.com/w3c/aria-practices/pull/2194)
 * [Accordion Example PR](https://github.com/w3c/aria-practices/pull/1834)
 
 ### APG Site Redesign
+
+Start at 11:25 -- 30 minutes.
 
 * Revised Design Presentation by Isaac
 * [Discussion note](https://www.w3.org/2022/02/08-aria-apg-minutes.html#t03) from the meeting on Feb 8,2022
@@ -30,7 +32,7 @@ Start at 11:20 -- 10 minutes.
 
 ### File Directory Treeview design updates 
 
-Start at 11:50 -- 10 minutes.
+Start at 11:55 -- 5 minutes.
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
