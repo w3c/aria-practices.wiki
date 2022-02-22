@@ -39,7 +39,7 @@ Start at 11:55 -- 5 minutes.
 
 ### NEXT WEEK - Focusability of disabled controls 
 
-* [Issue 2176](https://github.com/w3c/aria-practices/issues/2176)
+* [Issue #2176](https://github.com/w3c/aria-practices/issues/2176)
 
 ## Meeting Resources
 
