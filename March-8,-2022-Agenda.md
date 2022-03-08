@@ -10,16 +10,17 @@ Start at 11:00 -- 5 minutes.
 ### APG Issue Triage
 
 
-* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-10-15+no%3Alabel+)  
+* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-10-01+no%3Alabel+)  
 
 
 ### Open Pull Requests
 
-Start at 11:20 -- 10 minutes.
-
-
 * [Tabs Example PR ](https://github.com/w3c/aria-practices/pull/2194) - one last check
-* New issues with vnu-jar 21.10.12 #2082
+
+### APG Issue Discussion
+* [New issues with vnu-jar 21.10.12 #2082](https://github.com/w3c/aria-practices/issues/2082)
+https://github.com/w3c/aria-practices/issues/974
+* [Accordion Example disabled heading focus behavior](https://github.com/w3c/aria-practices/issues/974)
 
 ### APG Site Redesign Update
 
@@ -30,8 +31,6 @@ Start at 11:20 -- 10 minutes.
 
 
 ### File Directory Treeview design updates 
-
-Start at 11:50 -- 10 minutes.
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
