@@ -14,6 +14,8 @@ Start at 11:00 -- 5 minutes.
 
 ### APG Site Redesign Update
 
+* Meeting with W3C Education Outreach Working Group
+
 
 ### File Directory Treeview design updates 
 
