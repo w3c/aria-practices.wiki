@@ -19,7 +19,6 @@ Start at 11:00 -- 5 minutes.
 
 ### APG Issue Discussion
 * [New issues with vnu-jar 21.10.12 #2082](https://github.com/w3c/aria-practices/issues/2082)
-https://github.com/w3c/aria-practices/issues/974
 * [Accordion Example disabled heading focus behavior](https://github.com/w3c/aria-practices/issues/974)
 
 ### APG Site Redesign Update
