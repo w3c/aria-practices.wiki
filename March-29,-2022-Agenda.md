@@ -15,6 +15,7 @@ Start at 11:00 -- 5 minutes.
 ### APG Site Redesign Update
 
 * Meeting result with W3C Education Outreach Working Group
+* Skip to discussion, [Issue 7](https://github.com/w3c/apg-redesign/issues/7)
 
 
 ### File Directory Treeview design updates 
