@@ -13,6 +13,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Tab PR
 
+* PR - https://github.com/w3c/aria-practices/pull/2266
+* Issue - https://github.com/w3c/aria-practices/issues/2044
+
 ### Accordion Example
 * [Accordion Example disabled heading focus behavior](https://github.com/w3c/aria-practices/issues/974)
 
