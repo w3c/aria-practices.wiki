@@ -19,8 +19,6 @@ Start at 11:00 -- 5 minutes.
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
-### APG Site Redesign Update
-
 
 ## Meeting Resources
 
