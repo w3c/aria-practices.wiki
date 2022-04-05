@@ -15,11 +15,11 @@ Start at 11:00 -- 5 minutes.
 
 * [New issues with vnu-jar 21.10.12 #2082](https://github.com/w3c/aria-practices/issues/2082)
 
-### File Directory Treeview design updates 
+### File Directory Treeview Design Updates 
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
-### Radio Group focus behavior
+### Radio Group Focus Behavior
 
 * [Issue #2258](https://github.com/w3c/aria-practices/issues/2258)
 
