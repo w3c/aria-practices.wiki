@@ -19,6 +19,10 @@ Start at 11:00 -- 5 minutes.
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
+### Radio Group focus behavior
+
+* [Issue #2258](https://github.com/w3c/aria-practices/issues/2258)
+
 
 ## Meeting Resources
 
