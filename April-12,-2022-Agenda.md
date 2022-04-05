@@ -7,12 +7,9 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: April 19, 2022
 
 
-### APG Issue Triage
+### New APG Issue Triage
 
-* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel+)  
-
-### Accordion Example
-* [Accordion Example disabled heading focus behavior](https://github.com/w3c/aria-practices/issues/974)
+* [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-09-01+no%3Alabel+)  
 
 ### Vnu-jar issue
 
