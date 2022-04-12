@@ -15,13 +15,13 @@ Start at 11:00 -- 5 minutes.
 
 * https://github.com/w3c/aria-practices/issues/2039
 
-### Vnu-jar issue
-
-* [New issues with vnu-jar 21.10.12 #2082](https://github.com/w3c/aria-practices/issues/2082)
-
 ### PR Review
 
 * [Menubar](https://github.com/w3c/aria-practices/pull/2266)
+
+### Vnu-jar issue
+
+* [New issues with vnu-jar 21.10.12 #2082](https://github.com/w3c/aria-practices/issues/2082)
 
 
 ### File Directory Treeview Design Updates 
