@@ -13,7 +13,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Remove JsDocs Warnings
 
-https://github.com/w3c/aria-practices/issues/2039
+* https://github.com/w3c/aria-practices/issues/2039
 
 ### Vnu-jar issue
 
