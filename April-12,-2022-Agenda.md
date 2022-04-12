@@ -11,9 +11,17 @@ Start at 11:00 -- 5 minutes.
 
 * [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-09-01+no%3Alabel+)  
 
+### PR Review
+
+* Menubar
+
 ### Vnu-jar issue
 
 * [New issues with vnu-jar 21.10.12 #2082](https://github.com/w3c/aria-practices/issues/2082)
+
+### Remove JsDocs Warnings
+
+https://github.com/w3c/aria-practices/issues/2039
 
 ### File Directory Treeview Design Updates 
 
