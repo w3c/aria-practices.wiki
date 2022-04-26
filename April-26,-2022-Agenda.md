@@ -22,6 +22,9 @@ Start at 11:00 -- 5 minutes.
 ### Tabs pattern with popup menu
 * [Issue #2247](https://github.com/w3c/aria-practices/issues/2247)
 
+### Datepicker Dialog example with aria-modal
+* [Issue #2219](https://github.com/w3c/aria-practices/issues/2219)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2022/04/26-aria-apg-minutes.html)
