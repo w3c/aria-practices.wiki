@@ -19,6 +19,9 @@ Start at 11:00 -- 5 minutes.
 
 * [Issue #2290](https://github.com/w3c/aria-practices/issues/2290)
 
+### Tabs pattern with popup menu
+* [Issue #2247](https://github.com/w3c/aria-practices/issues/2247)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2022/04/26-aria-apg-minutes.html)
