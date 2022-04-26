@@ -15,7 +15,9 @@ Start at 11:00 -- 5 minutes.
 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
 
+### Clarify in Combobox section that the contained listbox does not require its own label
 
+* [Issue #2290](https://github.com/w3c/aria-practices/issues/2290)
 
 ## Meeting Resources
 
