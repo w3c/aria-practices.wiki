@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 ### New APG Issue Triage
 * [New APG issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel+)  
 
-### APG Redesign Project Scope
+### APG Redesign Project
 * [APG Redesign Project board](https://github.com/w3c/wai-aria-practices/projects/1)
 
 ### File Directory Treeview Design Updates 
