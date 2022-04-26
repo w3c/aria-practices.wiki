@@ -7,7 +7,7 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: May 3, 2022
 
 ### APG Redesign Project Scope confirmation
-* What is the scope for the release what is not?
+* What is the scope for the release and what is not?
 
 ### New APG Issue Triage
 
