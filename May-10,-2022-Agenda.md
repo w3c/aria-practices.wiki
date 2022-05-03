@@ -9,6 +9,7 @@ Start at 11:00 -- 5 minutes.
 
 ### APG Redesign Project
 * [APG Redesign Project board](https://github.com/w3c/wai-aria-practices/projects/1)
+* [New APG site URL](https://main--wai-aria-practices2.netlify.app/)
 
 
 ## Meeting Resources
