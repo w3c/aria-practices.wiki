@@ -6,7 +6,7 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: May 24, 2022
 
-### New APG site review
+### New APG Site Discussion
 * [APG Redesign Project board](https://github.com/w3c/wai-aria-practices/projects/1)
 * [New APG Site](https://www.w3.org/WAI/aria/apg/)
 * Communication Plan
