@@ -9,6 +9,7 @@ Start at 11:00 -- 5 minutes.
 ### New APG site review
 * [APG Redesign Project board](https://github.com/w3c/wai-aria-practices/projects/1)
 * [New APG Site](https://www.w3.org/WAI/aria/apg/)
+* Communication Plan
 
 ### File Directory Treeview Design Updates 
 * [Issue #1817](https://github.com/w3c/aria-practices/issues/1817)
