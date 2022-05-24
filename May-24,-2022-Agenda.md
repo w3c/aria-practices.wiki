@@ -11,6 +11,9 @@ Start at 11:00 -- 5 minutes.
 * [APG Redesign Project board](https://github.com/w3c/wai-aria-practices/projects/1)
 * [New APG Site](https://www.w3.org/WAI/aria/apg/)
 
+### Datepicker Dialog example with aria-modal
+* [Issue 2219](https://github.com/w3c/aria-practices/issues/2219)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2022/05/24-aria-apg-minutes.html)
