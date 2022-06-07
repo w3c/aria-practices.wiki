@@ -7,7 +7,7 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: June 14, 2022
 
 ### New APG Site Discussion
-* [Open issue triage for new APG site since May 1, 2022](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-01+no%3Alabel+) 
+* [Open issues since May 1, 2022](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-01+no%3Alabel+) 
 * [APG Redesign Project board](https://github.com/w3c/wai-aria-practices/projects/1)
 * [New APG Site](https://www.w3.org/WAI/aria/apg/)
 
