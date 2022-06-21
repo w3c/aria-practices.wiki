@@ -13,9 +13,9 @@ Start at 11:00 -- 5 minutes.
 
 ### JumpTo menu issues
 
-* [JumpTo: can't scroll to bottom of menu if not fully visible in viewport · Issue #2345 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2345)
-* [JumpTo Main does not work on Home Page · Issue #2330 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2330)
-* [JumpTo menu label incorrect on Mac · Issue #2329 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2329)
+* [Fixes in PR 131: replace jumpto.js with skipto.js version 4.2 by jongund](https://github.com/w3c/wai-aria-practices/pull/131)
+* Agreement that PR 131 resolves copyright issues in place
+* Discuss deployment plan
 
 ### Milestone Planning
 
