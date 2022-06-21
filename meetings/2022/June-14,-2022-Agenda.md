@@ -1,4 +1,4 @@
-## Agenda for June 7, 2022
+## Agenda for June 14, 2022
 
 ### Setup and Review Agenda
 
