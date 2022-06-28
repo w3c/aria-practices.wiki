@@ -7,26 +7,10 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: July 19, 2022
 * No meetings: July 5, July 12
 
-### Review Home Page Updates
+### Review Recent Site Updates
 
-* [PR#2379: Home Page: Expand ARIA acronym, add APG acronym to h1, fix link labels, fix mailing list link visibility](https://github.com/w3c/aria-practices/pull/2379)
-
-### JumpTo menu issues
-
-* [Fixes in PR 131: replace jumpto.js with skipto.js version 4.2 by jongund](https://github.com/w3c/wai-aria-practices/pull/131)
-* Agreement that PR 131 resolves copyright issues in place
-* Discuss deployment plan
-
-### Milestone Planning
-
-* Propose quarterly milestones for sharing publicly visible timelines and priorities
-* Continue to use projects to group issues by topic
-* Each repo has its own milestones and projects:
-   * Content repo (aria-practices)
-   * Site build, AKA  Jekyll  repo (wai-aria-practices)
-* Current milestones:
-   * [Q2/2022 APG Content Updates Milestone](https://github.com/w3c/aria-practices/milestone/15)
-   * [Q2/2022 APG Site Design and Infra Updates Milestone](https://github.com/w3c/wai-aria-practices/milestone/2)
+* [Q2/2022 APG Website Updates Project](https://github.com/w3c/wai-aria-practices/projects/2)
+* Not yet deployed: [PR#2379: Home Page: Expand ARIA acronym, add APG acronym to h1, fix link labels, fix mailing list link visibility](https://github.com/w3c/aria-practices/pull/2379)
 
 ### New issue action planning
 
@@ -35,7 +19,7 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2022/06/21-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2022/06/14-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2022/06/28-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2022/06/21-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
