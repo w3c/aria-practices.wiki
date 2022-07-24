@@ -7,8 +7,6 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: July 26, 2022
 
 
-
-
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2022/07/19-aria-apg-minutes.html)
