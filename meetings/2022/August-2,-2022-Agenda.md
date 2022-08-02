@@ -9,8 +9,9 @@ Start at 11:00 -- 5 minutes.
 
 ## Netlify Previews of Pull Requests
 
-[Pull Requests no longer have Netlify Preview Links · Issue #2416 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2416)
+Issue is closed: [Pull Requests no longer have Netlify Preview Links · Issue #2416 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2416)
 
+How do we get Netlify previews on existing PRs?
 
 ### Quick update on repo restructure project
 
