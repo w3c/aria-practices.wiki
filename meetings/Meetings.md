@@ -1,5 +1,8 @@
 ## 2022 Meetings
 
+### August 2022 Meetings
+* [[August 2, 2022 Agenda]]
+
 ### July 2022 Meetings
 * [[July 26, 2022 Agenda]]
 * [[July 19, 2022 Agenda]]
