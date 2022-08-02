@@ -6,6 +6,9 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: August 9, 2022
 
+### Summary of July 28 deployment
+
+[For publication/deploy on Thursday 28 July 2022 by richnoah · Pull Request #154 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/154#issuecomment-1198147728)
 
 ## Netlify Previews of Pull Requests
 
