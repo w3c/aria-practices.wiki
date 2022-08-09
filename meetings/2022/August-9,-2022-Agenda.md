@@ -28,7 +28,6 @@ Description:
 
 ### Tabs Context Menus
 
-* [Do the ARIA TABS 1.2 fail WCAG 1.4.10 Reflow? · Issue #2284 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2284)
 * [The tab role does not specify how it should be associated with the popup menu described in the Tabs pattern 3.24 · Issue #2247 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2247)
 
 
