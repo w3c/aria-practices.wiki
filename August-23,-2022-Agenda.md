@@ -10,12 +10,6 @@ Start at 11:00 -- 5 minutes.
 ### Check in for repo restructure project
 
 * [Restructure repository Project](https://github.com/w3c/aria-practices/projects/42)
-* Part 1: [Reorganize patterns and examples to reflect site architecture · Issue #2418 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2418)
-* Draft PR for Part 1: [Create a patterns directory tree with a separate file for each pattern and move all examples inside the patterns directory tree by mcking65 · Pull Request #2417 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2417)
-
-### Multi-Select Listbox Keyboard Guidance
-
-[Listbox with Multiple Selection: "Recommended selection model" is uncommon · Issue #2193 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2193)
 
 
 ### New issue action planning
