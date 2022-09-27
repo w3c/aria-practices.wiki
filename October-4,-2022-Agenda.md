@@ -17,7 +17,7 @@ Start at 11:00 -- 5 minutes.
 * Checking the quality of updates before the merge (any broken links, typos and so on)
 * member assignment
 
-### Next steps in long term plan
+### Next steps in long term ARIA-APG plan
 
 * Integration with AT project (AT support table + APG site)
 
