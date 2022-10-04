@@ -6,6 +6,7 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: Ocotober 11, 2022
 
+### Introduction of new APG member
 
 ### Production site update with PR
 
