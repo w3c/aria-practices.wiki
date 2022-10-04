@@ -16,7 +16,7 @@ Start at 11:00 -- 5 minutes.
 ### QA plan for updated Netlify APG site
 
 * Checking the quality of updates before the merge (any broken links, typos and so on)
-* member assignment
+* Member assignment
 
 ### Next steps in long term ARIA-APG plan
 
