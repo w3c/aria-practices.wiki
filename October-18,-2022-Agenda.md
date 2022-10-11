@@ -12,9 +12,8 @@ Start at 11:00 -- 5 minutes.
 * Member assignment for QA work
 * Making sure Alert example and Two Tree examples look good
 
-### [New issue](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
- action planning
-
+### Action Planning - [New issue](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
+ 
 * Pattern for browsable 'locked' or 'answered' quiz/test/exam question? #2508 (https://github.com/w3c/aria-practices/issues/2508)
 * Rating slider is not a good pattern #2501(https://github.com/w3c/aria-practices/issues/2501)
 * Navigation Treeview Example #2477(https://github.com/w3c/aria-practices/issues/2477)
