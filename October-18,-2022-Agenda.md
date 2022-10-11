@@ -6,7 +6,7 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: Ocotober 25, 2022
 
-### Any PR review
+### PR review
 
 * [Search Landmark Example Issue](https://github.com/w3c/aria-practices/issues/2505)
 
