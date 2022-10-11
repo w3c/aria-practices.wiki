@@ -18,6 +18,9 @@ Start at 11:00 -- 5 minutes.
 
 * Pattern for browsable 'locked' or 'answered' quiz/test/exam question? #2508
 * Rating slider is not a good pattern #2501
+https://github.com/w3c/aria-practices/issues/2477
+* Navigation Treeview Example #2477
+* Radio Group Example Using aria-activedescendant” does not work in iOS/VoiceOver #2475
 
 ### ARIA APG Taskforce Membership and Partnership
 
