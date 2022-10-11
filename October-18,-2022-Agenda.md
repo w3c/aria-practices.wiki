@@ -6,6 +6,10 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: Ocotober 25, 2022
 
+### Any PR review
+
+* [Search Landmark Example Issue](https://github.com/w3c/aria-practices/issues/2505)
+
 ### QA plan for updated Netlify APG site
 
 * Checking the quality of updates before the merge (any broken links, typos and so on)
