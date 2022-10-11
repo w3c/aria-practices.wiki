@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 * Checking the quality of updates before the merge (any broken links, typos and so on)
 * Member assignment for QA work
-* Making sure Alert example and Two Tree examples look good
+* Making sure moved Alert example and Two Tree examples look good
 
 ### Action Planning - [New issue](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
  
