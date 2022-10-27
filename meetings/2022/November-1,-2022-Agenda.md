@@ -31,7 +31,7 @@ We will discuss  updates to our manual review plan:
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2022/10/18-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2022/10/11-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2022/11/01-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2022/10/18-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
