@@ -21,6 +21,11 @@ We will discuss  updates to our manual review plan:
 * What to look for
 * How to divide review assignments and responsibilities
 
+### Checkbox key repeat fix
+
+* [Issue 2425: Checkbox example should not repeatedly toggle while holding down spacebar](https://github.com/w3c/aria-practices/issues/2425)
+* [PR 2518: Make sure checkbox only activates on keyup by sivakusayan](https://github.com/w3c/aria-practices/pull/2518)
+
 ### New Issue Action Planning
 
 [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
