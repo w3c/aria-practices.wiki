@@ -15,8 +15,8 @@ Discuss which days to meet.
 
 * Update on [PR 2417](https://github.com/w3c/aria-practices/pull/2417) and 
 * Progress of assigned review
-* Please compare [this pull request](https://eloquent-palmier-c2b66e.netlify.app/aria/apg/) to the [pages in production]( https://www.w3.org/WAI/ARIA/apg/) for the review
-
+* Please compare [this pull request preview](https://eloquent-palmier-c2b66e.netlify.app/aria/apg/) to the [pages in production]( https://www.w3.org/WAI/ARIA/apg/) for the review
+* Discuss  necessary corrections
 
 ### New Issue Action Planning
 
