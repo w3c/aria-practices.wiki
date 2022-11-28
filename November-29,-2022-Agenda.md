@@ -7,12 +7,11 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: December 6, 2022
 * No meeting: December 27, 2022
 
-### QA plan for restructured repository
+### Update on QA for restructured repository
 
-Update on PR 2417 and the progress of assigned review
-[Create a patterns directory tree with a separate file for each pattern and move all examples inside the patterns directory tree by mcking65 · Pull Request #2417 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2417)
-
-Please compare [this pull request](https://eloquent-palmier-c2b66e.netlify.app/aria/apg/) to the [pages in production]( https://www.w3.org/WAI/ARIA/apg/)
+* Update on [PR 2417](https://github.com/w3c/aria-practices/pull/2417) and 
+* Progress of assigned review
+* Please compare [this pull request](https://eloquent-palmier-c2b66e.netlify.app/aria/apg/) to the [pages in production]( https://www.w3.org/WAI/ARIA/apg/) for the review
 
 
 ### New Issue Action Planning
