@@ -11,6 +11,12 @@ Start at 11:00 -- 5 minutes.
 
 Discuss which days to meet.
 
+### Review design of option for viewing patterns and practices in a list
+
+One request made when gathering feedback on the redesign was for the option to view patterns and practices in a more compact list that would not require as much scrolling.
+
+Isaac is working on a design in [issue 2534 -- Mockups for grid and list view toggle and search in Patterns and Practices pages](https://github.com/w3c/aria-practices/issues/2534).
+
 ### QA results for restructured repository
 
 * Update on [PR 2417](https://github.com/w3c/aria-practices/pull/2417) and 
