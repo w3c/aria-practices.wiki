@@ -7,7 +7,11 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: December 6, 2022
 * No meeting: December 27, 2022
 
-### Update on QA for restructured repository
+### December/January schedule
+
+Discuss which days to meet.
+
+### QA results for restructured repository
 
 * Update on [PR 2417](https://github.com/w3c/aria-practices/pull/2417) and 
 * Progress of assigned review
