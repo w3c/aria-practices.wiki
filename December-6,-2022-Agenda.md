@@ -7,18 +7,17 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: December 13, 2022
 * No meeting: Dec 20, Dec 27 2022 and Jan 3, 2023
 
-### Design Update
+### Design Update and Implementation Schedule
 
 * [Issue 2520 -- Mockups for Assistive Technology Support table in Patterns Example's pages](https://github.com/w3c/aria-practices/issues/2520)
 * [issue 2534 -- Mockups for grid and list view toggle and search in Patterns and Practices pages](https://github.com/w3c/aria-practices/issues/2534)
 * [issue 2535 -- Mockups for same level navigation in Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
-### Update on restructured repository
+### Update on Restructured Repository
 
 * Update on [PR 2417](https://github.com/w3c/aria-practices/pull/2417) and 
 * Anything to be changed and merged? Jon and Siri's review?  
 * Please compare [this pull request preview](https://eloquent-palmier-c2b66e.netlify.app/aria/apg/) to the [pages in production]( https://www.w3.org/WAI/ARIA/apg/) for the review
-* Discuss  necessary corrections
 
 ### New Issue Action Planning
 
