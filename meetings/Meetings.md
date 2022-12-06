@@ -1,5 +1,10 @@
 ## 2022 Meetings
 
+### December 2022 Meetings
+* [[December 13, 2022 Agenda]]
+* [[December 6, 2022 Agenda]]
+
+
 ### November 2022 Meetings
 * [[November 29, 2022 Agenda]]
 * [[November 8, 2022 Agenda]]
