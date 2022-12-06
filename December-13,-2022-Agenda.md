@@ -14,7 +14,7 @@ Start at 11:00 -- 5 minutes.
 
 ### AT Support Table Integration Review Assignment
 
-* [Mockups for Assistive Technology Support table in Patterns Example's pages #2520](https://github.com/w3c/aria-practices/pull/2558)](https://github.com/w3c/aria-practices/issues/2558)
+* [Mockups for Assistive Technology Support table in Patterns Example's pages #2520](https://github.com/w3c/aria-practices/pull/2520)
 
 ### New Issue Action Planning
 
