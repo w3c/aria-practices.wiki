@@ -1,23 +1,20 @@
-## Agenda for December 6, 2022
+## Agenda for December 13, 2022
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: December 13, 2022
+* Next meeting: **Jan 10, 2023**
 * No meeting: Dec 20, Dec 27 2022 and Jan 3, 2023
 
 ### Design Update and Implementation Schedule
 
-* [Issue 2520 -- Mockups for Assistive Technology Support table in Patterns Example's pages](https://github.com/w3c/aria-practices/issues/2520)
-* [issue 2534 -- Mockups for grid and list view toggle and search in Patterns and Practices pages](https://github.com/w3c/aria-practices/issues/2534)
-* [issue 2535 -- Mockups for same level navigation in Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
+* [Issue 2558 -- Restructure and improve about page #2558](https://github.com/w3c/aria-practices/pull/2558)](https://github.com/w3c/aria-practices/issues/2558)
+* [issue 2535 -- Mockups for same level navigation in Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535) - option depending on the comments and feedback
 
-### Update on Restructured Repository
+### AT Support Table Integration Review Assignment
 
-* Update on [PR 2417](https://github.com/w3c/aria-practices/pull/2417) and 
-* Anything to be changed and merged? Jon and Siri's review?  
-* Please compare [this pull request preview](https://eloquent-palmier-c2b66e.netlify.app/aria/apg/) to the [pages in production]( https://www.w3.org/WAI/ARIA/apg/) for the review
+* [Mockups for Assistive Technology Support table in Patterns Example's pages #2520](https://github.com/w3c/aria-practices/pull/2558)](https://github.com/w3c/aria-practices/issues/2558)
 
 ### New Issue Action Planning
 
@@ -28,7 +25,7 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2022/12/03-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2022/11/29-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2022/12/13-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2022/12/06-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
