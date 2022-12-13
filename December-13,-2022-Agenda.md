@@ -7,6 +7,9 @@ Start at 11:00 -- 5 minutes.
 * Next meeting: **Jan 10, 2023**
 * No meeting: Dec 20, Dec 27 2022 and Jan 3, 2023
 
+### Status Update
+* Update last Thursday
+
 ### Design Update and Implementation Schedule
 
 * [Issue 2558 -- Restructure and improve about page #2558](https://github.com/w3c/aria-practices/pull/2558)
