@@ -14,7 +14,7 @@
     * [[Git Remote Configuration|Git-Remote-Configuration]]  
     * [[APG Repository Infrastructure|APG-Infrastructure]]
 * [[Meetings|Meetings]]
-   * [[Meeting Arhive|Meetings-Archive]]
+   * [[Meeting Archive|Meetings-Archive]]
 * [[Management and Operations Documentation|Management-and-Operations-Documentation]]
 * [[Publication Change Logs|Authoring-Practices-Change-Logs]]
 
