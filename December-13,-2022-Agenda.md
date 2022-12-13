@@ -8,7 +8,7 @@ Start at 11:00 -- 5 minutes.
 * No meeting: Dec 20, Dec 27 2022 and Jan 3, 2023
 
 ### Status Update
-* Update last Thursday
+* Update on https://github.com/w3c/aria-practices/pull/2417 last Thursday
 
 ### Design Update and Implementation Schedule
 
