@@ -13,7 +13,7 @@ Start at 11:00 -- 5 minutes.
 ### Design Update and Implementation Schedule
 
 * [Issue 2558 -- Restructure and improve about page #2558](https://github.com/w3c/aria-practices/pull/2558)
-* [issue 2535 -- Mockups for same level navigation in Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535) - option depending on the comments and feedback
+* [issue 2535 -- Mockups for same level navigation in Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
 ### AT Support Table Integration Review Assignment
 
