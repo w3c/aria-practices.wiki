@@ -2,7 +2,6 @@
 
 ### January 2023 Meetings
 
-* [[January 10, 2022 Agenda]]
 * [[January 17, 2022 Agenda]]
 * [[January 24, 2022 Agenda]]
 
