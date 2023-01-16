@@ -18,11 +18,28 @@ Start at 11:00 -- 5 minutes.
 * [Preview of button example page with AT support table](https://deploy-preview-180--aria-practices.netlify.app/aria/apg/patterns/button/examples/button/#assistivetechnologysupport)
 * [Proposed changes for discussion in pull request #2569](https://github.com/w3c/aria-practices/pull/2569#pullrequestreview-1249542158)
 
+### 2023 APG TF Vision
+
+Discuss how to answer:
+* how will the APG Task Force change in 2023?
+* How will APG change in 2023?
+
+For reference:
+* We have completed most of phase 1 and 2 in the [redesign plan we presented at TPAC 2020](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign).
+* The ARIA-AT project will deliver support data for most examples by year-end (which examples TBD).
+* We have made significant progress on [content and code quality](https://raw.githack.com/w3c/aria-practices/restructure-about/content/about/coverage-and-quality/coverage-and-quality-report.html).
+* ARIA 1.3 is coming, and [practices are needed](https://github.com/w3c/aria-practices/labels/Required%20for%20ARIA%20Spec).
+
+### Combobox keyboard bug feedback
+
+* We previously discussed [Select-Only ComboBox pattern keyboard support clarifications · Issue #2440 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2440)
+* It is assigned to Sarah
+* After our discussion, Silviu Alexandru Avram (who raised the issue) provided additional feedback that could change the resolution.
+
 ### New Issue Action Planning
 
 [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
  
-* Rating slider is not a good pattern #2501(https://github.com/w3c/aria-practices/issues/2501)
 * Scrollable Listbox Example: List entries are not displayed in the visible area #2545(https://github.com/w3c/aria-practices/issues/2545) 
 
 ## Meeting Resources
