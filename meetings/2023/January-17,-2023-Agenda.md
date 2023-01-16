@@ -40,7 +40,7 @@ For reference:
 
 [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
  
-* Scrollable Listbox Example: List entries are not displayed in the visible area #2545(https://github.com/w3c/aria-practices/issues/2545) 
+* [Scrollable Listbox Example: List entries are not displayed in the visible area · Issue #2545](https://github.com/w3c/aria-practices/issues/2545)
 
 ## Meeting Resources
 
