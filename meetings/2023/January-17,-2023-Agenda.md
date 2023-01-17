@@ -21,8 +21,7 @@ Start at 11:00 -- 5 minutes.
 ### 2023 APG TF Vision
 
 Discuss how to answer:
-* how will the APG Task Force change in 2023?
-* How will APG change in 2023?
+* How will the APG Task Force change in 2023?
 
 For reference:
 * We have completed most of phase 1 and 2 in the [redesign plan we presented at TPAC 2020](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign).
