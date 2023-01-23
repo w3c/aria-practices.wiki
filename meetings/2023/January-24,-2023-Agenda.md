@@ -17,8 +17,8 @@ Start at 11:00 -- 5 minutes.
 
 Discuss how to answer:
 * How will the APG Task Force change in 2023?
-** Increasing participation
-** Workshop or info session to attract more participation
+* ** Increasing participation
+* ** Workshop or info session to attract more participation
 * How will APG change in 2023?
 ** adding more patterns
 
