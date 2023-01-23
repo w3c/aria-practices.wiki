@@ -13,15 +13,13 @@ Start at 11:00 -- 5 minutes.
 * Work in progress on [restructure and improvement of About Page -- PR 2558](https://github.com/w3c/aria-practices/pull/2558)
 * Work in progress on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
-### 2023 APG TF Vision
+### 2023 APG TF Vision Discussion
 
-Discuss how to answer:
 #### How will the APG Task Force change in 2023?
 * Workshop or info session to attract more participation
 #### How will APG change in 2023?
 * Adding more design patterns
-
-For reference:
+#### For reference:
 * We have completed most of phase 1 and 2 in the [redesign plan we presented at TPAC 2020](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign).
 * The ARIA-AT project will deliver support data for most examples by year-end (which examples TBD).
 * We have made significant progress on [content and code quality](https://raw.githack.com/w3c/aria-practices/restructure-about/content/about/coverage-and-quality/coverage-and-quality-report.html).
