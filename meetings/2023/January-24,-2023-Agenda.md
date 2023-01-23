@@ -17,7 +17,10 @@ Start at 11:00 -- 5 minutes.
 
 Discuss how to answer:
 * How will the APG Task Force change in 2023?
+** Increasing participation
+** Workshop or info session to attract more participation
 * How will APG change in 2023?
+** adding more patterns
 
 For reference:
 * We have completed most of phase 1 and 2 in the [redesign plan we presented at TPAC 2020](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign).
