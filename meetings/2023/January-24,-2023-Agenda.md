@@ -15,11 +15,12 @@ Start at 11:00 -- 5 minutes.
 
 ### 2023 APG TF Vision Discussion
 
-#### How will the APG Task Force change in 2023?
-* Workshop or info session to attract more participation
-#### How will APG change in 2023?
-* Adding more design patterns
-#### For reference:
+[Last week we discussed](https://www.w3.org/2023/01/17-aria-apg-minutes.html) how the APG Task Force could change in 2023:
+* Running workshops or info session to attract more participation
+* More sharing of and improving Incentives for participation and contribution
+* Returning to more focus to add  design patterns
+
+For reference:
 * We have completed most of phase 1 and 2 in the [redesign plan we presented at TPAC 2020](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign).
 * The ARIA-AT project will deliver support data for most examples by year-end (which examples TBD).
 * We have made significant progress on [content and code quality](https://raw.githack.com/w3c/aria-practices/restructure-about/content/about/coverage-and-quality/coverage-and-quality-report.html).
