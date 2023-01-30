@@ -15,7 +15,7 @@ Start at 11:00 -- 5 minutes.
 
 ### 2023 APG TF Vision Discussion
 
-* [Last week we discussed](https://www.w3.org/2023/01/24-aria-apg-minutes.html)about starter projects idea
+* [Last week we discussed](https://www.w3.org/2023/01/24-aria-apg-minutes.html) about starter projects idea
 * Starter project details for new APG contributors
 
 For reference:
