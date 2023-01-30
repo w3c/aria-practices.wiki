@@ -2,6 +2,7 @@
 
 ### January 2023 Meetings
 
+* [[January 31, 2023 Agenda]]
 * [[January 24, 2023 Agenda]]
 * [[January 17, 2023 Agenda]]
 
