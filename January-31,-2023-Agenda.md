@@ -1,10 +1,10 @@
-## Agenda for January 24, 2023
+## Agenda for January 31, 2023
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: **Jan 31, 2023**
+* Next meeting: **Feb 7, 2023**
 
 ### Status of in-progress site updates
 
@@ -26,12 +26,6 @@ For reference:
 * We have made significant progress on [content and code quality](https://raw.githack.com/w3c/aria-practices/restructure-about/content/about/coverage-and-quality/coverage-and-quality-report.html).
 * ARIA 1.3 is coming, and [practices are needed](https://github.com/w3c/aria-practices/labels/Required%20for%20ARIA%20Spec).
 
-### Combobox keyboard bug feedback
-
-* We previously discussed [Select-Only ComboBox pattern keyboard support clarifications · Issue #2440 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2440)
-* It is assigned to Sarah
-* After our discussion, Silviu Alexandru Avram (who raised the issue) provided additional feedback that could change the resolution.
-
 ### New Issue Action Planning
 
 [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
@@ -40,7 +34,7 @@ For reference:
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/01/24-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2023/01/17-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/01/31-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2023/01/24-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
