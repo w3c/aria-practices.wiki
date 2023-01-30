@@ -15,8 +15,8 @@ Start at 11:00 -- 5 minutes.
 
 ### 2023 APG TF Vision Discussion
 
-[Last week we discussed](https://www.w3.org/2023/01/24-aria-apg-minutes.html)
-* Starter project for new APG contributors
+* [Last week we discussed](https://www.w3.org/2023/01/24-aria-apg-minutes.html)about starter projects idea
+* Starter project details for new APG contributors
 
 For reference:
 * We have completed most of phase 1 and 2 in the [redesign plan we presented at TPAC 2020](https://www.w3.org/wiki/WAI/ARIA_APG_Redesign/#ARIA_APG_Redesign).
@@ -26,7 +26,7 @@ For reference:
 
 ### New Issue Action Planning
 
-[New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
+* [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
 
 ## Meeting Resources
 
