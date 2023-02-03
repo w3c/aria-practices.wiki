@@ -8,7 +8,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Status of in-progress site updates
 
-* WAI site build problems blocking publication.
+* Restructure published! However, there are problems:
+    * [Error 404 for 14 pages after deploy of restructure · Issue #186 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/186)
+    * [Follow-on to fix: rename grid examples to address wai-aria-practices issue 186 by alflennik · Pull Request #2597](https://github.com/w3c/aria-practices/pull/2597)
 * [Work in progress on first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
 * Work in progress on [restructure and improvement of About Page -- PR 2558](https://github.com/w3c/aria-practices/pull/2558)
 * Work in progress on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
@@ -20,6 +22,6 @@ Start at 11:00 -- 5 minutes.
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2023/02/07-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2023/02/14-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2023/01/31-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
