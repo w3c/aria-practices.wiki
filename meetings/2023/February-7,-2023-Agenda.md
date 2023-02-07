@@ -6,6 +6,9 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: **Feb 14, 2023**
 
+### W3C Calendar Subscription
+* [ARIA APG calendar](https://www.w3.org/groups/tf/aria-practices/calendar)- Login Required
+ 
 ### Status of in-progress site updates
 
 * Restructure published! However, there are problems:
