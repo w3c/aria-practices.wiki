@@ -10,6 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 * Restructure published! However, there are problems:
     * [Error 404 for 14 pages after deploy of restructure · Issue #186 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/186)
+    * [For publication / deploy on Thursday 2 February 2023 by alflennik · Pull Request #189 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/189)
     * [Broken image links on feed display page · Issue #190 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/190)
     * [Follow-on to fix: rename grid examples to address wai-aria-practices issue 186 by alflennik · Pull Request #2597](https://github.com/w3c/aria-practices/pull/2597)
 * [Work in progress on first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
