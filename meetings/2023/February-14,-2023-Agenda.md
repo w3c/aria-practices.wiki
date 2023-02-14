@@ -6,7 +6,7 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: **Feb 21, 2023**
  
-### Status of in-progress site updates
+### Status of site updates
 
 * Repository Restructure Update:
     * [2 Grid and 2 Landmark pages lead to 404 when accessed via redirects due to casing of file names · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)
