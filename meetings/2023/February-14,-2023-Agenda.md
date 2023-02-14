@@ -9,7 +9,7 @@ Start at 11:00 -- 5 minutes.
 ### Status of in-progress site updates
 
 * Repository Restructure Update:
-    * [2 Grid and 2 Landmark pages lead to 404 when accessed via redirects due to casing of file names · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)(https://github.com/w3c/wai-aria-practices/issues/192)
+    * [2 Grid and 2 Landmark pages lead to 404 when accessed via redirects due to casing of file names · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)
     * [Rename html files of grid examples to remove camel casing by alflennik · Pull Request #2597 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2597)
     * [Broken image links on feed display page · Issue #190 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/190)
 * Design updates:
