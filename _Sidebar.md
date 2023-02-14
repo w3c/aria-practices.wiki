@@ -1,7 +1,5 @@
-<nav aria-label="Practices Wiki">
-
 * [[Home|Home]]  
-* About the APG TF Work
+*   About the APG TF Work
     * [[Scope|Scope]]  
     * [[Release Plans | Release-Plans]]
     * [[Design Patterns Development Status|Design-Patterns-Development-Status]]  
@@ -17,5 +15,3 @@
    * [[Meeting Archive|Meetings-Archive]]
 * [[Management and Operations Documentation|Management-and-Operations-Documentation]]
 * [[Publication Change Logs|Authoring-Practices-Change-Logs]]
-
-</nav>
