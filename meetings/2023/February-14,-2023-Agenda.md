@@ -8,13 +8,15 @@ Start at 11:00 -- 5 minutes.
  
 ### Status of in-progress site updates
 
-* Restructuring update
-    * [2 Grid and 2 Landmark page URL change · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)
+* Repository Restructure Update:
+    * [2 Grid and 2 Landmark pages lead to 404 when accessed via redirects due to casing of file names · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)(https://github.com/w3c/wai-aria-practices/issues/192)
+    * [Rename html files of grid examples to remove camel casing by alflennik · Pull Request #2597 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2597)
     * [Broken image links on feed display page · Issue #190 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/190)
-* New Design work update
+* Design updates:
     * Work in progress on [first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
     * Work in progress on [restructure and improvement of About Page -- PR 2558](https://github.com/w3c/aria-practices/pull/2558)
-    * Work in progress on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
+    * Planning [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
+    * Planning [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
 
 ### New Issue Action Planning
 
