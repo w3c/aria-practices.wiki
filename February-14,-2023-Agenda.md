@@ -11,7 +11,6 @@ Start at 11:00 -- 5 minutes.
 * Restructure published! However, there are problems:
     * [2 Grid and 2 Landmark page URL change · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)
     * [Broken image links on feed display page · Issue #190 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/190)
-    * [Follow-on to fix: rename grid examples to address wai-aria-practices issue 186 by alflennik · Pull Request #2597](https://github.com/w3c/aria-practices/pull/2597)
 * [Work in progress on first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
 * Work in progress on [restructure and improvement of About Page -- PR 2558](https://github.com/w3c/aria-practices/pull/2558)
 * Work in progress on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
