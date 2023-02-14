@@ -11,9 +11,10 @@ Start at 11:00 -- 5 minutes.
 * Restructuring update
     * [2 Grid and 2 Landmark page URL change · Issue #192 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/192)
     * [Broken image links on feed display page · Issue #190 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/issues/190)
-* [Work in progress on first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
-* Work in progress on [restructure and improvement of About Page -- PR 2558](https://github.com/w3c/aria-practices/pull/2558)
-* Work in progress on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
+* New Design work update
+    * Work in progress on [first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
+    * Work in progress on [restructure and improvement of About Page -- PR 2558](https://github.com/w3c/aria-practices/pull/2558)
+    * Work in progress on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
 ### New Issue Action Planning
 
