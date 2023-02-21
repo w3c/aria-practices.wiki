@@ -19,10 +19,11 @@ Start at 11:00 -- 5 minutes.
     * Planning [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
 
 ### Pull Request Review
-* [PR 2618](https://github.com/w3c/aria-practices/pull/2618)
-* [PR 2619](https://github.com/w3c/aria-practices/pull/2619)
-* [PR 2622](https://github.com/w3c/aria-practices/pull/2622)
-* [PR 2624](https://github.com/w3c/aria-practices/pull/2624)
+
+* [Combobox Date Picker Example: Change previous and next month and year behavior for dates near end of month by jongund · Pull Request #2618 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2618)
+* [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
+* [Infrastructure: Update script that provides skipto menu on all pages to version 5.1 by jongund · Pull Request #2619 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2619)
+* [Landmark examples: Updated SkipTo script and configuration by jongund · Pull Request #2624 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2624)
 
 ### ARIA TAB pattern and WCAG 1.4.10 Reflow
 * [Do the ARIA TABS 1.2 fail WCAG 1.4.10 Reflow? #2284](https://github.com/w3c/aria-practices/issues/2284)
