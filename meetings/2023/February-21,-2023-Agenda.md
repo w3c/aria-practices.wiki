@@ -33,6 +33,7 @@ Start at 11:00 -- 5 minutes.
 
 * Discussion of new content for the about section.
 * [Preview the content without site chrome in RawGitHack](https://raw.githack.com/w3c/aria-practices/restructure-about/content/about/about.html)
+* [About Page: Convert to an About section overview that links to several new pages within the about APG section by mcking65 · Pull Request #2558](https://github.com/w3c/aria-practices/pull/2558)
 
 ### New Issue Action Planning
 
