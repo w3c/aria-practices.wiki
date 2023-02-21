@@ -28,6 +28,11 @@ Start at 11:00 -- 5 minutes.
 * [Do the ARIA TABS 1.2 fail WCAG 1.4.10 Reflow? #2284](https://github.com/w3c/aria-practices/issues/2284)
 * [Example of Tabs with Manual Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/)
 
+### New About Section Content
+
+* Discussion of new content for the about section.
+* [Preview the content without site chrome in RawGitHack](https://raw.githack.com/w3c/aria-practices/restructure-about/content/about/about.html)
+
 ### New Issue Action Planning
 
 * [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
