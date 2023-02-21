@@ -24,12 +24,6 @@ Start at 11:00 -- 5 minutes.
 * [PR 2622](https://github.com/w3c/aria-practices/pull/2622)
 * [PR 2624](https://github.com/w3c/aria-practices/pull/2624)
 
-[https://github.com/w3c/aria-practices/pull/2619](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fw3c%2Faria-practices%2Fpull%2F2619&data=05%7C01%7Cjku%40uic.edu%7C3686be074d52464aae7708db138c3d45%7Ce202cd477a564baa99e3e3b71a7c77dd%7C0%7C0%7C638125265280616362%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=lnzUXWRC7C%2Ftm81rSR6jwmqzibYNT3p8wrixkE8JIr0%3D&reserved=0)
-
-[https://github.com/w3c/aria-practices/pull/2622](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fw3c%2Faria-practices%2Fpull%2F2622&data=05%7C01%7Cjku%40uic.edu%7C3686be074d52464aae7708db138c3d45%7Ce202cd477a564baa99e3e3b71a7c77dd%7C0%7C0%7C638125265280616362%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=A83JW1abMoyttTYZ9cnPyV5OrhQLu8dDoPJe3%2FaD6FA%3D&reserved=0)
-
-[https://github.com/w3c/aria-practices/pull/2624](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fw3c%2Faria-practices%2Fpull%2F2624&data=05%7C01%7Cjku%40uic.edu%7C3686be074d52464aae7708db138c3d45%7Ce202cd477a564baa99e3e3b71a7c77dd%7C0%7C0%7C638125265280616362%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=UJGc%2BMnyoh1iSi82ttLgPDVHCGHSyZo3CqZJ01Y8O6w%3D&reserved=0)
-
 ### ARIA TAB pattern and WCAG 1.4.10 Reflow
 * [Do the ARIA TABS 1.2 fail WCAG 1.4.10 Reflow? #2284](https://github.com/w3c/aria-practices/issues/2284)
 * [Example of Tabs with Manual Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/)
