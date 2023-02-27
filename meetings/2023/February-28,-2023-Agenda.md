@@ -19,7 +19,8 @@ Start at 11:00 -- 5 minutes.
 
 ### ARIA TAB pattern and WCAG 1.4.10 Reflow
 * [Do the ARIA TABS 1.2 fail WCAG 1.4.10 Reflow? #2284](https://github.com/w3c/aria-practices/issues/2284)
-* [Example of Tabs with Manual Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/)
+* [Current Example of Tabs with Manual Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/)
+* [Updated Tablist Examples to improve support for magnification (PR#2625)](https://github.com/w3c/aria-practices/pull/2625)
 
 ### New About Section Content
 
