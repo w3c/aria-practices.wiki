@@ -4,7 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: **March 14, 2023**
+* Next meeting: **Should we meet during CSUN week on March 14, 2023**
 
 ### New About Section Content
 
@@ -15,7 +15,7 @@ Start at 11:00 -- 5 minutes.
 ### Status of Site Updates
 
 * Design updates:
-    * Work in progress on [first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
+    * [Review updates to first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
     * Planning [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
     * Planning [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
