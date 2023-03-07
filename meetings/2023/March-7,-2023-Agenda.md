@@ -44,6 +44,12 @@ Infrastructure issues:
 * [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
 * [Landmark examples: Updated SkipTo script and configuration by jongund · Pull Request #2624 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2624)
 
+
+### Accordion Animation
+
+* Backlog includes: [Accordion Example: Add animation on expand/collapse · Issue #597 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/597)
+* JAWS-Test proposes close as won't fix due to [WCAG 2.3.3: Animation from Interactions](https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions.html)
+
 ### New Issue Action Planning
 
 * [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
