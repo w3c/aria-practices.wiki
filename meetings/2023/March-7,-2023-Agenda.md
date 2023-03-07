@@ -14,6 +14,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Status of Site Updates
 
+* Infrastructure issues:
+    * [Infrastructure: Failing regression tests · Issue #2636 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2636)
+    * [Infrastructure: Bump \`ava\` and \`selenium-webdriver\` by howard-e · Pull Request #2640 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2640)
 * Design updates:
     * [Review updates to first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
     * Planning [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
@@ -21,9 +24,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Pull Request Review
 
+* [Infrastructure: Update script that provides skipto menu on all pages to version 5.1 by jongund · Pull Request #2619 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2619)
 * [Combobox Date Picker Example: Change previous and next month and year behavior for dates near end of month by jongund · Pull Request #2618 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2618)- keyboard documentation table and testing
 * [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
-* [Infrastructure: Update script that provides skipto menu on all pages to version 5.1 by jongund · Pull Request #2619 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2619)
 * [Landmark examples: Updated SkipTo script and configuration by jongund · Pull Request #2624 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2624)
 
 ### New Issue Action Planning
