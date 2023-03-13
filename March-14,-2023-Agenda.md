@@ -11,17 +11,10 @@ Start at 11:00 -- 5 minutes.
 ### Status of Site Updates
 
 Design updates:
-* [Preview fix to magnification issue](https://deploy-preview-204--aria-practices.netlify.app/aria/apg/)
-    * [Fix to Text and Page contents section a11y issues · Issue #2606 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2606)
-    * Does it fix [TOC pinning broken · Issue #2601 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2601)
-    * [wai-aria-practices pull request #204](https://github.com/w3c/wai-aria-practices/pull/204)
 * [Review updates to first AT support table - pull request #2569](https://github.com/w3c/aria-practices/pull/2569)
 * Planning [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
 * Planning [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
-Infrastructure issues:
-* [Infrastructure: Failing regression tests · Issue #2636 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2636)
-* [Infrastructure: Bump \`ava\` and \`selenium-webdriver\` by howard-e · Pull Request #2640 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2640)
 
 ### Pull Request Review
 
