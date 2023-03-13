@@ -6,15 +6,7 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: **Should we meet during CSUN week on March 121, 2023**
 
-### Editor's Draft Sunset Complete
 
-* [Issue #2420](https://github.com/w3c/aria-practices/issues/2420) has been resolved by [Pull Request #2639](https://github.com/w3c/aria-practices/pull/2639).
-* Pages in the [editor's draft on github.io](https://w3c.github.io/aria-practices/) now point readers to the new WAI site.
-* All pages for examples are stubbed as well, for instance:
-    * [Accordion Example Page](https://w3c.github.io/aria-practices/examples/accordion/accordion.html)
-    * [Alert Example Page](https://w3c.github.io/aria-practices/examples/alert/alert.html)
-
-    If anyone finds problems with the new github.io site, please raise an issue.
 
 ### Status of Site Updates
 
