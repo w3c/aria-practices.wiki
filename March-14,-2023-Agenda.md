@@ -4,7 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: March 21, 2023**
+* Next meeting: March 21, 2023
 
 
 
