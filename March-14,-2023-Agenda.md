@@ -15,6 +15,9 @@ Design updates:
 * Planning [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
 * Planning [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 
+### Pull Request
+* [Tab list](https://github.com/w3c/aria-practices/pull/2625)
+
 ### New Issue Action Planning
 
 * [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
