@@ -17,7 +17,7 @@ Design updates:
 * About page [issue 2558](https://github.com/w3c/aria-practices/pull/2558)
 
 ### Pull Request
-* [Tab list](https://github.com/w3c/aria-practices/pull/2625)
+* [Jon's PR](https://github.com/w3c/aria-practices/pulls/jongund)
 
 ### New Issue Action Planning
 
