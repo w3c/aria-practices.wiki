@@ -17,7 +17,7 @@ Design updates:
 
 ### Pull Request
 
-[Jon's PR](https://github.com/w3c/aria-practices/pulls/jongund)
+* [Jon's PR](https://github.com/w3c/aria-practices/pulls/jongund)
 
 ### New Issue Action Planning
 
