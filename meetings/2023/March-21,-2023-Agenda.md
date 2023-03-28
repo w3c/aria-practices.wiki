@@ -6,7 +6,6 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: March 28, 2023
 
-
 ### Status of Site Updates
 
 Design updates:
@@ -26,6 +25,6 @@ Design updates:
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2023/03/21-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2023/03/28-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2023/03/14-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
