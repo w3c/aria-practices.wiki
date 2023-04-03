@@ -4,11 +4,11 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: April 4, 2023
+* Next meeting: April 11, 2023
 
 ### Status of Site Updates
 
-* AT support tables for button are merged!
+* Previews of 5 AT support tables available:
 * Next site publication: April 11, launch announcements on April 13.
 * [About page ready for review - pull request 2558](https://github.com/w3c/aria-practices/pull/2558)
 * Upcoming: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
@@ -24,6 +24,7 @@ Start at 11:00 -- 5 minutes.
     * Matt working on editorial revisions to accessibility features
 * [PR 2618 - Combobox Date Picker Example: Change previous and next month and year behavior for dates near end of month by jongund](https://github.com/w3c/aria-practices/pull/2618)
     * Matt review pending; expect merge this week.
+
 ### Date picker date selection issue
 
 [Datepicker Example : Confusion about which day is selected · Issue #2646 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2646)
@@ -34,7 +35,7 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/03/28-aria-apg-minutes.html)
-* [Prior Meeting Minutes](https://www.w3.org/2023/03/21-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/04/04-aria-apg-minutes.html)
+* [Prior Meeting Minutes](https://www.w3.org/2023/03/28-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
