@@ -9,6 +9,10 @@ Start at 11:00 -- 5 minutes.
 ### Status of Site Updates
 
 * Previews of 5 AT support tables available:
+    * [Alert Example](https://aria-practices.netlify.app/aria/apg/patterns/alert/examples/alert/#assistivetechnologysupport)
+    * [Command and Toggle button Examples](https://aria-practices.netlify.app/aria/apg/patterns/button/examples/button/#assistivetechnologysupport))
+    * [Link Example](https://aria-practices.netlify.app/aria/apg/patterns/link/examples/link/#assistivetechnologysupport)
+    * [Radio Group Example Using aria-activedescendant](https://aria-practices.netlify.app/aria/apg/patterns/radio/examples/radio-activedescendant/#assistivetechnologysupport)
 * Next site publication: April 11, launch announcements on April 13.
 * [About page ready for review - pull request 2558](https://github.com/w3c/aria-practices/pull/2558)
 * Upcoming: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
