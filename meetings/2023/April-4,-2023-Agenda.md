@@ -28,6 +28,11 @@ Start at 11:00 -- 5 minutes.
 * [PR 2643 - Datepicker Modal Dialog: Updated code and fixed next/prev month bug by jongund](https://github.com/w3c/aria-practices/pull/2643)
     * Matt review pending; expect merge this week.
 
+### Check-in on gh-pages feedback
+
+* [Obsolete gh-pages branch: Feedback on redirect presentation and code quality · Issue #2651 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2651)
+* [Link to Latest Draft points to current APG · Issue #2641 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2641)
+
 ### Date picker date selection issue
 
 [Datepicker Example : Confusion about which day is selected · Issue #2646 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2646)
