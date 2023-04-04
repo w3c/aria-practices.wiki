@@ -21,12 +21,11 @@ Start at 11:00 -- 5 minutes.
 ### Pull request reviews
 
 * [PR 2625 - Tablist Examples: Improve support for magnification by jongund](https://github.com/w3c/aria-practices/pull/2625)
-    * Matt added review checklist
-    * Need to assign reviewers
 * [PR 2622  - Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
     * [Planfor the move up issue mentioned by Aleena](https://github.com/w3c/aria-practices/pull/2622#issuecomment-1468899775)?
     * Matt working on editorial revisions to accessibility features
 * [PR 2618 - Combobox Date Picker Example: Change previous and next month and year behavior for dates near end of month by jongund](https://github.com/w3c/aria-practices/pull/2618)
+* [PR 2643 - Datepicker Modal Dialog: Updated code and fixed next/prev month bug by jongund](https://github.com/w3c/aria-practices/pull/2643)
     * Matt review pending; expect merge this week.
 
 ### Date picker date selection issue
