@@ -8,7 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Status of Site Updates
 
-* The blog article about _[ANSWERING “WHAT ARIA CAN I USE?]_(https://www.w3.org/blog/2023/04/answering-what-aria-can-i-use/) was published at W3C blog.
+* The blog article about[ANSWERING “WHAT ARIA CAN I USE?](https://www.w3.org/blog/2023/04/answering-what-aria-can-i-use/) was published at W3C blog.
 
 Upcoming site design changes:
 * [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
