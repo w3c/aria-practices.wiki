@@ -22,6 +22,10 @@ Upcoming site design changes:
     * Matt working on editorial revisions to accessibility features
 * [PR 2670: Add landmark pattern page by mcking65](https://github.com/w3c/aria-practices/pull/2670)
 
+### Site navigation pattern
+
+[(WIP) Add navigation systems design pattern by mcking65 · Pull Request #1492 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1492)
+
 ### New Issue Action Planning
 
 * [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
