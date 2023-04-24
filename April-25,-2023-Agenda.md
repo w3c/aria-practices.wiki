@@ -12,6 +12,10 @@ Upcoming site design changes:
 * [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 * [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
 
+### "Using ARIA" to APG
+
+* Including relevant parts of "Using ARIA" in APG #2675
+
 ### Pull request reviews
 
 * [PR 2643 - Datepicker Modal Dialog: Updated code and fixed next/prev month bug by jongund](https://github.com/w3c/aria-practices/pull/2643)
