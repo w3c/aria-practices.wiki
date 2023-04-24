@@ -14,7 +14,7 @@ Upcoming site design changes:
 
 ### "Using ARIA" to APG
 
-* Including relevant parts of "Using ARIA" in APG #2675
+* Including relevant parts of ["Using ARIA"](https://www.w3.org/TR/using-aria/) in APG [#2675](https://github.com/w3c/aria-practices/issues/2675)
 
 ### Pull request reviews
 
