@@ -12,6 +12,11 @@ Upcoming site design changes:
 * [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)
 * [Mockups for card and list view toggle and filter for Patterns and Practices pages · Issue #2534 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2534)
 
+### APG browser support requirements
+
+* Documenting the project's browser support requirements [#2644](https://github.com/w3c/aria-practices/issues/2644)
+* Browser support at the AT project 
+
 ### "Using ARIA" to APG
 
 * Including relevant parts of ["Using ARIA"](https://www.w3.org/TR/using-aria/) in APG [#2675](https://github.com/w3c/aria-practices/issues/2675)
