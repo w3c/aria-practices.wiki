@@ -8,7 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Status of Site Updates
 
-
+* Any update on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
 ### Pull request reviews
 
