@@ -8,11 +8,16 @@ Start at 11:00 -- 5 minutes.
 
 ### Status of Site Updates
 
-* Any update on [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
+* Next publication not scheduled; depends on merged PRs.
+
+Changes potentially ready this week:
+* [Stopgap fix for broken feed display images by howard-e · Pull Request #224 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/224#pullrequestreview-1463795869)
+
+On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
 ### Pull request reviews
 
-* [Open PR without the label, Dependencies](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
+* [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
 
 ### New Issue Action Planning
 
