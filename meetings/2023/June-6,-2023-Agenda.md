@@ -1,10 +1,10 @@
-## Agenda for May 30, 2023
+## Agenda for June 6, 2023
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: June 6, 2023
+* Next meeting: June 13, 2023
 
 ### Status of Site Updates
 
@@ -20,6 +20,6 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/05/30-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/06/06-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
