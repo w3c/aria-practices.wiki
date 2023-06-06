@@ -13,6 +13,7 @@ Next publication to be scheduled; depends when and how many PRs are merged.
 Ready changes:
 * [grid-pattern.html: Typos (capitalization) by icecream17 · Pull Request #2701 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2701)
 * [Read Me First: Remove reference to Internet Explorer in browser support section by jugglinmike · Pull Request #2683 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2683)
+* [Datepicker Modal Dialog: Fixed next/prev month bug and improve adherence with APG code style guide by jongund · Pull Request #2643 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2643)
 
 More changes potentially ready this week:
 * [Stopgap fix for broken feed display images by howard-e · Pull Request #224 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/224#pullrequestreview-1463795869)
