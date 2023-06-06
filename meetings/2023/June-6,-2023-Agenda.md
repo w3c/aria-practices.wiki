@@ -12,10 +12,12 @@ Next publication to be scheduled; depends when and how many PRs are merged.
 
 Ready changes:
 * [grid-pattern.html: Typos (capitalization) by icecream17 · Pull Request #2701 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2701)
+* [Read Me First: Remove reference to Internet Explorer in browser support section by jugglinmike · Pull Request #2683 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2683)
 
-Changes potentially ready this week:
+More changes potentially ready this week:
 * [Stopgap fix for broken feed display images by howard-e · Pull Request #224 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/224#pullrequestreview-1463795869)
 * [Hiding Semantics Practice Page: Add missing word "that" by frozenzia · Pull Request #2704 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2704)
+* [Add landmark pattern page by mcking65 · Pull Request #2670 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2670)
 
 On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
