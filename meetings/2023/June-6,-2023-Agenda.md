@@ -6,12 +6,16 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: June 13, 2023
 
-### Status of Site Updates
+### Status of Coming Site Updates
 
-* Next publication not scheduled; depends on merged PRs.
+Next publication to be scheduled; depends when and how many PRs are merged.
+
+Ready changes:
+* [grid-pattern.html: Typos (capitalization) by icecream17 · Pull Request #2701 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2701)
 
 Changes potentially ready this week:
 * [Stopgap fix for broken feed display images by howard-e · Pull Request #224 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/224#pullrequestreview-1463795869)
+* [Hiding Semantics Practice Page: Add missing word "that" by frozenzia · Pull Request #2704 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2704)
 
 On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
