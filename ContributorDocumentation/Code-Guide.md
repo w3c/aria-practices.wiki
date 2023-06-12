@@ -359,6 +359,8 @@ Writing markup in a JavaScript file makes the content harder to find, harder to 
 
 ### Syntax
 
+*   All CSS must be compatible with the latest release of Chrome, Firefox, and Safari.
+    <!-- Note to wiki maintainers: the compatibility policy is also documented in the project's "Read Me First" page. -->
 *   Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
 *   When grouping selectors, keep individual selectors to a single line.
 *   Include one space before the opening brace of declaration blocks for legibility.
@@ -689,6 +691,9 @@ It's also useful to apply many of these same rules when creating Sass and Less v
 <div class="col">
 
 ### General Code Style & Syntax
+
+All JavaScript must be compatible with the latest release of Chrome, Firefox, and Safari.
+<!-- Note to wiki maintainers: the compatibility policy is also documented in the project's "Read Me First" page. -->
 
 Please refer to the [AirBnB Javascript Style Guide](https://github.com/airbnb/javascript) for all basic javascript syntax and code style rules.
 
