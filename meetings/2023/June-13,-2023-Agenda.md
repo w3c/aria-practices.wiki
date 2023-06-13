@@ -22,6 +22,11 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 
 ### Pull request reviews
 
+* [PR 2724: Example Pages: Change Javascript to JavaScript in h2 elements by mcking65](https://github.com/w3c/aria-practices/pull/2724)
+* [Skipto menu on all pages: Update skipto.js script to version 5.1.6 by jongund · Pull Request #2680 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2680)
+* [Checkbox Example (Mixed-State): Toggle on keyup to prevent continuous toggling by sivakusayan · Pull Request #2722 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2722)
+* [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
+* [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 * [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
 
 ### New Issue Action Planning
