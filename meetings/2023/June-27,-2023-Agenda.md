@@ -11,16 +11,16 @@ Start at 11:00 -- 5 minutes.
 
 On June 20, Shawn published [7 changes to production](https://github.com/w3c/wai-aria-practices/pull/227)
 
-Next publication, date TBD,  will include:
+Changes currently queued for next publication (date TBD):
 * [PR 2724: Example Pages: Change Javascript to JavaScript in h2 elements by mcking65](https://github.com/w3c/aria-practices/pull/2724)
 * [PR2680: Skipto menu on all pages: Update skipto.js script to version 5.1.6 by jongund](https://github.com/w3c/aria-practices/pull/2680)
+* [PR2722: Checkbox Example (Mixed-State): Toggle on keyup to prevent continuous toggling by sivakusayan](https://github.com/w3c/aria-practices/pull/2722)
 
 On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
 ### Pull request reviews
 
 * [PR2729: Feed Example: Convert images to inline SVG by frozenzia](https://github.com/w3c/aria-practices/pull/2729)
-* [Checkbox Example (Mixed-State): Toggle on keyup to prevent continuous toggling by sivakusayan · Pull Request #2722 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2722)
 * [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 * [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
 * [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
