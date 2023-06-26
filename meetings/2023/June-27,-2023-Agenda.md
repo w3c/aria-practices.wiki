@@ -33,6 +33,13 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 * Paul Brown is working on a PR for [issue 2628 - Feed Display Example Broken Star Images](https://github.com/w3c/aria-practices/issues/2628#issuecomment-1597020296)
 * Work is blocked by issues running tests in macOS
 
+### New contributing page
+
+Looking for volunteer to complete draft of a new page about contributing to the APG.
+* Draft PR with starting content is already available.
+* [PR2734: About Section: Add a page about contributing and APG TF membership by mcking65](https://github.com/w3c/aria-practices/pull/2734)
+* [Related issue 2706: About Section: Add page about contributing with information on joining the group, group communication, and learning how to contribute](https://github.com/w3c/aria-practices/issues/2706)
+
 ### New Issue Action Planning
 
 * [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
