@@ -21,6 +21,7 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 ### Pull request reviews
 
 * [PR2729: Feed Example: Convert images to inline SVG by frozenzia](https://github.com/w3c/aria-practices/pull/2729)
+* [PR2725: Fix aria-level in treegrid example 1 by tryggvigy](https://github.com/w3c/aria-practices/pull/2725)
 * [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 * [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
 * [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
