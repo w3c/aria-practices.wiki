@@ -30,8 +30,8 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 
 ### Running tests on macOS
 
-* Paul Brown is working on a PR for [issue 2628 - Feed Display Example Broken Star Images](https://github.com/w3c/aria-practices/issues/2628#issuecomment-1597020296)
-* Work is blocked by issues running tests in macOS
+* [Issue 2735: Regression tests fail on macOS due to Windows-based assumptions](https://github.com/w3c/aria-practices/issues/2735)
+* Discovered by Paul Brown while working on a PR for [issue 2628 - Feed Display Example Broken Star Images](https://github.com/w3c/aria-practices/issues/2628#issuecomment-1597020296)
 
 ### New contributing page
 
