@@ -19,13 +19,12 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 ### Pull request reviews
 
 * [PR2729: Feed Example: Convert images to inline SVG by frozenzia](https://github.com/w3c/aria-practices/pull/2729)
-* [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
+* [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
+* [PR 2738: Landmark Example Pages: remove background colours that cause color contrast failures by jnurthen](https://github.com/w3c/aria-practices/pull/2738)
+* [PR2733: Combobox Pattern: Simplify wording of description in "About This Pattern" section by mcking65](https://github.com/w3c/aria-practices/pull/2733)
 * [PR2736: Add AT Support tables for modal dialog, 1 slider, and navigation menu button by mcking65](https://github.com/w3c/aria-practices/pull/2736)
 * [PR2737: Reposition AT support tables higher on the page by mcking65](https://github.com/w3c/aria-practices/pull/2737)
-* [PR2388: Related Documents links - Insufficient contrast ratio by jnurthen](https://github.com/w3c/aria-practices/pull/2388)
-* [PR2733: Combobox Pattern: Simplify wording of description in "About This Pattern" section by mcking65](https://github.com/w3c/aria-practices/pull/2733)
-* [PR2725: Fix aria-level in treegrid example 1 by tryggvigy](https://github.com/w3c/aria-practices/pull/2725)
-* [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
+* [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 * [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
 
 ### Running tests on macOS
