@@ -17,6 +17,7 @@ Changes currently queued for next publication (date TBD):
 * [PR2736: Add AT Support tables for modal dialog, 1 slider, and navigation menu button by mcking65](https://github.com/w3c/aria-practices/pull/2736)
 * [PR2737: Reposition AT support tables higher on the page by mcking65](https://github.com/w3c/aria-practices/pull/2737)
 * [PR 2738: Landmark Example Pages: remove background colours that cause color contrast failures by jnurthen](https://github.com/w3c/aria-practices/pull/2738)
+* [PR 2750: Switch Example Using HTML Checkbox: Fix editorial error in accessibility features documentation by Camwyn](https://github.com/w3c/aria-practices/pull/2750)
 
 On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
