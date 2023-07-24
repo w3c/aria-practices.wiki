@@ -29,7 +29,12 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 
 ### New Issue Action Planning
 
-* [New issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
+* [Incorporate/embed Feed example into APG Pattern Page · Issue #2747 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2747)
+* [SECURITY - NPM Dependency Confusion · Issue #2745 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2745)
+* [color picker best practice · Issue #2742 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2742)
+* [Editable Combobox examples not respecting Required Owned Element · Issue #2743 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2743)
+* [Grid layout keyboard navigation - inside cell · Issue #2739 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2739)
+* If time permits: [More new issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
 
 ## Meeting Resources
 
