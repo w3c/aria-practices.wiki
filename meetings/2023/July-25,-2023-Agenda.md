@@ -4,8 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* No meeting on July 18
-* Next meeting: July 25, 2023
+* Next meeting: August 1, 2023
 
 ### Status of Site Updates
 
