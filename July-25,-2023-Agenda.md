@@ -52,6 +52,6 @@ Looking for volunteer to complete draft of a new page about contributing to the 
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/07/11-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/07/25-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
