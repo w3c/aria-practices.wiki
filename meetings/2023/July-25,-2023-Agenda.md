@@ -23,6 +23,7 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 
 ### Pull request reviews
 
+* [PR 2749: Infrastructure: Update \`localhost\` references for regression tests by howard-e](https://github.com/w3c/aria-practices/pull/2749/files)
 * [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
 * [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 * [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
