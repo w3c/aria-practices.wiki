@@ -9,16 +9,16 @@ Start at 11:00 -- 5 minutes.
 ### Status of Site Updates
 
 Changes currently queued for next publication (date TBD):
-* [PR 2724: Example Pages: Change Javascript to JavaScript in h2 elements by mcking65](https://github.com/w3c/aria-practices/pull/2724)
 * [PR2680: Skipto menu on all pages: Update skipto.js script to version 5.1.6 by jongund](https://github.com/w3c/aria-practices/pull/2680)
 * [PR2722: Checkbox Example (Mixed-State): Toggle on keyup to prevent continuous toggling by sivakusayan](https://github.com/w3c/aria-practices/pull/2722)
+* [PR 2724: Example Pages: Change Javascript to JavaScript in h2 elements by mcking65](https://github.com/w3c/aria-practices/pull/2724)
+* [PR2729: Feed Example: Convert images to inline SVG by frozenzia](https://github.com/w3c/aria-practices/pull/2729)
 * [PR2733: Combobox Pattern: Simplify wording of description in "About This Pattern" section by mcking65](https://github.com/w3c/aria-practices/pull/2733)
 
 On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
 
 ### Pull request reviews
 
-* [PR2729: Feed Example: Convert images to inline SVG by frozenzia](https://github.com/w3c/aria-practices/pull/2729)
 * [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
 * [PR 2738: Landmark Example Pages: remove background colours that cause color contrast failures by jnurthen](https://github.com/w3c/aria-practices/pull/2738)
 * [PR2736: Add AT Support tables for modal dialog, 1 slider, and navigation menu button by mcking65](https://github.com/w3c/aria-practices/pull/2736)
