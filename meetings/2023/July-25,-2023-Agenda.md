@@ -26,27 +26,6 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 * [PR 2749: Infrastructure: Update \`localhost\` references for regression tests by howard-e](https://github.com/w3c/aria-practices/pull/2749/files)
 * [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
 * [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
-* [Open pull requests  without label "Dependencies"](https://github.com/w3c/aria-practices/pulls?q=is%3Apr+is%3Aopen+-label%3Adependencies)
-
-### Running tests on macOS
-
-* Based on last discussion, decide on action plan
-* [Issue 2735: Regression tests fail on macOS due to Windows-based assumptions](https://github.com/w3c/aria-practices/issues/2735)
-* Discovered by Paul Brown while working on a PR for [issue 2628 - Feed Display Example Broken Star Images](https://github.com/w3c/aria-practices/issues/2628#issuecomment-1597020296)
-
-### New contributing page
-
-Looking for volunteer to complete draft of a new page about contributing to the APG.
-* Draft PR with starting content is already available.
-* [PR2734: About Section: Add a page about contributing and APG TF membership by mcking65](https://github.com/w3c/aria-practices/pull/2734)
-* [Related issue 2706: About Section: Add page about contributing with information on joining the group, group communication, and learning how to contribute](https://github.com/w3c/aria-practices/issues/2706)
-
-
-### Is treegrid Example code able to support nested selects
-
-* Stephanie Leary submitted PR with intent to enable treegrid to include nested selects
-* [Add <select> to treegrid's focusable element list by stephanieleary · Pull Request #2741 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2741)
-* Given the way the treegrid example is coded, would this change break keyboard navigation?
 
 ### New Issue Action Planning
 
