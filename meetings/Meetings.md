@@ -2,6 +2,7 @@
 
 ### July 2023 Meetings
 
+* [[August 1, 2023 Agenda]]
 * [[July 25, 2023 Agenda]]
 * [[July 11, 2023 Agenda]]
 
