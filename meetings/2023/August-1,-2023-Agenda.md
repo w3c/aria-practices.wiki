@@ -18,6 +18,7 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 
 * [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
 * [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
+* [PR 2753: Add guidance for mark role by mcking65](https://github.com/w3c/aria-practices/pull/2753)
 
 ### Roadmap for rest of 2023
 
