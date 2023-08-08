@@ -10,6 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 Changes ready for next publication (date TBD):
 * [Build repo PR 245: Remove stopgap fix for feed display star images by howard-e](https://github.com/w3c/wai-aria-practices/pull/245#event-9979211654)
+* [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 * [PR 2753: Add guidance for mark role by mcking65](https://github.com/w3c/aria-practices/pull/2753)
 
 On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Practice pages](https://github.com/w3c/aria-practices/issues/2535)?
@@ -17,7 +18,6 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 ### Pull request reviews
 
 * [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
-* [PR 2723: Select-only Combobox Example: Fix scroll event listener bug by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2723)
 
 ### Supporting selects in treegrid cells
 
