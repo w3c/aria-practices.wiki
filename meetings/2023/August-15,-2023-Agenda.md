@@ -18,6 +18,13 @@ On hold: [issue 2535 -- Same level navigation on Single Pattern and Single Pract
 ### Pull request reviews
 
 * [PR 2622: Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund](https://github.com/w3c/aria-practices/pull/2622)
+* [PR 2775: Move feed example inside the page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
+
+### New contributing page
+
+Discuss content for the new contributing page that Jon is working on:
+[Contributing to the APG | APG | WAI | W3C](https://deploy-preview-247--aria-practices.netlify.app/aria/apg/about/contributing/)
+
 
 ### New Issue Action Planning
 
