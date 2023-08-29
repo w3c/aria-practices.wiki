@@ -22,7 +22,7 @@ Discuss content for the new contributing page that Jon is working on:
 ### New Issue Action Planning
 
 * [Issue 2771: Using aria-owns with late-mounted descendants](https://github.com/w3c/aria-practices/issues/2771)
-[Unlabeled new issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
+* [Unlabeled new issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc) 
 
 ## Meeting Resources
 
