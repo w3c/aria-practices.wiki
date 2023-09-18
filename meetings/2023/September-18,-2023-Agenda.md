@@ -1,4 +1,4 @@
-## Agenda for September 18, 2023
+## Agenda for September 19, 2023
 
 ### Setup and Review Agenda
 
@@ -26,6 +26,6 @@ Discuss content for the new contributing page that Jon is working on:
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/09/18-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/09/19-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
