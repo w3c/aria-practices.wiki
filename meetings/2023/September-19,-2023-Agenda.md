@@ -9,8 +9,9 @@ Start at 11:00 -- 5 minutes.
 ### Status of Site Updates
 
 Changes ready for next publication (date TBD):
-
 * [Listbox Examples: Update scrolling of listbox item with focus into view when page is magnified by jongund · Pull Request #2622 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2622)
+* [Treegrid Pattern keyboard section: Correct text for Control + Home/End by andrewnicols · Pull Request #2779 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2779)
+* [Navigation Treeview Example: Correct typo: change 'an' to 'and' in accessibility features by sdvg · Pull Request #2776 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2776)
 
 ### PR 2780: Fix for iOS Safari combobox bug
 
@@ -24,6 +25,14 @@ Discussion:
 ### PR 2775: Feed example changes
 
 [PR 2775: Move feed example inside the page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
+
+### Issue 2798: Question about how typeahead should work in treeviews
+
+[Tree View: how to implement type-ahead is unclear · Issue #2798 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2798)
+
+### Issue 2800: HTML structure of listbox with grouped options
+
+[Suggest alternative HTML structure for listbox example with grouped options · Issue #2800 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2800)
 
 ### Issue 2801: Media accessibility guidance
 
