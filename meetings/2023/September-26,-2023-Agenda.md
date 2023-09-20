@@ -13,6 +13,7 @@ Changes ready for next publication (date TBD):
 * [Treegrid Pattern keyboard section: Correct text for Control + Home/End by andrewnicols · Pull Request #2779 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2779)
 * [Navigation Treeview Example: Correct typo: change 'an' to 'and' in accessibility features by sdvg · Pull Request #2776 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2776)
 * [11 Example pages: Fix typo in accessibility features: change 'an' to … by mcking65 · Pull Request #2803 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2803)
+* [Developing a Keyboard Interface Practice: Add missing \`kbd\` element to macOS re-do command in 'Key Assignment Conventions for Common Functions' by davidlj95 · Pull Request #2805 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2805)
 
 ### PR 1611: Markup for keybord chords
 
