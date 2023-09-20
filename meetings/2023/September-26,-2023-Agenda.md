@@ -14,6 +14,17 @@ Changes ready for next publication (date TBD):
 * [Navigation Treeview Example: Correct typo: change 'an' to 'and' in accessibility features by sdvg · Pull Request #2776 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2776)
 * [11 Example pages: Fix typo in accessibility features: change 'an' to … by mcking65 · Pull Request #2803 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2803)
 
+### PR 1611: Markup for keybord chords
+
+[chore: Separate kbd cords for multiple key strokes by nschonni · Pull Request #1611 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1611)
+
+Should we make a new PR that implements the change to keyboard chord markup suggested by Nick in PR 1611?
+
+Current Markup | Proposed Markup
+--- | ---
+`<kbd>Ctrl+V</kbd>` | `<kbd>Ctrl</kbd>+<kbd>V</kbd>`
+<kbd>Ctrl+V</kbd> | <kbd>Ctrl</kbd>+<kbd>V</kbd>
+
 ### PR 2780: Fix for iOS Safari combobox bug
 
 [fix: fix combobox dropdown bug by andreancardona · Pull Request #2780 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2780)
