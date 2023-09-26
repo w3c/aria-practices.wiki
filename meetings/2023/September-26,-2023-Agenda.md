@@ -6,6 +6,8 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: October 3, 2023
 
+### APG community group discussion
+
 ### Status of Site Updates
 
 Changes ready for next publication (date TBD):
