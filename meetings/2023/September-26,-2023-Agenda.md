@@ -15,16 +15,10 @@ Changes ready for next publication (date TBD):
 * [11 Example pages: Fix typo in accessibility features: change 'an' to … by mcking65 · Pull Request #2803 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2803)
 * [Developing a Keyboard Interface Practice: Add missing \`kbd\` element to macOS re-do command in 'Key Assignment Conventions for Common Functions' by davidlj95 · Pull Request #2805 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2805)
 
-### PR 1611: Markup for keybord chords
+### ARIA Authoring Practices Community Group
 
-[chore: Separate kbd cords for multiple key strokes by nschonni · Pull Request #1611 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1611)
-
-Should we make a new PR that implements the change to keyboard chord markup suggested by Nick in PR 1611?
-
-Current Markup | Proposed Markup
---- | ---
-`<kbd>Ctrl+V</kbd>` | `<kbd>Ctrl</kbd>+<kbd>V</kbd>`
-<kbd>Ctrl+V</kbd> | <kbd>Ctrl</kbd>+<kbd>V</kbd>
+* Planning to create a community group to complement the task force
+* Discuss rationale and objectives
 
 ### New contributing page is ready for final review
 
@@ -42,6 +36,17 @@ Assign reviewers to PR:
 ### Potential combobox value bug?
 
 [Combobox VoiceOver announced value text, text is cut into one letter by one · Issue #2813 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2813)
+
+### PR 1611: Markup for keybord chords
+
+[chore: Separate kbd cords for multiple key strokes by nschonni · Pull Request #1611 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/1611)
+
+Should we make a new PR that implements the change to keyboard chord markup suggested by Nick in PR 1611?
+
+Current Markup | Proposed Markup
+--- | ---
+`<kbd>Ctrl+V</kbd>` | `<kbd>Ctrl</kbd>+<kbd>V</kbd>`
+<kbd>Ctrl+V</kbd> | <kbd>Ctrl</kbd>+<kbd>V</kbd>
 
 ### Issue 2801: Media accessibility guidance
 
