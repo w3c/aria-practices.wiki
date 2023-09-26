@@ -26,22 +26,29 @@ Current Markup | Proposed Markup
 `<kbd>Ctrl+V</kbd>` | `<kbd>Ctrl</kbd>+<kbd>V</kbd>`
 <kbd>Ctrl+V</kbd> | <kbd>Ctrl</kbd>+<kbd>V</kbd>
 
-### PR 2780: Fix for iOS Safari combobox bug
+### New contributing page is ready for final review
 
-[fix: fix combobox dropdown bug by andreancardona · Pull Request #2780 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2780)
-
-Discussion:
-...
+Assign reviewers to PR:
+[About Section: Add a page about contributing and APG TF membership by mcking65 · Pull Request #2734 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2734)
 
 ### PR 2775: Feed example changes
 
 [PR 2775: Move feed example inside the page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
+
+### PR 2780: Fix for iOS Safari combobox bug
+
+[fix combobox dropdown bug by andreancardona · Pull Request #2780 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2780)
+
+### Potential combobox value bug?
+
+[Combobox VoiceOver announced value text, text is cut into one letter by one · Issue #2813 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2813)
 
 ### Issue 2801: Media accessibility guidance
 
 [Explore adding patterns and practices that cover media accessibility · Issue #2801 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2801)
 
 ## Meeting Resources
+
 * [Minutes for this meeting](https://www.w3.org/2023/09/26-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
