@@ -53,6 +53,6 @@ Current Markup | Proposed Markup
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/19/03-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/10/03-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
