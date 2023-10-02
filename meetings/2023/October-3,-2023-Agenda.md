@@ -41,6 +41,12 @@ Current Markup | Proposed Markup
 `<kbd>Ctrl+V</kbd>` | `<kbd>Ctrl</kbd>+<kbd>V</kbd>`
 <kbd>Ctrl+V</kbd> | <kbd>Ctrl</kbd>+<kbd>V</kbd>
 
+### Issue 697 about aria-expanded=false on menu buttons
+
+* [Discuss removing recommendation in menubutton pattern to add/remove aria-expanded="true · Issue #697 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/697)
+* [Related issue: Clarification on aria-haspopup and aria-expanded Attributes · Issue #2808 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2808)
+* [PR: Menu Button Pattern: Change to specify aria-expanded="false" when menu is not visible by mcking65 · Pull Request #2829 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2829)
+
 ### Issue 2801: Media accessibility guidance
 
 [Explore adding patterns and practices that cover media accessibility · Issue #2801 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2801)
