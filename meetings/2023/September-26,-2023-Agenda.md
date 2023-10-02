@@ -6,6 +6,11 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: October 3, 2023
 
+### ARIA Authoring Practices Community Group
+
+* Planning to create a community group to complement the task force
+* Discuss rationale and objectives
+
 ### Status of Site Updates
 
 Changes ready for next publication (date TBD):
@@ -14,11 +19,6 @@ Changes ready for next publication (date TBD):
 * [Navigation Treeview Example: Correct typo: change 'an' to 'and' in accessibility features by sdvg · Pull Request #2776 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2776)
 * [11 Example pages: Fix typo in accessibility features: change 'an' to … by mcking65 · Pull Request #2803 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2803)
 * [Developing a Keyboard Interface Practice: Add missing \`kbd\` element to macOS re-do command in 'Key Assignment Conventions for Common Functions' by davidlj95 · Pull Request #2805 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2805)
-
-### ARIA Authoring Practices Community Group
-
-* Planning to create a community group to complement the task force
-* Discuss rationale and objectives
 
 ### New contributing page is ready for final review
 
