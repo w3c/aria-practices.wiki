@@ -2,6 +2,7 @@
 
 ### October 2023 Meetings
 
+* [[October 10, 2023 Agenda]]
 * [[October 3, 2023 Agenda]]
 
 ### September 2023 Meetings
