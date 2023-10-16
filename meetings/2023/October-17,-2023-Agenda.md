@@ -26,15 +26,15 @@ Discussion: Assign reviewers
 
 [Explore adding patterns and practices that cover media accessibility · Issue #2801 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2801)
 
+### Issue 2806: Must all treegrid rows have the same columns?
+
+[[Question] Can treegrids have different column headings for child rows? · Issue #2806 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2806)
+
 ### Plan for including experimental content in APG
 
 * In ARIA WG, we've discussed building examples of draft features so we can test experimental support
 * We need to ensure experimental content is not mistaken for normal content
 * Proposal for how: [Add styles and index support for experimental content · Issue #2836 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2836)
-
-### Issue 2835 - Revise landmark example pages to use site template
-
-[Revise landmark examples to implement the WAI site and APG example templates · Issue #2835 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2835)
 
 ## Meeting Resources
 
