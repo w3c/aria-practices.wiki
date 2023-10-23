@@ -8,9 +8,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Status of Site Updates
 
-Changes ready for next publication (target Oct 31): None yet.
+Changes ready for next publication (target changed to Nov 7): None yet.
 
-October 31 resolution targets:
+November 7 resolution targets:
 * [Issue 697: Remove recommendation in menubutton pattern to add/remove aria-expanded="true](https://github.com/w3c/aria-practices/issues/697)
 * [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
 * [Rewrite PR by Nick to separate kbd cords for multiple key strokes - Pull Request #1611](https://github.com/w3c/aria-practices/pull/1611)
@@ -23,7 +23,7 @@ Check in on review progress:
 
 ### Issue 2815 - Color contrast problem in source code section of example pages
 
-Discuss and document resolution:
+Validate and document resolution:
 [Date Picker Combobox Example - HTML source code example has wrong contrast ratio · Issue #2815 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2815)
 
 ### Issue 2626 - Guidance on focusability of col and row headers in grids
@@ -31,6 +31,11 @@ Discuss and document resolution:
 * We have a request to revisit current guidance regarding the focusability of col and row headers in grids.
 * Should the guidance be more or less opinionated? If so, in which direction?
 * [a11y concerns in the data-grid example · Issue #2626 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2626)
+
+### Issue 2544 - Bug in treeview navigation
+
+Validate and document resolution:
+[Navigation Treeview Example - Keyboard navigation breaks when a node is collapsed with expanded children · Issue #2544 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2544)
 
 ## Meeting Resources
 
