@@ -18,23 +18,19 @@ October 31 resolution targets:
 
 ### Issue 2501 - Rating slider redesign
 
+Check in on review progress:
 [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
 
-Discussion: Assign reviewers
+### Issue 2815 - Color contrast problem in source code section of example pages
 
-### Issue 2801: Media accessibility guidance
+Discuss and document resolution:
+[Date Picker Combobox Example - HTML source code example has wrong contrast ratio · Issue #2815 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2815)
 
-[Explore adding patterns and practices that cover media accessibility · Issue #2801 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2801)
+### Issue 2626 - Guidance on focusability of col and row headers in grids
 
-### Issue 2806: Must all treegrid rows have the same columns?
-
-[[Question] Can treegrids have different column headings for child rows? · Issue #2806 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2806)
-
-### Plan for including experimental content in APG
-
-* In ARIA WG, we've discussed building examples of draft features so we can test experimental support
-* We need to ensure experimental content is not mistaken for normal content
-* Proposal for how: [Add styles and index support for experimental content · Issue #2836 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2836)
+* We have a request to revisit current guidance regarding the focusability of col and row headers in grids.
+* Should the guidance be more or less opinionated? If so, in which direction?
+* [a11y concerns in the data-grid example · Issue #2626 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2626)
 
 ## Meeting Resources
 
