@@ -11,10 +11,17 @@ Start at 11:00 -- 5 minutes.
 Changes ready for next publication (target changed to Nov 7): None yet.
 
 November 7 resolution targets:
-* [Issue 697: Remove recommendation in menubutton pattern to add/remove aria-expanded="true](https://github.com/w3c/aria-practices/issues/697)
+* [PR 2829: Menu Button Pattern: Change to specify aria-expanded="false" when menu is not visible by mcking65](https://github.com/w3c/aria-practices/pull/2829)
+* [PR 2839: Menu button pattern and 4 examples: Set aria-expanded to false when menus are closed by andreancardona](https://github.com/w3c/aria-practices/pull/2839)
 * [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
+* [PR 2818: Landmark Practice: Add note to prevent dialog content wrapped in a landmark by mcking65](https://github.com/w3c/aria-practices/pull/2818)
 * [Rewrite PR by Nick to separate kbd cords for multiple key strokes - Pull Request #1611](https://github.com/w3c/aria-practices/pull/1611)
 * [Issue 2747: Incorporate/embed Feed example into APG Pattern Page](https://github.com/w3c/aria-practices/issues/2747)
+
+### PR 2839 - set aria-expanded false when menus are closed
+
+Discuss needed changes:
+[PR 2839: Menu button pattern and 4 examples: Set aria-expanded to false when menus are closed by andreancardona](https://github.com/w3c/aria-practices/pull/2839)
 
 ### Issue 2501 - Rating slider redesign
 
