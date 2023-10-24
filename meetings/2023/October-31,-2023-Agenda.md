@@ -4,7 +4,19 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: October 31, 2023
+* Next meeting: November 7, 2023
+
+### Year-end meeting schedule
+
+* November 7
+* November 14: ? (Matt not available)
+* November 21: Cancel for US Thanks Giving holiday week
+* November 28
+* December 5
+* December 12
+* December 19: ? (Possible final publication)
+* December 26: Cancel for Holidays
+* January 2: Cancel for holidays
 
 ### Status of Site Updates
 
