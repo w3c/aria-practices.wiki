@@ -1,5 +1,10 @@
 ## 2023 Meetings
 
+### November 2023 Meetings
+
+* [[November 28, 2023 Agenda]]
+* Nov 7, 14, and 21 meetings were canceled.
+
 ### October 2023 Meetings
 
 * [[October 31, 2023 Agenda]]
