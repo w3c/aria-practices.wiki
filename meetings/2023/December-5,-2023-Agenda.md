@@ -41,6 +41,10 @@ Start at 11:00 -- 5 minutes.
 * [Naming Form Controls with the Label Element recommends incorrect technique · Issue #2870](https://github.com/w3c/aria-practices/issues/2870)
 * [Amend implicit vs explicit label advice in naming document by patrickhlauke · Pull Request #2871](https://github.com/w3c/aria-practices/pull/2871)
 
+### Tab behavior in disclosure navigation menu
+
+[Close open menu items when user tabs out of dropdown · Issue #2866 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2866)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2023/12/05-aria-apg-minutes.html)
