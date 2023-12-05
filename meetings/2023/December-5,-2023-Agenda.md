@@ -26,7 +26,7 @@ Start at 11:00 -- 5 minutes.
 * Check in on review progress
 * [PR 2839: Menu button pattern and 4 examples: Set aria-expanded to false when menus are closed by andreancardona](https://github.com/w3c/aria-practices/pull/2839)
 
-### Check in on Issue 2501 - Rating slider redesign
+### Issue 2501 - Rating slider redesign
 
 * Check in on review progress
 * [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
