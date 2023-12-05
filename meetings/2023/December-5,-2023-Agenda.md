@@ -44,6 +44,9 @@ Start at 11:00 -- 5 minutes.
 ### Tab behavior in disclosure navigation menu
 
 [Close open menu items when user tabs out of dropdown · Issue #2866 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2866)
+### Inconsistencies in Page Up and Page Down guidance
+
+[Ambiguity on keyboard support for Page Up, Page Down keys · Issue #2861 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2861)
 
 ## Meeting Resources
 
