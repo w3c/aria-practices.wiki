@@ -23,17 +23,18 @@ Start at 11:00 -- 5 minutes.
 
 ### PR 2839 - set aria-expanded false when menus are closed
 
-[PR 2839: Menu button pattern and 4 examples: Set aria-expanded to false when menus are closed by andreancardona](https://github.com/w3c/aria-practices/pull/2839)
-
-### Issue 2501 - Rating slider redesign
-
-* [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
 * Check in on review progress
+* [PR 2839: Menu button pattern and 4 examples: Set aria-expanded to false when menus are closed by andreancardona](https://github.com/w3c/aria-practices/pull/2839)
 
-### Feed Example Revisions
+### Check in on Issue 2501 - Rating slider redesign
 
-* [PR 2775: Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
-* [Preview of revised feed example](https://deploy-preview-248--aria-practices.netlify.app/aria/apg/patterns/feed/examples/feed/)
+* Check in on review progress
+* [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
+
+### Finish repo restructure
+
+* Need several reviewers to validate visual presentation
+* [Source patterns and practices pages in APG (Issue #2702) by alflennik · Pull Request #2869 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2869)
 
 ### Issue 2870: HTML labeling guidance
 
