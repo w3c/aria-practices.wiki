@@ -35,6 +35,11 @@ Start at 11:00 -- 5 minutes.
 * [PR 2775: Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
 * [Preview of revised feed example](https://deploy-preview-248--aria-practices.netlify.app/aria/apg/patterns/feed/examples/feed/)
 
+### Issue 2870: HTML labeling guidance
+
+* [Naming Form Controls with the Label Element recommends incorrect technique · Issue #2870](https://github.com/w3c/aria-practices/issues/2870)
+* [Amend implicit vs explicit label advice in naming document by patrickhlauke · Pull Request #2871](https://github.com/w3c/aria-practices/pull/2871)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2023/12/05-aria-apg-minutes.html)
