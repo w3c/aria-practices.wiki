@@ -44,9 +44,9 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 * Test high contrast support with "forced-colors" using Google Chrome Developer Tool
   - Open Google Chrome Developer Tools, click the three dots in Google Developer Tools, choose "More tools," and select "Rendering."
   - In the Rendering pane:
-   ** Emulate CSS media feature prefers-color scheme (Force CSS prefers-color scheme media feature): Select "prefers-color-scheme: dark" from the dropdown menu. 
-   ** Emulate CSS media feature forced-colors (Force CSS forced-colors media feature): Select "forced-colors: active" from the dropdown menu.
-   ** Check if any active element is hidden due to a low color contrast issue.
+> *    Emulate CSS media feature prefers-color scheme (Force CSS prefers-color scheme media feature): Select "prefers-color-scheme: dark" from the dropdown menu. 
+> *    Emulate CSS media feature forced-colors (Force CSS forced-colors media feature): Select "forced-colors: active" from the dropdown menu.
+> *    Check if any active element is hidden due to a low color contrast issue.
 
 <a id="code_review"></a>
 ## Code review
