@@ -49,9 +49,7 @@ Review for compliance with applicable WCAG requirements as well as Assitive Tech
   - In the Rendering pane:
         * Emulate CSS media feature prefers-color scheme (Force CSS prefers-color scheme media feature): Select "prefers-color-scheme: dark" from the dropdown menu. 
         * Emulate CSS media feature forced-colors (Force CSS forced-colors media feature): Select "forced-colors: active" from the dropdown menu.
-        * Check if any active element is hidden due to a low color contrast issue.
-![google developer rendering tool](https://github.com/w3c/aria-practices/assets/14183123/94d71d79-ba26-44b1-afed-b4e3627a061b)
-![CSS forced color check](https://github.com/w3c/aria-practices/assets/14183123/d01560e3-b1f3-455c-9311-f77ebab5b47a)
+        * Check if any active element is hidden due to a low color contrast issue
 
     3-2. "[Styling for Windows high contrast with new standards for forced colors](https://blogs.windows.com/msedgedev/2020/09/17/styling-for-windows-high-contrast-with-new-standards-for-forced-colors/)"
 
