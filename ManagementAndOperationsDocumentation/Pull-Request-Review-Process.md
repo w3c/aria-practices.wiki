@@ -29,24 +29,27 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 ## Accessibility review
 
 * Review for compliance with applicable WCAG requirements.
-* Test with Assistive Technologies
-  - Windows JAWS/NVDA/Narrator in several browsers (Chrome, Firefox, Edge)
-  - Mac VO in several browsers (Safari, Chrome, Firefox)
-  - iOS VO (Safari, Chrome), Android TalkBack (Chrome)
-  - Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
-* Test in Windows High Contrast Mode (HCM):
-  - Turn on HCM in Windows Settings - Ease of Access - High Contrast.
-  - Open the example in Edge and Firefox (note that Firefox must be started after HCM is on).
-  - Test in _both_ **High Contast Black** and **High Contrast White** themes.
-  - Make sure everything is visible and has suitable contrast in both themes. Pay particular attention to [Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html), i.e. check that UI components and their states (e.g. focus/hover), as well as any graphical objects, have enough contrast with any adjacent colors.
-  - You can use [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) to test contrast.
-  - Update on "[Styling for Windows high contrast with new standards for forced colors](https://blogs.windows.com/msedgedev/2020/09/17/styling-for-windows-high-contrast-with-new-standards-for-forced-colors/)" on September 2021 by Microsoft Edge Team
-* Test high contrast support with "forced-colors" using Google Chrome Developer Tool
+1. Test with Assistive Technologies
+  * Windows JAWS/NVDA/Narrator in several browsers (Chrome, Firefox, Edge)
+  * Mac VO in several browsers (Safari, Chrome, Firefox)
+  * iOS VO (Safari, Chrome), Android TalkBack (Chrome)
+  * Note: Allow for assistive technology interoperability failures where the failure is due to lack of adequate support in the browser or assistive technology.
+2. Test in Windows High Contrast Mode (HCM):
+  * Turn on HCM in Windows Settings - Ease of Access - High Contrast.
+  * Open the example in Edge and Firefox (note that Firefox must be started after HCM is on).
+  * Test in _both_ **High Contast Black** and **High Contrast White** themes.
+  * Make sure everything is visible and has suitable contrast in both themes. Pay particular attention to [Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html), i.e. check that UI components and their states (e.g. focus/hover), as well as any graphical objects, have enough contrast with any adjacent colors.
+  * You can use [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) to test contrast.
+
+3. Test high contrast support with "forced-colors" 
+
+    3-1. Using Google Chrome Developer Tool
   - Open Google Chrome Developer Tools, click the three dots in Google Developer Tools, choose "More tools," and select "Rendering."
   - In the Rendering pane:
         * Emulate CSS media feature prefers-color scheme (Force CSS prefers-color scheme media feature): Select "prefers-color-scheme: dark" from the dropdown menu. 
         * Emulate CSS media feature forced-colors (Force CSS forced-colors media feature): Select "forced-colors: active" from the dropdown menu.
         * Check if any active element is hidden due to a low color contrast issue.
+    3-2. Window "[Styling for Windows high contrast with new standards for forced colors](https://blogs.windows.com/msedgedev/2020/09/17/styling-for-windows-high-contrast-with-new-standards-for-forced-colors/)" on September 2021 by Microsoft Edge Team
 
 <a id="code_review"></a>
 ## Code review
