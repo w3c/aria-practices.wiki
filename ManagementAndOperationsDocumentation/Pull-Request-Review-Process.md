@@ -45,11 +45,13 @@ Review for compliance with applicable WCAG requirements as well as Assitive Tech
 3. Test high contrast support with "forced-colors" 
 
     3-1. Testing forced color using Google Chrome Developer Tool
+
   * Open Google Chrome Developer Tools, click the three dots in Google Developer Tools, choose "More tools," and select "Rendering."
   * In the Rendering pane:
     * Emulate CSS media feature prefers-color scheme (Force CSS prefers-color scheme media feature): Select "prefers-color-scheme: dark" from the dropdown menu. 
     * Emulate CSS media feature forced-colors (Force CSS forced-colors media feature): Select "forced-colors: active" from the dropdown menu.
     * Check if any active element is hidden due to a low color contrast issue
+
     3-2. "[Styling for Windows high contrast with new standards for forced colors](https://blogs.windows.com/msedgedev/2020/09/17/styling-for-windows-high-contrast-with-new-standards-for-forced-colors/)"
 
 <a id="code_review"></a>
