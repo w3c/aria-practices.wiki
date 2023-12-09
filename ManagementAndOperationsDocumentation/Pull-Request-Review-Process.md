@@ -28,7 +28,8 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 <a id="accessibility_review"></a>
 ## Accessibility review
 
-* Review for compliance with applicable WCAG requirements.
+Review for compliance with applicable WCAG requirements as well as Assitive Technologies.
+
 1. Test with Assistive Technologies
   * Windows JAWS/NVDA/Narrator in several browsers (Chrome, Firefox, Edge)
   * Mac VO in several browsers (Safari, Chrome, Firefox)
@@ -43,13 +44,14 @@ Review the visual presentation  to assess whether look and feel is similar to ty
 
 3. Test high contrast support with "forced-colors" 
 
-    3-1. Using Google Chrome Developer Tool
+    3-1. Testing forced color using Google Chrome Developer Tool
   - Open Google Chrome Developer Tools, click the three dots in Google Developer Tools, choose "More tools," and select "Rendering."
   - In the Rendering pane:
         * Emulate CSS media feature prefers-color scheme (Force CSS prefers-color scheme media feature): Select "prefers-color-scheme: dark" from the dropdown menu. 
         * Emulate CSS media feature forced-colors (Force CSS forced-colors media feature): Select "forced-colors: active" from the dropdown menu.
         * Check if any active element is hidden due to a low color contrast issue.
-    3-2. Window "[Styling for Windows high contrast with new standards for forced colors](https://blogs.windows.com/msedgedev/2020/09/17/styling-for-windows-high-contrast-with-new-standards-for-forced-colors/)" on September 2021 by Microsoft Edge Team
+*
+    3-2. "[Styling for Windows high contrast with new standards for forced colors](https://blogs.windows.com/msedgedev/2020/09/17/styling-for-windows-high-contrast-with-new-standards-for-forced-colors/)"
 
 <a id="code_review"></a>
 ## Code review
