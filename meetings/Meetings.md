@@ -2,6 +2,7 @@
 
 ### December 2023 Meetings
 
+* [[December 19, 2023 Agenda]]
 * [[December 12, 2023 Agenda]]
 * [[December 5, 2023 Agenda]]
 
