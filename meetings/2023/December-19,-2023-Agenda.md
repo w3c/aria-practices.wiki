@@ -14,6 +14,7 @@ Publication today, December 19:
 * [PR 2831: Rating Slider Example: Redesign as an input for 10-value satisfaction scale by jongund](https://github.com/w3c/aria-practices/pull/2831)
 * [PR 2839: Menu button pattern and 4 examples: Set aria-expanded to false when menus are closed by andreancardona](https://github.com/w3c/aria-practices/pull/2839)
 * [PR 2882: Accessible Names Practice: Recommend association via 'for' attribute when using 'label' element by mcking65](https://github.com/w3c/aria-practices/pull/2882)
+* [PR 2883: Infrastructure: Fix inconsistencies in lists of CSS and JS files on 3 example pages (Related to wai-aria-practices issue 255) by alflennik](https://github.com/w3c/aria-practices/pull/2883)
 
 Postponed to January publication:
 * [PR 2775: Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
