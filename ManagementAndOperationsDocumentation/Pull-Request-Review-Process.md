@@ -16,9 +16,14 @@ Review all prose to ensure they are:
 <a id="functional_review"></a>
 ## Functional review
 
-Exercise the example with keyboard, mouse, and touch in Chrome, Firefox, and Safari to ensure:
+Exercise the example with keyboard, mouse, and touch to ensure:
 * Keyboard behaviors match the pattern documentation.
 * Mouse and touch behaviors match expected norms.
+
+Test using:
+* Chrome on Windows, macOS, and Android
+* Safari on macOS and iOS
+* Firefox on Windows
 
 <a id="design_review"></a>
 ## Visual design review
