@@ -20,29 +20,22 @@ Postponed to January publication:
 * [PR 2775: Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
 * [PR 1611: Rewrite PR by Nick to separate kbd cords for multiple key strokes](https://github.com/w3c/aria-practices/pull/1611)
 
-### Tab behavior in disclosure navigation menu
+### Possible select-only combobox bugs
 
-[Close open menu items when user tabs out of dropdown · Issue #2866 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2866)
+1. [[Select-Only Combobox] Clicking the label behaviour · Issue #2859 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2859)
+2. [BUG Android+Talkback with simple combobox · Issue #2855 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2855)
 
-### Inconsistencies in Page Up and Page Down guidance
+### Listbox naming guidance
 
-[Ambiguity on keyboard support for Page Up, Page Down keys · Issue #2861 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2861)
-
-### Next step for issue 2864 - High contrast support practices
-
-[Using media queries to set colors when high contrast settings are enabled · Issue #2864 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2864)
-
-Discuss possible plan:
-* Create project?
-* Revise code guide?
-* Write practices page?
-* Test for media query usage in quality report?
-* Make list of examples that would need to be updated and add to project?
-* Revise examples?
+[Listbox role: clarification about Accessible Name Guidance · Issue #2856 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2856)
 
 ### Tab and Shift+Tab in treegrid
 
 [Issue 2865: Unspecified treegrid Shift+Tab behavior if first cell is focused](https://github.com/w3c/aria-practices/issues/2865)
+
+### Escape in disclosure nav menu
+
+[Disclosure Menu Examples have conflicting behavior and descriptions for the \`Esc\` key · Issue #2830 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2830)
 
 ## Meeting Resources
 
