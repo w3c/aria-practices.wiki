@@ -6,6 +6,12 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: January 23
 
+### Status of Site Updates
+
+Candidates for  January publication:
+* [PR 2775: Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
+* [PR 1611: Rewrite PR by Nick to separate kbd cords for multiple key strokes](https://github.com/w3c/aria-practices/pull/1611)
+
 ### 2023 retroperspective
 
 Goals:
@@ -24,30 +30,13 @@ Discuss:
 1. What is going well?
 1. What is not going well?
 
-### Developing 2024 roadmap
+### Bug severity framework
 
-Last week we discussed two potential inputs for prioritizing improvements to existing content:
+In last week's discussion of 2024 roadmap development, we discussed two potential inputs for prioritizing improvements to existing content:
 1. Traffic
 2. Bug severity
 
-We don't have a bug severity framework.
-
-
-
-Sources of content work:
-1. ARIA 1.3 and new 2024 features (aria-actions, AT notifications, Listview, changes to modal)
-2. Requests for new types of guidance (e.g., high contrast support practices, integrating "Using ARIA")
-3. Requests for enhancement to existing content
-4. Fixing known bugs 
-5. Content design: Design of Landmark pages, pages with multiple examples (e.g., listbox, grid, button)
-6. [Gaps in coverage of ARIA 1.1 and 1.2](https://www.w3.org/WAI/ARIA/apg/about/coverage-and-quality/)
-7. [Improving code quality](https://www.w3.org/WAI/ARIA/apg/about/coverage-and-quality/#codequality)
-
-### Status of Site Updates
-
-Candidates for  January publication:
-* [PR 2775: Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore](https://github.com/w3c/aria-practices/pull/2775)
-* [PR 1611: Rewrite PR by Nick to separate kbd cords for multiple key strokes](https://github.com/w3c/aria-practices/pull/1611)
+Let's resolve [issue 2901: Define APG bug severity framework](https://github.com/w3c/aria-practices/issues/2901).
 
 ### Issue triage
 
