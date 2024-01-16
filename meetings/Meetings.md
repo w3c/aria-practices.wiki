@@ -2,6 +2,7 @@
 
 ### January 2024 Meetings
 
+* [[January 16, 2024 Agenda]]
 * [[January 9, 2024 Agenda]]
 
 ## 2023 Meetings
