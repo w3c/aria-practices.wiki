@@ -1,102 +1,102 @@
 ## Labels to identify type of problem or work required to resolve
 
-### bug
+### [Bug](https://github.com/w3c/aria-practices/labels/bug)
 
 Code defects; not for inaccurate prose
 
-### documentation
+### [Documentation](https://github.com/w3c/aria-practices/labels/documentation)
 
 Related to any documenting prose in any APG content or resource
 
-### editorial
+### [Editorial](https://github.com/w3c/aria-practices/labels/editorial)
 
 Changes to prose that don't alter intended meaning, e.g., phrasing, grammar. May fix inaccuracies.
 
-### enhancement
+### [Enhancement](enhancement)
 
 Addition or improvement that doesn't fix a bug or errant guidance.
 
-### Inaccuracy
+### [Inaccuracy](https://github.com/w3c/aria-practices/labels/inaccuracy)
 
 Incorrect statement in documentation
 
-### Touch
+### [Touch](https://github.com/w3c/aria-practices/labels/touch)
 
 Related to a gap in guidance about touch interaction in user interfaces
 
 ## Labels to identify impacted part of APG
 
-### appendix
+### [Appendix](https://github.com/w3c/aria-practices/labels/appendix)
 
 Changes related to APG appendix sections
 
-### Build Process
+### [Build Process](https://github.com/w3c/aria-practices/labels/build-process)
 
 Related to build process automation, including build scripts, linting, syntax automated tests, etc.
 
-### dependencies
+### [Dependencies](https://github.com/w3c/aria-practices/labels/dependencies)
 
 Pull requests that update a dependency file in a third-party package
 
-### example of pattern implementation
+### [Example of Pattern Implementation](https://github.com/w3c/aria-practices/labels/example-of-pattern-implementation)
 
 Related to a design pattern implementation example page
 
-### greenkeeper
+### [Greenkeeper](https://github.com/w3c/aria-practices/labels/greenkeeper_
 
 Raised by or about greenkeeper.io dependency management package
 
-### guidance section
+### [Guidance Section](https://github.com/w3c/aria-practices/labels/guidance-section)
 
 Related to an APG guidance section.
 
-### how-to section
+### [How-to Section](https://github.com/w3c/aria-practices/labels/how-to-section)
 
 Related to an APG how-to section
 
-### Infrastructure
+### [Infrastructure](https://github.com/w3c/aria-practices/labels/)
 
 Related to maintaining task force and repo operations, processes, systems, documentation
 
-### pattern section
+### [Pattern Section](https://github.com/w3c/aria-practices/labels/pattern-section)
 
 Related to an APG design pattern section
 
-### regression-testing
+### [Regression Testing](https://github.com/w3c/aria-practices/labels/regression-testing)
 
 Related to AVA regression tests of example pages or AVA framework implementation within repo
 
 ## Work flow and process related labels
 
-### Feedback
+### [Feedback](https://github.com/w3c/aria-practices/labels/feedback)
 
 Issue raised by or for collecting input from people outside APG task force
 
-### good first issue
+### [Good First Issue](https://github.com/w3c/aria-practices/labels/good-first-issue)
 
 Issue with Straightforward resolution; could be good learning experience for new contributors
 
-### help wanted
+### [Help Wanted](https://github.com/w3c/aria-practices/labels/help-wanted)
 
 Task force is looking for an owner for the issue
 
-### Needs Review
+### [Needs Review](https://github.com/w3c/aria-practices/labels/needs-review)
 
-### Required for ARIA Spec
+### [Required for ARIA Spec](https://github.com/w3c/aria-practices/labels/required-for-aria-spec)
 
 Resolution needed to permit merging of an ARIA feature into the stable branch of the spec
 
-### question
+### [Question](https://github.com/w3c/aria-practices/labels/question)
 
 Issue asking a question
 
 ## Labels to identify why an issue is closed without action
 
-### duplicate
+### [Duplicate](https://github.com/w3c/aria-practices/labels/duplicate)
 
 An issue closed because it is equivalent to another issue
 
-### invalid
+### [Invalid](https://github.com/w3c/aria-practices/labels/invalid)
 
 Closed primarily due to error or inaccuracy of some kind
 
@@ -104,6 +104,6 @@ Closed primarily due to error or inaccuracy of some kind
 
 Outside scope of APG
 
-### wontfix
+### [Wontfix](https://github.com/w3c/aria-practices/labels/wontfix)
 
 Task force doesn't believe there is a need to make the requested change
