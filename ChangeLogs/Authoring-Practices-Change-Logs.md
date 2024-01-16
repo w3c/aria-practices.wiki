@@ -6,10 +6,10 @@ The GitHub issues mentioned in the commits are links when accessed from the comm
 
 ## APG Website Change Log
 
-[[APG Site Change Log]]
+[[APG Website Change Log]]
 
-On May 17 2022, a Redesigned APG was launched. The APG was transformed from a W3C Note published as a document within W3C Technical Resources
-on themoved from In May 20
+Note: Starting May 17, 2023, the ARIA Authoring Practices Guide (APG) was transformed from a versioned document into a section of the [Web Accessibility Initiative Website]().
+
 ## ARIA Authoring Practices 1.1 Change Logs
 
 * [[June 2017 public working draft change log|Change-Log-for-June-2017-Working-Draft]]
