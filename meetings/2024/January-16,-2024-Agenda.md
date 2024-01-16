@@ -12,7 +12,8 @@ Goals:
 1. Review/recognize accomplishments
 2. Learn how task force can function more effectively in 2024
 
-Overview of progress/accomplishments
+Overview of progress/accomplishments:
+1. [[APG Website Change Log]]
 
 ### Developing 2024 roadmap
 
