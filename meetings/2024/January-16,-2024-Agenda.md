@@ -18,7 +18,7 @@ Goals:
 1. Review/recognize accomplishments
 2. Learn how task force can function more effectively in 2024
 
-Overview of progress/accomplishments in the [[APG Website Change Log]]:
+Overview of progress/accomplishments in the [APG Website Change Log](https://github.com/w3c/aria-practices/wiki/APG-Website-Change-Log):
 1. UX changes to ratings slider, date pickers, and tabs
 1. Pattern change and screen reader UX changes for collapsed state of all the menu button examples.
 1. AT support tables for 8 examples
