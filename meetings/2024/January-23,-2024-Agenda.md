@@ -15,9 +15,11 @@ Candidates for  January publication:
 
 ### Bug triage process
 
-In last week's discussion of 2024 roadmap development, we discussed two potential inputs for prioritizing improvements to existing content:
-1. Traffic
-2. Bug severity
+[Define bug triage process · Issue #2906 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2906)
+
+### Bug severity labels
+
+Finish last week's discussion of bug severity prioritization.
 
 Let's resolve [issue 2901: Define APG bug severity framework](https://github.com/w3c/aria-practices/issues/2901).
 
