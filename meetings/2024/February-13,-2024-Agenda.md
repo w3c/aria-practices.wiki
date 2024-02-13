@@ -6,22 +6,18 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting: February 20
 
-### Updating skipto
+### Next publication
 
-There are multiple dependencies among PRs; let's talk through the plan.
-
-[Add support for \`data-skipto\` parameters by howard-e · Pull Request #292 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/292)
-
-### HTML search element guidance
-
-1. [Landmark Practice: Update search landmark guidance to include new HTML search element · Issue #2652 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2652)
-2. [Landmark Regions Practice: Update \`search\` landmark guidance to include new HTML \`search\` element by ramiy · Pull Request #2923 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2923)
+Completed site updates ready for publication:
+1. [Infrastructure: update skipto.js to version 5.2.1 by jongund · Pull Request #2807 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2807)
 
 ### Auto-updating of coverage and quality report
 
-[Infrastructure: CI and hook to check coverage file by nschonni · Pull Request #2122 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2122)
+Review new version of report page with Ari's addition of last updated date: [Preview of Coverage and Quality Reports | APG | WAI | W3C](https://deploy-preview-266--aria-practices.netlify.app/aria/apg/about/coverage-and-quality/)
 
-Should the rpoert page indicate when it was last updated? If so, where/how?
+Changes are in PR 2122: [Infrastructure: CI and hook to check coverage file by nschonni · Pull Request #2122 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2122)
+
+Any concerns with 2 failing checks?
 
 ### Sortable table bug
 
