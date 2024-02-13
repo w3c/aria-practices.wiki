@@ -19,7 +19,12 @@ Changes are in PR 2122: [Infrastructure: CI and hook to check coverage file by n
 
 Any concerns with 2 failing checks?
 
-### Triage more issues if time permits
+### Issue triage process
+
+1. Walk through and discuss proposal for [Issue Triage Process](https://github.com/w3c/aria-practices/wiki/Issue-Triage-Process).
+1. Discuss formation of issue triage team.
+
+### Triage more issues
 
 [New and unlabeled issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc)
 
