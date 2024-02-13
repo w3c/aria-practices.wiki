@@ -19,11 +19,6 @@ Changes are in PR 2122: [Infrastructure: CI and hook to check coverage file by n
 
 Any concerns with 2 failing checks?
 
-### Sortable table bug
-
-1. [Sortable table fails without at least one column that is not sorted · Issue #2904 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2904)
-2. [Fix th height collapse with all sortable headers by kentslaney · Pull Request #2910 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2910)
-
 ### Triage more issues if time permits
 
 [New and unlabeled issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc)
