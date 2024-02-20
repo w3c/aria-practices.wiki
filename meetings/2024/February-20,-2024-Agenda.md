@@ -14,7 +14,7 @@ Completed site updates ready for publication:
 
 ### Plan issue triage process kickoff
 
-1. Walk through and discuss proposal for [Issue Triage Process](https://github.com/w3c/aria-practices/wiki/Issue-Triage-Process).
+1. Review updates to [Issue Triage Process](https://github.com/w3c/aria-practices/wiki/Issue-Triage-Process).
 1. Discuss formation of issue triage team.
 
 ### Triage more issues
