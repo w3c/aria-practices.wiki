@@ -8,7 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Next publication
 
-Completed site updates ready for publication:
+Completed site updates ready for Feb 28 publication:
 1. [Infrastructure: update skipto.js to version 5.2.1 by jongund · Pull Request #2807](https://github.com/w3c/aria-practices/pull/2807)
 2. [Infrastructure: Automatically update coverage and quality report on merge by nschonni · Pull Request #2122](https://github.com/w3c/aria-practices/pull/2122)
 
@@ -16,6 +16,7 @@ Completed site updates ready for publication:
 
 1. Review updates to [Issue Triage Process](https://github.com/w3c/aria-practices/wiki/Issue-Triage-Process).
 1. Discuss formation of issue triage team.
+1. Communications channels?
 
 ### Fix to make combobox labels clickable
 
@@ -26,7 +27,7 @@ Start review process for: [added click event to combobox label to move focus by 
 * Discuss next steps to improve link checking
 * [Infrastructure: Fix failing link checker on GitHub README link by evmiguel · Pull Request #2931 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2931)
 
-### Triage more issues
+### Test triage intake process on real issues
 
 [New and unlabeled issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc)
 
