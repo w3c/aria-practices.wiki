@@ -11,7 +11,7 @@
     * [[Submitting Pull Requests|Submitting-Pull-Requests]]  
     * [[Git Remote Configuration|Git-Remote-Configuration]]  
     * [[APG Repository Infrastructure|APG-Infrastructure]]
-    *  Issue Triage Process[https://github.com/w3c/aria-practices/wiki/Issue-Triage-Process}
+    * [[Issue Triage Process|Issue-Triage-Process]]
 * [[Meetings|Meetings]]
    * [[Meeting Archive from 2017 to 2022|Meetings-Archive]] 
 * [[Management and Operations Documentation|Management-and-Operations-Documentation]]
