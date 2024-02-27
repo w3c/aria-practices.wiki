@@ -13,22 +13,16 @@ Publication today included:
 2. [Infrastructure: Automatically update coverage and quality report on merge by nschonni · Pull Request #2122](https://github.com/w3c/aria-practices/pull/2122)
 3. [Sortable Table Example: Improve CSS so it works when all columns are sortable by kentslaney · Pull Request #2910 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2910)
 
-### Plan issue triage process kickoff
+### Update on triage process definition
 
-1. Review updates to [Issue Triage Process](https://github.com/w3c/aria-practices/wiki/Issue-Triage-Process).
-1. Discuss formation of issue triage team.
-1. Communications channels?
+[Define issue triage process · Issue #2906 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2906)
 
 ### Fix to make combobox labels clickable
 
 Start review process for: [added click event to combobox label to move focus by jongund · Pull Request #2889 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2889)
 
-### Link checker
 
-* Discuss next steps to improve link checking
-* [Infrastructure: Fix failing link checker on GitHub README link by evmiguel · Pull Request #2931 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2931)
-
-### Test triage intake process on real issues
+### Triage new issues
 
 [New and unlabeled issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc)
 
