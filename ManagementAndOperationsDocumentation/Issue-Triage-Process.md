@@ -1,6 +1,10 @@
-## Overview of Triage Steps
+## Purpose and Overview of Process Steps
 
-The task force uses the following process to facilitate timely response to feedback and questions. This page documents how the task force will execute these steps:
+The APG task force issue triage process is intended to:
+1. Facilitate timely response to external feedback and questions.
+2. Provide consistent issue labeling that supports effective backlog management.
+
+This page documents how the task force will execute the following process steps:
 1. Intake: label as bug, inaccuracy, enhancement, or question and determine next step.
 1. Bug reproduction documentation: If issue is a bug, determine if reproducible and appropriate next step.
 1. Prioritization: Validate severity, assign priority, and identify resolution pathway.
@@ -17,12 +21,8 @@ The task force uses the following process to facilitate timely response to feedb
 
 Intake is done asynchronously by the triage team member currently covering intake. Ideally, it is complete within 7 days of issue creation.
 
-After this step in the process is complete, if the issue is a bug it will advance to the reproduction documentation step. Other issues are flagged as agenda ready so they can be prioritized.
+After this step in the process is complete, if the issue is a bug it will advance to the reproduction documentation step. Other issues are labeled as "Ready to Prioritize".
 
-1. Determine : Is issue in scope for this triage process? To be in scope the issue must:
-    1. Contain feedback or a question about APG content from someone outside the task force.
-    1. Out of scope: Issues raised by TF members to track TF work.
-    1. If not in scope, do not label and do not continue processing the issue. It will be handled via other means.
 1. Add the feedback label to identify the issue as input from outside the task force.
 1. Categorize the feedback by adding one or more of the following labels:
     1. Bug: Potential problem with the functionality or design of an example or the website itself.
