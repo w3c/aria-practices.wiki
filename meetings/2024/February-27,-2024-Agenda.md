@@ -11,6 +11,7 @@ Start at 11:00 -- 5 minutes.
 Publication today included:
 1. [Infrastructure: update skipto.js to version 5.2.1 by jongund · Pull Request #2807](https://github.com/w3c/aria-practices/pull/2807)
 2. [Infrastructure: Automatically update coverage and quality report on merge by nschonni · Pull Request #2122](https://github.com/w3c/aria-practices/pull/2122)
+3. [Sortable Table Example: Improve CSS so it works when all columns are sortable by kentslaney · Pull Request #2910 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2910)
 
 ### Plan issue triage process kickoff
 
