@@ -8,17 +8,14 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication status
 
-Target April 1 for next publication.
+* Current target is April 1 for next publication.
+* Discuss moving to April 8.
 
-### Fix to make combobox labels clickable
-
-* [added click event to combobox label to move focus by jongund · Pull Request #2889 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2889)
-* Close to ready for publication
-* Waiting on one more review
-
-### Should radio buttons activate with Enter?
-
-[Should radio buttons activate with Enter key when focused? · Issue #2954 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2954)
+Aim to include several PRs that are close to final:
+1. [Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore · Pull Request #2775 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2775)
+1. [added click event to combobox label to move focus by jongund · Pull Request #2889 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2889): Waiting on one more review
+1. [Radio Group Pattern and Examples: Remove Enter key as a way of checking a radio by jongund · Pull Request #2964 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2964)
+1. [Landmark Example Pages: Remove FAE and update link to ainspector by jongund · Pull Request #2965 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2965)
 
 ### Combobox select vs focus issues
 
@@ -31,6 +28,10 @@ One open question remaining in PR:
 
 Approach to keeping date correct on coverage report. Current proposal:
 [Infrastructure: Update \`examples.yml\` to update the coverage report's last updated date if needed by howard-e · Pull Request #2936 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2936)
+
+### Improving guidance for setting focus in multi-select listbox
+
+[Clarify behavior on initial focus vs. re-focus for Listbox Multi-select · Issue #2958 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2958)
 
 ### Other new issues if time permits
 
