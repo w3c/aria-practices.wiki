@@ -15,14 +15,23 @@ PRs that are close to final:
 1. [added click event to combobox label to move focus by jongund · Pull Request #2889 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2889): Waiting on one more review
 1. [Radio Group Pattern and Examples: Remove Enter key as a way of checking a radio by jongund · Pull Request #2964 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2964)
 1. [Landmark Example Pages: Remove FAE and update link to ainspector by jongund · Pull Request #2965 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2965)
+1. [Infrastructure: Update skipto.js to fix shortcut key bug for non-english keyboard layouts by jongund · Pull Request #2975 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2975)
 
 ### Infra updates
+
+Asign reviewers for:
+[Infrastructure: Update skipto.js to fix shortcut key bug for non-english keyboard layouts by jongund · Pull Request #2975 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2975)
 
 One open question remaining in PR:
 [Infrastructure: Fix syntax highlighting bug on examples by evmiguel · Pull Request #2939 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2939)
 
 Approach to keeping date correct on coverage report. Current proposal:
 [Infrastructure: Update \`examples.yml\` to update the coverage report's last updated date if needed by howard-e · Pull Request #2936 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2936)
+
+### Support for experimental content
+
+1. Issue: [Add styles and index support for experimental content · Issue #2836 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2836)
+1. PR: [[Do not merge] Add Experimental Content (Issue 2836) by alflennik · Pull Request #2977 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2977)
 
 ### Improving guidance for setting focus in multi-select listbox
 
