@@ -26,7 +26,7 @@ One open question remaining in PR:
 [Infrastructure: Fix syntax highlighting bug on examples by evmiguel · Pull Request #2939 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2939)
 
 Approach to keeping date correct on coverage report. Current proposal:
-[Infrastructure: Update \`examples.yml\` to update the coverage report's last updated date if needed by howard-e · Pull Request #2936 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2936)
+[Infrastructure: Update \`examples.yml\` to update the coverage report's last updated date if needed by howard-e · Pull Request #2976 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2976)
 
 ### Support for experimental content
 
