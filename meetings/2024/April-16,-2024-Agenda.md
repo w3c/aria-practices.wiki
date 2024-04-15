@@ -10,24 +10,35 @@ Start at 11:00 -- 5 minutes.
 
 * Last publication: [For publication / deploy on Tuesday April 9, 2024 by howard-e · Pull Request #314 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/314#issuecomment-2045197528)
 * Discuss next target publication date
-* Candidates: May 7 and May 14.
+* Candidate dates: May 7 and May 14.
+* [2024-05-14 APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/31)
 
+### SkipTo update
 
-1. [Infrastructure: Update skipto.js to fix shortcut key bug for non-english keyboard layouts by jongund · Pull Request #2975 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2975)
+[Infrastructure: Update skipto.js to fix shortcut key bug for non-english keyboard layouts by jongund · Pull Request #2975 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2975)
+
+### Feed example update
+
 [Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore · Pull Request #2775 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2775)
+
+### Improving guidance for setting focus in multi-select listbox
+
+[Clarify behavior on initial focus vs. re-focus for Listbox Multi-select · Issue #2958 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2958)
 
 ### Plans to Enhance High Contrast Support
 
-[Using media queries to set colors when high contrast settings are enabled · Issue #2864 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2864)
+1. [Issue 2864: Provide guidance and examples that promote using media queries to set colors when high contrast settings are enabled](https://github.com/w3c/aria-practices/issues/2864)
+1. [PR 2902: Coverage and Quality Report: add information about use of forced-colors media query in examples by jongund](https://github.com/w3c/aria-practices/pull/2902)
+1. [PR 2991: Add Practice Page for Supporting High Contrast by mcking65](https://github.com/w3c/aria-practices/pull/2991)
+
+### Adding a Live regions practice page
+
+[Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989)
 
 ### Support for experimental content
 
 1. Issue: [Add styles and index support for experimental content · Issue #2836 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2836)
 1. PR: [[Do not merge] Add Experimental Content (Issue 2836) by alflennik · Pull Request #2977 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2977)
-
-### Improving guidance for setting focus in multi-select listbox
-
-[Clarify behavior on initial focus vs. re-focus for Listbox Multi-select · Issue #2958 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2958)
 
 ### Other new issues if time permits
 
