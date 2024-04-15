@@ -16,11 +16,9 @@ Start at 11:00 -- 5 minutes.
 1. [Infrastructure: Update skipto.js to fix shortcut key bug for non-english keyboard layouts by jongund · Pull Request #2975 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2975)
 [Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore · Pull Request #2775 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2775)
 
-### Infra updates
+### Plans to Enhance High Contrast Support
 
-Asign reviewers for:
-[Infrastructure: Update skipto.js to fix shortcut key bug for non-english keyboard layouts by jongund · Pull Request #2975 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2975)
-
+[Using media queries to set colors when high contrast settings are enabled · Issue #2864 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2864)
 
 ### Support for experimental content
 
