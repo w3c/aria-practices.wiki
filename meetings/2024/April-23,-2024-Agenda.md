@@ -5,6 +5,14 @@
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting:  April 30
+### Publication status
+
+* Finalize next publication date: Candidate dates are May 7 and May 14.
+* [2024-05-14 APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/31)
+
+### Feed example update
+
+[Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore · Pull Request #2775 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2775)
 
 ### Plans to Enhance High Contrast Support
 
