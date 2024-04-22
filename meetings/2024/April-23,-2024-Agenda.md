@@ -5,6 +5,7 @@
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting:  April 30
+
 ### Publication status
 
 * Finalize next publication date: Candidate dates are May 7 and May 14.
@@ -22,7 +23,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Adding a Live regions practice page
 
-[Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989)
+Need new owners for this PR: [Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989)
 
 ### Support for experimental content
 
