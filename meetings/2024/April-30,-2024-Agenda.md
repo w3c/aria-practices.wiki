@@ -15,9 +15,15 @@ Start at 11:00 -- 5 minutes.
 
 [Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore · Pull Request #2775 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2775)
 
+### Update to AT Support tables
+
+1. Preview of PR with redesigned tables will be added before the meeting
+1. Preview of new page explaining support tables [About | APG | WAI | W3C](https://deploy-preview-318--aria-practices.netlify.app/aria/apg/about/)
+
 ### Adding a Live regions practice page
 
-[Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989)
+1. [Preview draft of live regions practice](https://deploy-preview-313--aria-practices.netlify.app/aria/apg/practices/live-regions/)
+1. [PR 2989: Practices: Add Live Regions Page by mcking65](https://github.com/w3c/aria-practices/pull/2989)
 
 ### Support for experimental content
 
