@@ -17,8 +17,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Update to AT Support tables
 
-1. Preview of PR with redesigned tables will be added before the meeting
-1. Preview of new page explaining support tables [About | APG | WAI | W3C](https://deploy-preview-318--aria-practices.netlify.app/aria/apg/about/)
+1. [Preview of new support table for Radio Group Example Using aria-activedescendant | APG | WAI | W3C](https://deploy-preview-317--aria-practices.netlify.app/aria/apg/patterns/radio/examples/radio-activedescendant/)
+1. [Preview of new page explaining support tables About | APG | WAI | W3C](https://deploy-preview-318--aria-practices.netlify.app/aria/apg/about/)
 
 ### Adding a Live regions practice page
 
