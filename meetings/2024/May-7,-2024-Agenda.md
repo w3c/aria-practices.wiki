@@ -6,6 +6,10 @@ Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Next meeting:  May 21
 
+### Thank you Andrea
+
+Andrea Cardona has accepted a new position outside IBM. She says good bye. We say Thank you ... and please come back if you can!
+
 ### Publication status
 
 * Nnext publication date: Week of May 13 whenever Shawn is available.
