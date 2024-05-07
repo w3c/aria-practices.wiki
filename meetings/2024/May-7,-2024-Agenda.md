@@ -4,6 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
+* No meeting May 14
 * Next meeting:  May 21
 
 ### Thank you Andrea
