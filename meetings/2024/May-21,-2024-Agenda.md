@@ -5,28 +5,31 @@
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
 * Want to meet May 28? Matt is out.
-* Meet June 4
+* Next meeting date after that would be June 4
 
-### Publication status
+### Publication planning
 
 * Nnext publication date: May 23 (post poned from May 7)
 * [2024-057 APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/31)
 
-### Feed example update
-
-Resolve build problem for [Feed Example: Move display of example from separate page into standard APG example page by ariellalgilmore · Pull Request #2775 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2775)
-
 ### Update to AT Support tables
 
-Review implementation of feedback on ...
-1. [Preview of new support table for Radio Group Example Using aria-activedescendant | APG | WAI | W3C](https://deploy-preview-317--aria-practices.netlify.app/aria/apg/patterns/radio/examples/radio-activedescendant/)
+1. [Review Assistive Technology Support Tables | APG | WAI | W3C](https://deploy-preview-318--aria-practices.netlify.app/aria/apg/about/at-support-tables/)
+1. Assign reviewers to [Pull Request #3000 - About: Add page to about section that explains the AT support tables](https://github.com/w3c/aria-practices/pull/3000)
+1. [Previously approved - Preview of new support table for Radio Group Example Using aria-activedescendant | APG | WAI | W3C](https://deploy-preview-317--aria-practices.netlify.app/aria/apg/patterns/radio/examples/radio-activedescendant/)
 
-### Support for experimental content
+### Quality report tracking of force-colors
 
-Discuss how to merge support without the content so that a new content PR would build automatically.
+* [Update/coverage to add forced-colors media query and currentcolor value to coverage report by jongund · Pull Request #3024 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3024)
+* [Removed forced-color-adjust: auto from examples · Issue #3023 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3023)
 
-* [Add support for experimental content by alflennik · Pull Request #310 · w3c/wai-aria-practices](https://github.com/w3c/wai-aria-practices/pull/310)
-* [Add Experimental Example of \`aria-actions\` and Special Treatment of Examples Marked 'Experimental' by alflennik · Pull Request #2977 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2977)
+### Select-only combobox enter key behavior
+
+[Select-only combobox Enter interaction diverges from native select · Issue #2998 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2998)
+
+### Mouse behavior differences between Select-only and editable combobox
+
+[[Combobox] Align the selection by mouse blur behaviour · Issue #2966 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2966)
 
 ### Other new issues if time permits
 
