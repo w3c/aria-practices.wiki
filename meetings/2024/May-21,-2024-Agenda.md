@@ -9,7 +9,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* Nnext publication date: May 23 (post poned from May 7)
+* Next publication date: May 23 (post poned from May 7)
 * [2024-057 APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/31)
 
 ### Update to AT Support tables
