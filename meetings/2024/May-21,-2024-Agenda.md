@@ -15,6 +15,7 @@ Start at 11:00 -- 5 minutes.
 ### Update to AT Support tables
 
 1. [Review Assistive Technology Support Tables | APG | WAI | W3C](https://deploy-preview-318--aria-practices.netlify.app/aria/apg/about/at-support-tables/)
+1. [Review Radio Group Example Using aria-activedescendant | APG | WAI | W3C](https://deploy-preview-318--aria-practices.netlify.app/aria/apg/patterns/radio/examples/radio-activedescendant/#assistivetechnologysupport)
 1. Assign reviewers to [Pull Request #3000 - About: Add page to about section that explains the AT support tables](https://github.com/w3c/aria-practices/pull/3000)
 1. [Previously approved - Preview of new support table for Radio Group Example Using aria-activedescendant | APG | WAI | W3C](https://deploy-preview-317--aria-practices.netlify.app/aria/apg/patterns/radio/examples/radio-activedescendant/)
 
