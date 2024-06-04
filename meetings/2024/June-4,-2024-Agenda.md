@@ -28,7 +28,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Mouse behavior differences between Select-only and editable combobox
 
-[Combobox] Align the selection by mouse blur behaviour · Issue #2966 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2966)
+[Combobox Align the selection by mouse blur behaviour · Issue #2966 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2966)
 
 ### Select-only combobox enter key behavior
 
