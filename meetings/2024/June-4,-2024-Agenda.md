@@ -13,7 +13,18 @@ Start at 11:00 -- 5 minutes.
 
 ### Quality report tracking of force-colors
 
-* [Update/coverage to add forced-colors media query and currentcolor value to coverage report by jongund · Pull Request #3024 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3024)
+* [PR 3024 - Update/coverage to add forced-colors media query and currentcolor value to coverage report by jongund](https://github.com/w3c/aria-practices/pull/3024)
+* [Preview of Supporting High Contrast Settings | APG | WAI | W3C](https://deploy-preview-315--aria-practices.netlify.app/aria/apg/practices/high-contrast/)
+
+### New high contrast practice page
+
+* [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
+* [Preview of Supporting High Contrast Settings | APG | WAI | W3C](https://deploy-preview-315--aria-practices.netlify.app/aria/apg/practices/high-contrast/)
+
+### Change high contrast system color in ratings slider
+
+* [ PR 3025 - updated forced-colors media query for rating slider by jongund](https://github.com/w3c/aria-practices/pull/3025)
+* [Preview of Rating Slider Example | APG | WAI | W3C](https://deploy-preview-325--aria-practices.netlify.app/aria/apg/patterns/slider/examples/slider-rating/)
 
 ### Select-only combobox enter key behavior
 
