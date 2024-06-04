@@ -26,13 +26,17 @@ Start at 11:00 -- 5 minutes.
 * [ PR 3025 - updated forced-colors media query for rating slider by jongund](https://github.com/w3c/aria-practices/pull/3025)
 * [Preview of Rating Slider Example | APG | WAI | W3C](https://deploy-preview-325--aria-practices.netlify.app/aria/apg/patterns/slider/examples/slider-rating/)
 
+### Mouse behavior differences between Select-only and editable combobox
+
+[Combobox] Align the selection by mouse blur behaviour · Issue #2966 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2966)
+
 ### Select-only combobox enter key behavior
 
 [Select-only combobox Enter interaction diverges from native select · Issue #2998 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2998)
 
-### Mouse behavior differences between Select-only and editable combobox
+### HTML source formatting on combobox example page
 
-[Combobox] Align the selection by mouse blur behaviour · Issue #2966 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2966)
+[Filtering is broken for formatted combobox example · Issue #3027 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3027)
 
 ### Other new issues if time permits
 
