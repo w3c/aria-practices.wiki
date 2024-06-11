@@ -9,17 +9,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-Next publication target: June 25: [2024-06-25 APG publication pull requests for June 25, 2024 Milestone](https://github.com/w3c/aria-practices/milestone/32#js-repo-pjax-container)
-
-### Quality report tracking of force-colors
-
-* [PR 3024 - Update/coverage to add forced-colors media query and currentcolor value to coverage report by jongund](https://github.com/w3c/aria-practices/pull/3024)
-* [Preview of Supporting High Contrast Settings | APG | WAI | W3C](https://deploy-preview-315--aria-practices.netlify.app/aria/apg/practices/high-contrast/)
-
-### New high contrast practice page
-
-* [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
-* [Preview of Supporting High Contrast Settings | APG | WAI | W3C](https://deploy-preview-315--aria-practices.netlify.app/aria/apg/practices/high-contrast/)
+* Next publication target: [2024-06-25 APG publication pull requests for June 25, 2024 Milestone](https://github.com/w3c/aria-practices/milestone/32#js-repo-pjax-container)
+* Review pending: [PR 3024 - Update/coverage to add forced-colors media query and currentcolor value to coverage report by jongund](https://github.com/w3c/aria-practices/pull/3024)
 
 ### Change high contrast system color in ratings slider
 
@@ -37,6 +28,11 @@ Next publication target: June 25: [2024-06-25 APG publication pull requests for 
 ### HTML source formatting on combobox example page
 
 [Filtering is broken for formatted combobox example · Issue #3027 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3027)
+
+### New high contrast practice page
+
+* [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
+* [Preview of Supporting High Contrast Settings | APG | WAI | W3C](https://deploy-preview-315--aria-practices.netlify.app/aria/apg/practices/high-contrast/)
 
 ### Other new issues if time permits
 
