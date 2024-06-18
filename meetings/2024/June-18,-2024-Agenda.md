@@ -4,7 +4,7 @@
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: June 18
+* Next meeting: June 25
 * No meeting July 9
 
 ### Publication planning
