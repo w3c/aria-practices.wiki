@@ -10,12 +10,13 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * Next publication target: [2024-06-25 APG publication pull requests for June 25, 2024 Milestone](https://github.com/w3c/aria-practices/milestone/32#js-repo-pjax-container)
-* Review pending: [PR 3024 - Update/coverage to add forced-colors media query and currentcolor value to coverage report by jongund](https://github.com/w3c/aria-practices/pull/3024)
-* Review pending: [ PR 3025 - updated forced-colors media query for rating slider by jongund](https://github.com/w3c/aria-practices/pull/3025)
+* Pending Jon's response to Howard's review: [PR 3024 - Coverage and Quality Report: Add reporting on use of forced-colors media query and currentcolor value by jongund](https://github.com/w3c/aria-practices/pull/3024)
+* Review pending: [ PR 3025 - Ratings Slider: Use buttontext instead of linktext system color in high contrast mode by jongund](https://github.com/w3c/aria-practices/pull/3025)
 
 ### HTML source formatting on combobox example page
 
-[Filtering is broken for formatted combobox example · Issue #3027 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3027)
+* [Issue 3027: Filtering is broken for formatted combobox example](https://github.com/w3c/aria-practices/issues/3027)
+* [PR 3041: Fix filtering error when copying white space from combobox autocomplete by ariellalgilmore](https://github.com/w3c/aria-practices/pull/3041/files)
 
 ### New high contrast practice page
 
