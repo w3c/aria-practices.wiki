@@ -32,6 +32,10 @@ Related to [PR 2991 - Add Practice Page for Supporting High Contrast](https://gi
 
 ### New skipto highlighting feature
 
+* Scrolls item with focus into view
+* Highlights item with border
+* Improved support for touch devices 
+
 [SkipTo.js for Bypass Blocks | SkipTo.js for WCAG 4.2.1 Bypass Blocks](https://skipto-landmarks-headings.github.io/page-script-5/)
 
 ### Code guide proposals
