@@ -11,14 +11,9 @@ Start at 11:00 -- 5 minutes.
 * [Milestone - 2024-08-06 APG publication pull requests for August 6, 2024](https://github.com/w3c/aria-practices/milestone/32)
 * In progress, please provide input: * [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
 
-### Guidance for other high contrast media queries
+### Sortable table change request
 
-Related to [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991), Jon wrote:
-
->There are three main ways for users to adjust the colors of rendered content, with two of the ways detectable by the author.
->Our patterns only demonstrate the use of the "forced-colors” media query which right now is only implemented on the browsers for the Windows 10/11 operating systems.
->We don't have any examples using the “prefers-contrast" or “prefers-color-theme” CSS media selectors.
->Let's discuss guidance for “prefers-contrast” and “prefers-color-theme”.
+[Comma on Sortable Table Example · Issue #3066 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3066)
 
 ### New skipto highlighting feature
 
@@ -31,6 +26,10 @@ Related to [PR 2991 - Add Practice Page for Supporting High Contrast](https://gi
 ### Code guide proposals
 
 [Proposed Code Guide Changes · Issue #3060 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3060)
+
+### Combobox arrow key behaviors
+
+[Discrepancy with Combobox pattern arrow key interaction guidelines · Issue #3061 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3061)
 
 ### More issue triage if time permits
 
