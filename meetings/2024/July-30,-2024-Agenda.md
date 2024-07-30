@@ -8,7 +8,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* [Milestone - 2024-08-06 APG publication pull requests for August 6, 2024](https://github.com/w3c/aria-practices/milestone/32)
+* [Milestone - 2024-08-06 APG publication pull requests for August 6, 2024](https://github.com/w3c/aria-practices/milestone/32?closed=1)
 * In progress, please provide input: * [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
 
 ### Sortable table change request
