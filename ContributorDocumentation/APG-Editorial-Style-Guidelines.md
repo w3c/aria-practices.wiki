@@ -44,8 +44,8 @@ When making a list of key behaviors in a design pattern:
 
 ## Experimental examples
 
-The APG site build process provides special treatment for example pages that include a draft ARIA feature that is still a work in progress.
-These pages provide the accessibility community with an example it can use to develop support for the new feature while clearly indicating the content is intended to be used only for that purpose.
+The APG site build process provides special treatment for example pages that document an ARIA feature that is not yet included in a W3C Recommendation (final standard), i.e., the feature is still a work in progress.
+APG pages with experimental content provide the accessibility community with an example it can use to develop support for the new feature while clearly indicating the content is intended to be used only for that purpose.
 
 The design goals of the APG support for experimental content are:
 1. Typical users will:
