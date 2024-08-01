@@ -44,3 +44,33 @@ When making a list of key behaviors in a design pattern:
 
 ## Experimental examples
 
+The APG site build process provides special treatment for example pages that include a draft ARIA feature that is still a work in progress.
+These pages provide the accessibility community with an example it can use to develop support for the new feature while clearly indicating the content is intended to be used only for that purpose.
+
+The design goals of the APG support for experimental content are:
+1. Typical users will:
+    * not unintentionally discover experimental content.
+    * Not mistake experimental content for normal content
+2. Anyone who needs to locate experimental content will be able to do so.
+
+To achieve these goals, the treatment includes the following features:
+1. Providing a different example usage warning that is open instead of closed by default under "Read This First".
+2. Including the word "Experimental" in the page title and the first 3 headings.
+3. Excluding the experimental content from the normal index tables and instead listing it separately at the bottom of the index page in a separate section.
+4. Not providing links to experimental example pages from pattern pages or normal example pages.
+
+Editorial requirements when adding anexperimental example page include:
+1. Add the attribute `data-content-phase="experimental"` to the main element.
+2. Use the word "Experimental" in the page title tag and H1 element.
+3. Change the heading "About This Example" to "About This Experimental Example".
+4. In the about this example section, lead with the objectives of the experimental content and estimated high-level timeline for maturity of the feature, if successful.
+5. Change the "Example" heading to "Experimental Example".
+6. Ensure that other pages that are not also experimental do not link to the experimental page.
+
+Editorial requirements when changing an experimental example page into a non-experimental page:
+1. Remove the attribute `data-content-phase="experimental"` to the main element.
+2. Remove the word "Experimental" from the page title tag and H1 element.
+3. Change the heading "About This Experimental Example" to "About This Example".
+4. In the about this example section, revise the content to remove language describing the example or its features as experimental.
+5. Change the heading "Experimental Example" to "Example".
+6. Add links to the page from the related pattern and similar examples.
