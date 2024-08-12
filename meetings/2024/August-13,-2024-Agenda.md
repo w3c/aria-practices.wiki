@@ -9,16 +9,26 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * [2024-09-10 Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/34#js-repo-pjax-container)
-* Minor change pending: [Sortable Table Example: Separate off-screen portion of caption with parenthesis instead of comma by ariellalgilmore · Pull Request #3072 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3072)
 * In progress, please provide input: * [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
 
-### Code guide updates
+### Fix for kbd elements
 
-[Proposed Code Guide Changes · Issue #3060 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3060)
+* Need content review of: [All Pages: Use multiple kbd elements for commands with multiple keys by mcking65 · Pull Request #3093 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3093)
+* The changes are simple; just need checking to make sure the search/replace didn't produce any unexpected and undesirable results.
 
-### Design keyboard interface for tabs with action buttons
+### Updating the code guide
 
-[Develop tabs example with actions on each tab using aria-actions property · Issue #3070 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3070)
+Open questions about approach in [this comment on PR 3092](https://github.com/w3c/aria-practices/pull/3092#issuecomment-2282339965)
+
+### Sortable table caption
+
+* JAWS and NVDA do not show a space before the '(' even though one is there ... WHY?? How is it getting trimmed?
+* [Sortable Table Example: Separate off-screen portion of caption with parenthesis instead of comma by ariellalgilmore · Pull Request #3072 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3072)
+
+### Tabs with action buttons
+
+* [Issue 3070: Develop tabs example with actions on each tab using aria-actions property](https://github.com/w3c/aria-practices/issues/3070)
+* [PR 3071: Add experimental example of tabs with action buttons to demonstrate aria-actions](https://github.com/w3c/aria-practices/pull/3071)
 
 ### More issue triage if time permits
 
