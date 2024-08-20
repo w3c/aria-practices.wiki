@@ -27,8 +27,12 @@ Open questions about approach in [this comment on PR 3092](https://github.com/w3
 
 ### Tabs with action buttons
 
-* [Issue 3070: Develop tabs example with actions on each tab using aria-actions property](https://github.com/w3c/aria-practices/issues/3070)
 * [PR 3071: Add experimental example of tabs with action buttons to demonstrate aria-actions](https://github.com/w3c/aria-practices/pull/3071)
+* [Issue 3070: Develop tabs example with actions on each tab using aria-actions property](https://github.com/w3c/aria-practices/issues/3070)
+
+### Combobox change event question
+
+[Combobox does not fire an "on change" · Issue #3095 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3095)
 
 ### More issue triage if time permits
 
