@@ -1,10 +1,10 @@
-## Agenda for August 13, 2024
+## Agenda for August 20, 2024
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 * Any requests for change to agenda?
-* Next meeting: August 20
+* Next meeting: August 27
 
 ### Publication planning
 
@@ -36,6 +36,6 @@ Open questions about approach in [this comment on PR 3092](https://github.com/w3
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2024/08/13-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2024/08/20-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
