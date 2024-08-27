@@ -15,14 +15,24 @@ Start at 11:00 -- 5 minutes.
 
 [MDN & APG Integration · Issue #3098 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3098)
 
+### Simple JSDoc PR for modal dialog
+
+Need reviewer for
+[Correct JSDoc warning in Dialog Modal example by nschonni · Pull Request #3083 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3083)
+
 ### Tabs with action buttons
 
 * [PR 3071: Add experimental example of tabs with action buttons to demonstrate aria-actions](https://github.com/w3c/aria-practices/pull/3071)
 * [Issue 3070: Develop tabs example with actions on each tab using aria-actions property](https://github.com/w3c/aria-practices/issues/3070)
 
-### More issue triage if time permits
+### Live regions practice
 
-[New and unlabeled issues](https://github.com/w3c/aria-practices/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2021-08-15+no%3Alabel++sort%3Aupdated-desc)
+Looking for help with
+[Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989/files)
+
+### ARIA 1.3
+
+[ARIA 1.3 Additions Milestone](https://github.com/w3c/aria-practices/milestone/14)
 
 ## Meeting Resources
 
