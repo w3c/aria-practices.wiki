@@ -20,8 +20,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Live regions practice
 
-Looking for help with
-[Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989/files)
+* Looking for people to contribute to a section on live regions.
+* [Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989/files)
 
 ### ARIA 1.3
 
