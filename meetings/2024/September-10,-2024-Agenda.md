@@ -28,6 +28,14 @@ Start at 11:00 -- 5 minutes.
 
 [ARIA 1.3 Additions Milestone](https://github.com/w3c/aria-practices/milestone/14)
 
+### MDN Proposal - next steps
+
+[MDN & APG Integration · Issue #3098 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3098)
+
+### Feedback on Tooltip Pattern Language
+
+[Tooltip Pattern: Note 2 does not align with WCAG 1.4.13 · Issue #3109 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3109)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2024/09/10-aria-apg-minutes.html)
