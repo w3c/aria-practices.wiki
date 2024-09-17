@@ -12,7 +12,7 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * Complete! * [2024-09-10 Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/34#js-repo-pjax-container)
-* Placeholder milestone for an October publication
+* Set next target. Propose [2024-10-29 October APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/35)
 * In progress, please provide input: * [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
 
 ### Live regions practice
@@ -29,6 +29,9 @@ Start at 11:00 -- 5 minutes.
 
 [MDN & APG Integration · Issue #3098 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3098)
 
+### Where did our pattern-based GitHub projects go?
+
+[Missing Related Issues links for examples throws \`npm run link-checker\` error · Issue #3113 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3113)
 
 ## Meeting Resources
 
