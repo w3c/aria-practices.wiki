@@ -2,6 +2,7 @@
 
 ### September 2024 Meetings
 
+* [[September 17, 2024 Agenda]]
 * [[September 10, 2024 Agenda]]
 * [[September 3, 2024 Agenda]]
 
