@@ -29,7 +29,7 @@ We use the node module [lint-staged](https://www.npmjs.com/package/lint-staged) 
 # Github Apps
 
 ## Dependabot
-The dependabot app is enabled on this repository to update npm dependencies. When a new version of a dependency is published on npm, dependabot opens a PR to update the version in the package.json. This app is configured in `.github/dependabot.yml`
+The dependabot app is enabled on this repository to update npm dependencies. When a new version of a dependency is published on npm, dependabot opens a PR to update the version in the package.json. This app is configured in `.github/dependabot.yml`. Read more about [auditing those changes here](https://github.com/w3c/aria-practices/wiki/Auditing-and-merging-dependabot-Pull-Requests).
 
 ## Github Checks
 Our continious integration is handled by [Github Checks](https://docs.github.com/en/free-pro-team@latest/rest/reference/checks). These are configured in the `.github/workflows` directory.
