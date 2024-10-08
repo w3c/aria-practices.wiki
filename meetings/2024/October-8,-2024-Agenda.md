@@ -16,7 +16,14 @@ Start at 11:00 -- 5 minutes.
 
 Celebration!
 
-[Missing Related Issues links for examples throws \`npm run link-checker\` error · Issue #3113 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3113)
+* Thanks to Howard and Github support! The sunset classic projects that organized all related issues by pattern are recovered.
+* [Links to Related Issues on example pages broken after sunset of classic GitHub projects · Issue #3113 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3113)
+* Next step:  [Update GitHub Project links to migrated v2 url by howard-e · Pull Request #3123 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3123)
+
+### Tooltip pattern revision to clarify mouse out behavior
+
+* [PR 3140: Tooltip Pattern: Clarify mouseout dismissal behavior by adampage](https://github.com/w3c/aria-practices/pull/3140)
+* [Preview revised pattern](https://deploy-preview-363--aria-practices.netlify.app/aria/apg/patterns/tooltip/#keyboardinteraction)
 
 ### Live regions practice
 
