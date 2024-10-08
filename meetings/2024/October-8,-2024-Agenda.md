@@ -28,14 +28,22 @@ Celebration!
 ### Live regions practice
 
 * Thank you to Jon! He fixed code errors and preview is now working.
+* [Preview Notifying Users with Live Regions (Automatic Screen Reader Announcements) | APG | WAI | W3C](https://deploy-preview-313--aria-practices.netlify.app/aria/apg/practices/live-regions/)
 * Looking for someone to champion completion of this section.
-* A significant amount of content was previously drafted by Simon Pieters and is in the following refactored PR:
 * [Practices: Add Live Regions Page by mcking65 · Pull Request #2989 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2989/files)
 
 ### ARIA 1.3
 
 * Looking for people to take on these issues.
 * [ARIA 1.3 Additions Milestone](https://github.com/w3c/aria-practices/milestone/14)
+
+### Potential WCAG failure in multi-thumb slider
+
+[Horizontal Multi-Thumb Slider Example is failing SC 2.5.7 · Issue #3118 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3118)
+
+### Data grid keyboard interaction design
+
+[Data Grids: keyboard navigation of focusable headers when there are a large number of rows · Issue #3117 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3117)
 
 ## Meeting Resources
 
