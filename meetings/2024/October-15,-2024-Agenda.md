@@ -10,10 +10,26 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * [2024-10-29 October APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/35)
-* In progress, please provide input: * [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
-* [PR 3140: Tooltip Pattern: Clarify mouseout dismissal behavior by adampage](https://github.com/w3c/aria-practices/pull/3140)
-* [Preview revised pattern](https://deploy-preview-363--aria-practices.netlify.app/aria/apg/patterns/tooltip/#keyboardinteraction)
 
+### Skipto Update
+
+[updated SkipTo.js version to a version that supports scrolling by jongund · Pull Request #3141 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3141)
+
+### High Contrast guidance update
+
+[PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
+
+### Fix for listbox bug
+
+[Fix scrollable listbox not focusing first item by wagnermaciel · Pull Request #3139 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3139)
+
+### Feed keyboard interaction issue
+
+[Keyboard mappings on feed example "restaurant" · Issue #3144 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3144)
+
+### Tabs example feedback
+
+[Tabs with Manual Activation Example: example tab content seems to be a very unsual use-case... · Issue #3142 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3142)
 
 ## Meeting Resources
 
