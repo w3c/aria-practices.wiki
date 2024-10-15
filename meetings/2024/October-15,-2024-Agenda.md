@@ -11,6 +11,12 @@ Start at 11:00 -- 5 minutes.
 
 * [2024-10-29 October APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/35)
 
+### Feedback sent to mailing list
+
+We have received feedback on the public mailing list.
+We don't have a process for handling.
+Let's fix this.
+
 ### Skipto Update
 
 [updated SkipTo.js version to a version that supports scrolling by jongund · Pull Request #3141 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3141)
