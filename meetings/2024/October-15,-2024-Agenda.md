@@ -1,4 +1,4 @@
-## Agenda for October 8, 2024
+## Agenda for October 15, 2024
 
 ### Setup and Review Agenda
 
