@@ -11,23 +11,25 @@ Start at 11:00 -- 5 minutes.
 
 * [2024-10-29 October APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/35)
 
-### Feedback sent to mailing list
+### New Skipto Scroll Preview Options
 
-We have received feedback on the public mailing list.
-We don't have a process for handling.
-Let's fix this.
+Jon has added two new options to SkipTo -- smooth scrolling and instant scrolling. We need to decide:
+* Use neither of the two new options
+* Use smooth Scrolling
+* Use instant scrolling
 
-### Skipto Update
-
-[updated SkipTo.js version to a version that supports scrolling by jongund · Pull Request #3141 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3141)
+Previews:
+* [Smooth scrolling preview of ARIA Authoring Practices Guide | APG | WAI | W3C](https://deploy-preview-366--aria-practices.netlify.app/aria/apg/)
+* [Instant scrolling preview of ARIA Authoring Practices Guide | APG | WAI | W3C](https://deploy-preview-364--aria-practices.netlify.app/aria/apg/)
 
 ### High Contrast guidance update
 
 [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
 
-### Fix for listbox bug
+### 1.4.3 Contrast Failure in Feed Example
 
-[Fix scrollable listbox not focusing first item by wagnermaciel · Pull Request #3139 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3139)
+* Validate and label: [Issue 3149: Infinite Scrolling Feed Example Iframe - Background color is specified but foreground color is not](https://github.com/w3c/aria-practices/issues/3149)
+* Assign reviewers: [PR 3150: Added a fallback foreground color to the Infinite Scrolling Feed Example iframe to resolve the 1.4.3 contrast failure by giacomo-petri](https://github.com/w3c/aria-practices/pull/3150)
 
 ### Feed keyboard interaction issue
 
@@ -35,7 +37,7 @@ Let's fix this.
 
 ### Tabs example feedback
 
-[Tabs with Manual Activation Example: example tab content seems to be a very unsual use-case... · Issue #3142 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3142)
+[Tabs with Manual Activation Example: example tab content seems to be a very unusual use-case... · Issue #3142 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3142)
 
 ## Meeting Resources
 
