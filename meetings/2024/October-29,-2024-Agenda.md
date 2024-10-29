@@ -13,7 +13,7 @@ Start at 11:00 -- 5 minutes.
 * Discuss QA of release
 * Next publication date?
 
-### PR for scrollable listbox fix
+### PR 3139 - Scrollable Listbox Fix
 
 Assign reviewers:
 * [Fix scrollable listbox not focusing first item by wagnermaciel · Pull Request #3139 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3139)
