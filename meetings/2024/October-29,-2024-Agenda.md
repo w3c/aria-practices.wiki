@@ -13,9 +13,15 @@ Start at 11:00 -- 5 minutes.
 * Discuss QA of release
 * Next publication date?
 
+### PR for scrollable listbox fix
+
+Assign reviewers:
+* [Fix scrollable listbox not focusing first item by wagnermaciel · Pull Request #3139 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3139)
+* [Preview Scrollable Listbox Example | APG | WAI | W3C](https://deploy-preview-362--aria-practices.netlify.app/aria/apg/patterns/listbox/examples/listbox-scrollable/)
+
 ### New Skipto Scroll Preview Options
 
-* Review feedback from last week with Jon.
+* Review [feedback from last week](https://github.com/w3c/aria-practices/pull/3147#issuecomment-2429994345) with Jon.
 * Identify next step.
 
 Previews:
@@ -26,13 +32,21 @@ Previews:
 
 [PR 2991 - Add Practice Page for Supporting High Contrast](https://github.com/w3c/aria-practices/pull/2991)
 
-### Feed keyboard interaction issue
+### Issue 3142 - Tabs example feedback
+
+[Tabs with Manual Activation Example: example tab content seems to be a very unusual use-case... · Issue #3142 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3142)
+
+### Issue 3144 - Feed keyboard interaction issue
 
 [Keyboard mappings on feed example "restaurant" · Issue #3144 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3144)
 
-### Tabs example feedback
+### Issue 3155 - Potential combobox bug
 
-[Tabs with Manual Activation Example: example tab content seems to be a very unusual use-case... · Issue #3142 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3142)
+[Combo select only example - Edge case 'Backspace' handled wrong · Issue #3155 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3155)
+
+### Issue 3159 - Tooltip placement
+
+[Tooltip placement · Issue #3159 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3159)
 
 ## Meeting Resources
 
