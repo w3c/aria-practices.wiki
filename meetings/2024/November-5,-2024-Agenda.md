@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* Next publication date?
+* [2024-12-12 December APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/36)
 
 ### Issue 3142 - Tabs example feedback
 
