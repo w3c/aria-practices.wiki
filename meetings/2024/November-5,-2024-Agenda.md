@@ -12,6 +12,10 @@ Start at 11:00 -- 5 minutes.
 
 * [2024-12-12 December APG Publication Pull Requests Milestone](https://github.com/w3c/aria-practices/milestone/36)
 
+### PR 2991 - Add High Contrast Practice
+
+[Add Practice Page for Supporting High Contrast by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
+
 ### Issue 3142 - Tabs example feedback
 
 [Tabs with Manual Activation Example: example tab content seems to be a very unusual use-case... · Issue #3142 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3142)
