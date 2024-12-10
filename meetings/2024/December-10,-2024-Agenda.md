@@ -15,6 +15,8 @@ Start at 11:00 -- 5 minutes.
 
 [Add Practice Page for Supporting High Contrast by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
+### Announcement of the APG publication release
+
 ### Issue 3145 - Mailing list question about disclosures and pattern choice
 
 [Disclosure (Show/Hide) Pattern - Feedback from APG list · Issue #3145 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3145)
