@@ -20,9 +20,20 @@ Start at 11:00 -- 5 minutes.
 
 [Add Practice Page for Supporting High Contrast by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
+### PR 3214 - Multi-thumb slider fix
+
+[fix(slider-multithumb): focus glitch by ariellalgilmore · Pull Request #3214 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3214)
+
+### Issue 3215 - Expandable region example
+
+[Consider adding an expandable "region" · Issue #3215 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3215)
+
+### PR 3216 - Landmark pattern changes
+
+[updated landmark design pattern by jongund · Pull Request #3216 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3216)
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/01/14-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/01/28-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
