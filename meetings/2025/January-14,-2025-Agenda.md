@@ -23,7 +23,7 @@ Start at 11:00 -- 5 minutes.
 
 [Add Practice Page for Supporting High Contrast by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
-### Issue 3174 - Multithumb slider hover ring
+### Issue 3174 - Multi-thumb slider hover ring
 
 * Looking for asignee
 * [Multi-Thumb Slider: Top of thumb slider's ring on hover is missing · Issue #3174 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3174)
