@@ -11,9 +11,9 @@ Start at 11:00 -- 5 minutes.
 
 * Feb 25 publication: [2025-02 February 2025 APG publication pull requests Milestone](https://github.com/w3c/aria-practices/milestone/37)
 
-### PR 2991 - Practice Page for Supporting High Contrast
+### PR 2991 - Practice Page for Supporting color settings
 
-[Add Practice Page for Supporting High Contrast by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
+[Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
 ### PR 3214 - Multi-thumb slider fix
 
@@ -21,7 +21,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 3215 - Expandable region example
 
-[Consider adding an expandable "region" · Issue #3215 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3215)
+* Looking for PR volunteer
+* [Consider adding an expandable "region" · Issue #3215 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3215)
 
 ### PR 3216 - Landmark pattern changes
 
