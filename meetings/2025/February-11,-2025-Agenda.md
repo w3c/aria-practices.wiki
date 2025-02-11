@@ -1,11 +1,11 @@
-## Agenda for February 4, 2025
+## Agenda for February 11, 2025
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Next meeting: February 11
+* Next meeting: February 18
 
 ### Publication planning
 
@@ -19,10 +19,9 @@ Start at 11:00 -- 5 minutes.
 
 [fix(slider-multithumb): focus glitch by ariellalgilmore · Pull Request #3214 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3214)
 
-### Issue 3215 - Expandable region example
+### Issue 3232 - rowgroup for table body
 
-* Looking for PR volunteer
-* [Consider adding an expandable "region" · Issue #3215 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3215)
+[Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
 
 ### PR 3216 - Landmark pattern changes
 
@@ -30,6 +29,6 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/02/04-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/02/11-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
