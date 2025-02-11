@@ -26,6 +26,9 @@ Start at 11:00 -- 5 minutes.
 ### PR 3216 - Landmark pattern changes
 
 [updated landmark design pattern by jongund · Pull Request #3216 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3216)
+### Issue 3217 - Proposal for accessing context menu in trees
+
+[Possibility of using right arrow to reach a secondary action/ context menu on tree items · Issue #3217 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3217)
 
 ## Meeting Resources
 
