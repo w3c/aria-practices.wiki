@@ -14,22 +14,20 @@ Start at 11:00 -- 5 minutes.
 
 ### PR 2991 - Practice Page for Supporting color settings
 
-[Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
-
-### PR 3214 - Multi-thumb slider fix
-
-[fix(slider-multithumb): focus glitch by ariellalgilmore · Pull Request #3214 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3214)
+* Discuss the structure of the forced colors section.
+* Need a summary of key points.
+* Is it the case that using native HTML means that contrast themes will automatically work well? We don't explicitly say so.
+* If system colors are the most robust approach for custom elements, should that be discussed before currentColor?
+* Discuss Adam's suggestion about nested CSS.
+* [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
 ### Issue 3232 - rowgroup for table body
 
-[Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
+* [Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
 
-### PR 3216 - Landmark pattern changes
+### Issue 3238 - Hover moving focus in menus
 
-[updated landmark design pattern by jongund · Pull Request #3216 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3216)
-### Issue 3217 - Proposal for accessing context menu in trees
-
-[Possibility of using right arrow to reach a secondary action/ context menu on tree items · Issue #3217 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3217)
+[Menu pattern: moving focus on hover often triggers problematic focus jumps · Issue #3238 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3238#issuecomment-2661124672)
 
 ## Meeting Resources
 
