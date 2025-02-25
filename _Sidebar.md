@@ -13,6 +13,7 @@
     * [[APG Repository Infrastructure|APG-Infrastructure]]
     * [[APG Issue Triage Process|Issue-Triage-Process]]
 * [[Meetings|Meetings]]
+   * [APG Meetings 2025](https://github.com/w3c/aria-practices/wiki/Meetings)
    * [[Meeting Archive from 2017 to 2022|Meetings-Archive]] 
 * [[Management and Operations Documentation|Management-and-Operations-Documentation]]
    *  [[Labels for Issues and Pull Requests|Labels-for-Issues-and-Pull-Requests]]
