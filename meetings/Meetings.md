@@ -2,6 +2,7 @@
 
 ### February 2025 Meetings
 
+* [[February 25, 2025 Agenda]]
 * [[February 18, 2025 Agenda]]
 * [[February 11, 2025 Agenda]]
 * [[February 4, 2025 Agenda]]
