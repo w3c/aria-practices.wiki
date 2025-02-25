@@ -14,7 +14,19 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 3232 - rowgroup for table body
 
-* [Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
+[Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
+
+### Issue 3237 - Potential bug: incorrect menu structure in navigation menubar example
+
+[Navigation Menubar Example - menu child of menu · Issue #3237 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3237)
+
+### Issue 3244 - Change naming guidance for radio group, grid, table, dialog
+
+[Relax name requirement for Radio, Dialog, Grid, etc. · Issue #3244 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3244)
+
+### Issue 3175 - aria-selected requirements in listbox
+
+[aria-selected scrollable Listbox Example does not follow best practice · Issue #3175 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3175)
 
 ## Meeting Resources
 
