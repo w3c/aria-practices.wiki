@@ -12,9 +12,16 @@ Start at 11:00 -- 5 minutes.
 * Feb 25 publication: [2025-02 February 2025 APG publication pull requests Milestone](https://github.com/w3c/aria-practices/milestone/37)
 * [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
+### PR 3194 - Missing symbol in grid and table properties practice
+
+* Need commit to fix Adam's feedback
+* [grid and table properties practice: Fix misplaced greater than symbol in code sample by maeldebon · Pull Request #3194 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3194)
+
 ### Issue 3232 - rowgroup for table body
 
-[Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
+* [Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
+* Align on classification as P3 bug
+* Assignee?
 
 ### Issue 3237 - Potential bug: incorrect menu structure in navigation menubar example
 
