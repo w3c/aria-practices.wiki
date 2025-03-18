@@ -10,31 +10,22 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* Feb 25 publication: [2025-02 February 2025 APG publication pull requests Milestone](https://github.com/w3c/aria-practices/milestone/37)
-* [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
+* [2025-03 March 2025 APG publication pull requests Milestone](https://github.com/w3c/aria-practices/milestone/37)
+* Check on timeline for [Issue 3215 - Consider adding an expandable region](https://github.com/w3c/aria-practices/issues/3215)
 
-### PR 3194 - Missing symbol in grid and table properties practice
+### PR 2991 - Next steps on color settings practice
 
-* Need commit to fix Adam's feedback
-* [grid and table properties practice: Fix misplaced greater than symbol in code sample by maeldebon · Pull Request #3194 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3194)
+[Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
-### Issue 3232 - rowgroup for table body
+### PR 3249 - Add HTML search to landmark practice
 
-* [Do not use \`rowgroup\` role for table body · Issue #3232 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3232)
-* Align on classification as P3 bug
-* Assignee?
+* [Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65 · Pull Request #3249 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3249)
+* Should we land change to practice without changing example?
+* Related pull request: [updated landmark design pattern by jongund · Pull Request #3216 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3216)
 
-### Issue 3237 - Potential bug: incorrect menu structure in navigation menubar example
-
-[Navigation Menubar Example - menu child of menu · Issue #3237 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3237)
-
-### Issue 3244 - Change naming guidance for radio group, grid, table, dialog
+### Issue 3244 next step - relaxing some naming requirements
 
 [Relax name requirement for Radio, Dialog, Grid, etc. · Issue #3244 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3244)
-
-### Issue 3175 - aria-selected requirements in listbox
-
-[aria-selected scrollable Listbox Example does not follow best practice · Issue #3175 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3175)
 
 ## Meeting Resources
 
