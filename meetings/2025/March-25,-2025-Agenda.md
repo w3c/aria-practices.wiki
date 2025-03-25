@@ -10,7 +10,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* [2025-03 March 2025 APG publication pull requests Milestone](https://github.com/w3c/aria-practices/milestone/37)
+* [Completed: 2025-03 March 2025 APG publication pull requests Milestone](https://github.com/w3c/aria-practices/milestone/37)
+* [Next: 2025-04-29 April 2025 APG Publication Milestone Milestone](https://github.com/w3c/aria-practices/milestone/38)
 
 ### PR 2991 - Next steps on color settings practice
 
