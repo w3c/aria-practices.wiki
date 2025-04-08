@@ -9,21 +9,24 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-[Next: 2025-04-29 April 2025 APG Publication Milestone Milestone](https://github.com/w3c/aria-practices/milestone/38)
+* [Next publication: 2025-04-29 April 2025 APG Publication Milestone Milestone](https://github.com/w3c/aria-practices/milestone/38)
+* Review pending: [Updates "two" to "zero" following preceding logic by huntgray · Pull Request #3252 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3252)
+* Review pending: [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
-### PR 3252 - Editorial change on combobox
+### Issue 3257 - Potential bug with vertical temperature slider
 
-[Updates "two" to "zero" following preceding logic by huntgray · Pull Request #3252 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3252)
-
-### PR 2991 - Next steps on color settings practice
-
-[Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
+* Impacts ARIA-AT testing 
+* [Vertical Temperature Slider Example: Duplicative screen reader text following label · Issue #3257 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3257)
 
 ### PR 3249 - Add HTML search to landmark practice
 
+* Next steps
 * [Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65 · Pull Request #3249 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3249)
-* Preview is not current
-* Related pull request: [updated landmark design pattern by jongund · Pull Request #3216 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3216)
+
+### Issue 2835 - Restructuring landmark examples
+
+* [Revise landmark examples to implement the WAI site and APG example templates · Issue #2835 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2835)
+* [Comment by Matt on related PR 3216 from Jon](https://github.com/w3c/aria-practices/pull/3216#issuecomment-2786565238)
 
 ## Meeting Resources
 
