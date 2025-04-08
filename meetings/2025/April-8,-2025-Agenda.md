@@ -28,6 +28,10 @@ Start at 11:00 -- 5 minutes.
 * [Revise landmark examples to implement the WAI site and APG example templates · Issue #2835 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/2835)
 * [Comment by Matt on related PR 3216 from Jon](https://github.com/w3c/aria-practices/pull/3216#issuecomment-2786565238)
 
+### Issue 1049 - Removing role of row from treegrid example
+
+[Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec · Issue #1049 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1049)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/04/08-aria-apg-minutes.html)
