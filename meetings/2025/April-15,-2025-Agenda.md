@@ -1,11 +1,11 @@
-## Agenda for April 8, 2025
+## Agenda for April 15, 2025
 
 ### Setup and Review Agenda
 
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Next meeting: April 15
+* Next meeting: April 22
 
 ### Publication planning
 
@@ -34,6 +34,6 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/04/08-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/04/15-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
