@@ -2,6 +2,7 @@
 
 ### April 2025 Meetings
 
+* [[April 29, 2025 Agenda]]
 * [[April 15, 2025 Agenda]]
 * April 8, 2025 (lacked quorum)
 
