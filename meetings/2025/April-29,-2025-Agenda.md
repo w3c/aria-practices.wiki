@@ -23,6 +23,10 @@ Start at 11:00 -- 5 minutes.
 * [PR 3258: Vertical Temperature Slider Example: Eliminate redundant AX tree rendering of value by jongund](https://github.com/w3c/aria-practices/pull/3258)
 * [Fixes issue 3257: Vertical Temperature Slider Example: Duplicative screen reader text following label](https://github.com/w3c/aria-practices/issues/3257)
 
+### PR 3251 - New expandable region pattern
+
+[PR 3251: Add “expandable region” pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
+
 ### Issue 2835 - Restructuring landmark examples
 
 * Issue 2835: [Revise landmark examples to implement the WAI site and APG example templates](https://github.com/w3c/aria-practices/issues/2835)
