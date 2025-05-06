@@ -14,18 +14,20 @@ Start at 11:00 -- 5 minutes.
 
 ### PR 3249 - Add HTML search to landmark practice
 
-* Approved, but has HTML lint error
 * [Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65 · Pull Request #3249 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3249)
+* Approved, but has HTML lint error
+* Known linter bug; Decide how to handle.
 
 ### PR 3258 - Fix slider to remove redundant announcement of value by screen readers
 
-* Assign reviewers
+* Approach to handling link checker failure
 * [PR 3258: Vertical Temperature Slider Example: Eliminate redundant AX tree rendering of value by jongund](https://github.com/w3c/aria-practices/pull/3258)
 * [Fixes issue 3257: Vertical Temperature Slider Example: Duplicative screen reader text following label](https://github.com/w3c/aria-practices/issues/3257)
 
 ### PR 3251 - New expandable region pattern
 
-[PR 3251: Add “expandable region” pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
+* [PR 3251: Add “expandable region” pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
+* Handling lint errors
 
 ### Issue 2835 - Restructuring landmark examples
 
