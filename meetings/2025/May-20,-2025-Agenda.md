@@ -15,13 +15,13 @@ Start at 11:00 -- 5 minutes.
 
 ### PR 3249 - Add HTML search to landmark practice
 
-* [Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65 · Pull Request #3249 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3249)
+* [PR 3249: Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65](https://github.com/w3c/aria-practices/pull/3249)
 * Approved, but has HTML lint error
 * Jon's VNU config changes are not suppressing lint error
 
 ### PR 3258 - Fix slider to remove redundant announcement of value by screen readers
 
-* Waiting on fix to [\`link-checker\` unexpectedly failing on \`paciellogroup.com\` · Issue #3263 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3263)
+* Waiting on fix to [Issue 3263: \`link-checker\` unexpectedly failing on \`paciellogroup.com\`](https://github.com/w3c/aria-practices/issues/3263)
 * [PR 3258: Vertical Temperature Slider Example: Eliminate redundant AX tree rendering of value by jongund](https://github.com/w3c/aria-practices/pull/3258)
 * [Fixes issue 3257: Vertical Temperature Slider Example: Duplicative screen reader text following label](https://github.com/w3c/aria-practices/issues/3257)
 
@@ -32,7 +32,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 3269 - Request to change FAQ disclosure list semantics
 
-* [Disclosure of Answers to Frequently Asked Questions: replace description list semantics · Issue #3269 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3269)
+* [Issue 3269: Disclosure of Answers to Frequently Asked Questions: replace description list semantics](https://github.com/w3c/aria-practices/issues/3269)
 
 ### Pull request 3213 - Update skipTo
 
@@ -41,7 +41,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 1049 - Removing role of row from treegrid example
 
-[Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec · Issue #1049 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/1049)
+[Issue 1049: Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec](https://github.com/w3c/aria-practices/issues/1049)
 
 ## Meeting Resources
 
