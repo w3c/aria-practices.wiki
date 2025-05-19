@@ -17,23 +17,27 @@ Start at 11:00 -- 5 minutes.
 
 * [Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65 · Pull Request #3249 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3249)
 * Approved, but has HTML lint error
-* Known linter bug; Decide how to handle.
+* Jon's VNU config changes are not suppressing lint error
 
 ### PR 3258 - Fix slider to remove redundant announcement of value by screen readers
 
-* Approach to handling link checker failure
+* Waiting on fix to [\`link-checker\` unexpectedly failing on \`paciellogroup.com\` · Issue #3263 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3263)
 * [PR 3258: Vertical Temperature Slider Example: Eliminate redundant AX tree rendering of value by jongund](https://github.com/w3c/aria-practices/pull/3258)
 * [Fixes issue 3257: Vertical Temperature Slider Example: Duplicative screen reader text following label](https://github.com/w3c/aria-practices/issues/3257)
 
 ### PR 3251 - New expandable region pattern
 
 * [PR 3251: Add “expandable region” pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
-* Handling lint errors
+* Align on next step; move to disclosure pattern?
 
-### Issue 2835 - Restructuring landmark examples
+### Issue 3269 - Request to change FAQ disclosure list semantics
 
-* Issue 2835: [Revise landmark examples to implement the WAI site and APG example templates](https://github.com/w3c/aria-practices/issues/2835)
-* [Comment by Matt on related PR 3216 from Jon](https://github.com/w3c/aria-practices/pull/3216#issuecomment-2786565238)
+* [Disclosure of Answers to Frequently Asked Questions: replace description list semantics · Issue #3269 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3269)
+
+### Pull request 3213 - Update skipTo
+
+* Need reviewers
+* [PR 3213: All Pages: update SkipTo.js to version 5.7.4 by jongund](https://github.com/w3c/aria-practices/pull/3213)  
 
 ### Issue 1049 - Removing role of row from treegrid example
 
