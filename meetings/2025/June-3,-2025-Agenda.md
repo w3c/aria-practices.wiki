@@ -9,14 +9,9 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* [Next publication: 2025-05-29 May 2025 APG Publication Milestone](https://github.com/w3c/aria-practices/milestone/38)
+* [Next publication: 2025-06-17 June 2025 APG Publication Milestone](https://github.com/w3c/aria-practices/milestone/38)
 * Review pending: [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
-
-### PR 3249 - Add HTML search to landmark practice
-
-* [PR 3249: Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65](https://github.com/w3c/aria-practices/pull/3249)
-* Approved, but has HTML lint error
-* Jon's VNU config changes are not suppressing lint error
+* Pending merge conflict resolution: [PR 3249: Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65](https://github.com/w3c/aria-practices/pull/3249)
 
 ### PR 3258 - Fix slider to remove redundant announcement of value by screen readers
 
