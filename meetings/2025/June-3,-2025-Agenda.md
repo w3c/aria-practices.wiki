@@ -39,7 +39,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 3274 - Question about fieldset/legend and radio pattern
 
-[Issue 3274 - No mentioning of <fieldset> + <legend> option in Radio group pattern](https://github.com/w3c/aria-practices/issues/3274)
+[Issue 3274 - No mentioning of `<fieldset>` and `<legend>` option in Radio group pattern](https://github.com/w3c/aria-practices/issues/3274)
 
 ## Meeting Resources
 
