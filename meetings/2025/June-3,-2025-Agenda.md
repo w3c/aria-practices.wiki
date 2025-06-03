@@ -15,7 +15,11 @@ Start at 11:00 -- 5 minutes.
 
 ### PR 3251 - New expandable region pattern
 
-* [PR 3251: Add “expandable region” pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
+* [PR 3251 - Add “expandable card/region” example to disclosure pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
+* Discuss options for next steps:
+    * Updating documentation of attributes and keyboard support
+    * High contrast support?
+    * accessibility features (HC support, use of article role)
 
 ### Issue 3269 - Request to change FAQ disclosure list semantics
 
