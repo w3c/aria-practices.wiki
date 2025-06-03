@@ -33,6 +33,14 @@ Start at 11:00 -- 5 minutes.
 
 [Issue 1049: Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec](https://github.com/w3c/aria-practices/issues/1049)
 
+### Issue 3278: Question about multi-thumb slider design
+
+[Issue 3278 - Is it possible to change slider polygon in something like Circle - for multithumb slider](https://github.com/w3c/aria-practices/issues/3278)
+
+### Issue 3274 - Question about fieldset/legend and radio pattern
+
+[Issue 3274 - No mentioning of <fieldset> + <legend> option in Radio group pattern](https://github.com/w3c/aria-practices/issues/3274)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/06/03-aria-apg-minutes.html)
