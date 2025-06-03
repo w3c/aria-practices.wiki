@@ -13,16 +13,9 @@ Start at 11:00 -- 5 minutes.
 * Review pending: [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 * Pending merge conflict resolution: [PR 3249: Landmark Regions Practice: Update search landmark guidance to include new HTML search element by mcking65](https://github.com/w3c/aria-practices/pull/3249)
 
-### PR 3258 - Fix slider to remove redundant announcement of value by screen readers
-
-* Waiting on fix to [Issue 3263: \`link-checker\` unexpectedly failing on \`paciellogroup.com\`](https://github.com/w3c/aria-practices/issues/3263)
-* [PR 3258: Vertical Temperature Slider Example: Eliminate redundant AX tree rendering of value by jongund](https://github.com/w3c/aria-practices/pull/3258)
-* [Fixes issue 3257: Vertical Temperature Slider Example: Duplicative screen reader text following label](https://github.com/w3c/aria-practices/issues/3257)
-
 ### PR 3251 - New expandable region pattern
 
 * [PR 3251: Add “expandable region” pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
-* Align on next step; move to disclosure pattern?
 
 ### Issue 3269 - Request to change FAQ disclosure list semantics
 
