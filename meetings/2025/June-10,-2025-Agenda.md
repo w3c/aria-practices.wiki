@@ -16,9 +16,14 @@ Start at 11:00 -- 5 minutes.
 
 * [PR 3251 - Add “expandable card/region” example to disclosure pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
 
-### Issue 1049 - Removing role of row from treegrid example
+### PR 3291 - Remove role of row from TR elements in treegrid example
 
-[Issue 1049: Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec](https://github.com/w3c/aria-practices/issues/1049)
+* [PR 3291: Treegrid Example: Remove explicit role="row" declaration from "TR" elements by adampage](https://github.com/w3c/aria-practices/pull/3291)
+* [Fixes Issue 1049: Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec](https://github.com/w3c/aria-practices/issues/1049)
+
+### Issue 3277 - Treegrid focus order question
+
+[Issue 3277: Rules for the Expand/Collapse button in the treegrid](https://github.com/w3c/aria-practices/issues/3277)
 
 ### Issue 3293 - Add read this first to pattern pages?
 
