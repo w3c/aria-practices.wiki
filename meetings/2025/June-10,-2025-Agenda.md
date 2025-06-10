@@ -27,7 +27,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 3293 - Add read this first to pattern pages?
 
-[Consider adding "Read This First link to the top of each pattern page" · Issue #3293 · w3c/aria-practices](https://github.com/w3c/aria-practices/issues/3293)
+[Issue 3293: Consider adding "Read This First" link to the top of each pattern page](https://github.com/w3c/aria-practices/issues/3293)
 
 ## Meeting Resources
 
