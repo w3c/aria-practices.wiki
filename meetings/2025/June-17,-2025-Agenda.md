@@ -20,7 +20,7 @@ Start at 11:00 -- 5 minutes.
 ### PR 3291 - Remove role of row from TR elements in treegrid example
 
 * [PR 3291: Treegrid Example: Remove explicit role="row" declaration from "TR" elements by adampage](https://github.com/w3c/aria-practices/pull/3291)
-* [Fixes Issue 1049: Treegrid example has <tr role="row"> which is not allowed per ARIA in HTML spec](https://github.com/w3c/aria-practices/issues/1049)
+* [Fixes Issue 1049: Treegrid example has `<tr role="row">` which is not allowed per ARIA in HTML spec](https://github.com/w3c/aria-practices/issues/1049)
 
 ### Issue 3289 - Potential bug in select only combobox
 
