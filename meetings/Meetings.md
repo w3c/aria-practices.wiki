@@ -1,5 +1,9 @@
 ## 2025 Meetings
 
+### July 2025 Meetings
+
+* [[July 1, 2025 Agenda]]
+
 ### June 2025 Meetings
 
 * [[June 17, 2025 Agenda]]
