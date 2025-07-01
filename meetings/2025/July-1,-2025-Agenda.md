@@ -17,6 +17,9 @@ Start at 11:00 -- 5 minutes.
 
 * [PR 3251 - Add “expandable card/region” example to disclosure pattern by adampage](https://github.com/w3c/aria-practices/pull/3251)
 
+### PR 3302: simple editorial PR needs review
+
+[PR 3302: Accordion Pattern: Remove extraneous colon character from heading by mcking65](https://github.com/w3c/aria-practices/pull/3302)
 
 ## Meeting Resources
 
