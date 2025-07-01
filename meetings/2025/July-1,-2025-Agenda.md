@@ -10,7 +10,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* [Next publication: 2025-06-17 June 2025 APG Publication Milestone](https://github.com/w3c/aria-practices/milestone/38)
+* [Next publication: 2025-07-09 July 2025 APG Publication Milestone · Milestone #38 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/38)
 * Review pending: [Add Practice Page for Supporting color settings by mcking65 · Pull Request #2991 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/2991)
 
 ### PR 3251 - New example demonstrating expandable cards/regions
