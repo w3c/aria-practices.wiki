@@ -21,6 +21,18 @@ Start at 11:00 -- 5 minutes.
 
 [PR 3302: Accordion Pattern: Remove extraneous colon character from heading by mcking65](https://github.com/w3c/aria-practices/pull/3302)
 
+### Issue 2855: Select only combobox not working on Android
+
+[Issue 2855: BUG Android+Talkback with simple combobox](https://github.com/w3c/aria-practices/issues/2855)
+
+### Issue 3275 - Question about color contrast
+
+[Issue 3275: Accessibility Evaluation of Text with Texture Background](https://github.com/w3c/aria-practices/issues/3275)
+
+### Issue 3261: Spinbuttons, Target Size, and equivalent exception
+
+[Issue 3261: Spinbuttons, Target Size, and equivalent exception](https://github.com/w3c/aria-practices/issues/3261)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/07/01-aria-apg-minutes.html)
