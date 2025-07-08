@@ -26,6 +26,10 @@ Start at 11:00 -- 5 minutes.
 
 [Issue 3261: Spinbuttons, Target Size, and equivalent exception](https://github.com/w3c/aria-practices/issues/3261)
 
+### PR 3309: Proposed changes to focus handling in editor menubar
+
+[PR 3309: Editor Menubar Focus handling fixes by alec-mitnik](https://github.com/w3c/aria-practices/pull/3309)
+
 ### Issue 3308: Supporting "back" in modal dialogs on mobile devices
 
 [Issue 3308: Integrate CloseWatcher to dialog patterns](https://github.com/w3c/aria-practices/issues/3308)
