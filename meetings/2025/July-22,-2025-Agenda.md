@@ -10,15 +10,11 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * [Completed publication: 2025-07-09 July 2025 APG Publication Milestone · Milestone #38 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/38)
-* Next publication: TBD
+* [Next publication: TBD](https://github.com/w3c/aria-practices/milestone/39)
 
 ### PR 3306: Rename Javascript to JavaScript
 
 [PR 3306: Rename Javascript to JavaScript by umairrkhan009](https://github.com/w3c/aria-practices/pull/3306)
-
-### Issue 3261: Spinbuttons, Target Size, and equivalent exception
-
-[Issue 3261: Spinbuttons, Target Size, and equivalent exception](https://github.com/w3c/aria-practices/issues/3261)
 
 ### PR 3309: Proposed changes to focus handling in editor menubar
 
