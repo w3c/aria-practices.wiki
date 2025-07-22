@@ -20,6 +20,10 @@ Start at 11:00 -- 5 minutes.
 
 [PR 3309: Editor Menubar Focus handling fixes by alec-mitnik](https://github.com/w3c/aria-practices/pull/3309)
 
+### Issue 3293: Adding "Read This First" link to the top of each pattern page
+
+[Issue 3293: Consider adding "Read This First link to the top of each pattern page"](https://github.com/w3c/aria-practices/issues/3293)
+
 ### Issue 3308: Supporting "back" in modal dialogs on mobile devices
 
 [Issue 3308: Integrate CloseWatcher to dialog patterns](https://github.com/w3c/aria-practices/issues/3308)
