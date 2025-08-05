@@ -21,15 +21,16 @@ Start at 11:00 -- 5 minutes.
 
 ### Issue 3293: Adding "Read This First" link to the top of each pattern page
 
-[Issue 3293: Consider adding "Read This First link to the top of each pattern page"](https://github.com/w3c/aria-practices/issues/3293)
+* [Issue 3293: Consider adding "Read This First link to the top of each pattern page"](https://github.com/w3c/aria-practices/issues/3293)
+* [PR 3320: Infrastructure: Control pages \`read-this-first.html\` appears on from APG by howard-e](https://github.com/w3c/aria-practices/pull/3320)
 
-### Issue 3308: Supporting "back" in modal dialogs on mobile devices
+### PR 3328: Add Quantity Spin Button
 
-[Issue 3308: Integrate CloseWatcher to dialog patterns](https://github.com/w3c/aria-practices/issues/3308)
+[PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
-### Issue 3307: Clarifying language about landmark region proliferation 
+### PR 3213: Update SkipTo feature to version 5.8
 
-[Issue 3307: Accordion landmark region proliferation clarity](https://github.com/w3c/aria-practices/issues/3307)
+[PR 3213: All Pages: Update SkipTo feature to version 5.8 by jongund](https://github.com/w3c/aria-practices/pull/3213)
 
 ## Meeting Resources
 
