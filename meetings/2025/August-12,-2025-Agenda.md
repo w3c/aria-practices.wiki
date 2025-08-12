@@ -11,26 +11,23 @@ Start at 11:00 -- 5 minutes.
 
 * [Next publication: TBD](https://github.com/w3c/aria-practices/milestone/39)
 
-### PR 3306: Rename Javascript to JavaScript
+### GitHub spam
 
-[PR 3306: Rename Javascript to JavaScript by umairrkhan009](https://github.com/w3c/aria-practices/pull/3306)
-
-### PR 3309: Proposed changes to focus handling in editor menubar
-
-[PR 3309: Editor Menubar Focus handling fixes by alec-mitnik](https://github.com/w3c/aria-practices/pull/3309)
+Help! Huge pile of new spam clogging up issues.
 
 ### Issue 3293: Adding "Read This First" link to the top of each pattern page
 
+Discuss merge process/sequence for ...
 * [Issue 3293: Consider adding "Read This First link to the top of each pattern page"](https://github.com/w3c/aria-practices/issues/3293)
 * [PR 3320: Infrastructure: Control pages \`read-this-first.html\` appears on from APG by howard-e](https://github.com/w3c/aria-practices/pull/3320)
-
-### PR 3328: Add Quantity Spin Button
-
-[PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
 ### PR 3213: Update SkipTo feature to version 5.8
 
 [PR 3213: All Pages: Update SkipTo feature to version 5.8 by jongund](https://github.com/w3c/aria-practices/pull/3213)
+
+### PR 3328: Add Quantity Spin Button
+
+[PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
 ## Meeting Resources
 
