@@ -29,9 +29,9 @@ Discuss merge process/sequence for ...
 
 [PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
-### PR 3331: Tool bar - aria-checked is failing
+### PR 3331: Tool bar testing - aria-checked is failing
 
-[PR 3331: Toolbar failing by Howard](https://github.com/w3c/aria-practices/pull/3331)
+[PR 3331: Failing toolbar test #3331 by Howard](https://github.com/w3c/aria-practices/pull/3331)
 
 ## Meeting Resources
 
