@@ -22,6 +22,18 @@ Start at 11:00 -- 5 minutes.
 
 [PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
+### PR 3311: Add note about pointer activation and roving tabindex
+
+[PR 3311: Add note about pointer activation and roving tabindex/aria-activedescendant by patrickhlauke](https://github.com/w3c/aria-practices/pull/3311)
+
+### Issue 3353: Select-Only Combobox example: list popup not operable with arrows when Voice Over is on
+
+[Issue 3353: Select-Only Combobox example: list popup not operable with arrows when Voice Over is on (on Chrome)](https://github.com/w3c/aria-practices/issues/3353)
+
+### PR 3304 : Removed timeout code for reseting search string in select only combobox 
+
+[PR 3304 : Removed timeout code for reseting search string in select only combobox example by jongund](https://github.com/w3c/aria-practices/pull/3304)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/08/19-aria-apg-minutes.html)
