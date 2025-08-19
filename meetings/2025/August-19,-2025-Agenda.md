@@ -14,13 +14,13 @@ Start at 11:00 -- 5 minutes.
     * [PR 3320 : Pattern Pages: Show link to "Read This First" just after the H1 on each pattern page by howard-e](https://github.com/w3c/aria-practices/pull/3320)
     * [PR 3213: All Pages: Update SkipTo feature to version 5.8 by jongund](https://github.com/w3c/aria-practices/pull/3213)
 
-### PR 3328: Add Quantity Spin Button
-
-[PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
-
 ### PR 3354: Fix toolbar test failure
 
 [PR 3354: Fix \`toolbar\_toolbar.js\` by resetting menu button state by howard-e](https://github.com/w3c/aria-practices/pull/3354#js-repo-pjax-container)
+
+### PR 3328: Add Quantity Spin Button
+
+[PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
 ## Meeting Resources
 
