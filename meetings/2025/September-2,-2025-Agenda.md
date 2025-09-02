@@ -10,25 +10,19 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * [2025-09-03 September 2025 publication Milestone](https://github.com/w3c/aria-practices/milestone/39)
-* Review pending:
-    * [PR 3320 : Pattern Pages: Show link to "Read This First" just after the H1 on each pattern page by howard-e](https://github.com/w3c/aria-practices/pull/3320)
-    * [PR 3213: All Pages: Update SkipTo feature to version 5.8 by jongund](https://github.com/w3c/aria-practices/pull/3213)
-
-### PR 3354: Fix toolbar test failure
-
-[PR 3354: Fix \`toolbar\_toolbar.js\` by resetting menu button state by howard-e](https://github.com/w3c/aria-practices/pull/3354#js-repo-pjax-container)
+* Pending:
+    * Waiting on fix to issue on mobile: [PR 3213: All Pages: Update SkipTo feature to version 5.8 by jongund](https://github.com/w3c/aria-practices/pull/3213)
+    * Waiting on reviews from Matt and Ari: [PR 3311: Add note about pointer activation and roving tabindex/aria-activedescendant by patrickhlauke](https://github.com/w3c/aria-practices/pull/3311)
 
 ### PR 3328: Add Quantity Spin Button
 
 [PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
-### PR 3311: Add note about pointer activation and roving tabindex
-
-[PR 3311: Add note about pointer activation and roving tabindex/aria-activedescendant by patrickhlauke](https://github.com/w3c/aria-practices/pull/3311)
-
 ### Issue 3353: Select-Only Combobox example: list popup not operable with arrows when Voice Over is on
 
-[Issue 3353: Select-Only Combobox example: list popup not operable with arrows when Voice Over is on (on Chrome)](https://github.com/w3c/aria-practices/issues/3353)
+* [Issue 3353: Select-Only Combobox example: list popup not operable with arrows when Voice Over is on (on Chrome)](https://github.com/w3c/aria-practices/issues/3353)
+* Additional information provided by reporter
+* Manifest in Chrome, not Safari
 
 ### PR 3304 : Removed timeout code for reseting search string in select only combobox 
 
