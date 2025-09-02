@@ -28,6 +28,15 @@ Start at 11:00 -- 5 minutes.
 
 [PR 3304 : Removed timeout code for reseting search string in select only combobox example by jongund](https://github.com/w3c/aria-practices/pull/3304)
 
+### Issue 3355: feedback on Image Carousel with Tabs for Slide Control 
+
+* [Issue 3355: Image Carousel with Tabs for Slide Control - no reading of panel text](https://github.com/w3c/aria-practices/issues/3355)
+* [Auto-Rotating Image Carousel with Tabs for Slide Control Example | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/carousel/examples/carousel-2-tablist/)
+
+### Use of ABBR in date picker
+
+[Issue 3319: Can we reopen #1570](https://github.com/w3c/aria-practices/issues/3319)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/09/02-aria-apg-minutes.html)
