@@ -33,7 +33,7 @@ Start at 11:00 -- 5 minutes.
 * [Issue 3355: Image Carousel with Tabs for Slide Control - no reading of panel text](https://github.com/w3c/aria-practices/issues/3355)
 * [Auto-Rotating Image Carousel with Tabs for Slide Control Example | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/carousel/examples/carousel-2-tablist/)
 
-### Use of ABBR in date picker
+### Issue 3319: Use of ABBR in date picker
 
 [Issue 3319: Can we reopen #1570](https://github.com/w3c/aria-practices/issues/3319)
 
