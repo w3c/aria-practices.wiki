@@ -5,7 +5,8 @@
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Next meeting: September 9
+* Next meeting: September 16
+* No meeting September 23
 
 ### Publication planning
 
