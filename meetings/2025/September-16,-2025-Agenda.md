@@ -11,19 +11,24 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * [2025-09-17 September 2025 publication Milestone](https://github.com/w3c/aria-practices/milestone/39)
-* Review pending: * [PR 3356: Grid Pattern: Correct error in description of left/right arrow behavior when navigating inside a cell by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3356)
+* [2025-10-29 October 2025 APG publication · Milestone #40 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/40)
 
 ### PR 3328: Add Quantity Spin Button
 
 [PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
-### PR 3304 : Removed timeout code for reseting search string in select only combobox 
+### Spell checking CSS and fix for 'invalid'
 
-[PR 3304 : Removed timeout code for reseting search string in select only combobox example by jongund](https://github.com/w3c/aria-practices/pull/3304)
+* [Issue 3361: Infrastructure: \`cspell\` error with string 'invalid'](https://github.com/w3c/aria-practices/issues/3361)
+* [PR 3365: Infrastructure: Remove 'id=' from cspell's ignoreRegExpList by howard-e](https://github.com/w3c/aria-practices/pull/3365)
 
-### Issue 3319: Use of ABBR in date picker
+### PR 3362: Editorial correction in carousel pattern
 
-[Issue 3319: Can we reopen #1570](https://github.com/w3c/aria-practices/issues/3319)
+[PR 3362: Carousel Pattern: Fix inconsistency in use of digits and number words by mehrazmorshed](https://github.com/w3c/aria-practices/pull/3362)
+
+### Issue 3363: Clarification of accordion documentation
+
+[Issue 3363: Clarification of "\`Enter\` or \`Space\`" keyboard interactions](https://github.com/w3c/aria-practices/issues/3363)
 
 ## Meeting Resources
 
