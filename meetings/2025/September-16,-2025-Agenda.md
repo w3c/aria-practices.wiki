@@ -11,15 +11,11 @@ Start at 11:00 -- 5 minutes.
 ### Publication planning
 
 * [2025-09-17 September 2025 publication Milestone](https://github.com/w3c/aria-practices/milestone/39)
+* Review pending: * [PR 3356: Grid Pattern: Correct error in description of left/right arrow behavior when navigating inside a cell by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3356)
 
 ### PR 3328: Add Quantity Spin Button
 
 [PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
-
-### Editorial correction in grid pattern
-
-* [PR 3356: Grid Pattern: Correct error in description of left/right arrow behavior when navigating inside a cell by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3356)
-* Need one more reviewer
 
 ### PR 3304 : Removed timeout code for reseting search string in select only combobox 
 
