@@ -12,18 +12,9 @@ Start at 11:00 -- 5 minutes.
 * [2025-09-17 September 2025 publication Milestone](https://github.com/w3c/aria-practices/milestone/39)
 * [2025-10-29 October 2025 APG publication · Milestone #40 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/40)
 
-### Spell checking CSS and fix for 'invalid'
+### Issue 3315: Table naming guidance
 
-* [Issue 3361: Infrastructure: \`cspell\` error with string 'invalid'](https://github.com/w3c/aria-practices/issues/3361)
-* [PR 3365: Infrastructure: Remove 'id=' from cspell's ignoreRegExpList by howard-e](https://github.com/w3c/aria-practices/pull/3365)
-
-### PR 3362: Editorial correction in carousel pattern
-
-[PR 3362: Carousel Pattern: Fix inconsistency in use of digits and number words by mehrazmorshed](https://github.com/w3c/aria-practices/pull/3362)
-
-### Issue 3363: Clarification of accordion documentation
-
-[Issue 3363: Clarification of "\`Enter\` or \`Space\`" keyboard interactions](https://github.com/w3c/aria-practices/issues/3363)
+[Issue 3315: Accessible name guidance for table contradicts specification](https://github.com/w3c/aria-practices/issues/3315)
 
 ## Meeting Resources
 
