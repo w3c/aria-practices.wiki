@@ -5,17 +5,12 @@
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* No meeting September 23
-* Next meeting: September 30
+* Next meeting: October 7
 
 ### Publication planning
 
 * [2025-09-17 September 2025 publication Milestone](https://github.com/w3c/aria-practices/milestone/39)
 * [2025-10-29 October 2025 APG publication · Milestone #40 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/40)
-
-### PR 3328: Add Quantity Spin Button
-
-[PR 3328: Add Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3328)
 
 ### Spell checking CSS and fix for 'invalid'
 
@@ -32,6 +27,6 @@ Start at 11:00 -- 5 minutes.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/09/16-aria-apg-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/09/30-aria-apg-minutes.html)
 * [[All Meetings|Meetings]]
 * [All Git Issues](https://github.com/w3c/aria-practices/issues)
