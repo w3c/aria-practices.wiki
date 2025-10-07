@@ -14,7 +14,7 @@ Start at 11:00 -- 5 minutes.
 * [PR 3213: All Pages: Update SkipTo feature to version 5.9 by jongund](https://github.com/w3c/aria-practices/pull/3213)
     * Jon updated and is asking for  another review on iOS
 
-### "Read this first" uses client-side JavaScript, why not HTML or jekyll _include? 
+### "Read this first" code upate
  * [Issue 3373: Read this first](https://github.com/w3c/aria-practices/issues/3373)
 
 ### Issue 3193: listbox example with aria-actions
