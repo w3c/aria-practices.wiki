@@ -12,6 +12,8 @@ Start at 11:00 -- 5 minutes.
 * [2025-09-17 September 2025 publication Milestone](https://github.com/w3c/aria-practices/milestone/39)
     * Check in on quality checks
 * [2025-10-29 October 2025 APG publication · Milestone #40 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/40)
+* [PR 3213: All Pages: Update SkipTo feature to version 5.9 by jongund](https://github.com/w3c/aria-practices/pull/3213)
+    * Appears we know the source of inconsistent behavior on iOS! Thank you Jon and team!
 
 ### Issue 3193: listbox example with aria-actions
 
