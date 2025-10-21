@@ -2,6 +2,7 @@
 
 ### October 2025 Meetings
 
+* [[October 21, 2025 Agenda]]
 * [[October 7, 2025 Agenda]]
 
 ### September 2025 Meetings
