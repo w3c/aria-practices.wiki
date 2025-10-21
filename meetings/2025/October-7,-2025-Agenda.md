@@ -14,6 +14,9 @@ Start at 11:00 -- 5 minutes.
 * [PR 3213: All Pages: Update SkipTo feature to version 5.9 by jongund](https://github.com/w3c/aria-practices/pull/3213)
     * Jon updated and is asking for  another review on iOS
 
+### "Read this first" code upate
+ * [Issue 3373: Read this first](https://github.com/w3c/aria-practices/issues/3373)
+
 ### Issue 3193: listbox example with aria-actions
 
 * Documentation ready in [Draft PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3372)
