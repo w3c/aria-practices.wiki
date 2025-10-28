@@ -2,6 +2,7 @@
 
 ### October 2025 Meetings
 
+* [[October 28, 2025 Agenda]]
 * [[October 21, 2025 Agenda]]
 * October 14, 2025 Cancelled
 * [[October 7, 2025 Agenda]]
