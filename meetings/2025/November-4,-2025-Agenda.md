@@ -12,12 +12,12 @@ Start at 11:00 -- 5 minutes.
 
 * [2025-11-05 November 2025 APG publication · Milestone #40 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/40)
 * [PR 3213: All Pages: Update SkipTo feature to version 5.9 by jongund](https://github.com/w3c/aria-practices/pull/3213)
-    * Review pending: As of Oct 24, Jon has made updates to addess iOS behavior.
+    * 2 Reviews pending
+    * llink checker failing
 
 ### Issue 3193: listbox example with aria-actions
 
 * [Draft PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3372)
-* [Discussion points in this comment](https://github.com/w3c/aria-practices/pull/3372#issuecomment-3424640633)
 
 ### Issue 3377: Spin button pattern home and end guidance
 
@@ -26,7 +26,7 @@ Start at 11:00 -- 5 minutes.
 ### Guidance on focusability of disabled controls
 
 * [Issue 2318: Why does the APG advocate that disable components are keyboard reachable?](https://github.com/w3c/aria-practices/issues/2318)
-* [Issue 3370: How should keyboard focus be handled for Tabs with aria-disabled?](https://github.com/w3c/aria-practices/issues/3370)
+* Discuss feedback from Adam's review of current guidance
 
 ### Issue 3373: "Read this first" uses client-side JavaScript
 
