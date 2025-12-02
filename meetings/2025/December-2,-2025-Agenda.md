@@ -12,6 +12,11 @@ Start at 11:00 -- 5 minutes.
 * [2025-12-17 December 2025 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
 * 3 Reviews pending: [PR 3213: All Pages: Update SkipTo feature to version 5.9 by jongund](https://github.com/w3c/aria-practices/pull/3213)
 
+### 2026 Meeting time and schedule
+
+* Keep the same time? Run a pole?
+* Bi-weekly instead of weekly?
+
 ### Issue 3193: listbox example with aria-actions
 
 * Check in on [Draft PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3372)
