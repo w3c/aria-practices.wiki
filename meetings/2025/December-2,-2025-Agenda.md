@@ -1,4 +1,4 @@
-## Agenda for November 25, 2025
+## Agenda for December 2, 2025
 
 ### Setup and Review Agenda
 
