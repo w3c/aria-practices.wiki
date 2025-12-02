@@ -1,5 +1,9 @@
 ## 2025 Meetings
 
+### December 2025 Meetings
+
+* [[December 2, 2025 Agenda]]
+
 ### November 2025 Meetings
 
 * [[November 25, 2025 Agenda]]
