@@ -26,8 +26,13 @@ Start at 11:00 -- 5 minutes.
 
 * [PR 3387: Clarifications for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
 
+### Issue 1229: Button Example: activation on key up
 
+[Issue 1229: Button Example: activation on key up](https://github.com/w3c/aria-practices/issues/1229)
 
+### Issue 2258: Potentially confusing description of Radio Group focus behavior
+
+[Issue 2258: Potentially confusing description of Radio Group focus behavior](https://github.com/w3c/aria-practices/issues/2258)
 
 ## Meeting Resources
 
