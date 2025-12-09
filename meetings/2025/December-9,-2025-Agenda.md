@@ -22,9 +22,11 @@ Start at 11:00 -- 5 minutes.
 * [PR 3386 : Multiple Example Pages: Fix source URI for AT support tables and add new AT support tables where available by mcking65](https://github.com/w3c/aria-practices/pull/3386)
 * Ready for review
 
-### Guidance on focusability of disabled controls
+### PR 3387: Guidance on focusability of disabled controls
 
 * [PR 3387: Clarifications for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
+
+
 
 
 ## Meeting Resources
