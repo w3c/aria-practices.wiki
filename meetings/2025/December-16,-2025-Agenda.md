@@ -15,8 +15,7 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-* [2025-12-17 December 2025 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
-* 2 Reviews pending: [PR 3213: All Pages: Update SkipTo feature to version 5.9 by jongund](https://github.com/w3c/aria-practices/pull/3213)
+[2025-12-17 December 2025 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
 
 ### PR 3372: listbox example with aria-actions
 
