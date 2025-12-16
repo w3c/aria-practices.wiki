@@ -1,6 +1,6 @@
 # Style conventions for the ARIA Authoring Practices Guide
 
-When writing content for the APG, please use the following conventions.
+When writing content for the APG, please use the following conventions. These conventions supplement the [WAI Style Guide](https://www.w3.org/wiki/WAI_Style_Guide).
 
 ## Expressing Role, state, and property values
 
@@ -19,10 +19,9 @@ Examples:
 
 ## Using the KBD tag
 
-* Include modifier and key name in a single tag. example: <kbd>Control + Left Arrow</kbd>
+* Put each key name in a `<kbd>` element . example: `<kbd>Ctrl</kbd> + <kbd>Left Arrow</kbd>`
 * Capitalize each word of the name.
-* Include spaces between words of the name rather than writing a single camel case word. Example: <kbd>Control + Shift + Up Arrow</kbd> not <kbd>Control + Shift + UpArrow</kbd>
-* Each key should have its own tag. Example: <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> not <kbd>Up and Down Arrow</kbd>
+* Include spaces between words of the name rather than writing a single camel case word. Example: `<kbd>Up Arrow</kbd>` not `<kbd>UpArrow</kbd>`
 
 ## Describing keyboard behaviors
 
