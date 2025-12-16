@@ -10,7 +10,8 @@ Start at 11:00 -- 5 minutes.
 
 ### Meeting time pole
 
-
+* Align on when we will start and finish pole; Jan 5 could be too early.
+* Confirm alignment on any change starting in February.
 
 ### Publication planning
 
@@ -20,7 +21,7 @@ Start at 11:00 -- 5 minutes.
 ### PR 3372: listbox example with aria-actions
 
 * Check in on [Draft PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3372)
-* Discuss failing checks
+* Review feedback
 
 ### PR 3386: Update APG support tables
 
