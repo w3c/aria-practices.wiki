@@ -11,7 +11,7 @@ Review all prose to ensure they are:
 * Clear and understandable.
 * Phrasing is consistent throughout the guide.
 * Accurately represent the meaning of the ARIA specification.
-* Consistent with W3C and APG editorial guidelines.
+* Consistent with [[APG Editorial Style Guidelines]] and [WAI style guidelines](https://www.w3.org/wiki/WAI_Style_Guide)
 
 <a id="functional_review"></a>
 ## Functional review
