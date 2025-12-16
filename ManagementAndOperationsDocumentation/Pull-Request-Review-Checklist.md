@@ -1,4 +1,4 @@
-## Overview
+## Instructions
 
 APG editors can use the below markdown to generate a review progress tracker. To do so:
 1. Copy the below markdown to your clipboard.
@@ -8,6 +8,11 @@ APG editors can use the below markdown to generate a review progress tracker. To
 1. Save the comment.
 1. As reviews are assigned, edit the comment and add the reviewer id.
 1. As reviews are completed, change the first column to "Y".
+
+## Review Checklist Markdown
+
+Use the copy button below to copy this markdown to your clipboard.
+
 
 ~~~
 #### Review checklist
