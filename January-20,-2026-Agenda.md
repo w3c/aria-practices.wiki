@@ -5,7 +5,7 @@
 Start at 11:00 -- 5 minutes.
 
 * Any requests for change to agenda?
-* Next meeting: Februray 
+* Next meeting: 3 February 
 
 ### Agenda 1. 
 
