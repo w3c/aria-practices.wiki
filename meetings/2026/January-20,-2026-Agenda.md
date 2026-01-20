@@ -15,22 +15,26 @@ Start at 11:00 -- 5 minutes.
 
 ### Publication planning
 
-[2025-12-17 December 2025 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
+* [2026-02-18 February 2026 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
+* Tentatively changed publication date to Feb 18 from Dec 17.
+* 2 PR's merged, 3 open.
+* May want to consider publishing the two that are ready.
 
 ### PR 3372: listbox example with aria-actions
 
-* Check in on [Draft PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3372)
-* Review feedback
+* Set up new PR 3400 for making content changes discussed in December.
+* [PR 3400: Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3400)
+* This will keep the 3372 branch more stable, which is helpful for discussions in [ARIA issue 2691](https://github.com/w3c/aria/issues/2691)
+* Consider a "Task List" for the new content; would meet requirements discussed in December.
+* Selection would display a task stub, move up, down, star, and delete would all be applicable.
 
-### PR 3386: Update APG support tables
 
-* [PR 3386 : Multiple Example Pages: Fix source URI for AT support tables and add new AT support tables where available by mcking65](https://github.com/w3c/aria-practices/pull/3386)
-* Ready for review
+### 2026 planning and priorities
 
-### Guidance on focusability of disabled controls
-
-* [PR 3387: Clarifications for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
-
+* Discuss approach to 2026.
+* Balance between proactive and reactive work.
+* Balance between new ARIA spec changes and improving existing content.
+* Changes to how the task force works.
 
 ## Meeting Resources
 
