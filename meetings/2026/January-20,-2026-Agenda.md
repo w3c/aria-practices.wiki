@@ -11,6 +11,16 @@ Start at 11:00 -- 5 minutes.
 
 * Survey is now closed.
 * Jemma will be providing the analysis of survey results.
+
+** The most voted date and time for the APG biweekly meetings is Wednesday 11am (CST), which received 14 votes.
+
+> * Here are the top 5 most voted times:
+> * Wednesday 11am (CST): 14 votes
+> * Monday 11am (CST): 11 votes
+> * Wednesday 12pm (CST): 11 votes
+> * Wednesday 1pm (CST): 10 votes
+> * Monday 1pm (CST): 9 votes
+
 * Jemma is not available this week, so meeting time discussion tentatively planned for Feb 3 meeting.
 
 ### Publication planning
