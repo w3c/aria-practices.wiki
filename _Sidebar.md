@@ -1,6 +1,6 @@
 ### About APG TF
 * [[Home|Home]]  
-*[[Meetings|Meetings]]
+* [[Meetings|Meetings]]
 * [[Scope|Scope]]  
 * [[Release Plans | Release-Plans]]
 * [[Design Patterns Development Status|Design-Patterns-Development-Status]]  
