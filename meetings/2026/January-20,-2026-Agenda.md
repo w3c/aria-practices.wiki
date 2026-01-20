@@ -17,7 +17,7 @@ Start at 11:00 -- 5 minutes.
 
 * [2026-02-18 February 2026 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
 * Tentatively changed publication date to Feb 18 from Dec 17.
-* 2 PR's merged, 3 open.
+* 2 PR's merged, 4 open.
 * May want to consider publishing the two that are ready.
 
 ### PR 3372: listbox example with aria-actions
