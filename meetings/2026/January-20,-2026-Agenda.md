@@ -19,7 +19,6 @@ Start at 11:00 -- 5 minutes.
 > * Wednesday 1pm (CST): 10 votes
 > * Monday 1pm (CST): 9 votes
 
-* Jemma is not available this week, so meeting time discussion tentatively planned for Feb 3 meeting.
 
 ### Publication planning
 
