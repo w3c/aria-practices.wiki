@@ -2,6 +2,7 @@
 
 Note: The APG Task Force meeting cadence is changing to bi-weekly in 2026.
 
+* [[February 4, 2026 Agenda]]
 * [[January 20, 2026 Agenda]]
 
 ## 2025 Meetings
