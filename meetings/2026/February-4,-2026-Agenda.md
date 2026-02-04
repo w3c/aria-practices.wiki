@@ -26,9 +26,9 @@ Start at 11:00 -- 5 minutes.
 ### Add Experimental Example of Scrollable Listbox with Actions on Options 
 * PR 3372 (https://github.com/w3c/aria-practices/pull/3372)
 
-### JS/Jekyll update 
+### Add ‘has-sidebar’ class using Jekyll frontmatter instead of client-side Javascript #445
 
-* WAI-aria-practices number 445
+* WAI-aria-practices PR (https://github.com/w3c/wai-aria-practices/pull/445)
 
 ### Issue 1229: Feedback on documentation of button keyboard support
 
