@@ -23,6 +23,11 @@ Start at 11:00 -- 5 minutes.
 * Consider a "Task List" for the new content; would meet requirements discussed in December.
 * Selection would display a task stub, move up, down, star, and delete would all be applicable.
 
+### Add Experimental Example of Scrollable Listbox with Actions on Options 
+* PR 3372(https://github.com/w3c/aria-practices/pull/3372)
+
+### JS/Jekyll update (WAI-aria-practices number 445)
+
 ### Issue 1229: Feedback on documentation of button keyboard support
 
 [Issue 1229: Button Example: activation on key up](https://github.com/w3c/aria-practices/issues/1229)
