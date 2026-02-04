@@ -23,6 +23,14 @@ Start at 11:00 -- 5 minutes.
 * Consider a "Task List" for the new content; would meet requirements discussed in December.
 * Selection would display a task stub, move up, down, star, and delete would all be applicable.
 
+### Accordion keyboard issues
+
+* [Issue 3406: Accordion pattern: blocking problem with the recommendation to use Up and Down arrows for keybord interactions](https://github.com/w3c/aria-practices/issues/3406)
+* [Issue 357: Why was Ctrl+Up Arrow removed for Accordion focus relocation?](https://github.com/w3c/aria-practices/issues/357)
+
+### Issue 1229: Feedback on documentation of button keyboard support
+
+[Issue 1229: Button Example: activation on key up](https://github.com/w3c/aria-practices/issues/1229)
 
 ## Meeting Resources
 
