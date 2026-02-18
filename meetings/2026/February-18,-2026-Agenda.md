@@ -10,22 +10,24 @@
 
 * [2026-02-18 February 2026 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
 * 2 PR's merged, 4 open.
-* Will publish whatever is ready on Feb 18 and move anything open to next milestone.
+* [Publication PR 452: For publication on Feb 19, 2026 by remibetin](https://github.com/w3c/wai-aria-practices/pull/452)
 
-### PR 3372: listbox example with aria-actions
+### PR 3412: Change dialog title heading elements from H2 to H1
 
-* Set up new PR 3400 for making content changes discussed in December.
-* [PR 3400: Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3400)
-* This will keep the 3372 branch more stable, which is helpful for discussions in [ARIA issue 2691](https://github.com/w3c/aria/issues/2691)
-* Consider a "Task List" for the new content; would meet requirements discussed in December.
-* Selection would display a task stub, move up, down, star, and delete would all be applicable.
+* [PR 3412: Modal Dialog Example: Change dialog title heading elements from H2 to H1 by daniel-montalvo](https://github.com/w3c/aria-practices/pull/3412)
+* Need reviewers
+* Does CSS need revision?
 
-### Add Experimental Example of Scrollable Listbox with Actions on Options 
-* PR 3372 (https://github.com/w3c/aria-practices/pull/3372)
+### PR 3387: Clarify guidance for Focusability of disabled controls
 
-### Add ‘has-sidebar’ class using Jekyll frontmatter instead of client-side Javascript #445
+* [PR 3387: Developing a Keyboard Interface Practice: Clarify guidance for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
+* Need another reviewer
 
-* WAI-aria-practices PR (https://github.com/w3c/wai-aria-practices/pull/445)
+### PR 3410: Use F2 to edit a grid cell 
+
+* Need to approach with caution; modifies package.json.
+* Might not be legitimate
+* [PR 3410: Resolve issue 3388 by enka1504](https://github.com/w3c/aria-practices/pull/3410)
 
 ### Issue 1229: Feedback on documentation of button keyboard support
 
