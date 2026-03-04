@@ -12,6 +12,11 @@
 * 2 PR's merged, 4 open.
 * [Publication PR 452: For publication on Feb 19, 2026 by remibetin](https://github.com/w3c/wai-aria-practices/pull/452)
 * [Comment by Remi describing issue with AT support table for link example 3](https://github.com/w3c/wai-aria-practices/pull/452#pullrequestreview-3855030272)
+
+### PR 3400: aria-actions example
+
+[Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65 · Pull Request #3400 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3400)
+
 ### PR 3416: Add MCP server
 
 * [PR 3416: Add MCP server, SKILL.md for aria-practices by karanshah229](https://github.com/w3c/aria-practices/pull/3416)
