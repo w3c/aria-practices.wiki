@@ -20,7 +20,7 @@
 
 ### PR 3387: Clarify guidance for Focusability of disabled controls
 
-* [PR 3387: Developing a Keyboard Interface Practice: Clarify guidance for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
+[PR 3387: Developing a Keyboard Interface Practice: Clarify guidance for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
 
 ### PR 2991: Add Practice Page for Supporting Color Contrast Settings
 
