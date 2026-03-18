@@ -7,30 +7,28 @@
 
 ### Publication planning
 
-* [2026-02-18 February 2026 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
-* 2 PR's merged, 4 open.
-* [Publication PR 452: For publication on Feb 19, 2026 by remibetin](https://github.com/w3c/wai-aria-practices/pull/452)
-* [Comment by Remi describing issue with AT support table for link example 3](https://github.com/w3c/wai-aria-practices/pull/452#pullrequestreview-3855030272)
+* Completed: [2026-03-05 March 2026 APG publication Milestone](https://github.com/w3c/aria-practices/milestone/40)
+    * Included 3 PRs
+    * Published March 5
+* Next: [2026 May publication · Milestone #41 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/41)
+    * Currently includes 3 PRs
 
 ### PR 3400: aria-actions example
 
 [Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65 · Pull Request #3400 · w3c/aria-practices](https://github.com/w3c/aria-practices/pull/3400)
 
-### PR 3416: Add MCP server
-
-* [PR 3416: Add MCP server, SKILL.md for aria-practices by karanshah229](https://github.com/w3c/aria-practices/pull/3416)
-* Need reviewers/testers
 
 ### PR 3387: Clarify guidance for Focusability of disabled controls
 
 * [PR 3387: Developing a Keyboard Interface Practice: Clarify guidance for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
-* Check-in on review progress
 
-### PR 3410: Use F2 to edit a grid cell 
+### PR 2991: Add Practice Page for Supporting Color Contrast Settings
 
-* Need to approach with caution; modifies package.json.
-* Might not be legitimate
-* [PR 3410: Resolve issue 3388 by enka1504](https://github.com/w3c/aria-practices/pull/3410)
+[PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
+
+### PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role
+
+[PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3418)
 
 ### Issue 1229: Feedback on documentation of button keyboard support
 
