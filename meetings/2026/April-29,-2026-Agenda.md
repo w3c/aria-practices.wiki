@@ -9,25 +9,29 @@
 
 [2026 May publication · Milestone #41 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/41)
 
-    Quick check-in on open, included  PRS:
+We now have 4 PRs merged for this milestone.
+
+    Quick check-in on remaining open, included  PRS:
 * [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
-* [PR 3387: Developing a Keyboard Interface Practice: Clarify guidance for “Focusability of disabled controls” by adampage](https://github.com/w3c/aria-practices/pull/3387)
 * [PR 3400: Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3400)
 * [PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3418)
-* [PR 3421: AlertDialog Pattern: Add guidance about use of \`aria-modal\` attribute by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3421)
-
-### PR 3434: Accordion Pattern: Remove optional arrow, home, and end keys 
-
-* Need reviewers for simple editorial change to accordion pattern
-* [PR 3434: Accordion Pattern: Remove optional arrow, home, and end keys by mcking65](https://github.com/w3c/aria-practices/pull/3434)
 
 ### Issue 2438: Tablist that supports reflow
 
-[Issue 2438: Add Tabs example that supports Reflow regardless of number of tabs](https://github.com/w3c/aria-practices/issues/2438#issuecomment-4041766532)
+* [Issue 2438: Add Tabs example that supports Reflow regardless of number of tabs](https://github.com/w3c/aria-practices/issues/2438#issuecomment-4041766532)
+* Based on discussion in last meeting, created two subissues.
+* To make those issues actionable, we need to address open questions about their implementation requirements.
 
 ### Issue 3428: Proposal for potential accordion improvements
 
 [Issue 3428: Disclosures, \`until-found\`, and landmarks](https://github.com/w3c/aria-practices/issues/3428)
+### Issue 3439: Question about keyboard behavior in experimental tabs example
+
+[Issue 3439: Tabs with Action Buttons example, \`Shift+Tab\` move focus from tab to active-tab's menu button](https://github.com/w3c/aria-practices/issues/3439)
+
+### Issue 3441: Questions about advanced treegrid practices
+
+[Issue 3441: Best practices for single or multi-line grouped data grids](https://github.com/w3c/aria-practices/issues/3441)
 
 ## Meeting Resources
 
