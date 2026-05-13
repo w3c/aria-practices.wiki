@@ -14,7 +14,6 @@ We now have 4 PRs merged for this milestone.
     Quick check-in on remaining open, included  PRS:
 * [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
 * [PR 3400: Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3400)
-* [PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3418)
 
 ### Issue 2438: Tablist that supports reflow
 
@@ -24,7 +23,10 @@ We now have 4 PRs merged for this milestone.
 
 ### Issue 3428: Proposal for potential accordion improvements
 
-[Issue 3428: Disclosures, \`until-found\`, and landmarks](https://github.com/w3c/aria-practices/issues/3428)
+* [Issue 3428: Disclosures, \`until-found\`, and landmarks](https://github.com/w3c/aria-practices/issues/3428)
+* Continue/wrap up discussion from last meeting
+* Primary question: Is there AX benefit to supporting browser find of hidden content?
+
 ### Issue 3439: Question about keyboard behavior in experimental tabs example
 
 [Issue 3439: Tabs with Action Buttons example, \`Shift+Tab\` move focus from tab to active-tab's menu button](https://github.com/w3c/aria-practices/issues/3439)
