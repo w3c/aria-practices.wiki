@@ -7,29 +7,25 @@
 
 ### Publication planning
 
-[2026 May publication · Milestone #41 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/41)
+* Last week, we [published 4 updates](https://github.com/w3c/wai-aria-practices/pull/462#pullrequestreview-4317386849)
+* Completed [2026 May publication Milestone](https://github.com/w3c/aria-practices/milestone/41)
 
-We now have 4 PRs merged for this milestone.
+Next up:
+* [2026 June APG Publication Milestone](https://github.com/w3c/aria-practices/milestone/42):
+* 3 Open PRs
+* Targeting Thursday June 25
 
-    Quick check-in on remaining open, included  PRS:
-* [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
-* [PR 3400: Revise Content for New Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3400)
+### PR 3445: Editorial change to Experimental Tabs with Actions Example
 
-### Issue 2438: Tablist that supports reflow
+* [PR 3445: Experimental Tabs with Actions Example: Clarify keyboard documentation for Tab key by mcking65](https://github.com/w3c/aria-practices/pull/3445)
+* Closes issue 3439, discussed in last meeting.
+* Need reviewer
 
-* [Issue 2438: Add Tabs example that supports Reflow regardless of number of tabs](https://github.com/w3c/aria-practices/issues/2438#issuecomment-4041766532)
-* Based on discussion in last meeting, created two subissues.
-* To make those issues actionable, we need to address open questions about their implementation requirements.
+### PR 3430: Editor Menu Bar Example: Implement optional spacebar behavior for radios and checkboxes
 
-### Issue 3428: Proposal for potential accordion improvements
+* [PR 3430: Editor Menu Bar Example: Implement optional spacebar behavior for radios and checkboxes by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3430)
+* Need reviewers
 
-* [Issue 3428: Disclosures, \`until-found\`, and landmarks](https://github.com/w3c/aria-practices/issues/3428)
-* Continue/wrap up discussion from last meeting
-* Primary question: Is there AX benefit to supporting browser find of hidden content?
-
-### Issue 3439: Question about keyboard behavior in experimental tabs example
-
-[Issue 3439: Tabs with Action Buttons example, \`Shift+Tab\` move focus from tab to active-tab's menu button](https://github.com/w3c/aria-practices/issues/3439)
 
 ### Issue 3441: Questions about advanced treegrid practices
 
