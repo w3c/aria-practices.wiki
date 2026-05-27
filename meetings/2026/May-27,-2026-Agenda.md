@@ -26,6 +26,9 @@ Next up:
 * [PR 3430: Editor Menu Bar Example: Implement optional spacebar behavior for radios and checkboxes by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3430)
 * Need reviewers
 
+### Issue 3442: Guidance for the combobox - input click behavior
+
+[Issue 3442: Guidance for the combobox - input click behavior](https://github.com/w3c/aria-practices/issues/3442)
 
 ### Issue 3441: Questions about advanced treegrid practices
 
