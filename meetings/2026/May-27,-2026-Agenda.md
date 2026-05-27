@@ -8,11 +8,11 @@
 ### Publication planning
 
 * Last week, we [published 4 updates](https://github.com/w3c/wai-aria-practices/pull/462#pullrequestreview-4317386849)
-* Completed [2026 May publication Milestone](https://github.com/w3c/aria-practices/milestone/41)
+* That completed [2026 May publication Milestone](https://github.com/w3c/aria-practices/milestone/41)
 
 Next up:
-* [2026 June APG Publication Milestone](https://github.com/w3c/aria-practices/milestone/42):
-* 3 Open PRs
+* [2026 June APG Publication Milestone](https://github.com/w3c/aria-practices/milestone/42)
+* Includes 5 Open PRs and 1 merged PR
 * Targeting Thursday June 25
 
 ### PR 3445: Editorial change to Experimental Tabs with Actions Example
@@ -25,6 +25,10 @@ Next up:
 
 * [PR 3430: Editor Menu Bar Example: Implement optional spacebar behavior for radios and checkboxes by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3430)
 * Need reviewers
+
+### PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options
+
+[PR 3372: Add Experimental Example of Scrollable Listbox with Actions on Options by mcking65](https://github.com/w3c/aria-practices/pull/3372)
 
 ### Issue 3442: Guidance for the combobox - input click behavior
 
