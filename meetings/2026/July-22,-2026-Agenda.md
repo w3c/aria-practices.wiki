@@ -10,28 +10,34 @@
 ------
 
 * [Next: 2026 August publication · Milestone](https://github.com/w3c/aria-practices/milestone/43)
+* Includes 5 pull requests
 * Tentatively scheduled for August 27
 
-### 3. PR 3451: Another link checker fix
+### 3. PR 3452: Update skipto.js to version 5.11.1
 ------
 
-[PR 3451: Link checker patch by deniak](https://github.com/w3c/aria-practices/pull/3451)
+[PR 3452: Update skipto.js to version 5.11.1 by jongun](https://github.com/w3c/aria-practices/pull/3452#js-repo-pjax-container)
 
-### 4. PR 3416: Add MCP server
+### 4. PR 3454: Editorial change to Navigation Treeview Example
 ------
 
-[PR 3416: feat: Add MCP server, SKILL.md for aria-practices by karanshah229](https://github.com/w3c/aria-practices/pull/3416)
+[PR 3454: Navigation Treeview Example: Explain aria-current without selection by ckdwns9121](https://github.com/w3c/aria-practices/pull/3454)
 
 ### 5. PR 3449: Three Combobox Examples: Expand on click and improve filter behavior
 ------
 
 * [PR 3449: Three Combobox Examples: Expand on click and improve filter behavior by silviuaavram](https://github.com/w3c/aria-practices/pull/3449)
-* [Resolves Issue 3442: Guidance for the combobox - input click behavior](https://github.com/w3c/aria-practices/issues/3442)
 
 ### 6. PR 2991: Add Practice Page for Supporting Color Contrast Settings
 ------
 
 [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
+
+### 7. Issue 3414: APG content for AriaNotify
+  -----
+
+* Should there be a practice or pattern?
+* [Issue 3414: Should there be an example using AriaNotify?](https://github.com/w3c/aria-practices/issues/3414)
 
 ## Meeting Resources
 
