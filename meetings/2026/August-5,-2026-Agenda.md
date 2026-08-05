@@ -9,35 +9,40 @@
 ### 2. Publication planning
 ------
 
-* [Next: 2026 August publication · Milestone](https://github.com/w3c/aria-practices/milestone/43)
-* Includes 5 pull requests
-* Tentatively scheduled for August 27
+[Next: 2026 August publication Milestone](https://github.com/w3c/aria-practices/milestone/43):
+* Scheduled for August 27
+* Includes 6 pull requests
+* 1 Merged
+* 1 waiting on changes (3452 has review feedback we will discuss later in this meeting)
+* 1 needs reviewers (3455 will be discussed later in this meeting)
+* 3 waiting on reviews
 
-### 3. PR 3452: Update skipto.js to version 5.11.1
+### 3. PR 3455: Add ariaNotify progressive enhancement to Quantity Spin Button
 ------
 
-[PR 3452: Update skipto.js to version 5.11.1 by jongun](https://github.com/w3c/aria-practices/pull/3452#js-repo-pjax-container)
+* [PR 3455: Add ariaNotify progressive enhancement to Quantity Spin Button example by adampage](https://github.com/w3c/aria-practices/pull/3455)
+* Need reviewers
 
-### 4. PR 3454: Editorial change to Navigation Treeview Example
+### 4. PR 3452: Update skipto.js to version 5.11.1
 ------
 
-[PR 3454: Navigation Treeview Example: Explain aria-current without selection by ckdwns9121](https://github.com/w3c/aria-practices/pull/3454)
+* [PR 3452: Update skipto.js to version 5.11.1 by jongun](https://github.com/w3c/aria-practices/pull/3452#js-repo-pjax-container)
+* Discussion: Feedback from Lola and Matt
 
-### 5. PR 3449: Three Combobox Examples: Expand on click and improve filter behavior
-------
-
-* [PR 3449: Three Combobox Examples: Expand on click and improve filter behavior by silviuaavram](https://github.com/w3c/aria-practices/pull/3449)
-
-### 6. PR 2991: Add Practice Page for Supporting Color Contrast Settings
+### 5. PR 2991: Add Practice Page for Supporting Color Contrast Settings
 ------
 
 [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
 
-### 7. Issue 3414: APG content for AriaNotify
-  -----
+### 6. PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role
+-----
 
-* Should there be a practice or pattern?
-* [Issue 3414: Should there be an example using AriaNotify?](https://github.com/w3c/aria-practices/issues/3414)
+Discuss next steps for [PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3418)
+
+### 7. Issue 3459: Updating "Providing Accessible Names and Descriptions" practice to include element collections
+-----
+
+[Issue 3459: Updating "Providing Accessible Names and Descriptions" practice to include element collections](https://github.com/w3c/aria-practices/issues/3459)
 
 ## Meeting Resources
 
