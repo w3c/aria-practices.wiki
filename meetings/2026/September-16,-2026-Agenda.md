@@ -4,7 +4,7 @@
 ------
 
 * Any requests for change to agenda?
-* Next meeting: Wednesday, September 16
+* Next meeting: Wednesday, September 30
 
 ### 2. Publication planning
 ------
