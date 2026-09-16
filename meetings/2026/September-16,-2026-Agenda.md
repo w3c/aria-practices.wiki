@@ -27,18 +27,13 @@
 * Received one potential fix from PR author
 * Status of test cases from Matt.
 
-
-### 5. PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role
+### 5. PR 3436: Updated information for an aside element to define a complementary landmark
 -----
 
-Discuss next steps for [PR 3418: Landmark Practice: Update alignment between HTML aside element and ARIA complementary role by NakajimaTakuya](https://github.com/w3c/aria-practices/pull/3418)
+* [PR 3436: Updated information for an aside element to define a complementary landmark by jongund](https://github.com/w3c/aria-practices/pull/3436)
 
-### 6. Two Date Picker Dialog Issues
------
-1. [Issue 3151: Date picker dialog example - Feedback from APG list](https://github.com/w3c/aria-practices/issues/3151)
-2. [Issue 3468: Should the datepicker-dialog example use aria-selected=false on unselected date cells?](https://github.com/w3c/aria-practices/issues/3468)
 
-### 7. PR 2989: Practices: Add Live Regions and ARIA Notify Page
+### 6. PR 2989: Practices: Add Live Regions and ARIA Notify Page
 -----
 
 [PR 2989: Practices: Add Live Regions and ARIA Notify Page by mcking65](https://github.com/w3c/aria-practices/pull/2989)
