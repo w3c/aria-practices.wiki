@@ -20,18 +20,16 @@
 * [Results of Jon's research](https://openweba11y.com/system-colors.html)
 * [Matt's questions about lessons for authors from that research](https://github.com/w3c/aria-practices/pull/2991#issuecomment-5689820864)
 
-### 4. PR 3449: Three Combobox Examples: Expand on click and improve filter behavior
-------
 
-* [PR 3449: Three Combobox Examples: Expand on click and improve filter behavior by silviuaavram](https://github.com/w3c/aria-practices/pull/3449)
-* Received one potential fix from PR author
-* Status of test cases from Matt.
-
-### 5. PR 3436: Updated information for an aside element to define a complementary landmark
+### 4. PR 3436: Updated information for an aside element to define a complementary landmark
 -----
 
-* [PR 3436: Updated information for an aside element to define a complementary landmark by jongund](https://github.com/w3c/aria-practices/pull/3436)
+[PR 3436: Updated information for an aside element to define a complementary landmark by jongund](https://github.com/w3c/aria-practices/pull/3436)
 
+### 5. Issue 3469: Update process to let contributors know that any contribution should first be discussed on an issue
+------
+
+[Issue 3469: Update process to let contributors know that any contribution should first be discussed on an issue](https://github.com/w3c/aria-practices/issues/3469)
 
 ### 6. PR 2989: Practices: Add Live Regions and ARIA Notify Page
 -----
