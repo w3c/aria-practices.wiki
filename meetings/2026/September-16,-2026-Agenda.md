@@ -17,8 +17,8 @@
 ------
 
 * [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
-* Results of Jon's research
-* Matt's questions about lessons for authors from that research
+* [Results of Jon's research](https://openweba11y.com/system-colors.html)
+* [Matt's questions about lessons for authors from that research](https://github.com/w3c/aria-practices/pull/2991#issuecomment-5689820864)
 
 ### 4. PR 3449: Three Combobox Examples: Expand on click and improve filter behavior
 ------
