@@ -9,29 +9,22 @@
 ### 2. Publication planning
 ------
 
-[Next: 2026 September publication · Milestone #43](https://github.com/w3c/aria-practices/milestone/43):
-* Discuss status: 2 of 5 PRs merged; quantity spin button very close; color setting and combo not ready.
-* revisit timing
+[Next: 2026 November publication · Milestone #43 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/43):
+* Changed target from September to November based on discussion in Sep 16 meeting.
+* Status: 3 of 5 PRs merged.
+* WIP: color setting practice (2991) and combobox expansion behavior  ().
 
-### 3. PR 2991: Add Practice Page for Supporting Color Contrast Settings
-------
-
-* [PR 2991: Add Practice Page for Supporting Color Contrast Settings by mcking65](https://github.com/w3c/aria-practices/pull/2991)
-* [Results of Jon's research](https://openweba11y.com/system-colors.html)
-* [Matt's questions about lessons for authors from that research](https://github.com/w3c/aria-practices/pull/2991#issuecomment-5689820864)
-
-
-### 4. PR 3436: Updated information for an aside element to define a complementary landmark
+### 3. PR 3436: Updated information for an aside element to define a complementary landmark
 -----
 
-[PR 3436: Updated information for an aside element to define a complementary landmark by jongund](https://github.com/w3c/aria-practices/pull/3436)
+* [PR 3436: Updated information for an aside element to define a complementary landmark by jongund](https://github.com/w3c/aria-practices/pull/3436)
+* [Preview of content](https://deploy-preview-460--aria-practices.netlify.app/aria/apg/practices/landmark-regions)
+* Discussion topics:
+    * Review comments
+    * Section titled "Read more". What should the title be? What should criteria for including links be? Should we include info about each link that explains purpose?
+    * Section titled "Tools". Same editorial questions as for previous section.
 
-### 5. Issue 3469: Update process to let contributors know that any contribution should first be discussed on an issue
-------
-
-[Issue 3469: Update process to let contributors know that any contribution should first be discussed on an issue](https://github.com/w3c/aria-practices/issues/3469)
-
-### 6. PR 2989: Practices: Add Live Regions and ARIA Notify Page
+### 4. PR 2989: Practices: Add Live Regions and ARIA Notify Page
 -----
 
 [PR 2989: Practices: Add Live Regions and ARIA Notify Page by mcking65](https://github.com/w3c/aria-practices/pull/2989)
