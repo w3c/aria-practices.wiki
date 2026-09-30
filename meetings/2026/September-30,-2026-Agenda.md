@@ -10,9 +10,9 @@
 ------
 
 [Next: 2026 November publication · Milestone #43 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/43):
-* Changed target from September to November based on discussion in Sep 16 meeting.
-* Status: 3 of 5 PRs merged.
-* WIP: color setting practice (2991) and combobox expansion behavior  ().
+* Changed target from September to November based on discussion in Sep 16 meeting and added one more PR (3436).
+* Status: 3 of 6 PRs merged.
+* WIP: color setting practice (2991), combobox expansion behavior  (3449), landmark practice update (3436).
 
 ### 3. PR 3436: Updated information for an aside element to define a complementary landmark
 -----
