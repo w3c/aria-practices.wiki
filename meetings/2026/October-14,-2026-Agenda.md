@@ -10,11 +10,18 @@
 ------
 
 [Next: 2026 November publication · Milestone #43 · w3c/aria-practices](https://github.com/w3c/aria-practices/milestone/43):
-* This is our last meeting before publication on November 7
+* This is our last meeting before publication on November 5
 * Status: 3 of 6 PRs merged.
 * WIP: color setting practice (2991), combobox expansion behavior  (3449), landmark practice update (3436).
 
-### 3. PR 3436: Updated information for an aside element to define a complementary landmark
+### 3. PR 3473: Accordion Example: Animate expand and collapse unless reduced motion is preferred
+------
+
+* [PR 3473: Accordion Example: Animate expand and collapse unless reduced motion is preferred by jsabutis](https://github.com/w3c/aria-practices/pull/3473)
+* Need reviewers
+
+
+### 4. PR 3436: Updated information for an aside element to define a complementary landmark
 -----
 
 * [PR 3436: Updated information for an aside element to define a complementary landmark by jongund](https://github.com/w3c/aria-practices/pull/3436)
@@ -24,10 +31,12 @@
     * Section titled "Read more". What should the title be? What should criteria for including links be? Should we include info about each link that explains purpose?
     * Section titled "Tools". Same editorial questions as for previous section.
 
-### 4. PR 2989: Practices: Add Live Regions and ARIA Notify Page
+### 5. PR 2989: Practices: Add Live Regions and ARIA Notify Page
 -----
 
-[PR 2989: Practices: Add Live Regions and ARIA Notify Page by mcking65](https://github.com/w3c/aria-practices/pull/2989)
+* [PR 2989: Practices: Add Live Regions and ARIA Notify Page by mcking65](https://github.com/w3c/aria-practices/pull/2989)
+* Content goals
+* Outline changes to integrate ariaNotify
 
 ## Meeting Resources
 
