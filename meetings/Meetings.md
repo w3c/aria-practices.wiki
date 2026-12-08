@@ -1,5 +1,6 @@
 ## 2026 Bi-Weekly Meetings
 
+* [[December 9, 2026 Agenda]]
 * [[November 11, 2026 Agenda]]
 * [[October 14, 2026 Agenda]]
 * [[September 30, 2026 Agenda]]
