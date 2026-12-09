@@ -13,7 +13,7 @@
 * Dec 17 tentative target; needs confirmation.
 * Status: 3 of 7 PRs merged.
 * WIP: [PR 2991: Add Practice Page for Supporting Color Contrast Settings](https://github.com/w3c/aria-practices/pull/2991)
-    * 90% complete
+    * Near final
     * Review needed on Jon's recent updates to contrast themes section.
 * WIP: [PR 3436: Updated information for an aside element](https://github.com/w3c/aria-practices/pull/3436)
     * Near final.
